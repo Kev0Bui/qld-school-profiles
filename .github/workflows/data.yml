@@ -1,0 +1,179 @@
+name: Data refresh
+
+# Full pipeline run: fetches every state school's annual reports, parses them,
+# rebuilds site data, and opens a pull request with the changes.
+#
+# Policy:
+# - Never pushes straight to main; a reviewer merges the PR.
+# - Polite crawling (1 req/s per host, robots.txt-respecting) comes from the
+#   PoliteClient; this workflow does not override those settings.
+# - The PDF cache is persisted across runs so a re-run only downloads what
+#   actually changed on the source servers.
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Limit to the first N state schools (0 = all)."
+        required: false
+        default: "0"
+      years:
+        description: "Space-separated years to fetch (default 2023 2024 2025)."
+        required: false
+        default: "2023 2024 2025"
+      skip_fetch:
+        description: "Skip fetch_reports and reuse the existing cache + log."
+        required: false
+        default: "false"
+  schedule:
+    # 03:00 UTC on the 2nd of each month (state schools publish by 30 June;
+    # monthly after that gives plenty of headroom and avoids weekend traffic).
+    - cron: "0 3 2 * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh school data
+    runs-on: ubuntu-latest
+    # The full fetch is ~3,700 PDFs at 1 req/s per host; add parsing and
+    # site build. Six hours is plenty with headroom for retries.
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: "0.5.x"
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Sync Python deps
+        run: uv sync --all-groups --frozen
+
+      - name: Install site deps
+        working-directory: site
+        run: npm ci
+
+      # Cache the on-disk PDF cache between runs so only new or changed
+      # resources hit the source servers. Key by month so a stuck cache
+      # still rolls forward eventually.
+      - name: Restore PDF cache
+        id: pdf-cache
+        uses: actions/cache@v4
+        with:
+          path: pipeline/cache
+          key: pdf-cache-${{ github.run_id }}
+          restore-keys: |
+            pdf-cache-
+
+      - name: Refresh directory
+        env:
+          QLD_SCHOOL_PROFILES_CONTACT: ${{ secrets.QLD_SCHOOL_PROFILES_CONTACT }}
+        run: uv run python -m pipeline.fetch_directory
+
+      - name: Fetch reports (all state schools)
+        if: ${{ inputs.skip_fetch != 'true' }}
+        env:
+          QLD_SCHOOL_PROFILES_CONTACT: ${{ secrets.QLD_SCHOOL_PROFILES_CONTACT }}
+        run: |
+          # shellcheck disable=SC2086
+          uv run python -m pipeline.fetch_reports \
+            --from-directory data/directory.json \
+            --years ${{ inputs.years || '2023 2024 2025' }} \
+            --limit ${{ inputs.limit || '0' }}
+
+      - name: Parse reports
+        run: uv run python -m pipeline.parse_reports --from data/full_reports_log.json
+
+      - name: Build site data and coverage
+        run: uv run python -m pipeline.build_site_data --sync
+
+      - name: Save PDF cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: pipeline/cache
+          key: pdf-cache-${{ github.run_id }}
+
+      - name: Smoke-build the site with new data
+        working-directory: site
+        run: npm run build
+
+      - name: Upload coverage artefact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-${{ github.run_id }}
+          path: |
+            data/coverage.md
+            data/full_reports_log.json
+          retention-days: 30
+
+      - name: Open PR with refreshed data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          BRANCH="data-refresh/$(date -u +%Y-%m-%d)-${GITHUB_RUN_NUMBER}"
+          git config user.name "qld-school-profiles-bot"
+          git config user.email "noreply@github.com"
+
+          # Only track files the pipeline is expected to touch. The PDF
+          # cache (pipeline/cache/) is gitignored and must never be committed.
+          git add \
+            data/directory.json \
+            data/sources.json \
+            data/full_reports_log.json \
+            data/parsed \
+            data/coverage.md \
+            site/src/data || true
+
+          if git diff --cached --quiet; then
+            echo "No data changes; nothing to commit."
+            exit 0
+          fi
+
+          git checkout -b "$BRANCH"
+          git commit -m "Monthly data refresh ($(date -u +%Y-%m-%d))"
+          git push -u origin "$BRANCH"
+
+          # Short PR body with headline numbers lifted from coverage.md so
+          # the reviewer sees the shape of the run before opening the file.
+          BODY=$(mktemp)
+          {
+            echo "Automated refresh triggered by \`${GITHUB_EVENT_NAME}\` on $(date -u +%Y-%m-%dT%H:%MZ)."
+            echo
+            echo "**Workflow run:** <${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}>"
+            echo
+            echo '## Coverage summary'
+            echo
+            # Print the first ~60 lines of coverage.md (status + fill-rate tables).
+            sed -n '1,60p' data/coverage.md
+            echo
+            echo '## Review checklist'
+            echo
+            echo '- [ ] Coverage numbers look sensible vs the previous refresh'
+            echo '- [ ] Failures grouped by cause are either known-legitimate or triaged'
+            echo '- [ ] Smoke-build of the site passed'
+            echo '- [ ] No ACARA / My School or NAPLAN content snuck in'
+          } > "$BODY"
+
+          gh pr create \
+            --title "Monthly data refresh ($(date -u +%Y-%m-%d))" \
+            --body-file "$BODY" \
+            --base main \
+            --head "$BRANCH"

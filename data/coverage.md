@@ -1,6 +1,6 @@
-# Parser coverage — Milestone 2
+# Parser coverage
 
-Generated 2026-11-25 00:09 UTC from 45 parsed state school annual reports in the sample set.
+Generated 2026-11-25 04:39 UTC from 45 parsed state school annual reports.
 
 ## Parse status by year
 
@@ -53,6 +53,10 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `3029` | Bundaberg Special School | ok | ok | ok |
 | `3031` | Aspley Special School | ok | ok | ok |
 | `379` | Bwgcolman Community School | ok | ok | ok |
+
+## Failures grouped by cause
+
+No partial or failed reports in this run.
 
 ## Legitimate empty states
 

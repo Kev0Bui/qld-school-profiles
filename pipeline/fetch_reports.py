@@ -6,10 +6,18 @@ The brief's URL template:
 Many schools serve the same file from the `www.` host too. We try both and
 record whichever returns a PDF. Every miss is logged so we can inspect them
 individually rather than silently skipping schools.
+
+Two input modes:
+- ``--from-samples docs/samples.json`` (default): the 15-school sample set
+  used for parser development.
+- ``--from-directory data/directory.json``: every state school in the
+  directory whose website is an ``.eq.edu.au`` host. Used by the full-run
+  GitHub Action.
 """
 
 from __future__ import annotations
 
+import argparse
 import json
 import logging
 import sys
@@ -39,6 +47,7 @@ class ReportAttempt:
     bytes_len: int
     from_cache: bool
     ok: bool
+    fetched_at: str | None = None
     error: str | None = None
 
 
@@ -95,6 +104,7 @@ def fetch_one(
                 content_type=result.content_type,
                 bytes_len=len(result.content),
                 from_cache=result.from_cache,
+                fetched_at=result.fetched_at,
                 ok=True,
             )
         # Non-PDF 200 is probably an HTML "not found" page.
@@ -119,8 +129,48 @@ def fetch_one(
 
 
 def load_samples(path: Path) -> list[dict]:
+    """Shape used by docs/samples.json: {"schools": [{centre_code, name, subdomain}, ...]}."""
     doc = json.loads(path.read_text())
     return doc["schools"]
+
+
+def load_directory_state_schools(path: Path) -> list[dict]:
+    """Every state school in directory.json whose website is an eq.edu.au host.
+
+    Returns the same shape fetch_one expects: centre_code, name, subdomain.
+    Schools whose website doesn't yield a subdomain are dropped and logged;
+    those are counted in the attempt log so nothing is silently skipped.
+    """
+    directory = json.loads(path.read_text())
+    out: list[dict] = []
+    dropped = 0
+    for school in directory:
+        if school.get("sector") != "state":
+            continue
+        sub = subdomain_from_website(school.get("website") or "")
+        if not sub:
+            dropped += 1
+            log.warning(
+                "no eq.edu.au subdomain for %s %s (website=%r); skipping",
+                school.get("centre_code"),
+                school.get("name"),
+                school.get("website"),
+            )
+            continue
+        out.append(
+            {
+                "centre_code": school["centre_code"],
+                "name": school["name"],
+                "subdomain": sub,
+            }
+        )
+    log.info(
+        "directory: %d state schools, %d with eq.edu.au subdomain, %d dropped",
+        sum(1 for s in directory if s.get("sector") == "state"),
+        len(out),
+        dropped,
+    )
+    return out
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -128,16 +178,63 @@ def main(argv: list[str] | None = None) -> int:
         level=logging.INFO,
         format="%(asctime)s %(levelname)s %(name)s | %(message)s",
     )
-    argv = argv or sys.argv[1:]
-    samples_path = Path(argv[0]) if argv else Path("docs/samples.json")
-    years = DEFAULT_YEARS
+    parser = argparse.ArgumentParser(description=__doc__)
+    src = parser.add_mutually_exclusive_group()
+    src.add_argument(
+        "--from-samples",
+        type=Path,
+        help="Path to docs/samples.json (small set used for parser development).",
+    )
+    src.add_argument(
+        "--from-directory",
+        type=Path,
+        help="Path to data/directory.json; fetches every state school with an "
+        "eq.edu.au subdomain. Used by the full-run GitHub Action.",
+    )
+    parser.add_argument(
+        "--years",
+        type=int,
+        nargs="+",
+        help=f"Years to fetch (default {' '.join(str(y) for y in DEFAULT_YEARS)}).",
+    )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=0,
+        help="Only fetch this many schools (useful for CI smoke tests).",
+    )
+    parser.add_argument(
+        "--out",
+        type=Path,
+        help="Output log path (default depends on mode).",
+    )
+    # Back-compat: a single positional arg = samples path (older callers).
+    parser.add_argument("positional", nargs="?", type=Path, help=argparse.SUPPRESS)
+    args = parser.parse_args(argv or sys.argv[1:])
 
-    samples = load_samples(samples_path)
-    log.info("fetching %d schools × %d years", len(samples), len(years))
+    years = tuple(args.years) if args.years else DEFAULT_YEARS
+
+    if args.from_directory:
+        schools = load_directory_state_schools(args.from_directory)
+        default_out = DATA_DIR / "full_reports_log.json"
+        mode_label = f"directory:{args.from_directory.name}"
+    else:
+        samples_path = args.from_samples or args.positional or Path("docs/samples.json")
+        schools = load_samples(samples_path)
+        default_out = DATA_DIR / "sample_reports_log.json"
+        mode_label = f"samples:{samples_path.name}"
+
+    if args.limit and args.limit > 0:
+        schools = schools[: args.limit]
+        log.info("limited to first %d schools", len(schools))
+
+    out_path = args.out or default_out
+
+    log.info("fetching %d schools × %d years (mode=%s)", len(schools), len(years), mode_label)
 
     attempts: list[ReportAttempt] = []
     with PoliteClient() as client:
-        for school in samples:
+        for i, school in enumerate(schools, start=1):
             subdomain = school["subdomain"]
             for year in years:
                 attempt = fetch_one(
@@ -165,14 +262,15 @@ def main(argv: list[str] | None = None) -> int:
                         subdomain,
                         attempt.error,
                     )
+            if i % 50 == 0:
+                log.info("progress: %d/%d schools processed", i, len(schools))
 
     report = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "samples": samples_path.name,
+        "source": mode_label,
         "years": list(years),
         "attempts": [asdict(a) for a in attempts],
     }
-    out_path = DATA_DIR / "sample_reports_log.json"
     out_path.write_text(json.dumps(report, indent=2))
     log.info("wrote %s", out_path)
 

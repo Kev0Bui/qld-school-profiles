@@ -6,6 +6,7 @@ Writes a JSON array summary at ``data/parsed/index.json``.
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import logging
@@ -163,17 +164,37 @@ def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(
         level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s | %(message)s"
     )
-    argv = argv or sys.argv[1:]
-    only_code = argv[0] if argv else None
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--from",
+        dest="from_log",
+        type=Path,
+        help="Reports log JSON to parse (default: data/sample_reports_log.json, "
+        "or data/full_reports_log.json if that file exists).",
+    )
+    parser.add_argument(
+        "--only",
+        dest="only_code",
+        help="Only parse this centre_code (useful for debugging).",
+    )
+    args = parser.parse_args(argv or sys.argv[1:])
 
-    reports_log = json.loads((DATA_DIR / "sample_reports_log.json").read_text())
+    if args.from_log:
+        log_path = args.from_log
+    elif (DATA_DIR / "full_reports_log.json").exists():
+        log_path = DATA_DIR / "full_reports_log.json"
+    else:
+        log_path = DATA_DIR / "sample_reports_log.json"
+    log.info("reading fetch log from %s", log_path)
+
+    reports_log = json.loads(log_path.read_text())
     PARSED_DIR.mkdir(parents=True, exist_ok=True)
 
     summary: list[dict] = []
     for a in reports_log["attempts"]:
         if not a["ok"]:
             continue
-        if only_code and a["centre_code"] != only_code:
+        if args.only_code and a["centre_code"] != args.only_code:
             continue
         pdf_path = _cache_path_for(a["url"])
         report = parse_one(

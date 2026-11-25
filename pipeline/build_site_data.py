@@ -11,9 +11,12 @@ Outputs:
 
 from __future__ import annotations
 
+import argparse
 import json
 import logging
 import re
+import shutil
+import sys
 import unicodedata
 from collections import Counter
 from datetime import datetime, timezone
@@ -26,6 +29,7 @@ log = logging.getLogger("pipeline.build_site_data")
 PARSED_DIR = DATA_DIR / "parsed"
 SITE_DIR = DATA_DIR / "site"
 SITE_SCHOOLS_DIR = SITE_DIR / "schools"
+SITE_SRC_DATA = REPO_ROOT / "site" / "src" / "data"
 
 
 def slugify(name: str) -> str:
@@ -52,6 +56,13 @@ def build() -> dict:
     directory = json.loads((DATA_DIR / "directory.json").read_text())
     sources = json.loads((DATA_DIR / "sources.json").read_text())
     SITE_SCHOOLS_DIR.mkdir(parents=True, exist_ok=True)
+
+    # Drop any stale per-school JSONs for schools that have left the directory.
+    current_codes = {s["centre_code"] for s in directory}
+    for f in SITE_SCHOOLS_DIR.glob("*.json"):
+        if f.stem not in current_codes:
+            f.unlink()
+            log.info("removed stale %s", f.name)
 
     index: list[dict] = []
     for school in directory:
@@ -109,6 +120,74 @@ def _pct(n: int, d: int) -> str:
     return f"{100 * n / d:.0f}% ({n}/{d})"
 
 
+# Rule-based bucketing of parse_issues strings into coarse causes. Keep these
+# patterns in sync with the messages the parsers actually emit; an unknown
+# issue falls through to the "other" bucket so nothing is silently dropped.
+_ISSUE_PATTERNS: tuple[tuple[str, str], ...] = (
+    ("pdf open failed", "pdf_open_failed"),
+    ("cached PDF missing", "pdf_cache_missing"),
+    ("census_years", "census_years_detection"),
+    ("enrolments", "enrolments_table"),
+    ("class size", "class_sizes_table"),
+    ("class_sizes", "class_sizes_table"),
+    ("parent", "parent_survey_table"),
+    ("student", "student_survey_table"),
+    ("staff", "staff_survey_table"),
+    ("workforce", "workforce_table"),
+    ("sda", "sda_table"),
+    ("attendance", "attendance_table"),
+    ("contact", "contact_block"),
+    ("school_context", "school_context_block"),
+    ("coeducational", "school_context_block"),
+    ("year_levels", "school_context_block"),
+)
+
+
+def _issue_bucket(issue: str) -> str:
+    """Classify a parse_issues string into a coarse cause bucket.
+
+    Deterministic and rule-based; no NLP. Unknown shapes land in "other" so
+    the next run surfaces them for the parser to handle properly.
+    """
+    s = issue.lower()
+    for needle, bucket in _ISSUE_PATTERNS:
+        if needle in s:
+            return bucket
+    return "other"
+
+
+def sync_to_site_src() -> int:
+    """Mirror data/site/{schools,index.json,sources.json} → site/src/data/.
+
+    The Astro site reads from site/src/data via import.meta.glob at build
+    time, so this step is what makes a fresh pipeline run visible to the
+    site. Drops any stale per-school JSONs so a school leaving the directory
+    disappears from the site.
+    """
+    SITE_SRC_DATA.mkdir(parents=True, exist_ok=True)
+    (SITE_SRC_DATA / "schools").mkdir(parents=True, exist_ok=True)
+
+    source_dir = SITE_SCHOOLS_DIR
+    target_dir = SITE_SRC_DATA / "schools"
+
+    source_codes = {p.stem for p in source_dir.glob("*.json")}
+    for f in target_dir.glob("*.json"):
+        if f.stem not in source_codes:
+            f.unlink()
+
+    copied = 0
+    for src in source_dir.glob("*.json"):
+        dst = target_dir / src.name
+        shutil.copyfile(src, dst)
+        copied += 1
+
+    shutil.copyfile(SITE_DIR / "index.json", SITE_SRC_DATA / "index.json")
+    shutil.copyfile(DATA_DIR / "sources.json", SITE_SRC_DATA / "sources.json")
+
+    log.info("synced %d schools → %s", copied, target_dir)
+    return copied
+
+
 def build_coverage_md() -> Path:
     index_path = PARSED_DIR / "index.json"
     if not index_path.exists():
@@ -121,11 +200,11 @@ def build_coverage_md() -> Path:
         reports_by_year.setdefault(row["year"], []).append(r)
 
     lines: list[str] = []
-    lines.append("# Parser coverage — Milestone 2")
+    lines.append("# Parser coverage")
     lines.append("")
     lines.append(
         f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} "
-        f"from {len(summary)} parsed state school annual reports in the sample set."
+        f"from {len(summary)} parsed state school annual reports."
     )
     lines.append("")
     lines.append("## Parse status by year")
@@ -198,6 +277,35 @@ def build_coverage_md() -> Path:
         cells = [by_school[code].get(y, "—") for y in (2023, 2024, 2025)]
         lines.append(f"| `{code}` | {names[code]} | {cells[0]} | {cells[1]} | {cells[2]} |")
 
+    # Failures by cause ----------------------------------------------------
+    # Group parse_issues from partial + failed reports into buckets so a
+    # 1,249-school run can be scanned at a glance and fixes can be prioritised.
+    fail_items = [r for r in all_items if r["parse_status"] in ("partial", "failed")]
+    lines.append("")
+    lines.append("## Failures grouped by cause")
+    lines.append("")
+    if not fail_items:
+        lines.append("No partial or failed reports in this run.")
+    else:
+        buckets: Counter = Counter()
+        examples: dict[str, list[str]] = {}
+        for r in fail_items:
+            for issue in r.get("parse_issues") or []:
+                bucket = _issue_bucket(issue)
+                buckets[bucket] += 1
+                ex = examples.setdefault(bucket, [])
+                if len(ex) < 3:
+                    ex.append(
+                        f"{r.get('centre_code', '?')} {r.get('year', '?')}: {issue}"
+                    )
+        lines.append(f"{len(fail_items)} reports with issues, {sum(buckets.values())} issues total.")
+        lines.append("")
+        lines.append("| Cause | Count | Examples |")
+        lines.append("|---|---:|---|")
+        for bucket, n in buckets.most_common():
+            ex_text = "<br />".join(f"`{e}`" for e in examples.get(bucket, []))
+            lines.append(f"| {bucket} | {n} | {ex_text} |")
+
     # Known legitimate empties
     lines.append("")
     lines.append("## Legitimate empty states")
@@ -220,12 +328,23 @@ def build_coverage_md() -> Path:
     return out_path
 
 
-def main() -> int:
+def main(argv: list[str] | None = None) -> int:
     logging.basicConfig(
         level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s | %(message)s"
     )
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--sync",
+        action="store_true",
+        help="After building, mirror data/site/* into site/src/data/* so the "
+        "Astro site picks up the fresh data.",
+    )
+    args = parser.parse_args(argv or sys.argv[1:])
+
     build()
     build_coverage_md()
+    if args.sync:
+        sync_to_site_src()
     return 0
 
 

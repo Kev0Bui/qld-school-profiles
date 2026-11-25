@@ -15,6 +15,7 @@ import logging
 import time
 import urllib.robotparser as robotparser
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -55,6 +56,9 @@ class FetchResult:
     from_cache: bool
     content_type: str
     final_url: str
+    # ISO-8601 UTC; stable across re-reads of the cache so parsed JSON doesn't
+    # churn its `fetched_at` field when nothing actually changed.
+    fetched_at: str
 
 
 class PoliteClient:
@@ -147,6 +151,8 @@ class PoliteClient:
                 from_cache=True,
                 content_type=meta.get("content_type", ""),
                 final_url=meta.get("final_url", url),
+                fetched_at=meta.get("fetched_at_iso")
+                or _iso_from_epoch(meta.get("fetched_at")),
             )
 
         if not any(url.startswith(p) for p in ROBOTS_EXEMPT_PREFIXES):
@@ -158,12 +164,14 @@ class PoliteClient:
         resp = self._get_with_retry(url)
         content = resp.content
         sha256 = hashlib.sha256(content).hexdigest()
+        now_iso = datetime.now(timezone.utc).isoformat()
         meta: dict[str, Any] = {
             "status": resp.status_code,
             "sha256": sha256,
             "content_type": resp.headers.get("content-type", ""),
             "final_url": str(resp.url),
             "fetched_at": time.time(),
+            "fetched_at_iso": now_iso,
         }
         if resp.status_code == 200:
             bin_path.write_bytes(content)
@@ -176,7 +184,10 @@ class PoliteClient:
             from_cache=False,
             content_type=meta["content_type"],
             final_url=meta["final_url"],
+            fetched_at=now_iso,
         )
+
+    # --- helpers -----------------------------------------------------------
 
     @retry(
         reraise=True,
@@ -191,3 +202,10 @@ class PoliteClient:
         if resp.status_code in {429, 500, 502, 503, 504}:
             resp.raise_for_status()
         return resp
+
+
+def _iso_from_epoch(epoch: float | None) -> str:
+    """Pre-ISO cache entries carry a float epoch; convert for forward compat."""
+    if not epoch:
+        return ""
+    return datetime.fromtimestamp(epoch, tz=timezone.utc).isoformat()

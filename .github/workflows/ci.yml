@@ -1,0 +1,68 @@
+name: CI
+
+# Runs parser tests and builds the Astro site on every pull request.
+# Keeps the published site honest: a PR that breaks parsing or the build is
+# visible before merge.
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pipeline-tests:
+    name: Pipeline tests (Python 3.12)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: "0.5.x"
+
+      - name: Sync Python deps
+        run: uv sync --all-groups --frozen
+
+      - name: Run tests
+        # Unit tests parse the committed sample PDFs from the on-disk cache.
+        # They never fetch the network, so this job runs offline.
+        run: uv run pytest -q
+
+  site-build:
+    name: Site build (Astro)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install site deps
+        working-directory: site
+        run: npm ci
+
+      - name: Build site
+        working-directory: site
+        # Builds from whatever is committed in site/src/data/. The data
+        # refresh workflow (data.yml) is what updates those files.
+        run: npm run build
+
+      - name: Upload build output
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-dist
+          path: site/dist
+          retention-days: 7
