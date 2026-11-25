@@ -22,6 +22,10 @@ pipeline/cache/
 data/cache/
 *.pdf
 
+# Build output of pipeline/build_site_data.py (deterministic; regenerable).
+# data/parsed/ IS committed for review; data/site/ is not.
+data/site/
+
 # OS / editor
 .DS_Store
 Thumbs.db

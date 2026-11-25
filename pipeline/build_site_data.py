@@ -1,0 +1,233 @@
+"""Merge directory.json + parsed/*.json into per-school site data,
+and write a human-readable coverage report.
+
+Outputs:
+- ``data/site/schools/{centre_code}.json`` — one record per school, used by the
+  Astro site. For state schools this includes up to 3 years of parsed reports.
+- ``data/site/index.json`` — slim list for the home page (name, sector, phase,
+  suburb, lat/lng, website).
+- ``data/coverage.md`` — per-year parse status breakdown and per-field fill rate.
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+import re
+import unicodedata
+from collections import Counter
+from datetime import datetime, timezone
+from pathlib import Path
+
+from pipeline.config import DATA_DIR, REPO_ROOT
+
+log = logging.getLogger("pipeline.build_site_data")
+
+PARSED_DIR = DATA_DIR / "parsed"
+SITE_DIR = DATA_DIR / "site"
+SITE_SCHOOLS_DIR = SITE_DIR / "schools"
+
+
+def slugify(name: str) -> str:
+    """Site-safe slug derived from the school name."""
+    s = unicodedata.normalize("NFKD", name)
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = s.lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    s = s.strip("-")
+    return s or "school"
+
+
+def _load_parsed_for(centre_code: str) -> list[dict]:
+    folder = PARSED_DIR / centre_code
+    if not folder.exists():
+        return []
+    reports: list[dict] = []
+    for p in sorted(folder.glob("*.json")):
+        reports.append(json.loads(p.read_text()))
+    return reports
+
+
+def build() -> dict:
+    directory = json.loads((DATA_DIR / "directory.json").read_text())
+    sources = json.loads((DATA_DIR / "sources.json").read_text())
+    SITE_SCHOOLS_DIR.mkdir(parents=True, exist_ok=True)
+
+    index: list[dict] = []
+    for school in directory:
+        reports = (
+            _load_parsed_for(school["centre_code"])
+            if school["sector"] == "state"
+            else []
+        )
+        record = {
+            **school,
+            "slug": slugify(school["name"]),
+            "reports": reports,
+        }
+        out = SITE_SCHOOLS_DIR / f"{school['centre_code']}.json"
+        out.write_text(json.dumps(record, indent=2))
+        index.append(
+            {
+                "centre_code": school["centre_code"],
+                "slug": record["slug"],
+                "name": school["name"],
+                "sector": school["sector"],
+                "phase": school["school_phase"],
+                "suburb": school["address_line3"] or school["address_line2"],
+                "postcode": school["postcode"],
+                "region": school["region"],
+                "lat": school["latitude"],
+                "lng": school["longitude"],
+                "website": school["website"],
+                "has_reports": bool(reports),
+            }
+        )
+
+    (SITE_DIR / "index.json").write_text(json.dumps(index, indent=2))
+    log.info(
+        "wrote %d school records to %s (indexed in index.json)",
+        len(directory),
+        SITE_SCHOOLS_DIR,
+    )
+    return {"directory_sources": sources}
+
+
+# ---------------------------------------------------------------------------
+# Coverage report
+# ---------------------------------------------------------------------------
+
+
+def _fill_rate(reports: list[dict], predicate) -> tuple[int, int]:
+    present = sum(1 for r in reports if predicate(r))
+    return present, len(reports)
+
+
+def _pct(n: int, d: int) -> str:
+    if d == 0:
+        return "—"
+    return f"{100 * n / d:.0f}% ({n}/{d})"
+
+
+def build_coverage_md() -> Path:
+    index_path = PARSED_DIR / "index.json"
+    if not index_path.exists():
+        raise RuntimeError("parsed/index.json missing; run parse_reports first")
+    summary = json.loads(index_path.read_text())
+
+    reports_by_year: dict[int, list[dict]] = {}
+    for row in summary:
+        r = json.loads((REPO_ROOT / row["path"]).read_text())
+        reports_by_year.setdefault(row["year"], []).append(r)
+
+    lines: list[str] = []
+    lines.append("# Parser coverage — Milestone 2")
+    lines.append("")
+    lines.append(
+        f"Generated {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} "
+        f"from {len(summary)} parsed state school annual reports in the sample set."
+    )
+    lines.append("")
+    lines.append("## Parse status by year")
+    lines.append("")
+    lines.append("| Year | ok | partial | failed | total |")
+    lines.append("|---:|---:|---:|---:|---:|")
+    status_by_year = {}
+    for year, items in sorted(reports_by_year.items()):
+        c = Counter(r["parse_status"] for r in items)
+        status_by_year[year] = c
+        lines.append(
+            f"| {year} | {c.get('ok', 0)} | {c.get('partial', 0)} | "
+            f"{c.get('failed', 0)} | {len(items)} |"
+        )
+    all_items = [r for items in reports_by_year.values() for r in items]
+    total_c = Counter(r["parse_status"] for r in all_items)
+    lines.append(
+        f"| **All** | **{total_c.get('ok', 0)}** | **{total_c.get('partial', 0)}** | "
+        f"**{total_c.get('failed', 0)}** | **{len(all_items)}** |"
+    )
+
+    # Per-field fill rate (across every year) ---------------------------
+    lines.append("")
+    lines.append("## Field fill rate")
+    lines.append("")
+    lines.append(
+        "Percentage of reports where the field has at least one non-null, "
+        "non-empty value. Fields marked with †  can be legitimately empty "
+        "for some school types (special schools, tiny schools); the fill "
+        "rate reflects actual presence, not an error."
+    )
+    lines.append("")
+    lines.append("| Field | Fill rate |")
+    lines.append("|---|---:|")
+
+    checks: list[tuple[str, callable]] = [
+        ("contact.postal_address", lambda r: bool((r.get("contact") or {}).get("postal_address"))),
+        ("contact.phone", lambda r: bool((r.get("contact") or {}).get("phone"))),
+        ("contact.email", lambda r: bool((r.get("contact") or {}).get("email"))),
+        ("contact.website", lambda r: bool((r.get("contact") or {}).get("website"))),
+        ("school_context.coeducational_or_single_sex", lambda r: bool((r.get("school_context") or {}).get("coeducational_or_single_sex"))),
+        ("school_context.independent_public_school", lambda r: (r.get("school_context") or {}).get("independent_public_school") is not None),
+        ("school_context.year_levels_offered", lambda r: bool((r.get("school_context") or {}).get("year_levels_offered"))),
+        ("enrolments (any row)", lambda r: bool(r.get("enrolments"))),
+        ("class_sizes (any row) †", lambda r: bool(r.get("class_sizes"))),
+        ("parent_survey (any item) †", lambda r: bool(r.get("parent_survey"))),
+        ("student_survey (any item) †", lambda r: bool(r.get("student_survey"))),
+        ("staff_survey (any item) †", lambda r: bool(r.get("staff_survey"))),
+        ("sda (any row)", lambda r: bool(r.get("sda"))),
+        ("workforce (any row)", lambda r: bool(r.get("workforce"))),
+        ("overall_attendance", lambda r: bool(r.get("overall_attendance"))),
+        ("attendance_by_year_level (any row)", lambda r: bool(r.get("attendance_by_year_level"))),
+    ]
+    for label, pred in checks:
+        n, d = _fill_rate(all_items, pred)
+        lines.append(f"| `{label}` | {_pct(n, d)} |")
+
+    # Per-school summary
+    lines.append("")
+    lines.append("## Per-school summary")
+    lines.append("")
+    lines.append("| Centre | School | 2023 | 2024 | 2025 |")
+    lines.append("|---|---|---|---|---|")
+    by_school: dict[str, dict[int, str]] = {}
+    names: dict[str, str] = {}
+    for row in summary:
+        by_school.setdefault(row["centre_code"], {})[row["year"]] = row["parse_status"]
+        names[row["centre_code"]] = row["school_name"]
+    for code in sorted(by_school):
+        cells = [by_school[code].get(y, "—") for y in (2023, 2024, 2025)]
+        lines.append(f"| `{code}` | {names[code]} | {cells[0]} | {cells[1]} | {cells[2]} |")
+
+    # Known legitimate empties
+    lines.append("")
+    lines.append("## Legitimate empty states")
+    lines.append("")
+    lines.append(
+        "These sections can appear with `[]` and no `parse_issues`. The parser "
+        "detects the standard template placeholder text and emits an empty "
+        "list rather than an error."
+    )
+    lines.append("")
+    lines.append("- `class_sizes` — `\"Class size data is not available for this school.\"` (special schools, some P-12s).")
+    lines.append("- `parent_survey` / `student_survey` / `staff_survey` — `\"Survey data is not available for this school.\"` (tiny schools, special schools).")
+    lines.append("- Any survey cell can be `null` where the PDF shows `DW` (data withheld — small cohort).")
+    lines.append("- Enrolment / workforce / year-level attendance cells can be `null` where the PDF leaves the cell visually blank (small-school privacy / zero counts).")
+    lines.append("- `workforce.indigenous` values can be the string `\"<5\"` when the Department suppresses counts under 5.")
+
+    out_path = DATA_DIR / "coverage.md"
+    out_path.write_text("\n".join(lines) + "\n")
+    log.info("wrote %s", out_path)
+    return out_path
+
+
+def main() -> int:
+    logging.basicConfig(
+        level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s | %(message)s"
+    )
+    build()
+    build_coverage_md()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
