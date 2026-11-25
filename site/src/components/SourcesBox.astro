@@ -1,0 +1,59 @@
+---
+import type { ParsedReport, SchoolRecord } from "../data/schools";
+import { sources } from "../data/schools";
+
+export interface Props {
+  school: SchoolRecord;
+}
+
+const { school } = Astro.props;
+const reports: ParsedReport[] = school.reports ?? [];
+const directorySource = sources.datasets["state-and-non-state-school-details"];
+---
+
+<section class="card" aria-labelledby="sources-heading">
+  <h2 id="sources-heading">Sources</h2>
+  <p class="explainer">
+    Every figure on this page comes from an openly licensed Queensland
+    Government source. The report PDFs are published by the school and are the
+    primary record.
+  </p>
+
+  <h3>Directory</h3>
+  <ul>
+    <li>
+      {directorySource?.dataset_title ?? "State and non-state school details"} —
+      <a href={directorySource?.url ?? "#"}>Queensland Open Data Portal</a>{" "}
+      ({directorySource?.license_title ?? directorySource?.license_id ?? "CC BY"},
+      data dated {directorySource?.last_modified?.slice(0, 10) ?? "unknown"}).
+    </li>
+  </ul>
+
+  {reports.length > 0 && (
+    <>
+      <h3>Annual reports</h3>
+      <ul>
+        {reports
+          .slice()
+          .sort((a, b) => b.year - a.year)
+          .map((r) => (
+            <li>
+              <a href={r.source_url}>{r.year} School annual report (PDF)</a>
+              {" — "}
+              fetched {r.fetched_at.slice(0, 10)}, SHA-256{" "}
+              <code title={r.sha256}>{r.sha256.slice(0, 12)}…</code>.
+            </li>
+          ))}
+      </ul>
+      <p class="explainer">
+        Department of Education publications are licensed{" "}
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{" "}
+        under the{" "}
+        <a href="https://education.qld.gov.au/copyright">
+          Department's copyright policy
+        </a>
+        , unless noted otherwise on the document.
+      </p>
+    </>
+  )}
+</section>

@@ -1,0 +1,109 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { index, phaseLabel, sectorLabel } from "../data/schools";
+
+// Derive filter options from the subset.
+const regions = Array.from(
+  new Set(index.map((s) => s.region).filter(Boolean)),
+).sort() as string[];
+const sectors = Array.from(new Set(index.map((s) => s.sector))).sort();
+const phases = Array.from(new Set(index.map((s) => s.phase))).sort();
+
+const indexPayload = JSON.stringify(index);
+---
+
+<BaseLayout
+  title="QLD School Profiles — find a Queensland school"
+  description="Search Queensland state, Catholic and independent schools. Trends from each state school's own annual reports, with the sources attributed."
+>
+  <section class="card" style="margin-top: 1.5rem;">
+    <h1 style="margin-bottom: 0.5rem;">Find a Queensland school</h1>
+    <p style="margin: 0;">
+      This preview shows {index.length} schools. The full build (Milestone 4)
+      will cover every Queensland school from the open data portal.
+      <br />
+      <strong>No ICSEA. No NAPLAN. No rankings.</strong>
+    </p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top: 0;">Filter</h2>
+    <form id="filter-form" class="filters" role="search" aria-label="Filter schools">
+      <label>
+        Name or suburb
+        <input type="search" id="q" placeholder="e.g. Brisbane, Cairns" autocomplete="off" />
+      </label>
+      <label>
+        Sector
+        <select id="sector">
+          <option value="">All sectors</option>
+          {sectors.map((s) => <option value={s}>{sectorLabel(s)}</option>)}
+        </select>
+      </label>
+      <label>
+        Phase
+        <select id="phase">
+          <option value="">All phases</option>
+          {phases.map((p) => <option value={p}>{phaseLabel(p)}</option>)}
+        </select>
+      </label>
+      <label>
+        Region
+        <select id="region">
+          <option value="">All regions</option>
+          {regions.map((r) => <option value={r}>{r}</option>)}
+        </select>
+      </label>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top: 0;">Map</h2>
+    <p class="explainer">
+      Showing <span id="map-count">{index.length}</span> schools matching
+      your filters. Tiles by
+      <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{" "}
+      contributors.
+    </p>
+    <div id="map" role="region" aria-label="Map of filtered schools" tabindex="0"></div>
+    <noscript>
+      <p class="explainer">Map requires JavaScript. The full list below is unaffected.</p>
+    </noscript>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top: 0;">
+      Schools
+      <span class="meta" id="list-count" style="font-size:0.9rem; font-weight:400; color:var(--fg-muted);">
+        ({index.length} matching)
+      </span>
+    </h2>
+    <ul id="school-list" class="school-list">
+      {index
+        .slice()
+        .sort((a, b) => a.name.localeCompare(b.name))
+        .map((s) => (
+          <li
+            data-sector={s.sector}
+            data-phase={s.phase}
+            data-region={s.region ?? ""}
+            data-suburb={(s.suburb ?? "").toLowerCase()}
+            data-name={s.name.toLowerCase()}
+          >
+            <a href={`/schools/${s.slug}/`}>{s.name}</a>
+            <span class="meta">
+              {sectorLabel(s.sector)} · {phaseLabel(s.phase)}
+              {s.suburb ? ` · ${s.suburb}` : ""}
+              {s.region ? ` · ${s.region}` : ""}
+            </span>
+          </li>
+        ))}
+    </ul>
+  </section>
+
+  <script type="application/json" id="schools-data" set:html={indexPayload} />
+</BaseLayout>
+
+<script>
+  import "../scripts/home";
+</script>

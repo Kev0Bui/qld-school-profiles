@@ -1,0 +1,85 @@
+---
+import "../styles/global.css";
+import { sources } from "../data/schools";
+
+export interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+
+const directorySource = sources.datasets["state-and-non-state-school-details"];
+const dataDate = directorySource?.last_modified
+  ? new Date(directorySource.last_modified).toISOString().slice(0, 10)
+  : null;
+---
+
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description ?? "Profiles of Queensland schools from openly licensed government data."} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="inner container">
+        <a href="/" class="brand">QLD School Profiles</a>
+        <nav aria-label="Primary">
+          <a href="/">Schools</a>
+          <a href="/about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="inner container">
+        <p>
+          Contains information from the State of Queensland (Department of
+          Education), licensed under
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+        </p>
+        {directorySource && (
+          <p>
+            School directory from the
+            <a href={directorySource.url}>Queensland Open Data Portal</a>
+            ({directorySource.license_title ?? directorySource.license_id ?? "CC BY"},
+            data dated {dataDate ?? "unknown"}).
+          </p>
+        )}
+        <p>
+          Not affiliated with the Department of Education or ACARA. No ICSEA,
+          NAPLAN, or My School data on this site —
+          <a href="https://www.myschool.edu.au/">My School</a> has those for every school.
+        </p>
+        <p>
+          <a href="https://github.com/Kev0Bui/qld-school-profiles">Source code on GitHub</a>.
+        </p>
+      </div>
+    </footer>
+
+    <style>
+      .skip-link {
+        position: absolute;
+        left: -9999px;
+        top: 0;
+        background: var(--accent);
+        color: #fff;
+        padding: 8px 12px;
+        z-index: 100;
+      }
+      .skip-link:focus {
+        left: 12px;
+        top: 12px;
+      }
+    </style>
+  </body>
+</html>

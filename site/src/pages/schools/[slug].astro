@@ -1,0 +1,284 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TrendChart from "../../components/TrendChart.astro";
+import SourcesBox from "../../components/SourcesBox.astro";
+import MySchoolBox from "../../components/MySchoolBox.astro";
+import {
+  allSchools,
+  latestReport,
+  formatAddress,
+  phaseLabel,
+  sectorLabel,
+  type SchoolRecord,
+} from "../../data/schools";
+
+export function getStaticPaths() {
+  return allSchools().map((s: SchoolRecord) => ({
+    params: { slug: s.slug },
+    props: { school: s },
+  }));
+}
+
+const { school } = Astro.props as { school: SchoolRecord };
+const latest = latestReport(school);
+const reports = [...(school.reports ?? [])].sort((a, b) => a.year - b.year);
+
+// Build parent survey trend series: use the items present in the latest report.
+const parentSurveyItems = latest?.parent_survey ?? [];
+const years = latest?.census_years ?? [];
+
+// Prepare at-a-glance values from the latest report.
+const atGlance: { label: string; value: string; explainer?: string }[] = [];
+if (latest) {
+  const total = latest.enrolments.find((r) => r.year_level === "Total");
+  if (total && total.february.at(-1) !== null) {
+    atGlance.push({
+      label: `Enrolments (${years.at(-1)}, February)`,
+      value: Intl.NumberFormat("en-AU").format(total.february.at(-1)!),
+      explainer: "Headcount of all full- and part-time students at February census.",
+    });
+  }
+  const overallLatest = latest.overall_attendance.at(-1);
+  if (typeof overallLatest === "number") {
+    atGlance.push({
+      label: `Overall attendance (${years.at(-1)})`,
+      value: `${overallLatest.toFixed(0)}%`,
+      explainer:
+        "Share of enrolled school days attended by full-time students.",
+    });
+  }
+  if (latest.school_context.year_levels_offered) {
+    atGlance.push({
+      label: "Year levels offered",
+      value: latest.school_context.year_levels_offered,
+    });
+  }
+  if (latest.school_context.coeducational_or_single_sex) {
+    atGlance.push({
+      label: "Co-ed or single sex",
+      value: latest.school_context.coeducational_or_single_sex,
+    });
+  }
+  if (latest.school_context.independent_public_school !== null) {
+    atGlance.push({
+      label: "Independent Public School",
+      value: latest.school_context.independent_public_school ? "Yes" : "No",
+    });
+  }
+}
+
+const classSizeSeries = (latest?.class_sizes ?? []).map((row) => ({
+  label: row.phase_range,
+  values: row.values,
+}));
+
+const attendanceSeries = latest
+  ? [
+      {
+        label: "Whole school",
+        values: latest.overall_attendance,
+      },
+      ...latest.attendance_by_year_level.map((r) => ({
+        label: r.year_level,
+        values: r.values,
+      })),
+    ]
+  : [];
+
+const parentSurveySeries = parentSurveyItems.slice(0, 6).map((item) => ({
+  label: item.statement,
+  values: item.values,
+}));
+const staffSurveySeries = (latest?.staff_survey ?? [])
+  .slice(0, 6)
+  .map((item) => ({ label: item.statement, values: item.values }));
+const studentSurveySeries = (latest?.student_survey ?? [])
+  .slice(0, 6)
+  .map((item) => ({ label: item.statement, values: item.values }));
+---
+
+<BaseLayout title={`${school.name} — QLD School Profiles`}
+  description={`Profile of ${school.name} built from openly licensed government data.`}>
+
+  <nav aria-label="Breadcrumb" style="margin:1rem 0;">
+    <a href="/">← All schools</a>
+  </nav>
+
+  <header class="school-header">
+    <h1>{school.name}</h1>
+    <p class="meta-row">
+      <span class={`tag ${school.sector}`}>{sectorLabel(school.sector)}</span>
+      <span class="tag">{phaseLabel(school.school_phase)}</span>
+      {school.remoteness && <span class="tag">{school.remoteness}</span>}
+      {school.region && <span class="tag">{school.region}</span>}
+    </p>
+    <p>
+      <strong>Address:</strong> {formatAddress(school)}<br />
+      {school.phone && (<><strong>Phone:</strong> <a href={`tel:${school.phone.replace(/[^0-9+]/g, "")}`}>{school.phone}</a><br /></>)}
+      {school.website && (<><strong>Website:</strong> <a href={school.website} rel="noopener">{school.website}</a></>)}
+    </p>
+  </header>
+
+  {!latest && school.sector !== "state" && (
+    <section class="card">
+      <h2>Why this page shows directory details only</h2>
+      <p>
+        This site publishes trend charts for Queensland state schools, drawn
+        from each school's own annual report PDF. Catholic and independent
+        schools publish their annual reports in a wide variety of formats and
+        are not covered in this version of the site.
+      </p>
+      <p>For this school's own reports, visit its <a href={school.website ?? "#"}>website</a>.</p>
+    </section>
+  )}
+
+  {latest && (
+    <section class="card" aria-labelledby="atglance-heading">
+      <h2 id="atglance-heading">At a glance ({latest.year})</h2>
+      <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0;">
+        {atGlance.map((item) => (
+          <div>
+            <dt style="color:var(--fg-muted);font-size:0.85rem;">{item.label}</dt>
+            <dd style="margin:0.15rem 0 0;font-size:1.1rem;font-weight:500;">{item.value}</dd>
+            {item.explainer && <p class="explainer" style="margin-top:4px;">{item.explainer}</p>}
+          </div>
+        ))}
+      </dl>
+    </section>
+  )}
+
+  {latest && classSizeSeries.length > 0 && (
+    <TrendChart
+      id={`${school.slug}-classsize`}
+      caption="Average class size by phase of schooling"
+      explainer="The target is 28 students per class in Years 4–10 and 25 in Prep–Year 3 and Years 11–12. Small schools can have different patterns because of composite classes."
+      years={years}
+      series={classSizeSeries}
+      format="integer"
+      unit="students"
+    />
+  )}
+
+  {latest && classSizeSeries.length === 0 && (
+    <section class="card">
+      <h3>Average class size</h3>
+      <p class="no-data">
+        Class size data is not available in this school's annual report.
+      </p>
+    </section>
+  )}
+
+  {latest && attendanceSeries.length > 0 && (
+    <TrendChart
+      id={`${school.slug}-attendance`}
+      caption="Student attendance (%)"
+      explainer="Attendance is the share of enrolled school days attended by full-time students. Small schools can swing a lot year to year because a single student's absences move the rate by several percentage points."
+      years={years}
+      series={attendanceSeries}
+      format="percent"
+    />
+  )}
+
+  {latest && parentSurveySeries.length > 0 && (
+    <TrendChart
+      id={`${school.slug}-parent`}
+      caption="Parent/caregiver survey — share who agree"
+      explainer="From the School Opinion Survey. Response rates vary year to year, and small samples can move numbers by several points. The 2020 survey was not run."
+      years={years}
+      series={parentSurveySeries}
+      format="percent"
+    />
+  )}
+
+  {latest && staffSurveySeries.length > 0 && (
+    <TrendChart
+      id={`${school.slug}-staff`}
+      caption="Staff survey — share who agree"
+      explainer="From the School Opinion Survey. Figures swing more at small schools because a handful of responses can move the rate."
+      years={years}
+      series={staffSurveySeries}
+      format="percent"
+    />
+  )}
+
+  {latest && studentSurveySeries.length > 0 && (
+    <TrendChart
+      id={`${school.slug}-student`}
+      caption="Student survey — share who agree"
+      explainer="Student Opinion Survey. Not run at special schools and may be suppressed (DW) where the sample is too small."
+      years={years}
+      series={studentSurveySeries}
+      format="percent"
+    />
+  )}
+
+  {latest && latest.workforce.length > 0 && (
+    <section class="card" aria-labelledby="workforce-heading">
+      <h3 id="workforce-heading">Workforce composition</h3>
+      <p class="explainer">
+        Headcount and full-time equivalent (FTE) staff by category. Counts
+        under 5 are shown as "&lt;5" to protect privacy. Blank cells (—)
+        mean no staff in that category that year.
+      </p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th scope="col">Measure</th>
+            <th scope="col">Category</th>
+            {years.map((y) => <th scope="col" class="nowrap">{y}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {latest.workforce.flatMap((row) => [
+            ["Teaching", row.teaching] as const,
+            ["Non-teaching", row.non_teaching] as const,
+            ["Indigenous", row.indigenous] as const,
+          ].map(([cat, vals]) => (
+            <tr>
+              <th scope="row">{row.measure}</th>
+              <td style="text-align:left;">{cat}</td>
+              {vals.map((v) => (
+                <td class={typeof v === "string" ? "suppressed nowrap" : "nowrap"}>
+                  {v === null || v === undefined ? "—" : v}
+                </td>
+              ))}
+            </tr>
+          )))}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  {latest && latest.sda.length > 0 && (
+    <section class="card" aria-labelledby="sda-heading">
+      <h3 id="sda-heading">School disciplinary absences</h3>
+      <p class="explainer">
+        Counts of short suspensions, long suspensions, exclusions and
+        cancellations. One student can account for several entries in a year.
+      </p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th scope="col">Category</th>
+            {years.map((y) => <th scope="col" class="nowrap">{y}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {latest.sda.map((row) => (
+            <tr>
+              <th scope="row">{row.category}</th>
+              {row.values.map((v) => <td class="nowrap">{v ?? "—"}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </section>
+  )}
+
+  <MySchoolBox school={school} />
+  <SourcesBox school={school} />
+</BaseLayout>
+
+<script>
+  import "../../scripts/charts";
+</script>

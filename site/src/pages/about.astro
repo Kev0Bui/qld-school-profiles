@@ -1,0 +1,97 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { sources } from "../data/schools";
+
+const directorySource = sources.datasets["state-and-non-state-school-details"];
+---
+
+<BaseLayout title="About — QLD School Profiles">
+  <article class="card">
+    <h1>About this site</h1>
+    <p>
+      QLD School Profiles is a free, non-commercial website with a profile
+      page for every Queensland school, built from openly licensed Queensland
+      Government data.
+    </p>
+
+    <h2>What is on this site</h2>
+    <ul>
+      <li>
+        Directory details for every Queensland school — name, sector, phase,
+        address, website, and location — from the
+        {directorySource?.dataset_title ?? "Queensland Open Data Portal"}.
+      </li>
+      <li>
+        For Queensland <strong>state schools</strong>, three years of trends
+        drawn from each school's own standard-template annual report:
+        average class size, attendance, parent/student/staff survey results,
+        disciplinary absences and workforce composition.
+      </li>
+      <li>
+        For every school, a link out to that school's record on
+        <a href="https://www.myschool.edu.au/">My School</a>.
+      </li>
+    </ul>
+
+    <h2>What is <em>not</em> on this site</h2>
+    <ul>
+      <li>
+        <strong>No ICSEA, no NAPLAN, no My School enrolment or staff figures.</strong>
+        Those are collected and licensed by ACARA and shown on their own site.
+        Publishing them here would require ACARA's written permission, which
+        this project does not have.
+      </li>
+      <li>
+        <strong>No rankings, league tables, composite scores, or "best
+        schools" lists.</strong> Each school's figures are shown on their own
+        page with trends over time.
+      </li>
+      <li>
+        <strong>No reviews or ratings.</strong> If you spot a mistake in the
+        data, please open an issue on
+        <a href="https://github.com/Kev0Bui/qld-school-profiles/issues">GitHub</a>.
+      </li>
+    </ul>
+
+    <h2>Sources</h2>
+    <ul>
+      <li>
+        School directory —
+        <a href={directorySource?.url ?? "#"}>Queensland Open Data Portal</a>,{" "}
+        {directorySource?.license_title ?? directorySource?.license_id}, data
+        dated {directorySource?.last_modified?.slice(0, 10) ?? "unknown"}.
+        Resources on the portal are refreshed from time to time, and this site
+        follows the latest resource the API returns.
+      </li>
+      <li>
+        Annual reports — each school's own PDF, hosted on its <code>eq.edu.au</code>
+        site. Department of Education publications are
+        <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{" "}
+        under the
+        <a href="https://education.qld.gov.au/copyright">Department's copyright policy</a>.
+      </li>
+      <li>
+        Map tiles —
+        <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{" "}
+        contributors.
+      </li>
+    </ul>
+
+    <h2>Affiliation and privacy</h2>
+    <p>
+      This site is independent and is not affiliated with the Queensland
+      Department of Education, ACARA, or My School. No cookies, ads or
+      tracking.
+    </p>
+
+    <h2>How the data was built</h2>
+    <p>
+      The source for this site is on GitHub:{" "}
+      <a href="https://github.com/Kev0Bui/qld-school-profiles">Kev0Bui/qld-school-profiles</a>.
+      A Python pipeline reads the open data portal, downloads each state
+      school's annual report, and extracts trend fields with rule-based
+      parsing. No language models are used for extraction; a value that
+      cannot be read confidently is left blank rather than guessed.
+    </p>
+  </article>
+</BaseLayout>

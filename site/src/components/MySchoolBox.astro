@@ -1,0 +1,29 @@
+---
+import type { SchoolRecord } from "../data/schools";
+
+export interface Props {
+  school: SchoolRecord;
+}
+
+const { school } = Astro.props;
+const query = encodeURIComponent(school.name);
+const searchUrl = `https://www.myschool.edu.au/search?q=${query}`;
+---
+
+<section class="card" aria-labelledby="myschool-heading">
+  <h2 id="myschool-heading">ICSEA and NAPLAN</h2>
+  <p>
+    This site does not publish ICSEA, NAPLAN results, or any other My School
+    data. Those figures are collected and licensed by ACARA and shown on their
+    official site.
+  </p>
+  <p>
+    <a href={searchUrl} rel="noopener">
+      Find this school on My School →
+    </a>
+  </p>
+  <p class="explainer">
+    We link to My School's search so the destination always points to the
+    current record.
+  </p>
+</section>
