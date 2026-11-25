@@ -1,0 +1,248 @@
+{
+  "source_url": "https://bungunyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
+  "sha256": "c33ba6f085bcd07bf513cd5e248adb28417f2af29299641249158feaef959575",
+  "fetched_at": "2026-11-25T05:32:18.252687+00:00",
+  "centre_code": "1508",
+  "school_name": "Bungunya State School",
+  "year": 2023,
+  "census_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "parse_status": "partial",
+  "parse_issues": [
+    "class_sizes: expected 3 numeric cells in 'Prep – Year 3 8 17', got 2",
+    "class_sizes: no data rows parsed",
+    "survey Table 3: no data rows parsed",
+    "survey Table 4: no data rows parsed",
+    "survey Table 5: no data rows parsed",
+    "sda: expected 3 numeric cells in 'Short suspension 0', got 1",
+    "sda: expected 3 numeric cells in 'Long suspension 0', got 1",
+    "sda: expected 3 numeric cells in 'Exclusion 0', got 1",
+    "sda: expected 3 numeric cells in 'Total 0', got 1",
+    "sda: no data rows parsed",
+    "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 87% 84% DW', got 2",
+    "overall_attendance: data row not found"
+  ],
+  "contact": {
+    "postal_address": "George Street Bungunya 4494",
+    "phone": "(07) 4677 1281",
+    "fax": "(07) 4677 1143",
+    "email": "principal@bungunyass.eq.edu.au",
+    "website": "https://bungunyass.eq.edu.au"
+  },
+  "school_context": {
+    "coeducational_or_single_sex": "Coeducational",
+    "independent_public_school": false,
+    "year_levels_offered": "Prep Year – Year 6"
+  },
+  "enrolments": [
+    {
+      "year_level": "Prep Year",
+      "february": [
+        1,
+        3,
+        null
+      ],
+      "august": [
+        1,
+        3,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 1",
+      "february": [
+        3,
+        1,
+        null
+      ],
+      "august": [
+        2,
+        1,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 2",
+      "february": [
+        3,
+        2,
+        null
+      ],
+      "august": [
+        4,
+        2,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 3",
+      "february": [
+        2,
+        3,
+        null
+      ],
+      "august": [
+        1,
+        3,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 4",
+      "february": [
+        2,
+        2,
+        null
+      ],
+      "august": [
+        3,
+        2,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 5",
+      "february": [
+        4,
+        2,
+        null
+      ],
+      "august": [
+        3,
+        2,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 6",
+      "february": [
+        1,
+        4,
+        null
+      ],
+      "august": [
+        1,
+        4,
+        null
+      ]
+    },
+    {
+      "year_level": "Total",
+      "february": [
+        16,
+        17,
+        null
+      ],
+      "august": [
+        15,
+        17,
+        null
+      ]
+    }
+  ],
+  "class_sizes": [],
+  "parent_survey": [],
+  "student_survey": [],
+  "staff_survey": [],
+  "sda": [],
+  "workforce": [
+    {
+      "measure": "Headcount",
+      "teaching": [
+        "<5",
+        "<5",
+        null
+      ],
+      "non_teaching": [
+        6,
+        6,
+        "<5"
+      ],
+      "indigenous": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "measure": "FTE",
+      "teaching": [
+        "<5",
+        "<5",
+        null
+      ],
+      "non_teaching": [
+        "<5",
+        "<5",
+        "<5"
+      ],
+      "indigenous": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "overall_attendance": [],
+  "attendance_by_year_level": [
+    {
+      "year_level": "Prep Year",
+      "values": [
+        null,
+        85.0,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 1",
+      "values": [
+        92.0,
+        null,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 2",
+      "values": [
+        84.0,
+        90.0,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 3",
+      "values": [
+        94.0,
+        75.0,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 4",
+      "values": [
+        87.0,
+        88.0,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 5",
+      "values": [
+        91.0,
+        91.0,
+        null
+      ]
+    },
+    {
+      "year_level": "Year 6",
+      "values": [
+        60.0,
+        82.0,
+        null
+      ]
+    }
+  ]
+}

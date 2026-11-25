@@ -1,0 +1,282 @@
+{
+  "centre_code": "613",
+  "name": "Ropeley State School",
+  "sector": "state",
+  "sector_raw": "State School",
+  "centre_type": "State School",
+  "status": "Open",
+  "low_year": "Prep Year",
+  "high_year": "Year 6",
+  "school_phase": "primary",
+  "website": "https://www.ropeleyss.eq.edu.au",
+  "phone": "(07) 5462 7126",
+  "address_line1": "",
+  "address_line2": "4 Hoger Road",
+  "address_line3": "Ropeley",
+  "postcode": "4343",
+  "region": "Darling Downs South West",
+  "local_government_area": "Lockyer Valley (R)",
+  "latitude": -27.657925,
+  "longitude": 152.258756,
+  "remoteness": "Inner Regional Australia",
+  "source_dataset": "state-and-non-state-school-details",
+  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "extras": {},
+  "slug": "ropeley-state-school",
+  "reports": [
+    {
+      "source_url": "https://ropeleyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
+      "sha256": "d5c9e715afc1420fccb48f93e23fa1cc2c95babfbcb5ceb3b0632b37956eca0c",
+      "fetched_at": "2026-11-25T06:53:29.509956+00:00",
+      "centre_code": "613",
+      "school_name": "Ropeley State School",
+      "year": 2023,
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
+      "parse_status": "partial",
+      "parse_issues": [
+        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 2', got 1",
+        "class_sizes: no data rows parsed",
+        "sda: no data rows parsed",
+        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 74%', got 1",
+        "overall_attendance: data row not found"
+      ],
+      "contact": {
+        "postal_address": "4 Hoger Road Ropeley 4343",
+        "phone": "(07) 5462 7126",
+        "fax": "(07) 5462 7375",
+        "email": "principal@ropeleyss.eq.edu.au",
+        "website": "https://ropeleyss.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Prep Year \u2013 Year 6"
+      },
+      "enrolments": [
+        {
+          "year_level": "Year 5",
+          "february": [
+            1,
+            null,
+            null
+          ],
+          "august": [
+            1,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "february": [
+            1,
+            null,
+            null
+          ],
+          "august": [
+            1,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            2,
+            null,
+            null
+          ],
+          "august": [
+            2,
+            null,
+            null
+          ]
+        }
+      ],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            "<5",
+            "<5",
+            "<5"
+          ],
+          "non_teaching": [
+            "<5",
+            "<5",
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            "<5",
+            "<5",
+            "<5"
+          ],
+          "non_teaching": [
+            "<5",
+            "<5",
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "overall_attendance": [],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Prep Year",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 1",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "source_url": "https://ropeleyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
+      "sha256": "a1de362dbb8ff0c43efcbfd0dce5edd9b827d3020294fd418e5e92fe02ccee06",
+      "fetched_at": "2026-11-25T06:53:31.513101+00:00",
+      "centre_code": "613",
+      "school_name": "Ropeley State School",
+      "year": 2024,
+      "census_years": [],
+      "parse_status": "failed",
+      "parse_issues": [
+        "census_years: no year triple near Table 1",
+        "enrolments: census_years not detected; can't align columns",
+        "sda: no data rows parsed",
+        "workforce: census_years not detected; can't align columns",
+        "overall_attendance: data row not found",
+        "attendance_by_year: census_years not detected"
+      ],
+      "contact": {
+        "postal_address": "4 Hoger Road Ropeley 4343",
+        "phone": "(07) 5462 7126",
+        "fax": "(07) 5462 7375",
+        "email": "principal@ropeleyss.eq.edu.au",
+        "website": "https://ropeleyss.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Prep Year \u2013 Year 6"
+      },
+      "enrolments": [],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [],
+      "overall_attendance": [],
+      "attendance_by_year_level": []
+    },
+    {
+      "source_url": "https://ropeleyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
+      "sha256": "0d682b0980ddefd0c3c1fd38e0f3792e7c11353ef8877d77a1f527fd28b5ad7b",
+      "fetched_at": "2026-11-25T06:53:33.089323+00:00",
+      "centre_code": "613",
+      "school_name": "Ropeley State School",
+      "year": 2025,
+      "census_years": [],
+      "parse_status": "failed",
+      "parse_issues": [
+        "census_years: no year triple near Table 1",
+        "enrolments: census_years not detected; can't align columns",
+        "sda: no data rows parsed",
+        "workforce: census_years not detected; can't align columns",
+        "overall_attendance: data row not found",
+        "attendance_by_year: census_years not detected"
+      ],
+      "contact": {
+        "postal_address": "2 Hogers Road Ropeley 4343",
+        "phone": "(07) 5462 7126",
+        "fax": "(07) 5462 7375",
+        "email": "principal@ropeleyss.eq.edu.au",
+        "website": "https://ropeleyss.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Prep Year \u2013 Year 6"
+      },
+      "enrolments": [],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [],
+      "overall_attendance": [],
+      "attendance_by_year_level": []
+    }
+  ]
+}

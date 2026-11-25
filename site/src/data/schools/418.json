@@ -1,0 +1,280 @@
+{
+  "centre_code": "418",
+  "name": "Lundavra State School",
+  "sector": "state",
+  "sector_raw": "State School",
+  "centre_type": "State School",
+  "status": "Open",
+  "low_year": "Prep Year",
+  "high_year": "Year 6",
+  "school_phase": "primary",
+  "website": "https://www.lundavrass.eq.edu.au",
+  "phone": "(07) 4676 4139",
+  "address_line1": "",
+  "address_line2": "LOT 12 Lienassie Road",
+  "address_line3": "Lundavra",
+  "postcode": "4390",
+  "region": "Darling Downs South West",
+  "local_government_area": "Goondiwindi (R)",
+  "latitude": -28.070234,
+  "longitude": 149.982017,
+  "remoteness": "Outer Regional Australia",
+  "source_dataset": "state-and-non-state-school-details",
+  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "extras": {},
+  "slug": "lundavra-state-school",
+  "reports": [
+    {
+      "source_url": "https://lundavrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
+      "sha256": "f2a76357943cadaa5ad1998d26dff7b1a2ff91bdff31e52c73802f3f74567399",
+      "fetched_at": "2026-11-25T06:21:20.296215+00:00",
+      "centre_code": "418",
+      "school_name": "Lundavra State School",
+      "year": 2023,
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
+      "parse_status": "partial",
+      "parse_issues": [
+        "sda: no data rows parsed",
+        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 92%', got 1",
+        "overall_attendance: data row not found"
+      ],
+      "contact": {
+        "postal_address": "Lienassie Road MS 492 Goondiwindi 4390",
+        "phone": "(07) 4676 4139",
+        "fax": "(07) 4676 4133",
+        "email": "principal@lundavrass.eq.edu.au",
+        "website": "https://lundavrass.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Early Childhood \u2013 Year 6"
+      },
+      "enrolments": [
+        {
+          "year_level": "Prep Year",
+          "february": [
+            1,
+            null,
+            null
+          ],
+          "august": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "february": [
+            1,
+            null,
+            null
+          ],
+          "august": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            2,
+            null,
+            null
+          ],
+          "august": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "indigenous": [
+            "<5",
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "indigenous": [
+            "<5",
+            null,
+            null
+          ]
+        }
+      ],
+      "overall_attendance": [],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Prep Year",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 1",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "source_url": "https://lundavrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
+      "sha256": "11c9c8becbdb5923863c679f9d508a59464472a0c02dd58df5b13df8dd59ba8f",
+      "fetched_at": "2026-11-25T06:21:22.349792+00:00",
+      "centre_code": "418",
+      "school_name": "Lundavra State School",
+      "year": 2024,
+      "census_years": [],
+      "parse_status": "failed",
+      "parse_issues": [
+        "census_years: no year triple near Table 1",
+        "enrolments: census_years not detected; can't align columns",
+        "sda: no data rows parsed",
+        "workforce: census_years not detected; can't align columns",
+        "overall_attendance: data row not found",
+        "attendance_by_year: census_years not detected"
+      ],
+      "contact": {
+        "postal_address": "Lienassie Road MS 492 Goondiwindi 4390",
+        "phone": "(07) 4676 4139",
+        "fax": "(07) 4676 4133",
+        "email": "principal@lundavrass.eq.edu.au",
+        "website": "https://lundavrass.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Early Childhood \u2013 Year 6"
+      },
+      "enrolments": [],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [],
+      "overall_attendance": [],
+      "attendance_by_year_level": []
+    },
+    {
+      "source_url": "https://lundavrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
+      "sha256": "099d7fe00492d2dca1acd55533381400b3b7af3341727f673223408baa48a869",
+      "fetched_at": "2026-11-25T06:21:23.067311+00:00",
+      "centre_code": "418",
+      "school_name": "Lundavra State School",
+      "year": 2025,
+      "census_years": [],
+      "parse_status": "failed",
+      "parse_issues": [
+        "census_years: no year triple near Table 1",
+        "enrolments: census_years not detected; can't align columns",
+        "sda: no data rows parsed",
+        "workforce: census_years not detected; can't align columns",
+        "overall_attendance: data row not found",
+        "attendance_by_year: census_years not detected"
+      ],
+      "contact": {
+        "postal_address": "Lienassie Road MS 492 Goondiwindi 4390",
+        "phone": "(07) 4676 4139",
+        "fax": "(07) 4676 4133",
+        "email": "principal@lundavrass.eq.edu.au",
+        "website": "https://lundavrass.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Early Childhood \u2013 Year 6"
+      },
+      "enrolments": [],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [],
+      "overall_attendance": [],
+      "attendance_by_year_level": []
+    }
+  ]
+}
