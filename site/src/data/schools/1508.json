@@ -1,0 +1,559 @@
+{
+  "centre_code": "1508",
+  "name": "Bungunya State School",
+  "sector": "state",
+  "sector_raw": "State School",
+  "centre_type": "State School",
+  "status": "Open",
+  "low_year": "Prep Year",
+  "high_year": "Year 6",
+  "school_phase": "primary",
+  "website": "https://www.bungunyass.eq.edu.au",
+  "phone": "(07) 4677 1281",
+  "address_line1": "",
+  "address_line2": "George Street",
+  "address_line3": "Bungunya",
+  "postcode": "4494",
+  "region": "Darling Downs South West",
+  "local_government_area": "Goondiwindi (R)",
+  "latitude": -28.427099,
+  "longitude": 149.654509,
+  "remoteness": "Remote Australia",
+  "source_dataset": "state-and-non-state-school-details",
+  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "extras": {},
+  "slug": "bungunya-state-school",
+  "reports": [
+    {
+      "source_url": "https://bungunyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
+      "sha256": "c33ba6f085bcd07bf513cd5e248adb28417f2af29299641249158feaef959575",
+      "fetched_at": "2026-11-25T05:32:18.252687+00:00",
+      "centre_code": "1508",
+      "school_name": "Bungunya State School",
+      "year": 2023,
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
+      "parse_status": "partial",
+      "parse_issues": [
+        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 8 17', got 2",
+        "class_sizes: no data rows parsed",
+        "survey Table 3: no data rows parsed",
+        "survey Table 4: no data rows parsed",
+        "survey Table 5: no data rows parsed",
+        "sda: expected 3 numeric cells in 'Short suspension 0', got 1",
+        "sda: expected 3 numeric cells in 'Long suspension 0', got 1",
+        "sda: expected 3 numeric cells in 'Exclusion 0', got 1",
+        "sda: expected 3 numeric cells in 'Total 0', got 1",
+        "sda: no data rows parsed",
+        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 87% 84% DW', got 2",
+        "overall_attendance: data row not found"
+      ],
+      "contact": {
+        "postal_address": "George Street Bungunya 4494",
+        "phone": "(07) 4677 1281",
+        "fax": "(07) 4677 1143",
+        "email": "principal@bungunyass.eq.edu.au",
+        "website": "https://bungunyass.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Prep Year \u2013 Year 6"
+      },
+      "enrolments": [
+        {
+          "year_level": "Prep Year",
+          "february": [
+            1,
+            3,
+            null
+          ],
+          "august": [
+            1,
+            3,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 1",
+          "february": [
+            3,
+            1,
+            null
+          ],
+          "august": [
+            2,
+            1,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "february": [
+            3,
+            2,
+            null
+          ],
+          "august": [
+            4,
+            2,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "february": [
+            2,
+            3,
+            null
+          ],
+          "august": [
+            1,
+            3,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "february": [
+            2,
+            2,
+            null
+          ],
+          "august": [
+            3,
+            2,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "february": [
+            4,
+            2,
+            null
+          ],
+          "august": [
+            3,
+            2,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "february": [
+            1,
+            4,
+            null
+          ],
+          "august": [
+            1,
+            4,
+            null
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            16,
+            17,
+            null
+          ],
+          "august": [
+            15,
+            17,
+            null
+          ]
+        }
+      ],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            "<5",
+            "<5",
+            null
+          ],
+          "non_teaching": [
+            6,
+            6,
+            "<5"
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            "<5",
+            "<5",
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            "<5",
+            "<5"
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "overall_attendance": [],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Prep Year",
+          "values": [
+            null,
+            85.0,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 1",
+          "values": [
+            92.0,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "values": [
+            84.0,
+            90.0,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "values": [
+            94.0,
+            75.0,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "values": [
+            87.0,
+            88.0,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "values": [
+            91.0,
+            91.0,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "values": [
+            60.0,
+            82.0,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "source_url": "https://bungunyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
+      "sha256": "5e506e60f11989333ca3f20ba2cff5aef3a8e750b92ec7fb097ef2d583523039",
+      "fetched_at": "2026-11-25T05:32:20.209513+00:00",
+      "centre_code": "1508",
+      "school_name": "Bungunya State School",
+      "year": 2024,
+      "census_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "parse_status": "partial",
+      "parse_issues": [
+        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 17', got 1",
+        "class_sizes: no data rows parsed",
+        "survey Table 3: no data rows parsed",
+        "survey Table 5: no data rows parsed",
+        "sda: no data rows parsed",
+        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 84% DW', got 1",
+        "overall_attendance: data row not found"
+      ],
+      "contact": {
+        "postal_address": "George Street Bungunya 4494",
+        "phone": "(07) 4677 1281",
+        "fax": "(07) 4677 1143",
+        "email": "principal@bungunyass.eq.edu.au",
+        "website": "https://bungunyass.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Prep Year \u2013 Year 6"
+      },
+      "enrolments": [
+        {
+          "year_level": "Prep Year",
+          "february": [
+            3,
+            null,
+            null
+          ],
+          "august": [
+            3,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 1",
+          "february": [
+            1,
+            null,
+            null
+          ],
+          "august": [
+            1,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "february": [
+            2,
+            null,
+            null
+          ],
+          "august": [
+            2,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "february": [
+            3,
+            null,
+            null
+          ],
+          "august": [
+            3,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "february": [
+            2,
+            null,
+            null
+          ],
+          "august": [
+            2,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "february": [
+            2,
+            null,
+            null
+          ],
+          "august": [
+            2,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "february": [
+            4,
+            null,
+            null
+          ],
+          "august": [
+            4,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            17,
+            null,
+            null
+          ],
+          "august": [
+            17,
+            null,
+            null
+          ]
+        }
+      ],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "non_teaching": [
+            6,
+            "<5",
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            "<5",
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "overall_attendance": [],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Prep Year",
+          "values": [
+            85.0,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 1",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "values": [
+            90.0,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "values": [
+            75.0,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "values": [
+            88.0,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "values": [
+            91.0,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "values": [
+            82.0,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "source_url": "https://bungunyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
+      "sha256": "5a5728d8f68d14f387664d359d5ef5a3815005e8f34644d9a42412c292b7604a",
+      "fetched_at": "2026-11-25T05:32:20.917782+00:00",
+      "centre_code": "1508",
+      "school_name": "Bungunya State School",
+      "year": 2025,
+      "census_years": [],
+      "parse_status": "failed",
+      "parse_issues": [
+        "census_years: no year triple near Table 1",
+        "enrolments: census_years not detected; can't align columns",
+        "sda: no data rows parsed",
+        "workforce: census_years not detected; can't align columns",
+        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school DW', got 0",
+        "overall_attendance: data row not found",
+        "attendance_by_year: census_years not detected"
+      ],
+      "contact": {
+        "postal_address": "George Street Bungunya 4494",
+        "phone": "(07) 4677 1281",
+        "fax": "(07) 4677 1143",
+        "email": "principal@bungunyass.eq.edu.au",
+        "website": "https://bungunyass.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Prep Year \u2013 Year 6"
+      },
+      "enrolments": [],
+      "class_sizes": [],
+      "parent_survey": [],
+      "student_survey": [],
+      "staff_survey": [],
+      "sda": [],
+      "workforce": [],
+      "overall_attendance": [],
+      "attendance_by_year_level": []
+    }
+  ]
+}

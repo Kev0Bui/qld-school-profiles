@@ -1,0 +1,1876 @@
+{
+  "centre_code": "A797",
+  "name": "Ripley Valley State Secondary College",
+  "sector": "state",
+  "sector_raw": "State High School",
+  "centre_type": "State High School",
+  "status": "Open",
+  "low_year": "Year 7",
+  "high_year": "Year 8",
+  "school_phase": "combined",
+  "website": "https://www.ripleyvalleyssc.eq.edu.au",
+  "phone": "(07) 3819 5333",
+  "address_line1": "",
+  "address_line2": "18 Parkway Avenue",
+  "address_line3": "Ripley Valley",
+  "postcode": "4306",
+  "region": "Metropolitan",
+  "local_government_area": "Ipswich (C)",
+  "latitude": -27.694209,
+  "longitude": 152.810065,
+  "remoteness": "Major Cities of Australia",
+  "source_dataset": "state-and-non-state-school-details",
+  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "extras": {},
+  "slug": "ripley-valley-state-secondary-college",
+  "reports": [
+    {
+      "source_url": "https://ripleyvalleyssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
+      "sha256": "0979dedaf7786f176c9e16512cad2a8ad6fcfdd17924c23c4015f97609968f4d",
+      "fetched_at": "2026-11-25T06:51:48.342727+00:00",
+      "centre_code": "A797",
+      "school_name": "Ripley Valley State Secondary College",
+      "year": 2023,
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
+      "parse_status": "partial",
+      "parse_issues": [
+        "class_sizes: expected 3 numeric cells in 'Year 11 \u2013 Year 12 17', got 1"
+      ],
+      "contact": {
+        "postal_address": "PO Box 4852 Springfield 4300",
+        "phone": "(07) 3819 5333",
+        "fax": null,
+        "email": "principal@ripleyvalleyssc.eq.edu.au",
+        "website": "https://ripleyvalleyssc.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Year 7 \u2013 Year 12"
+      },
+      "enrolments": [
+        {
+          "year_level": "Year 7",
+          "february": [
+            154,
+            202,
+            209
+          ],
+          "august": [
+            163,
+            209,
+            208
+          ]
+        },
+        {
+          "year_level": "Year 8",
+          "february": [
+            111,
+            166,
+            212
+          ],
+          "august": [
+            121,
+            171,
+            217
+          ]
+        },
+        {
+          "year_level": "Year 9",
+          "february": [
+            74,
+            121,
+            178
+          ],
+          "august": [
+            80,
+            123,
+            174
+          ]
+        },
+        {
+          "year_level": "Year 10",
+          "february": [
+            null,
+            86,
+            120
+          ],
+          "august": [
+            null,
+            92,
+            122
+          ]
+        },
+        {
+          "year_level": "Year 11",
+          "february": [
+            null,
+            null,
+            92
+          ],
+          "august": [
+            null,
+            null,
+            83
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            339,
+            575,
+            811
+          ],
+          "august": [
+            364,
+            595,
+            804
+          ]
+        }
+      ],
+      "class_sizes": [
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            26,
+            25,
+            24
+          ]
+        }
+      ],
+      "parent_survey": [
+        {
+          "statement": "This is a good school.",
+          "nationally_agreed": false,
+          "values": [
+            93.2,
+            92.7,
+            94.9
+          ]
+        },
+        {
+          "statement": "My child likes being at this school.",
+          "nationally_agreed": true,
+          "values": [
+            83.1,
+            89.4,
+            89.1
+          ]
+        },
+        {
+          "statement": "My child feels safe at this school.",
+          "nationally_agreed": true,
+          "values": [
+            79.8,
+            88.9,
+            90.6
+          ]
+        },
+        {
+          "statement": "My child's learning needs are being met at this school.",
+          "nationally_agreed": true,
+          "values": [
+            74.4,
+            79.7,
+            87.5
+          ]
+        },
+        {
+          "statement": "My child is making good progress at this school.",
+          "nationally_agreed": true,
+          "values": [
+            79.3,
+            82.9,
+            91.2
+          ]
+        },
+        {
+          "statement": "Teachers at this school expect my child to do his or her best.",
+          "nationally_agreed": true,
+          "values": [
+            92.9,
+            95.1,
+            97.1
+          ]
+        },
+        {
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
+          "nationally_agreed": false,
+          "values": [
+            78.8,
+            86.2,
+            88.9
+          ]
+        },
+        {
+          "statement": "Teachers at this school motivate my child to learn.",
+          "nationally_agreed": true,
+          "values": [
+            74.7,
+            78.7,
+            90.4
+          ]
+        },
+        {
+          "statement": "Teachers at this school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            78.2,
+            88.5,
+            89.9
+          ]
+        },
+        {
+          "statement": "I can talk to my child\u2019s teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            79.5,
+            93.4,
+            94.2
+          ]
+        },
+        {
+          "statement": "This school works with me to support my child's learning.",
+          "nationally_agreed": true,
+          "values": [
+            76.7,
+            89.3,
+            89.8
+          ]
+        },
+        {
+          "statement": "This school takes parents\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            69.0,
+            84.0,
+            87.1
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            72.1,
+            81.4,
+            85.7
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            78.8,
+            90.7,
+            91.2
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            94.3,
+            98.4,
+            98.5
+          ]
+        }
+      ],
+      "student_survey": [
+        {
+          "statement": "I like being at my school.",
+          "nationally_agreed": true,
+          "values": [
+            45.2,
+            60.3,
+            58.5
+          ]
+        },
+        {
+          "statement": "I feel safe at my school.",
+          "nationally_agreed": true,
+          "values": [
+            72.7,
+            79.2,
+            73.8
+          ]
+        },
+        {
+          "statement": "My teachers motivate me to learn.",
+          "nationally_agreed": true,
+          "values": [
+            67.7,
+            75.8,
+            72.5
+          ]
+        },
+        {
+          "statement": "My teachers expect me to do my best.",
+          "nationally_agreed": true,
+          "values": [
+            82.1,
+            88.4,
+            91.4
+          ]
+        },
+        {
+          "statement": "My teachers provide me with useful feedback about my school work.",
+          "nationally_agreed": true,
+          "values": [
+            64.3,
+            74.2,
+            78.4
+          ]
+        },
+        {
+          "statement": "Teachers at my school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            51.5,
+            64.3,
+            68.1
+          ]
+        },
+        {
+          "statement": "I can talk to my teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            56.7,
+            53.8,
+            62.3
+          ]
+        },
+        {
+          "statement": "My school takes students\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            57.6,
+            58.2,
+            56.4
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at my school.",
+          "nationally_agreed": true,
+          "values": [
+            51.5,
+            54.8,
+            65.1
+          ]
+        },
+        {
+          "statement": "My school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            80.0,
+            84.3,
+            81.0
+          ]
+        },
+        {
+          "statement": "My school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            58.6,
+            77.8,
+            76.6
+          ]
+        },
+        {
+          "statement": "My school gives me opportunities to do interesting things.",
+          "nationally_agreed": true,
+          "values": [
+            63.3,
+            79.3,
+            76.5
+          ]
+        }
+      ],
+      "staff_survey": [
+        {
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "nationally_agreed": false,
+          "values": [
+            78.6,
+            84.0,
+            89.7
+          ]
+        },
+        {
+          "statement": "I enjoy working at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            98.0
+          ]
+        },
+        {
+          "statement": "I feel this school is a safe place in which to work.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            95.5,
+            98.0
+          ]
+        },
+        {
+          "statement": "I receive useful feedback about my work at this school.",
+          "nationally_agreed": true,
+          "values": [
+            92.0,
+            97.6,
+            94.1
+          ]
+        },
+        {
+          "statement": "Students are encouraged to do their best at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        {
+          "statement": "Students are treated fairly at this school.",
+          "nationally_agreed": true,
+          "values": [
+            92.3,
+            100.0,
+            100.0
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            76.9,
+            90.9,
+            96.1
+          ]
+        },
+        {
+          "statement": "Staff are well supported at this school.",
+          "nationally_agreed": true,
+          "values": [
+            80.8,
+            97.7,
+            96.1
+          ]
+        },
+        {
+          "statement": "This school takes staff opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            75.0,
+            92.9,
+            93.9
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            96.2,
+            97.8,
+            100.0
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            98.0
+          ]
+        },
+        {
+          "statement": "This school gives me opportunities to do interesting things.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            95.0,
+            94.0
+          ]
+        }
+      ],
+      "sda": [
+        {
+          "category": "Short suspension",
+          "values": [
+            102,
+            176,
+            260
+          ]
+        },
+        {
+          "category": "Long suspension",
+          "values": [
+            3,
+            2,
+            7
+          ]
+        },
+        {
+          "category": "Exclusion",
+          "values": [
+            1,
+            1,
+            2
+          ]
+        },
+        {
+          "category": "Cancellation",
+          "values": [
+            0,
+            0,
+            4
+          ]
+        },
+        {
+          "category": "Total",
+          "values": [
+            106,
+            179,
+            273
+          ]
+        }
+      ],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            28,
+            43,
+            63
+          ],
+          "non_teaching": [
+            26,
+            33,
+            42
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            "<5"
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            28,
+            42,
+            61
+          ],
+          "non_teaching": [
+            19,
+            25,
+            31
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            "<5"
+          ]
+        }
+      ],
+      "overall_attendance": [
+        89.0,
+        83.0,
+        87.0
+      ],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Year 7",
+          "values": [
+            92.0,
+            88.0,
+            91.0
+          ]
+        },
+        {
+          "year_level": "Year 8",
+          "values": [
+            88.0,
+            82.0,
+            87.0
+          ]
+        },
+        {
+          "year_level": "Year 9",
+          "values": [
+            85.0,
+            80.0,
+            84.0
+          ]
+        },
+        {
+          "year_level": "Year 10",
+          "values": [
+            null,
+            80.0,
+            85.0
+          ]
+        },
+        {
+          "year_level": "Year 11",
+          "values": [
+            null,
+            null,
+            84.0
+          ]
+        }
+      ]
+    },
+    {
+      "source_url": "https://ripleyvalleyssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
+      "sha256": "6333e5fc8d22f21605bc04f0b11425a8eb50c6acec88c802a6d97e0fb77749c8",
+      "fetched_at": "2026-11-25T06:51:50.750914+00:00",
+      "centre_code": "A797",
+      "school_name": "Ripley Valley State Secondary College",
+      "year": 2024,
+      "census_years": [
+        2022,
+        2023,
+        2024
+      ],
+      "parse_status": "partial",
+      "parse_issues": [
+        "class_sizes: expected 3 numeric cells in 'Year 11 \u2013 Year 12 17 16', got 2"
+      ],
+      "contact": {
+        "postal_address": "PO Box 4852 Springfield 4300",
+        "phone": "(07) 3819 5333",
+        "fax": null,
+        "email": "principal@ripleyvalleyssc.eq.edu.au",
+        "website": "https://ripleyvalleyssc.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Year 7 \u2013 Year 12"
+      },
+      "enrolments": [
+        {
+          "year_level": "Year 7",
+          "february": [
+            202,
+            209,
+            226
+          ],
+          "august": [
+            209,
+            208,
+            230
+          ]
+        },
+        {
+          "year_level": "Year 8",
+          "february": [
+            166,
+            212,
+            213
+          ],
+          "august": [
+            171,
+            217,
+            221
+          ]
+        },
+        {
+          "year_level": "Year 9",
+          "february": [
+            121,
+            178,
+            224
+          ],
+          "august": [
+            123,
+            174,
+            224
+          ]
+        },
+        {
+          "year_level": "Year 10",
+          "february": [
+            86,
+            120,
+            183
+          ],
+          "august": [
+            92,
+            122,
+            183
+          ]
+        },
+        {
+          "year_level": "Year 11",
+          "february": [
+            null,
+            92,
+            123
+          ],
+          "august": [
+            null,
+            83,
+            115
+          ]
+        },
+        {
+          "year_level": "Year 12",
+          "february": [
+            null,
+            null,
+            76
+          ],
+          "august": [
+            null,
+            null,
+            70
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            575,
+            811,
+            1045
+          ],
+          "august": [
+            595,
+            804,
+            1043
+          ]
+        }
+      ],
+      "class_sizes": [
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            25,
+            24,
+            25
+          ]
+        }
+      ],
+      "parent_survey": [
+        {
+          "statement": "This is a good school.",
+          "nationally_agreed": false,
+          "values": [
+            92.7,
+            94.9,
+            91.9
+          ]
+        },
+        {
+          "statement": "My child likes being at this school.",
+          "nationally_agreed": true,
+          "values": [
+            89.4,
+            89.1,
+            86.6
+          ]
+        },
+        {
+          "statement": "My child feels safe at this school.",
+          "nationally_agreed": true,
+          "values": [
+            88.9,
+            90.6,
+            92.1
+          ]
+        },
+        {
+          "statement": "My child's learning needs are being met at this school.",
+          "nationally_agreed": true,
+          "values": [
+            79.7,
+            87.5,
+            85.7
+          ]
+        },
+        {
+          "statement": "My child is making good progress at this school.",
+          "nationally_agreed": true,
+          "values": [
+            82.9,
+            91.2,
+            90.3
+          ]
+        },
+        {
+          "statement": "Teachers at this school expect my child to do their best.",
+          "nationally_agreed": true,
+          "values": [
+            95.1,
+            97.1,
+            94.5
+          ]
+        },
+        {
+          "statement": "Teachers at this school provide my child with useful feedback about their schoolwork.",
+          "nationally_agreed": true,
+          "values": [
+            86.2,
+            88.9,
+            90.5
+          ]
+        },
+        {
+          "statement": "Teachers at this school motivate my child to learn.",
+          "nationally_agreed": true,
+          "values": [
+            78.7,
+            90.4,
+            86.4
+          ]
+        },
+        {
+          "statement": "Teachers at this school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            88.5,
+            89.9,
+            87.8
+          ]
+        },
+        {
+          "statement": "I can talk to my child\u2019s teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            93.4,
+            94.2,
+            95.2
+          ]
+        },
+        {
+          "statement": "This school works with me to support my child's learning.",
+          "nationally_agreed": true,
+          "values": [
+            89.3,
+            89.8,
+            91.1
+          ]
+        },
+        {
+          "statement": "This school takes parents\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            84.0,
+            87.1,
+            79.0
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            81.4,
+            85.7,
+            84.6
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            90.7,
+            91.2,
+            88.8
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            98.4,
+            98.5,
+            98.6
+          ]
+        }
+      ],
+      "student_survey": [
+        {
+          "statement": "I like being at my school.",
+          "nationally_agreed": true,
+          "values": [
+            60.3,
+            58.5,
+            73.8
+          ]
+        },
+        {
+          "statement": "I feel safe at my school.",
+          "nationally_agreed": true,
+          "values": [
+            79.2,
+            73.8,
+            80.2
+          ]
+        },
+        {
+          "statement": "My teachers motivate me to learn.",
+          "nationally_agreed": true,
+          "values": [
+            75.8,
+            72.5,
+            79.3
+          ]
+        },
+        {
+          "statement": "My teachers expect me to do my best.",
+          "nationally_agreed": true,
+          "values": [
+            88.4,
+            91.4,
+            92.6
+          ]
+        },
+        {
+          "statement": "My teachers provide me with useful feedback about my schoolwork.",
+          "nationally_agreed": true,
+          "values": [
+            74.2,
+            78.4,
+            81.3
+          ]
+        },
+        {
+          "statement": "Teachers at my school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            64.3,
+            68.1,
+            71.5
+          ]
+        },
+        {
+          "statement": "I can talk to my teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            53.8,
+            62.3,
+            66.0
+          ]
+        },
+        {
+          "statement": "My school takes students\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            58.2,
+            56.4,
+            67.5
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at my school.",
+          "nationally_agreed": true,
+          "values": [
+            54.8,
+            65.1,
+            64.1
+          ]
+        },
+        {
+          "statement": "My school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            84.3,
+            81.0,
+            84.6
+          ]
+        },
+        {
+          "statement": "My school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            77.8,
+            76.6,
+            81.7
+          ]
+        },
+        {
+          "statement": "My school gives me opportunities to do interesting things.",
+          "nationally_agreed": true,
+          "values": [
+            79.3,
+            76.5,
+            81.3
+          ]
+        }
+      ],
+      "staff_survey": [
+        {
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "nationally_agreed": false,
+          "values": [
+            84.0,
+            89.7,
+            81.8
+          ]
+        },
+        {
+          "statement": "I enjoy working at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            98.0,
+            93.1
+          ]
+        },
+        {
+          "statement": "I feel this school is a safe place in which to work.",
+          "nationally_agreed": true,
+          "values": [
+            95.5,
+            98.0,
+            94.8
+          ]
+        },
+        {
+          "statement": "I receive useful feedback about my work at this school.",
+          "nationally_agreed": true,
+          "values": [
+            97.6,
+            94.1,
+            91.1
+          ]
+        },
+        {
+          "statement": "Students are encouraged to do their best at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            98.2
+          ]
+        },
+        {
+          "statement": "Students are treated fairly at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            98.2
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            90.9,
+            96.1,
+            91.2
+          ]
+        },
+        {
+          "statement": "Staff are well supported at this school.",
+          "nationally_agreed": true,
+          "values": [
+            97.7,
+            96.1,
+            89.7
+          ]
+        },
+        {
+          "statement": "This school takes staff opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            92.9,
+            93.9,
+            93.1
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            97.8,
+            100.0,
+            98.3
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            98.0,
+            100.0
+          ]
+        },
+        {
+          "statement": "This school gives me opportunities to do interesting things.",
+          "nationally_agreed": true,
+          "values": [
+            95.0,
+            94.0,
+            91.2
+          ]
+        }
+      ],
+      "sda": [
+        {
+          "category": "Short suspension",
+          "values": [
+            176,
+            260,
+            227
+          ]
+        },
+        {
+          "category": "Long suspension",
+          "values": [
+            2,
+            7,
+            9
+          ]
+        },
+        {
+          "category": "Exclusion",
+          "values": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "category": "Cancellation",
+          "values": [
+            0,
+            4,
+            5
+          ]
+        },
+        {
+          "category": "Total",
+          "values": [
+            179,
+            273,
+            246
+          ]
+        }
+      ],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            43,
+            63,
+            80
+          ],
+          "non_teaching": [
+            33,
+            42,
+            49
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            "<5"
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            42,
+            61,
+            77
+          ],
+          "non_teaching": [
+            25,
+            31,
+            40
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            "<5"
+          ]
+        }
+      ],
+      "overall_attendance": [
+        83.0,
+        87.0,
+        86.0
+      ],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Year 7",
+          "values": [
+            88.0,
+            91.0,
+            89.0
+          ]
+        },
+        {
+          "year_level": "Year 8",
+          "values": [
+            82.0,
+            87.0,
+            88.0
+          ]
+        },
+        {
+          "year_level": "Year 9",
+          "values": [
+            80.0,
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "year_level": "Year 10",
+          "values": [
+            80.0,
+            85.0,
+            85.0
+          ]
+        },
+        {
+          "year_level": "Year 11",
+          "values": [
+            null,
+            84.0,
+            85.0
+          ]
+        },
+        {
+          "year_level": "Year 12",
+          "values": [
+            null,
+            null,
+            83.0
+          ]
+        }
+      ]
+    },
+    {
+      "source_url": "https://ripleyvalleyssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
+      "sha256": "4c2848149b9b576ffbc8a365ffe94b47c428db247e00013b95ea74ece98acc2e",
+      "fetched_at": "2026-11-25T06:51:51.994140+00:00",
+      "centre_code": "A797",
+      "school_name": "Ripley Valley State Secondary College",
+      "year": 2025,
+      "census_years": [
+        2023,
+        2024,
+        2025
+      ],
+      "parse_status": "ok",
+      "parse_issues": [],
+      "contact": {
+        "postal_address": "PO Box 4852 Springfield 4300",
+        "phone": "(07) 3819 5333",
+        "fax": null,
+        "email": "principal@ripleyvalleyssc.eq.edu.au",
+        "website": "https://ripleyvalleyssc.eq.edu.au"
+      },
+      "school_context": {
+        "coeducational_or_single_sex": "Coeducational",
+        "independent_public_school": false,
+        "year_levels_offered": "Year 7 \u2013 Year 12"
+      },
+      "enrolments": [
+        {
+          "year_level": "Year 7",
+          "february": [
+            209,
+            226,
+            271
+          ],
+          "august": [
+            208,
+            230,
+            282
+          ]
+        },
+        {
+          "year_level": "Year 8",
+          "february": [
+            212,
+            213,
+            255
+          ],
+          "august": [
+            217,
+            221,
+            263
+          ]
+        },
+        {
+          "year_level": "Year 9",
+          "february": [
+            178,
+            224,
+            243
+          ],
+          "august": [
+            174,
+            224,
+            238
+          ]
+        },
+        {
+          "year_level": "Year 10",
+          "february": [
+            120,
+            183,
+            230
+          ],
+          "august": [
+            122,
+            183,
+            223
+          ]
+        },
+        {
+          "year_level": "Year 11",
+          "february": [
+            92,
+            123,
+            167
+          ],
+          "august": [
+            83,
+            115,
+            160
+          ]
+        },
+        {
+          "year_level": "Year 12",
+          "february": [
+            null,
+            76,
+            102
+          ],
+          "august": [
+            null,
+            70,
+            102
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            811,
+            1045,
+            1268
+          ],
+          "august": [
+            804,
+            1043,
+            1268
+          ]
+        }
+      ],
+      "class_sizes": [
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            24,
+            25,
+            24
+          ]
+        },
+        {
+          "phase_range": "Year 11 \u2013 Year 12",
+          "values": [
+            17,
+            16,
+            16
+          ]
+        }
+      ],
+      "parent_survey": [
+        {
+          "statement": "This is a good school.",
+          "nationally_agreed": false,
+          "values": [
+            94.9,
+            91.9,
+            92.5
+          ]
+        },
+        {
+          "statement": "My child likes being at this school.",
+          "nationally_agreed": true,
+          "values": [
+            89.1,
+            86.6,
+            90.2
+          ]
+        },
+        {
+          "statement": "My child feels safe at this school.",
+          "nationally_agreed": true,
+          "values": [
+            90.6,
+            92.1,
+            86.0
+          ]
+        },
+        {
+          "statement": "My child's learning needs are being met at this school.",
+          "nationally_agreed": true,
+          "values": [
+            87.5,
+            85.7,
+            83.8
+          ]
+        },
+        {
+          "statement": "My child is making good progress at this school.",
+          "nationally_agreed": true,
+          "values": [
+            91.2,
+            90.3,
+            84.7
+          ]
+        },
+        {
+          "statement": "Teachers at this school expect my child to do their best.",
+          "nationally_agreed": true,
+          "values": [
+            97.1,
+            94.5,
+            95.1
+          ]
+        },
+        {
+          "statement": "Teachers at this school provide my child with useful feedback about their schoolwork.",
+          "nationally_agreed": true,
+          "values": [
+            88.9,
+            90.5,
+            86.3
+          ]
+        },
+        {
+          "statement": "Teachers at this school motivate my child to learn.",
+          "nationally_agreed": true,
+          "values": [
+            90.4,
+            86.4,
+            85.5
+          ]
+        },
+        {
+          "statement": "Teachers at this school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            89.9,
+            87.8,
+            82.9
+          ]
+        },
+        {
+          "statement": "I can talk to my child\u2019s teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            94.2,
+            95.2,
+            90.6
+          ]
+        },
+        {
+          "statement": "This school works with me to support my child's learning.",
+          "nationally_agreed": true,
+          "values": [
+            89.8,
+            91.1,
+            90.7
+          ]
+        },
+        {
+          "statement": "This school takes parents\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            87.1,
+            79.0,
+            83.2
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            85.7,
+            84.6,
+            81.9
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            91.2,
+            88.8,
+            85.2
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            98.5,
+            98.6,
+            92.6
+          ]
+        }
+      ],
+      "student_survey": [
+        {
+          "statement": "I like being at my school.",
+          "nationally_agreed": true,
+          "values": [
+            58.5,
+            73.8,
+            69.5
+          ]
+        },
+        {
+          "statement": "I feel safe at my school.",
+          "nationally_agreed": true,
+          "values": [
+            73.8,
+            80.2,
+            83.5
+          ]
+        },
+        {
+          "statement": "My teachers motivate me to learn.",
+          "nationally_agreed": true,
+          "values": [
+            72.5,
+            79.3,
+            80.0
+          ]
+        },
+        {
+          "statement": "My teachers expect me to do my best.",
+          "nationally_agreed": true,
+          "values": [
+            91.4,
+            92.6,
+            95.0
+          ]
+        },
+        {
+          "statement": "My teachers provide me with useful feedback about my schoolwork.",
+          "nationally_agreed": true,
+          "values": [
+            78.4,
+            81.3,
+            81.1
+          ]
+        },
+        {
+          "statement": "Teachers at my school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            68.1,
+            71.5,
+            75.4
+          ]
+        },
+        {
+          "statement": "I can talk to my teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            62.3,
+            66.0,
+            67.3
+          ]
+        },
+        {
+          "statement": "My school takes students\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            56.4,
+            67.5,
+            67.5
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at my school.",
+          "nationally_agreed": true,
+          "values": [
+            65.1,
+            64.1,
+            65.2
+          ]
+        },
+        {
+          "statement": "My school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            81.0,
+            84.6,
+            83.6
+          ]
+        },
+        {
+          "statement": "My school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            76.6,
+            81.7,
+            81.7
+          ]
+        },
+        {
+          "statement": "My school gives me opportunities to do interesting things.",
+          "nationally_agreed": true,
+          "values": [
+            76.5,
+            81.3,
+            84.5
+          ]
+        }
+      ],
+      "staff_survey": [
+        {
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "nationally_agreed": false,
+          "values": [
+            89.7,
+            81.8,
+            85.4
+          ]
+        },
+        {
+          "statement": "I enjoy working at this school.",
+          "nationally_agreed": true,
+          "values": [
+            98.0,
+            93.1,
+            94.9
+          ]
+        },
+        {
+          "statement": "I feel this school is a safe place in which to work.",
+          "nationally_agreed": true,
+          "values": [
+            98.0,
+            94.8,
+            100.0
+          ]
+        },
+        {
+          "statement": "I receive useful feedback about my work at this school.",
+          "nationally_agreed": true,
+          "values": [
+            94.1,
+            91.1,
+            89.8
+          ]
+        },
+        {
+          "statement": "Students are encouraged to do their best at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            98.2,
+            96.5
+          ]
+        },
+        {
+          "statement": "Students are treated fairly at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            98.2,
+            95.0
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            96.1,
+            91.2,
+            91.7
+          ]
+        },
+        {
+          "statement": "Staff are well supported at this school.",
+          "nationally_agreed": true,
+          "values": [
+            96.1,
+            89.7,
+            93.2
+          ]
+        },
+        {
+          "statement": "This school takes staff opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            93.9,
+            93.1,
+            86.7
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            98.3,
+            98.3
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            98.0,
+            100.0,
+            100.0
+          ]
+        }
+      ],
+      "sda": [
+        {
+          "category": "Short Suspension",
+          "values": [
+            260,
+            227,
+            302
+          ]
+        },
+        {
+          "category": "Long Suspension",
+          "values": [
+            7,
+            9,
+            12
+          ]
+        },
+        {
+          "category": "Exclusion",
+          "values": [
+            2,
+            5,
+            7
+          ]
+        },
+        {
+          "category": "Cancellation",
+          "values": [
+            4,
+            5,
+            2
+          ]
+        },
+        {
+          "category": "Total",
+          "values": [
+            273,
+            246,
+            323
+          ]
+        }
+      ],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            63,
+            80,
+            97
+          ],
+          "non_teaching": [
+            42,
+            49,
+            57
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            5
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            61,
+            77,
+            94
+          ],
+          "non_teaching": [
+            31,
+            40,
+            47
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            5
+          ]
+        }
+      ],
+      "overall_attendance": [
+        87.0,
+        86.0,
+        85.0
+      ],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Year 7",
+          "values": [
+            91.0,
+            89.0,
+            89.0
+          ]
+        },
+        {
+          "year_level": "Year 8",
+          "values": [
+            87.0,
+            88.0,
+            85.0
+          ]
+        },
+        {
+          "year_level": "Year 9",
+          "values": [
+            84.0,
+            84.0,
+            84.0
+          ]
+        },
+        {
+          "year_level": "Year 10",
+          "values": [
+            85.0,
+            85.0,
+            83.0
+          ]
+        },
+        {
+          "year_level": "Year 11",
+          "values": [
+            84.0,
+            85.0,
+            83.0
+          ]
+        },
+        {
+          "year_level": "Year 12",
+          "values": [
+            null,
+            83.0,
+            86.0
+          ]
+        }
+      ]
+    }
+  ]
+}
