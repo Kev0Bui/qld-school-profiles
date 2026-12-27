@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.olhoc.qld.edu.au",
-  "phone": "(07) 4054 2566",
+  "phone": "(07) 4280 7200",
   "address_line1": "",
   "address_line2": "18 Balaclava Road",
   "address_line3": "Earlville",
@@ -19,10 +19,118 @@
   "latitude": -16.943033,
   "longitude": 145.737137,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "our-lady-help-of-christians-school-earlville",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 12%, from 479 students in 2024 to 538 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      534,
+      527,
+      479,
+      489,
+      538
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          72,
+          76,
+          52,
+          68,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          72,
+          73,
+          69,
+          59,
+          74
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          82,
+          79,
+          68,
+          71,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          68,
+          77,
+          75,
+          69,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          80,
+          63,
+          76,
+          79,
+          77
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          81,
+          79,
+          63,
+          78,
+          87
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          79,
+          80,
+          76,
+          65,
+          81
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

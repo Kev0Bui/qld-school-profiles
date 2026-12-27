@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.sspstwb.catholic.edu.au",
-  "phone": "(07) 4637 1555",
+  "phone": "(07) 4637 1700",
   "address_line1": "",
   "address_line2": "14 Lawrence Street",
   "address_line3": "Toowoomba",
@@ -19,10 +19,118 @@
   "latitude": -27.570857,
   "longitude": 151.953089,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-saviour-s-primary-school-toowoomba",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 12%, from 457 students in 2024 to 513 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      423,
+      434,
+      457,
+      484,
+      513
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          76,
+          71,
+          73,
+          76,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          74,
+          74,
+          71,
+          69,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          67,
+          78,
+          79,
+          70,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          50,
+          65,
+          76,
+          84,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          50,
+          42,
+          64,
+          80,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          54,
+          49,
+          42,
+          56,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          52,
+          55,
+          52,
+          49,
+          60
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

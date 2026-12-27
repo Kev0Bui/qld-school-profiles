@@ -5,24 +5,142 @@
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
   "status": "Open",
-  "low_year": "Year 7",
+  "low_year": "Year 5",
   "high_year": "Year 12",
-  "school_phase": "secondary",
+  "school_phase": "combined",
   "website": "https://www.lhc.qld.edu.au",
   "phone": "(07) 3399 8888",
   "address_line1": "",
   "address_line2": "86 Hawthorne Road",
   "address_line3": "Hawthorne",
   "postcode": "4171",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.469931,
   "longitude": 153.05892,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "lourdes-hill-college-hawthorne",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 12%, from 1,075 students in 2024 to 1,209 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1214,
+      1147,
+      1075,
+      1218,
+      1209
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 5",
+        "values": [
+          0,
+          0,
+          0,
+          96,
+          86
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          0,
+          0,
+          0,
+          74,
+          106
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          201,
+          173,
+          154,
+          177,
+          168
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          216,
+          191,
+          176,
+          142,
+          171
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          193,
+          205,
+          189,
+          175,
+          144
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          192,
+          189,
+          197,
+          173,
+          171
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          215,
+          176,
+          190,
+          194,
+          168
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          197,
+          213,
+          169,
+          187,
+          195
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

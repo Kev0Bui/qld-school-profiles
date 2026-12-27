@@ -10,9 +10,9 @@ Design notes:
   read tabular resources through the datastore API instead. Provenance still
   records the underlying CSV resource URL so viewers can download it manually.
 
-- The main directory file is years old, so state schools come from the Queensland
-  Schools Directory instead. See ``schools_directory.py``. Non-state schools still
-  come from the main file.
+- The main directory file is years old, so schools come from the Queensland Schools
+  Directory instead. See ``schools_directory.py``. The main file is only used if that
+  website can't be read and there is no earlier run to fall back on.
 
 Outputs:
 - data/directory.json     — one record per school, normalised field names
@@ -33,18 +33,34 @@ from typing import Any
 
 from pipeline.config import CKAN_BASE, DATA_DIR, DIRECTORY_DATASETS
 from pipeline.http_client import PoliteClient
-from pipeline.schools_directory import fetch_state_schools, is_queensland_school
+from pipeline.schools_directory import fetch_schools, is_queensland_school
 
 log = logging.getLogger("pipeline.fetch_directory")
 
 DATASTORE_PAGE_SIZE = 1000
 
+# The Schools Directory leaves "www." off every address. State school sites work without
+# it, but 163 of the 541 non-state ones didn't when checked on 28 December 2026. These
+# five were the only ones that worked without it and not with it.
+NO_WWW = {
+    "chanelcollege.qld.edu.au",
+    "cmcmrok.catholic.edu.au",
+    "kingsley.qld.edu.au",
+    "mccmky.qld.edu.au",
+    "townsville.flexi.edu.au",
+}
+
 PRIMARY_DATASET = "state-and-non-state-school-details"
 # Listed on the portal as a link inside PRIMARY_DATASET, so it has no dataset id.
-SCHOOLS_DIRECTORY = "queensland-schools-directory"
+# State and non-state schools are separate downloads, so each has its own read date.
+SCHOOLS_DIRECTORY = {
+    "state": "queensland-schools-directory",
+    "non-state": "queensland-schools-directory-non-state",
+}
 SCHOOLS_DIRECTORY_URL = "https://schoolsdirectory.eq.edu.au"
 
-# More state schools than this disappearing at once means a bad download, not closures.
+# More schools than this leaving the Schools Directory at once means a bad download,
+# not closures.
 MAX_CLOSURES = 20
 
 
@@ -119,12 +135,14 @@ def _float_or_none(v: Any) -> float | None:
         return None
 
 
-def _normalise_website(raw: str) -> str | None:
+def _normalise_website(raw: str, *, add_www: bool = False) -> str | None:
     s = _str(raw).lower()
     if not s:
         return None
     if s.startswith(("http://", "https://")):
         return s
+    if add_www and not s.startswith("www.") and s.split("/")[0] not in NO_WWW:
+        s = f"www.{s}"
     return f"https://{s}"
 
 
@@ -174,7 +192,7 @@ def _classify_phase(low: str, high: str, centre_type: str, school_type: str = ""
     high school that hosts an early childhood program.
     """
     ct = centre_type.lower()
-    if "special" in ct or "specific purpose" in ct:
+    if "special" in ct or "specific purpose" in ct or school_type == "Special school":
         return "special"
     if school_type in ("Primary school", "Secondary school"):
         return school_type.removesuffix(" school").lower()
@@ -273,18 +291,19 @@ def normalise_record(
     non_state_sector = _str(row.get("Non-State Sector"))
     low = _str(row.get("Official Low Year Level"))
     high = _str(row.get("Official High Year Level"))
+    sector = _classify_sector(centre_type, non_state_sector)
 
     return DirectoryRecord(
         centre_code=centre_code,
         name=unicodedata.normalize("NFC", name),
-        sector=_classify_sector(centre_type, non_state_sector),
+        sector=sector,
         sector_raw=non_state_sector or centre_type,
         centre_type=centre_type,
         status=status,
         low_year=low,
         high_year=high,
         school_phase=_classify_phase(low, high, centre_type, _str(row.get("School Type"))),
-        website=_normalise_website(_str(row.get("Internet Site"))),
+        website=_normalise_website(_str(row.get("Internet Site")), add_www=sector != "state"),
         phone=_str(row.get("Phone Number")) or None,
         address_line1=_str(row.get("Actual Address Line 1")),
         address_line2=_str(row.get("Actual Address Line 2")),
@@ -300,44 +319,49 @@ def normalise_record(
     )
 
 
-def refresh_state_schools(
+def refresh_schools(
     client: PoliteClient,
     package: dict[str, Any],
     directory: list[dict[str, Any]],
     previous: list[dict[str, Any]],
+    group: str,
 ) -> tuple[list[dict[str, Any]], ResourceRef | None]:
-    """Replace the directory's state schools with the Department's current ones.
+    """Replace one group's schools ("state" or "non-state") with the Department's current ones.
 
     Returns the new directory and its source. If the Schools Directory can't be read,
-    state schools stay as the last run left them and the source is None.
+    the group's schools stay as the last run left them and the source is None.
     """
-    earlier = {
-        s["centre_code"]: s
-        for s in (previous or directory)
-        if s["sector"] == "state"
-    }
+
+    def in_group(school: dict[str, Any]) -> bool:
+        return (school["sector"] == "state") == (group == "state")
+
+    dataset_id = SCHOOLS_DIRECTORY[group]
+    earlier = {s["centre_code"]: s for s in (previous or directory) if in_group(s)}
     current: dict[str, dict[str, Any]] = {}
     ref = None
     try:
         link = next(
             r for r in package["resources"] if r["url"].startswith(SCHOOLS_DIRECTORY_URL)
         )
-        for row in fetch_state_schools(client, link["url"]):
-            record = normalise_record(row, SCHOOLS_DIRECTORY, link["id"])
+        for row in fetch_schools(client, link["url"], group):
+            record = normalise_record(row, dataset_id, link["id"])
             if record and is_queensland_school(row):
                 current[record.centre_code] = asdict(record)
         gone = earlier.keys() - current.keys()
-        if len(gone) > MAX_CLOSURES:
-            raise RuntimeError(f"{len(gone)} state schools missing from the download")
+        # Schools from the years-old main file are expected to be missing.
+        dropped = [c for c in gone if earlier[c]["source_dataset"] == dataset_id]
+        if not current or len(dropped) > MAX_CLOSURES:
+            raise RuntimeError(f"{len(gone)} {group} schools missing from the download")
     except Exception as exc:  # noqa: BLE001 — keep the rest of the refresh going
-        log.warning("couldn't refresh state schools (%r); keeping %d", exc, len(earlier))
+        log.warning("couldn't refresh %s schools (%r); keeping %d", group, exc, len(earlier))
         current = earlier
     else:
         for code in sorted(gone):
             log.warning("no longer listed, removing: %s %s", code, earlier[code]["name"])
-        log.info("refreshed %d state schools (%d new)", len(current), len(current.keys() - earlier))
+        new = len(current.keys() - earlier)
+        log.info("refreshed %d %s schools (%d new)", len(current), group, new)
         ref = ResourceRef(
-            dataset_id=SCHOOLS_DIRECTORY,
+            dataset_id=dataset_id,
             dataset_title="Queensland Schools Directory",
             resource_id=link["id"],
             resource_name=link.get("name") or "",
@@ -354,9 +378,7 @@ def refresh_state_schools(
         )
 
     # Keep the main file's order, so a refresh only shows real changes.
-    refreshed = [
-        current.pop(s["centre_code"], None) if s["sector"] == "state" else s for s in directory
-    ]
+    refreshed = [current.pop(s["centre_code"], None) if in_group(s) else s for s in directory]
     return [s for s in refreshed if s] + [current[code] for code in sorted(current)], ref
 
 
@@ -426,8 +448,8 @@ def main(argv: list[str] | None = None) -> int:
     if (out_dir / "sources.json").exists():
         previous_sources = json.loads((out_dir / "sources.json").read_text())["datasets"]
 
-    # Normalise the main dataset into directory.json, then bring its state schools up
-    # to date. The non-state XLSX is kept as raw only.
+    # Normalise the main dataset into directory.json, then bring its schools up to date.
+    # The non-state XLSX is kept as raw only.
     directory: list[dict[str, Any]] = []
     with PoliteClient() as client:
         picks, raw, packages = discover_and_download(client)
@@ -438,9 +460,11 @@ def main(argv: list[str] | None = None) -> int:
         if not directory:
             raise RuntimeError(f"no records read from {PRIMARY_DATASET}; nothing written")
         log.info("normalised %d directory records from %s", len(directory), PRIMARY_DATASET)
-        directory, state_ref = refresh_state_schools(
-            client, packages[PRIMARY_DATASET], directory, previous
-        )
+        refs: dict[str, ResourceRef | None] = {}
+        for group, dataset_id in SCHOOLS_DIRECTORY.items():
+            directory, refs[dataset_id] = refresh_schools(
+                client, packages[PRIMARY_DATASET], directory, previous, group
+            )
 
     raw_dir = out_dir / "raw_directory"
     raw_dir.mkdir(parents=True, exist_ok=True)
@@ -452,11 +476,12 @@ def main(argv: list[str] | None = None) -> int:
     log.info("wrote %s", out_dir / "directory.json")
 
     datasets = {ds: asdict(ref) for ds, ref in picks.items()}
-    if state_ref:
-        datasets[SCHOOLS_DIRECTORY] = asdict(state_ref)
-    elif SCHOOLS_DIRECTORY in previous_sources:
-        # State schools kept from an earlier run still need their source credited.
-        datasets[SCHOOLS_DIRECTORY] = previous_sources[SCHOOLS_DIRECTORY]
+    for dataset_id, ref in refs.items():
+        if ref:
+            datasets[dataset_id] = asdict(ref)
+        elif dataset_id in previous_sources:
+            # Schools kept from an earlier run still need their source credited.
+            datasets[dataset_id] = previous_sources[dataset_id]
     sources = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "datasets": datasets,

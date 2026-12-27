@@ -6,10 +6,10 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 12",
-  "school_phase": "p-12",
+  "high_year": "Year 6",
+  "school_phase": "primary",
   "website": "https://www.trinitygladstone.qld.edu.au",
-  "phone": "(07) 4979 1854",
+  "phone": "(07) 4839 0500",
   "address_line1": "",
   "address_line2": "4 Archer Street",
   "address_line3": "Gladstone",
@@ -19,10 +19,180 @@
   "latitude": -23.871367,
   "longitude": 151.257435,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "trinity-college-gladstone",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 11%, from 571 students in 2024 to 631 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      551,
+      593,
+      571,
+      599,
+      631
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          49,
+          49,
+          44,
+          50,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          37,
+          49,
+          50,
+          44,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          43,
+          48,
+          46,
+          51,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          42,
+          51,
+          49,
+          46,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          32,
+          45,
+          45,
+          56,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          46,
+          34,
+          47,
+          47,
+          61
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          50,
+          57,
+          41,
+          48,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          55,
+          54,
+          49,
+          48,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          44,
+          47,
+          45,
+          50,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          46,
+          39,
+          42,
+          48,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          43,
+          43,
+          36,
+          39,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          34,
+          40,
+          41,
+          34,
+          28
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          30,
+          37,
+          36,
+          38,
+          33
+        ]
+      }
+    ],
+    "other_campuses": [
+      "South Gladstone"
+    ],
+    "distance_education": false
+  }
 }

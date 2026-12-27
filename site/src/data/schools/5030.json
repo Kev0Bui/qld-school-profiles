@@ -14,15 +14,112 @@
   "address_line2": "Norfolk Street",
   "address_line3": "Coorparoo",
   "postcode": "4151",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.5027,
   "longitude": 153.062631,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "our-lady-of-mount-carmel-school-coorparoo",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      616,
+      594,
+      616,
+      604,
+      569
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          106,
+          98,
+          115,
+          109,
+          103
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          101,
+          104,
+          98,
+          112,
+          111
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          102,
+          103,
+          108,
+          96,
+          108
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          100,
+          100,
+          105,
+          108,
+          91
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          107,
+          101,
+          100,
+          106,
+          105
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          43,
+          47,
+          41,
+          33,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          57,
+          41,
+          49,
+          40,
+          27
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.tacaps.qld.edu.au",
+  "website": "https://www.taschool.qld.edu.au",
   "phone": "(07) 4639 8111",
   "address_line1": "",
   "address_line2": "2 Campbell Street",
@@ -19,10 +19,167 @@
   "latitude": -27.55899,
   "longitude": 151.976289,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "toowoomba-anglican-school-toowoomba",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      660,
+      681,
+      678,
+      681,
+      672
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          42,
+          48,
+          45,
+          47,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          52,
+          37,
+          52,
+          43,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          41,
+          50,
+          37,
+          50,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          49,
+          51,
+          50,
+          43,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          45,
+          46,
+          49,
+          48,
+          47
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          43,
+          49,
+          47,
+          54,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          59,
+          52,
+          50,
+          53,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          62,
+          63,
+          63,
+          60,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          52,
+          68,
+          65,
+          62,
+          61
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          57,
+          53,
+          71,
+          64,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          54,
+          51,
+          49,
+          64,
+          62
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          66,
+          54,
+          50,
+          45,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          38,
+          59,
+          50,
+          48,
+          41
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -19,10 +19,118 @@
   "latitude": -26.239438,
   "longitude": 151.946228,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-school-murgon",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 27%, from 131 students in 2024 to 95 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      141,
+      144,
+      131,
+      111,
+      95
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          21,
+          19,
+          14,
+          12,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          17,
+          22,
+          16,
+          12,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          17,
+          18,
+          24,
+          18,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          25,
+          16,
+          15,
+          17,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          22,
+          25,
+          17,
+          12,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          21,
+          23,
+          24,
+          17,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          18,
+          21,
+          21,
+          23,
+          16
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

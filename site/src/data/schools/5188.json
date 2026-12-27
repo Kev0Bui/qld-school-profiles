@@ -9,20 +9,128 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stmtwb.catholic.edu.au",
-  "phone": "(07) 4635 8381",
+  "phone": "(07) 4591 3900",
   "address_line1": "",
   "address_line2": "152 South Street",
-  "address_line3": "Toowoomba",
+  "address_line3": "Centenary Heights, Toowoomba",
   "postcode": "4350",
   "region": "Darling Downs South West",
   "local_government_area": "Toowoomba (R)",
   "latitude": -27.580103,
   "longitude": 151.962062,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-thomas-more-s-primary-school-toowoomba",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 13%, from 351 students in 2024 to 304 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      393,
+      370,
+      351,
+      320,
+      304
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          52,
+          52,
+          43,
+          41,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          44,
+          52,
+          55,
+          41,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          63,
+          43,
+          50,
+          50,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          54,
+          60,
+          46,
+          51,
+          46
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          60,
+          53,
+          57,
+          45,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          61,
+          51,
+          49,
+          46,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          59,
+          59,
+          51,
+          46,
+          43
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

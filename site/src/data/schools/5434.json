@@ -19,10 +19,108 @@
   "latitude": -18.480304,
   "longitude": 145.899577,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-teresa-s-college-abergowrie",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 59%, from 86 students in 2024 to 137 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      90,
+      91,
+      86,
+      80,
+      137
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          22,
+          18,
+          12,
+          18,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          11,
+          23,
+          16,
+          10,
+          35
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          14,
+          12,
+          20,
+          15,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          18,
+          12,
+          13,
+          17,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          16,
+          15,
+          11,
+          11,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          9,
+          11,
+          14,
+          9,
+          11
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

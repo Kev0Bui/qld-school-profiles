@@ -1,6 +1,6 @@
 {
   "centre_code": "8192",
-  "name": "Hemmant Flexible Learning Centre (Hemmant)",
+  "name": "Hemmant Flexible School (Hemmant)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -8,21 +8,108 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.youthplus.edu.au",
+  "website": "https://www.ereafsn.edu.au/hemmant-flc/",
   "phone": "(07) 3914 5116",
   "address_line1": "",
   "address_line2": "56 Hemmant-Tingalpa Road",
   "address_line3": "Hemmant",
   "postcode": "4174",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.44802,
   "longitude": 153.126863,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "hemmant-flexible-learning-centre-hemmant",
+  "slug": "hemmant-flexible-school-hemmant",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      84,
+      84,
+      79,
+      80,
+      74
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          8,
+          5,
+          5,
+          5,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          6,
+          12,
+          12,
+          11,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          15,
+          17,
+          14,
+          17,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          18,
+          18,
+          13,
+          15,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          15,
+          21,
+          20,
+          15,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          22,
+          11,
+          15,
+          17,
+          13
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

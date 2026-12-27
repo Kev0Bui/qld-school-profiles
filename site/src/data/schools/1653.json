@@ -1,6 +1,6 @@
 {
   "centre_code": "1653",
-  "name": "Columba Catholic College (Hackett Tce, Charters Towers)",
+  "name": "Columba Catholic College (Hackett Tce - Charters Towers)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -19,10 +19,180 @@
   "latitude": -20.061444,
   "longitude": 146.272891,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "columba-catholic-college-hackett-tce-charters-towers",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 18%, from 497 students in 2024 to 409 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      488,
+      536,
+      497,
+      435,
+      409
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          18,
+          38,
+          14,
+          22,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          25,
+          20,
+          35,
+          12,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          22,
+          29,
+          23,
+          34,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          28,
+          27,
+          29,
+          19,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          30,
+          32,
+          21,
+          27,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          21,
+          39,
+          26,
+          20,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          25,
+          26,
+          34,
+          28,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          50,
+          50,
+          53,
+          48,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          63,
+          59,
+          45,
+          48,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          68,
+          63,
+          56,
+          44,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          54,
+          66,
+          63,
+          46,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          43,
+          48,
+          55,
+          43,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          41,
+          39,
+          43,
+          44,
+          39
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Charters Towers"
+    ],
+    "distance_education": false
+  }
 }

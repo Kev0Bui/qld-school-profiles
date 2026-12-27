@@ -1,28 +1,128 @@
 {
   "centre_code": "A855",
-  "name": "YMCA Vocational School - Brisbane South",
+  "name": "Y Schools Queensland - Brisbane South (Acacia Ridge)",
   "sector": "independent",
-  "sector_raw": "Non-State School",
+  "sector_raw": "Independent",
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Year 7",
-  "high_year": "Year 12",
+  "high_year": "Year 9",
   "school_phase": "secondary",
-  "website": "https://www.ymcabrisbane.org/our-social-impact/vocational-schools-facilities",
-  "phone": "(07) 3817 3144",
+  "website": "https://www.ymcabrisbane.org/services/vocational-school",
+  "phone": "(07) 3277 0911",
   "address_line1": "",
-  "address_line2": "12-24 Mannington Road",
+  "address_line2": "2-10  Mannington Road",
   "address_line3": "Acacia Ridge",
   "postcode": "4110",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.585,
   "longitude": 153.02581,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "ymca-vocational-school-brisbane-south",
+  "slug": "y-schools-queensland-brisbane-south-acacia-ridge",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 30%, from 132 students in 2024 to 171 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      59,
+      118,
+      132,
+      151,
+      171
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          0,
+          8,
+          "<5",
+          15,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          0,
+          9,
+          17,
+          20,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          0,
+          16,
+          25,
+          25,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          15,
+          19,
+          31,
+          27,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          26,
+          37,
+          28,
+          34,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          18,
+          29,
+          27,
+          30,
+          33
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Parkinson"
+    ],
+    "distance_education": false
+  }
 }

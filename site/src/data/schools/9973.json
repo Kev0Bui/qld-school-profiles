@@ -6,10 +6,10 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 10",
-  "school_phase": "combined",
+  "high_year": "Year 12",
+  "school_phase": "p-12",
   "website": "https://www.tsvcc.qld.edu.au",
-  "phone": "(07) 3188 0477",
+  "phone": "(07) 4448 3111",
   "address_line1": "",
   "address_line2": "210 Palmerston Street",
   "address_line3": "Vincent",
@@ -19,10 +19,167 @@
   "latitude": -19.27982,
   "longitude": 146.766701,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "townsville-christian-college-vincent",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      340,
+      410,
+      428,
+      421,
+      465
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          29,
+          34,
+          24,
+          34,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          35,
+          27,
+          36,
+          23,
+          33
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          30,
+          38,
+          34,
+          36,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          30,
+          39,
+          40,
+          35,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          29,
+          49,
+          42,
+          39,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          30,
+          31,
+          45,
+          37,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          34,
+          42,
+          31,
+          50,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          37,
+          46,
+          48,
+          42,
+          58
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          24,
+          39,
+          37,
+          38,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          25,
+          21,
+          42,
+          30,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          18,
+          20,
+          16,
+          26,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          15,
+          12,
+          19,
+          17,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          "<5",
+          12,
+          14,
+          14,
+          12
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

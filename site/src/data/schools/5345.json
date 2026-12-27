@@ -5,24 +5,131 @@
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
   "status": "Open",
-  "low_year": "Year 7",
+  "low_year": "Year 5",
   "high_year": "Year 12",
-  "school_phase": "secondary",
+  "school_phase": "combined",
   "website": "https://www.brigidine.qld.edu.au",
   "phone": "(07) 3870 7225",
   "address_line1": "",
   "address_line2": "53 Ward Street",
   "address_line3": "Indooroopilly",
   "postcode": "4068",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.500574,
   "longitude": 152.980432,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brigidine-college-indooroopilly",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      843,
+      835,
+      925,
+      989,
+      953
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 5",
+        "values": [
+          0,
+          0,
+          39,
+          45,
+          46
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          0,
+          0,
+          28,
+          50,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          162,
+          144,
+          160,
+          158,
+          145
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          133,
+          164,
+          146,
+          160,
+          155
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          164,
+          123,
+          171,
+          138,
+          150
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          113,
+          157,
+          118,
+          169,
+          124
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          136,
+          114,
+          150,
+          122,
+          164
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          135,
+          133,
+          113,
+          147,
+          119
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

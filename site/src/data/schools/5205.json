@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.sjbi.rok.catholic.edu.au",
-  "phone": "(07) 4992 2353",
+  "website": "https://www.sjbirok.catholic.edu.au",
+  "phone": "(07) 4994 8310",
   "address_line1": "",
   "address_line2": "66 Rainbow Street",
   "address_line3": "Biloela",
@@ -19,10 +19,107 @@
   "latitude": -24.396994,
   "longitude": 150.514774,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-catholic-primary-school-biloela",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      138,
+      135,
+      154,
+      168,
+      163
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          16,
+          23,
+          24,
+          27,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          22,
+          17,
+          24,
+          23,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          19,
+          21,
+          22,
+          26,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          20,
+          19,
+          22,
+          22,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          19,
+          18,
+          19,
+          24,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          21,
+          18,
+          23,
+          22,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          21,
+          19,
+          20,
+          24,
+          23
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -33,7 +33,7 @@ interface Entry {
   sector: string;
   phase: string;
   suburb: string | null;
-  filter_region: string | null;
+  region: string | null;
   lat: number | null;
   lng: number | null;
   website: string | null;
@@ -78,7 +78,7 @@ function matches(entry: Entry): boolean {
   }
   if (sectorSelect.value && entry.sector !== sectorSelect.value) return false;
   if (phaseSelect.value && entry.phase !== phaseSelect.value) return false;
-  if (regionSelect.value && entry.filter_region !== regionSelect.value) return false;
+  if (regionSelect.value && entry.region !== regionSelect.value) return false;
   return true;
 }
 

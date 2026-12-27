@@ -14,15 +14,112 @@
   "address_line2": "156 Ridgewood Road",
   "address_line3": "Algester",
   "postcode": "4115",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.618151,
   "longitude": 153.028713,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-stephen-s-school-algester",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      516,
+      512,
+      506,
+      512,
+      529
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          86,
+          86,
+          79,
+          80,
+          85
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          82,
+          86,
+          85,
+          75,
+          77
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          70,
+          78,
+          81,
+          85,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          74,
+          66,
+          75,
+          78,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          84,
+          70,
+          66,
+          76,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          59,
+          69,
+          57,
+          59,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          61,
+          57,
+          63,
+          59,
+          58
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

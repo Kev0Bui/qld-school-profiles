@@ -19,10 +19,97 @@
   "latitude": -26.716021,
   "longitude": 153.056834,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "siena-catholic-college-sippy-downs",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      946,
+      930,
+      919,
+      894,
+      909
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          180,
+          155,
+          156,
+          155,
+          160
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          157,
+          179,
+          148,
+          154,
+          157
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          155,
+          150,
+          177,
+          144,
+          160
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          154,
+          158,
+          139,
+          165,
+          144
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          143,
+          154,
+          152,
+          129,
+          157
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          157,
+          134,
+          147,
+          147,
+          131
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

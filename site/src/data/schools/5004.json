@@ -19,10 +19,107 @@
   "latitude": -27.634824,
   "longitude": 153.146951,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-edward-the-confessor-school-daisy-hill",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      554,
+      555,
+      550,
+      542,
+      537
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          78,
+          82,
+          79,
+          74,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          83,
+          76,
+          77,
+          81,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          80,
+          83,
+          76,
+          86,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          82,
+          85,
+          84,
+          76,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          82,
+          79,
+          83,
+          78,
+          77
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          74,
+          76,
+          76,
+          74,
+          71
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          75,
+          74,
+          75,
+          73,
+          74
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

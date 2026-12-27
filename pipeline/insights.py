@@ -1,4 +1,5 @@
-"""Rule-based "What changed" summary for a state school's latest annual report.
+"""Rule-based "What changed" summary: a state school's latest annual report, or a
+Catholic or independent school's enrolments.
 
 Deterministic: fixed thresholds and sentence templates, no language models.
 Every figure is compared only with the same school's own earlier figures, and
@@ -168,7 +169,7 @@ def _surveys(report: dict, small_school: bool) -> list[dict]:
     return items
 
 
-def _enrolments(report: dict, total: list | None) -> list[dict]:
+def _enrolments(report: dict, total: list | None, measure: str = "Enrolment") -> list[dict]:
     if not total or not total[0]:
         return []
     percent = 100 * (total[-1] - total[0]) / total[0]
@@ -178,7 +179,7 @@ def _enrolments(report: dict, total: list | None) -> list[dict]:
     # Percentages off a tiny base mislead: 4 students to 12 is "200%".
     size = f" {abs(percent):.0f}%," if total[0] >= MIN_COHORT else ""
     text = (
-        f"Enrolment {_verb(percent)}{size} from {total[0]:,} "
+        f"{measure} {_verb(percent)}{size} from {total[0]:,} "
         f"{'student' if total[0] == 1 else 'students'} "
         f"in {years[0]} to {total[-1]:,} in {years[-1]}."
     )
@@ -261,5 +262,33 @@ def build_insights(report: dict) -> dict:
         "small_school": small_school,
         "students_per_teacher": _students_per_teacher(report, total),
         "items": items[:MAX_ITEMS],
+        "note": note,
+    }
+
+
+def build_enrolment_insights(enrolments: dict) -> dict:
+    """Summarise a Catholic or independent school's enrolments, the only figures it has.
+
+    Looks at the latest three years, like the annual reports, so the same threshold
+    means the same thing on every page.
+    """
+    years = enrolments["years"][-3:]
+    total = _numbers(enrolments["total"][-3:])
+    comparable = bool(total) and len(years) == 3
+    note = (
+        "Based on the number of full-time students in February each year."
+        if comparable
+        else "There aren't enough enrolment figures to compare."
+    )
+    return {
+        "from_year": years[0] if comparable else None,
+        "to_year": years[-1] if comparable else None,
+        "small_school": bool(total) and total[-1] < SMALL_SCHOOL_STUDENTS,
+        "students_per_teacher": None,
+        "items": (
+            _enrolments({"census_years": years}, total, "Full-time enrolment")
+            if comparable
+            else []
+        ),
         "note": note,
     }

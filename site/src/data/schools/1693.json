@@ -14,15 +14,112 @@
   "address_line2": "200 Old Gympie Road",
   "address_line3": "Caboolture",
   "postcode": "4510",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.055475,
   "longitude": 152.939291,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "caboolture-montessori-school-caboolture",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      177,
+      189,
+      205,
+      223,
+      204
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          26,
+          26,
+          41,
+          37,
+          32
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          34,
+          25,
+          22,
+          45,
+          32
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          28,
+          35,
+          29,
+          25,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          29,
+          26,
+          30,
+          29,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          33,
+          30,
+          26,
+          31,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          17,
+          29,
+          29,
+          27,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          10,
+          18,
+          28,
+          29,
+          27
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

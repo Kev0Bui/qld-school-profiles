@@ -1,12 +1,12 @@
 {
   "centre_code": "A851",
-  "name": "YMCA Vocational School - Moreton Bay (North Lakes)",
+  "name": "Y Schools Queensland - Moreton Bay (North Lakes)",
   "sector": "independent",
-  "sector_raw": "Non-State School",
+  "sector_raw": "Independent",
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Year 7",
-  "high_year": "Year 12",
+  "high_year": "Year 9",
   "school_phase": "secondary",
   "website": "https://www.ymcabrisbane.org/our-social-impact/vocational-schools-facilities",
   "phone": "(07) 3293 6100",
@@ -14,15 +14,116 @@
   "address_line2": "Cnr Endeavour Boulevard & Lakefield Drive",
   "address_line3": "North Lakes",
   "postcode": "4509",
-  "region": "Metropolitan",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.23826,
   "longitude": 153.01595,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "ymca-vocational-school-moreton-bay-north-lakes",
+  "slug": "y-schools-queensland-moreton-bay-north-lakes",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 16%, from 229 students in 2024 to 266 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      145,
+      154,
+      229,
+      245,
+      266
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          5,
+          "<5",
+          12,
+          9,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          11,
+          15,
+          18,
+          18,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          31,
+          33,
+          30,
+          33,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          38,
+          33,
+          62,
+          62,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          33,
+          40,
+          63,
+          59,
+          88
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          27,
+          29,
+          44,
+          64,
+          54
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Kepnock",
+      "Mango Hill"
+    ],
+    "distance_education": false
+  }
 }

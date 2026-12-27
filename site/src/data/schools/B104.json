@@ -1,0 +1,127 @@
+{
+  "centre_code": "B104",
+  "name": "South East Brisbane Steiner School",
+  "sector": "independent",
+  "sector_raw": "Independent",
+  "centre_type": "Non-State School",
+  "status": "Open",
+  "low_year": "Prep Year",
+  "high_year": "Year 6",
+  "school_phase": "primary",
+  "website": "https://www.sebsteinerschool.org/",
+  "phone": "0416 697 882",
+  "address_line1": "",
+  "address_line2": "12 John Street",
+  "address_line3": "Thorneside",
+  "postcode": "4158",
+  "region": "Metropolitan South",
+  "local_government_area": "Redland (C)",
+  "latitude": -27.480358,
+  "longitude": 153.201471,
+  "remoteness": "Major Cities of Australia",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
+  "extras": {},
+  "slug": "south-east-brisbane-steiner-school",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 10%, from 30 students in 2024 to 33 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      29,
+      30,
+      29,
+      33
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          "<5",
+          "<5",
+          "<5",
+          8
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          5,
+          6,
+          "<5",
+          0
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          7,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          "<5",
+          6,
+          "<5",
+          5
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          5,
+          "<5",
+          7,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          7,
+          "<5",
+          5,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          0,
+          6,
+          "<5",
+          5
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
+}

@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.olgcgatton.qld.edu.au",
-  "phone": "(07) 5462 2675",
+  "phone": "(07) 5460 2999",
   "address_line1": "",
   "address_line2": "20 Maitland Street",
   "address_line3": "Gatton",
@@ -19,10 +19,107 @@
   "latitude": -27.558237,
   "longitude": 152.27166,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "our-lady-of-good-counsel-school-gatton",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      238,
+      265,
+      270,
+      245,
+      283
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          33,
+          40,
+          42,
+          39,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          29,
+          36,
+          39,
+          41,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          37,
+          33,
+          36,
+          37,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          39,
+          41,
+          33,
+          31,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          38,
+          40,
+          41,
+          31,
+          34
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          28,
+          44,
+          40,
+          31,
+          30
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          34,
+          31,
+          39,
+          35,
+          31
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

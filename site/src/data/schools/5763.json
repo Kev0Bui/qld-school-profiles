@@ -6,7 +6,7 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 6",
+  "high_year": "Year 5",
   "school_phase": "primary",
   "website": "https://www.faithlutheran.qld.edu.au",
   "phone": "(07) 3820 5500",
@@ -14,15 +14,174 @@
   "address_line2": "132 Link Road",
   "address_line3": "Victoria Point",
   "postcode": "4165",
-  "region": "South East",
+  "region": "Metropolitan South",
   "local_government_area": "Redland (C)",
   "latitude": -27.584875,
   "longitude": 153.293386,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "faith-lutheran-college-redlands-victoria-point",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      894,
+      971,
+      1076,
+      1119,
+      1159
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          75,
+          70,
+          77,
+          73,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          60,
+          75,
+          84,
+          80,
+          71
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          43,
+          62,
+          83,
+          82,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          76,
+          43,
+          78,
+          84,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          54,
+          78,
+          48,
+          82,
+          85
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          59,
+          55,
+          81,
+          53,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          63,
+          56,
+          56,
+          83,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          108,
+          111,
+          111,
+          113,
+          148
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          87,
+          115,
+          106,
+          112,
+          104
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          77,
+          96,
+          112,
+          102,
+          101
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          88,
+          82,
+          101,
+          106,
+          102
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          58,
+          76,
+          65,
+          88,
+          93
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          46,
+          52,
+          74,
+          61,
+          83
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Thornlands"
+    ],
+    "distance_education": false
+  }
 }

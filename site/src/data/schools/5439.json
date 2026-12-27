@@ -19,10 +19,97 @@
   "latitude": -16.968062,
   "longitude": 145.741013,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-mary-s-catholic-college-woree",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1015,
+      998,
+      979,
+      957,
+      927
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          184,
+          174,
+          179,
+          157,
+          169
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          183,
+          185,
+          164,
+          181,
+          158
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          178,
+          177,
+          174,
+          154,
+          167
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          167,
+          170,
+          171,
+          163,
+          146
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          155,
+          152,
+          157,
+          158,
+          144
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          148,
+          140,
+          134,
+          144,
+          143
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -1,6 +1,6 @@
 {
   "centre_code": "5105",
-  "name": "St William's Primary School (Grovely)",
+  "name": "St William's Primary School (Keperra)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -12,17 +12,125 @@
   "phone": "(07) 3355 5122",
   "address_line1": "",
   "address_line2": "67 Dawson Parade",
-  "address_line3": "Grovely",
+  "address_line3": "Keperra",
   "postcode": "4054",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.408018,
   "longitude": 152.962332,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "st-william-s-primary-school-grovely",
+  "slug": "st-william-s-primary-school-keperra",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 16%, from 485 students in 2024 to 563 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      465,
+      463,
+      485,
+      513,
+      563
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          66,
+          71,
+          73,
+          98,
+          103
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          75,
+          60,
+          73,
+          73,
+          101
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          70,
+          77,
+          65,
+          73,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          70,
+          75,
+          81,
+          63,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          71,
+          70,
+          77,
+          89,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          49,
+          59,
+          58,
+          62,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          64,
+          51,
+          58,
+          55,
+          62
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

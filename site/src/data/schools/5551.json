@@ -14,15 +14,172 @@
   "address_line2": "450 Wondall Road",
   "address_line3": "Manly West",
   "postcode": "4179",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.469844,
   "longitude": 153.15027,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "moreton-bay-college-manly-west",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1132,
+      1173,
+      1233,
+      1197,
+      1182
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          29,
+          39,
+          42,
+          46,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          32,
+          32,
+          42,
+          44,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          43,
+          42,
+          41,
+          47,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          41,
+          59,
+          52,
+          46,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          47,
+          52,
+          73,
+          56,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          63,
+          72,
+          84,
+          100,
+          94
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          90,
+          73,
+          78,
+          90,
+          100
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          173,
+          145,
+          133,
+          128,
+          133
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          132,
+          165,
+          139,
+          121,
+          122
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          123,
+          132,
+          156,
+          130,
+          118
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          148,
+          118,
+          125,
+          143,
+          130
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          96,
+          146,
+          124,
+          127,
+          133
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          115,
+          98,
+          144,
+          119,
+          122
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

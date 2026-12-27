@@ -1,6 +1,6 @@
 {
   "centre_code": "5767",
-  "name": "Prince of Peace Lutheran College (Rogers Pde West, Everton Hills)",
+  "name": "Prince of Peace Lutheran College (Rogers Pde West - Everton Hills)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -14,15 +14,185 @@
   "address_line2": "20 Rogers Parade West",
   "address_line3": "Everton Park",
   "postcode": "4053",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.392318,
   "longitude": 152.977933,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "prince-of-peace-lutheran-college-rogers-pde-west-everton-hills",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 15%, from 721 students in 2024 to 615 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      848,
+      816,
+      721,
+      657,
+      615
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          72,
+          49,
+          38,
+          45,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          52,
+          72,
+          45,
+          33,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          50,
+          49,
+          65,
+          49,
+          30
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          56,
+          53,
+          36,
+          62,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          69,
+          57,
+          53,
+          32,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          72,
+          67,
+          50,
+          45,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          75,
+          68,
+          72,
+          54,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          92,
+          74,
+          65,
+          63,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          62,
+          94,
+          62,
+          59,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          76,
+          59,
+          75,
+          57,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          75,
+          70,
+          50,
+          71,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          38,
+          65,
+          51,
+          41,
+          58
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          59,
+          39,
+          59,
+          46,
+          39
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Everton Hills"
+    ],
+    "distance_education": false
+  }
 }

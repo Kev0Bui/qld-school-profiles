@@ -19,10 +19,118 @@
   "latitude": -18.736684,
   "longitude": 146.576924,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-michael-s-catholic-school-palm-island",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 11%, from 129 students in 2024 to 115 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      130,
+      138,
+      129,
+      116,
+      115
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          14,
+          17,
+          17,
+          10,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          21,
+          18,
+          18,
+          14,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          22,
+          21,
+          15,
+          15,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          20,
+          23,
+          20,
+          20,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          19,
+          23,
+          23,
+          16,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          16,
+          19,
+          21,
+          19,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          18,
+          17,
+          15,
+          22,
+          24
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

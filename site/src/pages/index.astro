@@ -2,21 +2,14 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { index, phaseLabel, sectorLabel } from "../data/schools";
 
-// The Department has split its Metropolitan region into North and South, but the file
-// behind Catholic and independent schools hasn't. One "Metropolitan" option finds both.
-const filterRegion = (region: string | null) =>
-  region?.startsWith("Metropolitan") ? "Metropolitan" : region;
-
 // Derive filter options from the subset.
 const regions = Array.from(
-  new Set(index.map((s) => filterRegion(s.region)).filter(Boolean)),
+  new Set(index.map((s) => s.region).filter(Boolean)),
 ).sort() as string[];
 const sectors = Array.from(new Set(index.map((s) => s.sector))).sort();
 const phases = Array.from(new Set(index.map((s) => s.phase))).sort();
 
-const indexPayload = JSON.stringify(
-  index.map((s) => ({ ...s, filter_region: filterRegion(s.region) })),
-);
+const indexPayload = JSON.stringify(index);
 ---
 
 <BaseLayout

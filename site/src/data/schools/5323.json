@@ -1,6 +1,6 @@
 {
   "centre_code": "5323",
-  "name": "St Joseph's College (Toowoomba)",
+  "name": "St Joseph's College (Rangeville)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -19,10 +19,97 @@
   "latitude": -27.571553,
   "longitude": 151.970197,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "st-joseph-s-college-toowoomba",
+  "slug": "st-joseph-s-college-rangeville",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      920,
+      946,
+      954,
+      932,
+      907
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          179,
+          173,
+          164,
+          164,
+          156
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          161,
+          168,
+          170,
+          157,
+          167
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          160,
+          161,
+          163,
+          169,
+          150
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          155,
+          158,
+          156,
+          153,
+          161
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          144,
+          150,
+          157,
+          145,
+          136
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          121,
+          136,
+          144,
+          144,
+          137
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

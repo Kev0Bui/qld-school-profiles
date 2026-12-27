@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stjoeys.qld.edu.au",
-  "phone": "(07) 4091 4211",
+  "phone": "(07) 4095 9000",
   "address_line1": "",
   "address_line2": "Cnr Jack and Alice Streets",
   "address_line3": "Atherton",
@@ -19,10 +19,107 @@
   "latitude": -17.265447,
   "longitude": 145.478694,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-school-atherton",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      256,
+      266,
+      268,
+      270,
+      282
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          37,
+          33,
+          37,
+          39,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          22,
+          42,
+          35,
+          32,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          29,
+          25,
+          43,
+          34,
+          35
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          45,
+          33,
+          24,
+          46,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          46,
+          47,
+          37,
+          28,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          34,
+          51,
+          46,
+          43,
+          30
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          43,
+          35,
+          46,
+          48,
+          46
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -19,10 +19,107 @@
   "latitude": -28.035706,
   "longitude": 151.978026,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-patrick-s-school-allora",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      59,
+      66,
+      75,
+      83,
+      81
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          8,
+          15,
+          17,
+          14,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          11,
+          7,
+          16,
+          15,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          7,
+          10,
+          5,
+          16,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          10,
+          8,
+          9,
+          5,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          7,
+          10,
+          10,
+          10,
+          5
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          7,
+          7,
+          12,
+          11,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          9,
+          9,
+          6,
+          12,
+          10
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -1,6 +1,6 @@
 {
   "centre_code": "5510",
-  "name": "Brisbane Girls Grammar School (Brisbane)",
+  "name": "Brisbane Girls Grammar School (Gregory Tce - Brisbane)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -14,15 +14,135 @@
   "address_line2": "Gregory Terrace",
   "address_line3": "Brisbane",
   "postcode": "4000",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.459069,
   "longitude": 153.019826,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "brisbane-girls-grammar-school-brisbane",
+  "slug": "brisbane-girls-grammar-school-gregory-tce-brisbane",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 15%, from 1,559 students in 2024 to 1,792 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1530,
+      1537,
+      1559,
+      1555,
+      1792
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 5",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          109
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          107
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          291,
+          256,
+          250,
+          255,
+          259
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          249,
+          290,
+          256,
+          251,
+          254
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          247,
+          250,
+          290,
+          256,
+          257
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          254,
+          250,
+          257,
+          290,
+          262
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          240,
+          254,
+          252,
+          253,
+          295
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          249,
+          237,
+          254,
+          250,
+          249
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Brisbane"
+    ],
+    "distance_education": false
+  }
 }

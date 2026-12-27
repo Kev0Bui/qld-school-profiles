@@ -6,7 +6,7 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 11",
+  "high_year": "Year 8",
   "school_phase": "combined",
   "website": "https://www.chss.qld.edu.au",
   "phone": "(07) 4093 8809",
@@ -19,10 +19,168 @@
   "latitude": -16.812431,
   "longitude": 145.588513,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cairns-hinterland-steiner-school-kuranda",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 18%, from 184 students in 2024 to 150 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      138,
+      181,
+      184,
+      162,
+      150
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          20,
+          22,
+          22,
+          14,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          19,
+          25,
+          19,
+          21,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          15,
+          26,
+          22,
+          15,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          11,
+          23,
+          23,
+          20,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          17,
+          17,
+          22,
+          24,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          17,
+          18,
+          21,
+          22,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          14,
+          19,
+          20,
+          19,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          5,
+          14,
+          15,
+          15,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          8,
+          9,
+          9,
+          12,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          "<5",
+          8,
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          "<5",
+          0,
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          "<5",
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

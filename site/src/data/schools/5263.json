@@ -19,10 +19,107 @@
   "latitude": -17.521294,
   "longitude": 146.028891,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "good-counsel-primary-school-innisfail",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      319,
+      324,
+      322,
+      326,
+      346
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          44,
+          50,
+          44,
+          48,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          50,
+          46,
+          50,
+          45,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          44,
+          47,
+          48,
+          49,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          38,
+          47,
+          47,
+          46,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          49,
+          38,
+          48,
+          48,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          46,
+          48,
+          36,
+          49,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          48,
+          48,
+          49,
+          41,
+          48
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -1,14 +1,14 @@
 {
   "centre_code": "7611",
-  "name": "Gympie Flexible Learning Centre (Gympie)",
+  "name": "Gympie Flexible School (Gympie)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
   "status": "Open",
-  "low_year": "Year 7",
+  "low_year": "Year 8",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.youthplus.edu.au",
+  "website": "https://www.ereafsn.edu.au/gympie-flc/",
   "phone": "(07) 5343 4009",
   "address_line1": "",
   "address_line2": "2 Bowen Lane",
@@ -19,10 +19,97 @@
   "latitude": -26.186532,
   "longitude": 152.678865,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "gympie-flexible-learning-centre-gympie",
+  "slug": "gympie-flexible-school-gympie",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      98,
+      100,
+      100,
+      101,
+      99
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          5,
+          0,
+          0,
+          "<5",
+          0
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          14,
+          17,
+          "<5",
+          10,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          10,
+          21,
+          24,
+          14,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          21,
+          20,
+          31,
+          30,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          20,
+          24,
+          22,
+          25,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          28,
+          18,
+          19,
+          18,
+          24
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

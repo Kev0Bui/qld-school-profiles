@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stpatrickspsgympie.qld.edu.au",
-  "phone": "(07) 5482 3293",
+  "phone": "(07) 5489 3200",
   "address_line1": "",
   "address_line2": "18-26 Church Street",
   "address_line3": "Gympie",
@@ -19,10 +19,107 @@
   "latitude": -26.192355,
   "longitude": 152.665662,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-patrick-s-primary-school-gympie",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      295,
+      295,
+      319,
+      348,
+      343
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          48,
+          29,
+          46,
+          51,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          22,
+          56,
+          29,
+          47,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          41,
+          25,
+          55,
+          34,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          44,
+          35,
+          60,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          48,
+          50,
+          48,
+          40,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          36,
+          50,
+          55,
+          54,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          52,
+          41,
+          51,
+          62,
+          52
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

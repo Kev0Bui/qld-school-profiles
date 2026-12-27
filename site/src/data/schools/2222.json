@@ -14,15 +14,102 @@
   "address_line2": "5 Faith Avenue",
   "address_line3": "Plainland",
   "postcode": "4341",
-  "region": "Darling Downs South West",
+  "region": "Metropolitan South",
   "local_government_area": "Lockyer Valley (R)",
   "latitude": -27.568044,
   "longitude": 152.416193,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "faith-lutheran-college-plainland-plainland",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      797,
+      806,
+      819,
+      848,
+      861
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          166,
+          172,
+          165,
+          171,
+          158
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          132,
+          153,
+          160,
+          155,
+          166
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          135,
+          129,
+          143,
+          165,
+          152
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          143,
+          133,
+          125,
+          135,
+          164
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          109,
+          118,
+          120,
+          110,
+          117
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          112,
+          101,
+          106,
+          112,
+          104
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

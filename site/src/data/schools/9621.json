@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.sbnmrok.catholic.edu.au",
-  "phone": "(07) 4969 5022",
+  "phone": "(07) 4994 8265",
   "address_line1": "",
   "address_line2": "799 Mackay-Bucasia Road",
   "address_line3": "Rural View, Mackay",
@@ -19,10 +19,107 @@
   "latitude": -21.052731,
   "longitude": 149.160872,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-brendan-s-catholic-primary-school-mackay",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      349,
+      387,
+      411,
+      426,
+      438
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          63,
+          69,
+          70,
+          67,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          54,
+          61,
+          66,
+          69,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          50,
+          56,
+          67,
+          66,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          52,
+          50,
+          53,
+          70,
+          66
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          50,
+          52,
+          53,
+          53,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          52,
+          48,
+          53,
+          51,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          28,
+          51,
+          49,
+          50,
+          49
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

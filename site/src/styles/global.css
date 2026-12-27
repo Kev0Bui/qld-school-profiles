@@ -200,6 +200,25 @@ h3 {
 .data-table td:first-child {
   text-align: left;
 }
+/* Room for five years of figures on a phone. */
+@media (max-width: 480px) {
+  .data-table {
+    font-size: 0.85rem;
+  }
+  .data-table th,
+  .data-table td {
+    padding: 6px 4px;
+  }
+}
+@media (max-width: 360px) {
+  .data-table {
+    font-size: 0.8rem;
+  }
+  .data-table th,
+  .data-table td {
+    padding: 6px 2px;
+  }
+}
 .data-table thead th {
   border-bottom: 2px solid var(--border);
   color: var(--fg-muted);

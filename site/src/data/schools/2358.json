@@ -18,11 +18,168 @@
   "local_government_area": "Logan (C)",
   "latitude": -27.833973,
   "longitude": 153.037962,
-  "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "remoteness": "Major Cities of Australia",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "emmaus-college-jimboomba",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1556,
+      1562,
+      1536,
+      1512,
+      1519
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          80,
+          86,
+          111,
+          84,
+          112
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          114,
+          88,
+          86,
+          107,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          117,
+          119,
+          90,
+          90,
+          120
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          93,
+          122,
+          120,
+          90,
+          89
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          93,
+          93,
+          121,
+          124,
+          93
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          115,
+          93,
+          92,
+          124,
+          124
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          93,
+          124,
+          93,
+          93,
+          124
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          150,
+          142,
+          151,
+          143,
+          128
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          149,
+          145,
+          138,
+          148,
+          141
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          155,
+          146,
+          139,
+          134,
+          148
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          142,
+          149,
+          140,
+          127,
+          132
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          136,
+          127,
+          133,
+          120,
+          113
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          119,
+          128,
+          122,
+          128,
+          111
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

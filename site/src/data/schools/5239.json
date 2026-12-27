@@ -1,6 +1,6 @@
 {
   "centre_code": "5239",
-  "name": "St Colman's School (Home Hill)",
+  "name": "St Colman's Catholic School (Home Hill)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -19,10 +19,107 @@
   "latitude": -19.659367,
   "longitude": 147.415756,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "st-colman-s-school-home-hill",
+  "slug": "st-colman-s-catholic-school-home-hill",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      77,
+      86,
+      107,
+      119,
+      114
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          18,
+          11,
+          13,
+          15,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          "<5",
+          15,
+          13,
+          12,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          12,
+          6,
+          17,
+          17,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          11,
+          12,
+          16,
+          17,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          8,
+          14,
+          14,
+          19,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          16,
+          11,
+          21,
+          16,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          8,
+          17,
+          13,
+          23,
+          17
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

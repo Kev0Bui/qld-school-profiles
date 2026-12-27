@@ -1,4 +1,4 @@
-"""Tests for refreshing state schools from the Queensland Schools Directory.
+"""Tests for refreshing schools from the Queensland Schools Directory.
 
 Rows copy the real download's columns. Expected values were typed from the live site.
 """
@@ -53,6 +53,12 @@ OUTDOOR_CENTRE = NIRIMBA | {
     "Official High Year Level": "",
 }
 ROWS = [NIRIMBA, ALLORA, NORFOLK_ISLAND, OUTDOOR_CENTRE]
+SOPHIA = NIRIMBA | {
+    "Centre Code": "A758",
+    "Centre Name": "Sophia College (Plainland)",
+    "Centre Type": "Non-State School",
+    "Non-State Sector": "Catholic",
+}
 PACKAGE = {
     "license_id": "CC-BY-4.0",
     "resources": [
@@ -67,12 +73,14 @@ class FakeClient:
 
     def __init__(self, rows=ROWS, fail=None, dropped=None):
         self.rows, self.fail, self.dropped = rows, fail, dropped
+        self.requests = []
 
     def _result(self, url, text):
         status = 500 if self.fail and self.fail in url else 200
         return SimpleNamespace(url=url, status=status, content=text.encode())
 
     def fetch(self, url, **_kwargs):
+        self.requests.append(url)
         features = [
             {"properties": {"CentreCode": r["Centre Code"], "SchoolType": "Primary school"}}
             for r in self.rows
@@ -80,6 +88,7 @@ class FakeClient:
         return self._result(url, json.dumps({"features": features}))
 
     def post_form(self, url, data):
+        self.requests.append(data["SelectedTab"])
         assert data["centreCodes[]"] == [r["Centre Code"] for r in self.rows]
         out = io.StringIO()
         writer = csv.DictWriter(out, NIRIMBA)
@@ -88,15 +97,16 @@ class FakeClient:
         return self._result(url, "\ufeff" + out.getvalue())
 
 
-def _school(code: str, sector: str = "state", name: str = "Old name") -> dict:
-    return {"centre_code": code, "name": name, "sector": sector}
+def _school(code: str, sector: str = "state", name: str = "Old name", source=None) -> dict:
+    source = source or fd.SCHOOLS_DIRECTORY["state" if sector == "state" else "non-state"]
+    return {"centre_code": code, "name": name, "sector": sector, "source_dataset": source}
 
 
 MAIN_FILE = [_school("3"), _school("50", "catholic")]
 
 
-def _refresh(client, directory=MAIN_FILE, previous=()):
-    return fd.refresh_state_schools(client, PACKAGE, list(directory), list(previous))
+def _refresh(client, directory=MAIN_FILE, previous=(), group="state"):
+    return fd.refresh_schools(client, PACKAGE, list(directory), list(previous), group)
 
 
 def test_state_schools_are_replaced_and_new_ones_added():
@@ -107,6 +117,17 @@ def test_state_schools_are_replaced_and_new_ones_added():
         ("B018", "Nirimba State Primary School"),
     ]
     assert (ref.license_id, ref.row_count) == ("CC-BY-4.0", 2)
+
+
+def test_non_state_schools_are_replaced_and_state_schools_left_alone():
+    client = FakeClient([SOPHIA])
+    directory, ref = _refresh(client, group="non-state")
+    assert [(s["centre_code"], s["name"], s["sector"]) for s in directory] == [
+        ("3", "Old name", "state"),
+        ("A758", "Sophia College (Plainland)", "catholic"),
+    ]
+    assert directory[1]["source_dataset"] == ref.dataset_id == fd.SCHOOLS_DIRECTORY["non-state"]
+    assert client.requests == ["https://schoolsdirectory.eq.edu.au/api/search/nonstate", "nss"]
 
 
 def test_record_fields():
@@ -155,6 +176,18 @@ def test_closed_school_is_removed_but_a_mass_removal_is_not_believed():
     assert (directory, ref) == (many, None)
 
 
+def test_schools_from_the_old_file_can_all_go_at_once():
+    old = [_school(str(n), "catholic", source=fd.PRIMARY_DATASET) for n in range(100, 150)]
+    directory, ref = _refresh(FakeClient([SOPHIA]), old, old, group="non-state")
+    assert [s["centre_code"] for s in directory] == ["A758"]
+    assert ref is not None
+
+
+def test_an_empty_list_is_not_believed():
+    old = [_school("50", "catholic", source=fd.PRIMARY_DATASET)]
+    assert _refresh(FakeClient([]), old, old, group="non-state") == (old, None)
+
+
 @pytest.mark.parametrize(
     ("low", "high", "centre_type", "school_type", "phase"),
     [
@@ -164,10 +197,26 @@ def test_closed_school_is_removed_but_a_mass_removal_is_not_believed():
         ("Prep Year", "Year 12", "State School", "Primary/Secondary school", "p-12"),
         ("Year 7", "Year 12", "Specific Purpose School", "Secondary school", "special"),
         ("Prep Year", "Year 12", "Non-State School", "", "p-12"),
+        ("Prep Year", "Year 12", "Non-State School", "Special school", "special"),
     ],
 )
 def test_school_type(low, high, centre_type, school_type, phase):
     assert fd._classify_phase(low, high, centre_type, school_type) == phase
+
+
+@pytest.mark.parametrize(
+    ("site", "centre_type", "website"),
+    [
+        ("nirimbass.eq.edu.au", "State School", "https://nirimbass.eq.edu.au"),
+        ("sophiacollege.qld.edu.au", "Non-State School", "https://www.sophiacollege.qld.edu.au"),
+        ("www.mps.qld.edu.au", "Non-State School", "https://www.mps.qld.edu.au"),
+        ("kingsley.qld.edu.au", "Non-State School", "https://kingsley.qld.edu.au"),
+        ("", "Non-State School", None),
+    ],
+)
+def test_website_address(site, centre_type, website):
+    row = NIRIMBA | {"Internet Site": site, "Centre Type": centre_type}
+    assert fd.normalise_record(row, "", "").website == website
 
 
 def test_post_refuses_my_school(tmp_path):
@@ -181,9 +230,15 @@ def test_directory_is_current():
         s["centre_code"]: s for s in json.loads((DATA_DIR / "directory.json").read_text())
     }
     state = [s for s in schools.values() if s["sector"] == "state"]
-    assert {s["source_dataset"] for s in state} == {fd.SCHOOLS_DIRECTORY}
-    assert "Metropolitan" not in {s["region"] for s in state}
+    assert {s["source_dataset"] for s in state} == {fd.SCHOOLS_DIRECTORY["state"]}
+    other = [s for s in schools.values() if s["sector"] != "state"]
+    assert {s["source_dataset"] for s in other} == {fd.SCHOOLS_DIRECTORY["non-state"]}
+    assert "Metropolitan" not in {s["region"] for s in schools.values()}
     assert schools["1025"]["region"] == "Metropolitan South"  # Corinda State School
     assert schools["1420"]["name"] == "Mundubbera State College"
     assert schools["A789"]["school_phase"] == "secondary"  # Yarrabilba, once Years 7–8 only
     assert schools["B018"]["name"] == "Nirimba State Primary School"
+    assert schools["1"]["name"] == "Lighthouse Christian School (Norman Gardens)"
+    sophia = schools["A758"]
+    assert (sophia["name"], sophia["sector"]) == ("Sophia College (Plainland)", "catholic")
+    assert (sophia["school_phase"], sophia["phone"]) == ("secondary", "(07) 5411 3400")

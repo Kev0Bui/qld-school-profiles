@@ -23,6 +23,8 @@ export function getStaticPaths() {
 const { school } = Astro.props as { school: SchoolRecord };
 const latest = latestReport(school);
 const insights = school.insights;
+// Catholic and independent schools have enrolments but no annual reports here.
+const enrolments = school.enrolments;
 
 // Build parent survey trend series: use the items present in the latest report.
 const parentSurveyItems = latest?.parent_survey ?? [];
@@ -79,6 +81,44 @@ if (latest) {
     });
   }
 }
+
+if (school.sector !== "state") {
+  const latestTotal = enrolments?.total.at(-1);
+  if (enrolments && latestTotal !== undefined) {
+    atGlance.push({
+      label: `Full-time students (${enrolments.years.at(-1)}, February)`,
+      value:
+        typeof latestTotal === "number"
+          ? Intl.NumberFormat("en-AU").format(latestTotal)
+          : latestTotal,
+      explainer: enrolments.other_campuses.length > 0 ? "Across all of the school's campuses." : undefined,
+    });
+  }
+  atGlance.push({
+    label: "Year levels",
+    value: [...new Set([school.low_year, school.high_year])].join(" – "),
+  });
+}
+const glanceYear = latest?.year ?? enrolments?.years.at(-1);
+
+const enrolmentExplainer = enrolments && [
+  "Full-time students in February each year. Part-time students aren't counted. It shows whether the school is growing or shrinking, not why.",
+  enrolments.other_campuses.length > 0 &&
+    `Includes students at the school's other campuses: ${new Intl.ListFormat("en-AU").format(enrolments.other_campuses)}.`,
+  enrolments.distance_education && "Includes distance education students.",
+  [enrolments.total, ...enrolments.year_levels.map((r) => r.values)]
+    .flat()
+    .some((v) => typeof v === "string") && "Counts under 5 are shown as <5.",
+].filter(Boolean).join(" ");
+const yearLevelSeries = enrolments
+  ? [
+      { label: "All full-time students", values: enrolments.total },
+      ...enrolments.year_levels.map((r) => ({
+        label: r.year_level.replace(" ungraded", ", no set year level"),
+        values: r.values,
+      })),
+    ]
+  : [];
 
 const totalEnrolments = latest?.enrolments.find((r) => r.year_level === "Total");
 const enrolmentSeries = totalEnrolments
@@ -140,24 +180,11 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
     </p>
   </header>
 
-  {!latest && school.sector !== "state" && (
-    <section class="card">
-      <h2>Why this page shows directory details only</h2>
-      <p>
-        This site publishes trend charts for Queensland state schools, drawn
-        from each school's own annual report PDF. Catholic and independent
-        schools publish their annual reports in a wide variety of formats and
-        are not covered in this version of the site.
-      </p>
-      <p>For this school's own reports, visit its <a href={school.website ?? "#"}>website</a>.</p>
-    </section>
-  )}
-
   {insights && <WhatChanged insights={insights} />}
 
-  {latest && (
+  {atGlance.length > 0 && (
     <section class="card" aria-labelledby="atglance-heading">
-      <h2 id="atglance-heading">At a glance ({latest.year})</h2>
+      <h2 id="atglance-heading">At a glance{glanceYear && ` (${glanceYear})`}</h2>
       <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0;">
         {atGlance.map((item) => (
           <div>
@@ -167,6 +194,42 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
           </div>
         ))}
       </dl>
+    </section>
+  )}
+
+  {enrolments && enrolmentExplainer && (
+    <TrendChart
+      id={`${school.slug}-enrolments`}
+      anchor="enrolments"
+      caption="Student enrolments"
+      explainer={enrolmentExplainer}
+      years={enrolments.years}
+      series={yearLevelSeries}
+      maxLines={1}
+      moreRowsNote="The chart shows the whole school. The table also shows each year level."
+      format="integer"
+      unit="students"
+    />
+  )}
+
+  {school.sector !== "state" && (
+    <section class="card" aria-labelledby="coverage-heading">
+      <h2 id="coverage-heading">Why there are fewer figures here</h2>
+      <p>
+        {enrolments
+          ? "Enrolments are the only figures we can show for Catholic and independent schools."
+          : "There are no enrolment figures for this school yet."}{" "}
+        For state schools, we also show attendance, class sizes and survey
+        results, because their annual reports all use the same template.
+      </p>
+      <p>
+        Catholic and independent schools must publish their own annual report by
+        30 June each year. It covers attendance, staffing, how satisfied
+        parents, students and teachers are, and any Year 12 outcomes.
+        {school.website && (
+          <> Look for it on <a href={school.website} rel="noopener">the school's website</a>.</>
+        )}
+      </p>
     </section>
   )}
 

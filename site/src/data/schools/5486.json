@@ -6,7 +6,7 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 6",
+  "high_year": "Year 7",
   "school_phase": "primary",
   "website": "https://www.cas.qld.edu.au",
   "phone": "(07) 4056 6144",
@@ -19,10 +19,128 @@
   "latitude": -17.076055,
   "longitude": 145.792313,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cairns-adventist-college-gordonvale",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 25%, from 63 students in 2024 to 79 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      72,
+      69,
+      63,
+      56,
+      79
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          "<5",
+          7,
+          9,
+          8,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          7,
+          7,
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          11,
+          9,
+          7,
+          6,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          14,
+          9,
+          6,
+          6,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          11,
+          20,
+          11,
+          6,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          6,
+          11,
+          15,
+          9,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          19,
+          6,
+          10,
+          15,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          18
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

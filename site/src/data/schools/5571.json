@@ -19,10 +19,169 @@
   "latitude": -28.103266,
   "longitude": 153.397631,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "hillcrest-christian-college-reedy-creek",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1513,
+      1697,
+      1855,
+      1968,
+      2021
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          86,
+          103,
+          95,
+          108,
+          107
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          96,
+          94,
+          110,
+          105,
+          111
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          97,
+          110,
+          109,
+          113,
+          107
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          116,
+          123,
+          132,
+          127,
+          122
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          101,
+          134,
+          134,
+          138,
+          151
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          114,
+          120,
+          167,
+          160,
+          174
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          133,
+          139,
+          139,
+          176,
+          175
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          144,
+          161,
+          169,
+          172,
+          179
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          147,
+          154,
+          169,
+          183,
+          174
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          134,
+          163,
+          173,
+          194,
+          200
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          136,
+          146,
+          175,
+          172,
+          192
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          125,
+          138,
+          158,
+          172,
+          169
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          84,
+          112,
+          125,
+          148,
+          160
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Coolangatta"
+    ],
+    "distance_education": true
+  }
 }

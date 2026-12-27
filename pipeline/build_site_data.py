@@ -3,7 +3,8 @@ and write a human-readable coverage report.
 
 Outputs:
 - ``data/site/schools/{centre_code}.json`` — one record per school, used by the
-  Astro site. For state schools this includes up to 3 years of parsed reports.
+  Astro site. For state schools this includes up to 3 years of parsed reports, and
+  for Catholic and independent schools up to 5 years of enrolments.
 - ``data/site/index.json`` — slim list for the home page (name, sector, phase,
   suburb, lat/lng, website).
 - ``data/coverage.md`` — per-year parse status breakdown and per-field fill rate.
@@ -23,13 +24,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from pipeline.config import DATA_DIR, REPO_ROOT
-from pipeline.insights import build_insights
+from pipeline.insights import build_enrolment_insights, build_insights
 
 log = logging.getLogger("pipeline.build_site_data")
 
 PARSED_DIR = DATA_DIR / "parsed"
 SITE_DIR = DATA_DIR / "site"
 SITE_SCHOOLS_DIR = SITE_DIR / "schools"
+ENROLMENTS_PATH = DATA_DIR / "nonstate_enrolments.json"
 SITE_SRC_DATA = REPO_ROOT / "site" / "src" / "data"
 
 
@@ -56,6 +58,8 @@ def _load_parsed_for(centre_code: str) -> list[dict]:
 def build() -> dict:
     directory = json.loads((DATA_DIR / "directory.json").read_text())
     sources = json.loads((DATA_DIR / "sources.json").read_text())
+    enrolments = json.loads(ENROLMENTS_PATH.read_text())
+    sources["datasets"]["non-state-school-enrolments"] = enrolments["source"]
     SITE_SCHOOLS_DIR.mkdir(parents=True, exist_ok=True)
 
     # Drop any stale per-school JSONs for schools that have left the directory.
@@ -80,6 +84,10 @@ def build() -> dict:
                 build_insights(max(reports, key=lambda r: r["year"])) if reports else None
             ),
         }
+        if school["sector"] != "state":
+            record["enrolments"] = enrolments["schools"].get(school["centre_code"])
+            if record["enrolments"]:
+                record["insights"] = build_enrolment_insights(record["enrolments"])
         out = SITE_SCHOOLS_DIR / f"{school['centre_code']}.json"
         out.write_text(json.dumps(record, indent=2))
         index.append(
@@ -100,6 +108,7 @@ def build() -> dict:
         )
 
     (SITE_DIR / "index.json").write_text(json.dumps(index, indent=2))
+    (SITE_DIR / "sources.json").write_text(json.dumps(sources, indent=2))
     log.info(
         "wrote %d school records to %s (indexed in index.json)",
         len(directory),
@@ -187,7 +196,7 @@ def sync_to_site_src() -> int:
         copied += 1
 
     shutil.copyfile(SITE_DIR / "index.json", SITE_SRC_DATA / "index.json")
-    shutil.copyfile(DATA_DIR / "sources.json", SITE_SRC_DATA / "sources.json")
+    shutil.copyfile(SITE_DIR / "sources.json", SITE_SRC_DATA / "sources.json")
 
     log.info("synced %d schools → %s", copied, target_dir)
     return copied

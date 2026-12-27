@@ -14,15 +14,112 @@
   "address_line2": "6 Hunter Lane",
   "address_line3": "Clayfield",
   "postcode": "4011",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.426034,
   "longitude": 153.054733,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-agatha-s-primary-school-clayfield",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      336,
+      340,
+      351,
+      357,
+      349
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          68,
+          77,
+          56,
+          76,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          60,
+          72,
+          79,
+          53,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          59,
+          60,
+          76,
+          75,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          58,
+          60,
+          58,
+          74,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          59,
+          57,
+          56,
+          57,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          "<5",
+          14,
+          12,
+          8,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          31,
+          0,
+          14,
+          14,
+          7
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }
