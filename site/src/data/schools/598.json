@@ -27,7 +27,7 @@
     {
       "source_url": "https://airvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "70ebeeb53287987a819f00d6d3903dbf5fd32742b653ec4b0efcca2a5138b7fa",
-      "fetched_at": "2026-11-25T05:14:58.423931+00:00",
+      "fetched_at": "2026-12-27T13:18:28.907787+00:00",
       "centre_code": "598",
       "school_name": "Airville State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             null,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://airvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "902965920a9267eb161982f60e2f3c5f0d342d8dca6936f294fd268ceeeef90f",
-      "fetched_at": "2026-11-25T05:15:00.523996+00:00",
+      "fetched_at": "2026-12-27T13:18:31.013273+00:00",
       "centre_code": "598",
       "school_name": "Airville State School",
       "year": 2024,
@@ -562,10 +562,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 1', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 54 Ayr 4807",
         "phone": "(07) 4790 7333",
@@ -691,6 +689,14 @@
             7,
             14,
             3
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            1
           ]
         }
       ],
@@ -943,7 +949,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1190,7 +1196,7 @@
     {
       "source_url": "https://airvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "634eca06e274cf196a90272b7530e36b638fbde7f1e4012a3b3d43305b06515f",
-      "fetched_at": "2026-11-25T05:15:01.268615+00:00",
+      "fetched_at": "2026-12-27T13:18:31.744091+00:00",
       "centre_code": "598",
       "school_name": "Airville State School",
       "year": 2025,
@@ -1199,10 +1205,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 1', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 54 Ayr 4807",
         "phone": "(07) 4790 7333",
@@ -1328,6 +1332,14 @@
             14,
             3,
             17
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            1,
+            null
           ]
         }
       ],
@@ -1580,7 +1592,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1843,6 +1855,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

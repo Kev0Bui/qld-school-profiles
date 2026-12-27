@@ -27,7 +27,7 @@
     {
       "source_url": "https://prenzlauss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d52d6c5d3de2492027e912544bba5443ecd7c4ea793573b8fc9713df8311c21e",
-      "fetched_at": "2026-11-25T06:47:49.200229+00:00",
+      "fetched_at": "2026-12-27T14:45:07.674892+00:00",
       "centre_code": "238",
       "school_name": "Prenzlau State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 15', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "357 Prenzlau Road Prenzlau 4311",
         "phone": "(07) 5425 7333",
@@ -166,6 +164,14 @@
             18,
             25
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            22,
+            15,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             92.9,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://prenzlauss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "57a14af5222a0c7a1de1cb4c218ddaf9dcf2d0c94ac3294ff0ee12ac8231186d",
-      "fetched_at": "2026-11-25T06:47:51.410437+00:00",
+      "fetched_at": "2026-12-27T14:45:09.812059+00:00",
       "centre_code": "238",
       "school_name": "Prenzlau State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 15 28', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "357 Prenzlau Road Prenzlau 4311",
         "phone": "(07) 5425 7333",
@@ -802,6 +806,14 @@
             18,
             25,
             15
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            15,
+            null,
+            28
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             33.3,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://prenzlauss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2a05f12ea31529bff62fa279e60533c5af2e8a5d9787c7b395d7ef56b69f6144",
-      "fetched_at": "2026-11-25T06:47:52.283890+00:00",
+      "fetched_at": "2026-12-27T14:45:10.691421+00:00",
       "centre_code": "238",
       "school_name": "Prenzlau State School",
       "year": 2025,
@@ -1310,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 28 25', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "357 Prenzlau Road Prenzlau 4311",
         "phone": "(07) 5425 7333",
@@ -1439,6 +1449,14 @@
             25,
             15,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            28,
+            25
           ]
         }
       ],
@@ -1691,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1978,6 +1996,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

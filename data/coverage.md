@@ -1,15 +1,15 @@
 # Parser coverage
 
-Generated 2026-12-27 13:53 UTC from 3756 parsed state school annual reports.
+Generated 2026-12-27 16:08 UTC from 3756 parsed state school annual reports.
 
 ## Parse status by year
 
 | Year | ok | partial | failed | total |
 |---:|---:|---:|---:|---:|
-| 2023 | 1116 | 115 | 8 | 1239 |
-| 2024 | 1131 | 112 | 11 | 1254 |
-| 2025 | 1143 | 107 | 13 | 1263 |
-| **All** | **3390** | **334** | **32** | **3756** |
+| 2023 | 1231 | 2 | 6 | 1239 |
+| 2024 | 1244 | 3 | 7 | 1254 |
+| 2025 | 1261 | 1 | 1 | 1263 |
+| **All** | **3736** | **6** | **14** | **3756** |
 
 ## Field fill rate
 
@@ -24,29 +24,29 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `school_context.coeducational_or_single_sex` | 100% (3752/3756) |
 | `school_context.independent_public_school` | 100% (3752/3756) |
 | `school_context.year_levels_offered` | 100% (3752/3756) |
-| `enrolments (any row)` | 99% (3721/3756) |
-| `class_sizes (any row) †` | 94% (3543/3756) |
-| `parent_survey (any item) †` | 97% (3635/3756) |
-| `student_survey (any item) †` | 91% (3426/3756) |
-| `staff_survey (any item) †` | 99% (3703/3756) |
-| `sda (any row)` | 99% (3714/3756) |
-| `workforce (any row)` | 99% (3722/3756) |
-| `overall_attendance` | 98% (3687/3756) |
-| `attendance_by_year_level (any row)` | 98% (3693/3756) |
+| `enrolments (any row)` | 99% (3724/3756) |
+| `class_sizes (any row) †` | 95% (3556/3756) |
+| `parent_survey (any item) †` | 97% (3640/3756) |
+| `student_survey (any item) †` | 91% (3429/3756) |
+| `staff_survey (any item) †` | 99% (3709/3756) |
+| `sda (any row)` | 99% (3719/3756) |
+| `workforce (any row)` | 100% (3741/3756) |
+| `overall_attendance` | 98% (3696/3756) |
+| `attendance_by_year_level (any row)` | 98% (3697/3756) |
 
 ## Per-school summary
 
 | Centre | School | 2023 | 2024 | 2025 |
 |---|---|---|---|---|
 | `10` | Bowen State School | ok | ok | ok |
-| `1001` | Dirranbandi P-10 State School | ok | partial | partial |
+| `1001` | Dirranbandi P-10 State School | ok | ok | ok |
 | `1002` | Yungaburra State School | ok | ok | ok |
 | `1004` | Aspley East State School | ok | ok | ok |
 | `1006` | Gleneagle State School | ok | ok | ok |
-| `1007` | Severnlea State School | partial | ok | ok |
+| `1007` | Severnlea State School | ok | ok | ok |
 | `1008` | Tully State School | ok | ok | ok |
 | `1009` | Lake Clarendon State School | ok | ok | ok |
-| `1010` | Lower Tully State School | partial | partial | partial |
+| `1010` | Lower Tully State School | ok | ok | ok |
 | `1016` | Stafford Heights State School | ok | ok | ok |
 | `1018` | The Caves State School | ok | ok | ok |
 | `1019` | Bedourie State School | ok | ok | ok |
@@ -64,28 +64,28 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1047` | Bymount East State School | ok | ok | ok |
 | `105` | Taroom State School | ok | ok | ok |
 | `1051` | Grantham State School | ok | ok | ok |
-| `1056` | Grosmont State School | failed | failed | failed |
+| `1056` | Grosmont State School | failed | failed | ok |
 | `106` | Tent Hill Lower State School | ok | ok | ok |
 | `1060` | Hayman Island State School | ok | ok | ok |
-| `1061` | Lockrose State School | partial | partial | partial |
-| `1065` | Wondai State School | partial | ok | partial |
+| `1061` | Lockrose State School | ok | ok | ok |
+| `1065` | Wondai State School | ok | ok | ok |
 | `1066` | Branyan Road State School | ok | ok | ok |
 | `1067` | Mount Isa Central State School | ok | ok | ok |
 | `1069` | Toogoolawah State School | ok | ok | ok |
-| `107` | Tiaro State School | partial | partial | ok |
+| `107` | Tiaro State School | ok | ok | ok |
 | `1071` | Broadwater State School | ok | ok | ok |
-| `1078` | Kogan State School | ok | partial | partial |
+| `1078` | Kogan State School | ok | ok | ok |
 | `108` | Ironside State School | — | ok | ok |
-| `1084` | Cooyar State School | partial | ok | ok |
+| `1084` | Cooyar State School | ok | ok | ok |
 | `1089` | Glenore Grove State School | ok | ok | ok |
 | `1090` | Mayfield State School | ok | ok | ok |
 | `1096` | Taabinga State School | ok | ok | ok |
-| `1098` | Yarwun State School | partial | partial | ok |
+| `1098` | Yarwun State School | ok | ok | ok |
 | `11` | Windsor State School | ok | ok | ok |
 | `110` | Toowoomba North State School | ok | ok | ok |
 | `1109` | Mount Molloy State School | ok | ok | ok |
 | `111` | Goombungee State School | ok | ok | ok |
-| `1111` | Mount Tarampa State School | partial | ok | ok |
+| `1111` | Mount Tarampa State School | ok | ok | ok |
 | `1112` | Taigum State School | ok | ok | ok |
 | `1116` | Inala State School | ok | ok | ok |
 | `1118` | Trebonne State School | ok | ok | ok |
@@ -93,18 +93,18 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1120` | Milman State School | ok | ok | ok |
 | `1122` | Marmor State School | ok | ok | ok |
 | `1124` | Builyan State School | ok | ok | ok |
-| `1129` | Burra Burri State School | failed | failed | failed |
+| `1129` | Burra Burri State School | ok | ok | ok |
 | `113` | Townsville Central State School | ok | ok | ok |
 | `1130` | Hamilton State School | ok | ok | ok |
 | `1131` | Seville Road State School | ok | ok | ok |
-| `1133` | Brigalow State School | partial | partial | ok |
+| `1133` | Brigalow State School | ok | ok | ok |
 | `1136` | Grovely State School | ok | ok | ok |
 | `114` | Haigslea State School | ok | ok | ok |
 | `1140` | Lowmead State School | ok | ok | ok |
 | `1141` | Pinnacle State School | ok | ok | ok |
 | `1143` | Kenmore South State School | ok | ok | ok |
 | `1145` | Karara State School | ok | ok | ok |
-| `1147` | Wheatvale State School | ok | ok | partial |
+| `1147` | Wheatvale State School | ok | ok | ok |
 | `1148` | Leichhardt State School | ok | ok | ok |
 | `1149` | Wavell Heights State School | ok | ok | ok |
 | `115` | Amberley District State School | ok | ok | ok |
@@ -112,16 +112,16 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1155` | Proston State School | ok | ok | ok |
 | `1159` | Wartburg State School | ok | ok | ok |
 | `116` | Warwick Central State School | ok | ok | ok |
-| `1164` | Ballandean State School | ok | partial | partial |
+| `1164` | Ballandean State School | ok | ok | ok |
 | `1165` | Cooroy State School | ok | ok | ok |
 | `1166` | Mount Kilcoy State School | ok | ok | ok |
 | `1168` | Currumbin State School | ok | ok | ok |
 | `117` | Cordalba State School | ok | ok | ok |
 | `1170` | Dulacca State School | ok | ok | ok |
-| `1172` | Farleigh State School | ok | partial | partial |
+| `1172` | Farleigh State School | ok | ok | ok |
 | `1173` | Bloomfield River State School | ok | ok | ok |
 | `1174` | Rangeville State School | ok | ok | ok |
-| `1175` | Finch Hatton State School | partial | ok | ok |
+| `1175` | Finch Hatton State School | ok | ok | ok |
 | `1177` | Murray's Bridge State School | ok | ok | ok |
 | `1179` | Eromanga State School | ok | ok | ok |
 | `1185` | Everton Park State School | ok | ok | ok |
@@ -129,7 +129,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1189` | Mount Marrow State School | ok | ok | ok |
 | `119` | Westwood State School | ok | ok | ok |
 | `1191` | Boyne Island State School | ok | ok | ok |
-| `1192` | Wallaville State School | partial | partial | ok |
+| `1192` | Wallaville State School | ok | ok | ok |
 | `1194` | Queens Beach State School | ok | ok | ok |
 | `1195` | The Hall State School | ok | ok | ok |
 | `1200` | Narangba State School | ok | ok | ok |
@@ -151,7 +151,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1241` | Southbrook Central State School | ok | ok | ok |
 | `1242` | Glass House Mountains State School | ok | ok | ok |
 | `1243` | Northern Peninsula Area State College | ok | ok | ok |
-| `1244` | Westmar State School | partial | partial | ok |
+| `1244` | Westmar State School | ok | ok | ok |
 | `1245` | Strathpine State School | ok | ok | ok |
 | `1247` | Coopers Plains State School | ok | ok | ok |
 | `125` | Morayfield State School | ok | ok | ok |
@@ -159,23 +159,23 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1252` | Tamrookum State School | ok | ok | ok |
 | `1254` | Cloyna State School | ok | ok | ok |
 | `1257` | Geebung State School | ok | ok | ok |
-| `1258` | Giru State School | partial | ok | ok |
+| `1258` | Giru State School | ok | ok | ok |
 | `126` | Glenvale State School | ok | ok | ok |
 | `1266` | Aratula State School | ok | ok | ok |
 | `127` | Tingalpa State School | ok | ok | ok |
-| `1271` | Orion State School | ok | ok | partial |
+| `1271` | Orion State School | ok | ok | ok |
 | `1274` | Kingsthorpe State School | ok | ok | ok |
 | `1275` | Abergowrie State School | ok | ok | ok |
-| `1278` | Thallon State School | partial | ok | ok |
+| `1278` | Thallon State School | ok | ok | ok |
 | `1279` | Kairi State School | ok | ok | ok |
 | `128` | Upper Mount Gravatt State School | — | — | ok |
-| `1289` | Julia Creek State School | partial | partial | partial |
-| `129` | Stanwell State School | ok | partial | partial |
+| `1289` | Julia Creek State School | ok | ok | ok |
+| `129` | Stanwell State School | ok | ok | ok |
 | `1291` | Miallo State School | ok | ok | ok |
 | `1292` | Harristown State School | ok | ok | ok |
 | `1294` | Applethorpe State School | ok | ok | ok |
 | `1295` | Surfers Paradise State School | ok | ok | ok |
-| `1296` | Wandoan State School P-10 | partial | ok | partial |
+| `1296` | Wandoan State School P-10 | ok | ok | ok |
 | `1299` | Bohlevale State School | ok | ok | ok |
 | `13` | Toowong State School | ok | ok | ok |
 | `130` | Waterford State School | ok | ok | ok |
@@ -185,32 +185,32 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `131` | Rosewood State School | ok | ok | ok |
 | `1310` | Goomeri State School | ok | ok | ok |
 | `1315` | Ravenshoe State School | ok | ok | ok |
-| `1317` | Mutarnee State School | partial | partial | ok |
-| `1318` | Byfield State School | ok | ok | partial |
+| `1317` | Mutarnee State School | ok | ok | ok |
+| `1318` | Byfield State School | ok | ok | ok |
 | `132` | Stanthorpe State School | ok | ok | ok |
 | `1324` | Mission Beach State School | ok | ok | ok |
-| `1325` | Rollingstone State School | ok | ok | partial |
-| `1329` | Haden State School | partial | ok | ok |
-| `1332` | Rathdowney State School | ok | ok | partial |
+| `1325` | Rollingstone State School | ok | ok | ok |
+| `1329` | Haden State School | ok | ok | ok |
+| `1332` | Rathdowney State School | ok | ok | ok |
 | `1336` | Redlynch State College | ok | ok | ok |
 | `134` | St George State School | ok | ok | ok |
 | `1346` | Yelarbon State School | ok | ok | ok |
 | `1347` | Elliott Heads State School | ok | ok | ok |
 | `1348` | Kingston State School | ok | ok | ok |
 | `135` | Cawarral State School | ok | ok | ok |
-| `1352` | Conondale State School | ok | partial | partial |
-| `1353` | Eungella State School | partial | partial | partial |
+| `1352` | Conondale State School | ok | ok | ok |
+| `1353` | Eungella State School | ok | ok | ok |
 | `1357` | Tara Shire State College | ok | ok | ok |
-| `1359` | Coominya State School | ok | partial | partial |
-| `136` | Cardwell State School | ok | ok | partial |
-| `1360` | The Gums State School | partial | ok | ok |
+| `1359` | Coominya State School | ok | ok | ok |
+| `136` | Cardwell State School | ok | ok | ok |
+| `1360` | The Gums State School | ok | ok | ok |
 | `1378` | Woolooga State School | ok | ok | ok |
 | `1380` | Home Hill State School | ok | ok | ok |
 | `1381` | Broadbeach State School | ok | ok | ok |
-| `1382` | Mirriwinni State School | partial | partial | partial |
+| `1382` | Mirriwinni State School | ok | ok | ok |
 | `1389` | Maryvale State School | ok | ok | ok |
 | `1390` | Maleny State School | ok | ok | ok |
-| `1391` | Gumlu State School | partial | partial | ok |
+| `1391` | Gumlu State School | ok | ok | ok |
 | `1394` | McIlwraith State School | ok | ok | ok |
 | `1396` | Malanda State School | ok | ok | ok |
 | `1397` | Binjour Plateau State School | ok | ok | ok |
@@ -228,8 +228,8 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1427` | Butchers Creek State School | ok | ok | ok |
 | `143` | Mansfield State School | ok | ok | ok |
 | `1434` | Garbutt State School | ok | ok | ok |
-| `1446` | Tanduringie State School | partial | partial | partial |
-| `145` | Grandchester State School | ok | partial | partial |
+| `1446` | Tanduringie State School | ok | ok | ok |
+| `145` | Grandchester State School | ok | ok | ok |
 | `1460` | Gargett State School | ok | ok | ok |
 | `1462` | Kuraby State School | ok | ok | ok |
 | `1463` | Wooloowin State School | ok | ok | ok |
@@ -237,12 +237,12 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1466` | Babinda State School | ok | ok | ok |
 | `1467` | Parke State School | ok | ok | ok |
 | `1469` | Murarrie State School | ok | ok | ok |
-| `1472` | Kulpi State School | partial | partial | partial |
+| `1472` | Kulpi State School | ok | ok | ok |
 | `1473` | Meandarra State School | ok | ok | ok |
 | `1476` | Cannon Hill State School | ok | ok | ok |
 | `1478` | Kandanga State School | ok | ok | ok |
 | `1479` | Seaforth State School | ok | ok | ok |
-| `1481` | Nagoorin State School | ok | partial | partial |
+| `1481` | Nagoorin State School | ok | ok | ok |
 | `1485` | Wilston State School | ok | ok | ok |
 | `1486` | Patrick Estate State School | ok | ok | ok |
 | `1488` | Russell Island State School | ok | ok | ok |
@@ -252,17 +252,17 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1494` | Kalamia State School | ok | ok | ok |
 | `150` | Tambo State School | ok | ok | ok |
 | `1501` | Upper Brookfield State School | ok | ok | ok |
-| `1508` | Bungunya State School | partial | partial | failed |
-| `151` | Yangan State School | ok | ok | partial |
+| `1508` | Bungunya State School | ok | partial | ok |
+| `151` | Yangan State School | ok | ok | ok |
 | `1511` | Mount Murchison State School | ok | ok | ok |
 | `1512` | Victoria Point State School | ok | ok | ok |
-| `1513` | Monogorilby State School | failed | failed | failed |
+| `1513` | Monogorilby State School | ok | ok | ok |
 | `1515` | Graceville State School | ok | ok | ok |
-| `1518` | South Johnstone State School | partial | partial | partial |
-| `152` | Mutdapilly State School | partial | partial | ok |
+| `1518` | South Johnstone State School | ok | ok | ok |
+| `152` | Mutdapilly State School | ok | ok | ok |
 | `1520` | Darra State School | ok | ok | ok |
 | `1522` | Cairns West State School | ok | ok | ok |
-| `1528` | Silkwood State School | ok | ok | partial |
+| `1528` | Silkwood State School | ok | ok | ok |
 | `153` | Sandgate State School | ok | ok | ok |
 | `1530` | Railway Estate State School | ok | ok | ok |
 | `1531` | Mount Surprise State School | ok | ok | ok |
@@ -291,7 +291,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `159` | Mudgeeraba Creek State School | ok | ok | ok |
 | `1592` | Glenala State High School | ok | ok | ok |
 | `1593` | Holland Park State School | ok | ok | ok |
-| `1594` | Quilpie State College | partial | ok | ok |
+| `1594` | Quilpie State College | ok | ok | ok |
 | `1595` | Swayneville State School | ok | ok | ok |
 | `1598` | Beerburrum State School | ok | ok | ok |
 | `16` | Brookfield State School | ok | ok | ok |
@@ -300,7 +300,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1605` | Baralaba State School | ok | ok | ok |
 | `1608` | Gumdale State School | ok | ok | ok |
 | `161` | Bundaberg North State School | ok | ok | ok |
-| `1614` | Wonga Beach State School | partial | ok | ok |
+| `1614` | Wonga Beach State School | ok | ok | ok |
 | `1615` | Talwood State School | ok | ok | ok |
 | `1617` | Glenwood State School | ok | ok | ok |
 | `162` | Clontarf Beach State School | ok | ok | ok |
@@ -314,16 +314,16 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1638` | Rochedale State School | ok | ok | ok |
 | `164` | Humpybong State School | ok | ok | ok |
 | `165` | Croydon State School | ok | ok | ok |
-| `1655` | Prospect Creek State School | partial | partial | ok |
-| `1659` | Jambin State School | partial | partial | ok |
+| `1655` | Prospect Creek State School | ok | ok | ok |
+| `1659` | Jambin State School | ok | ok | ok |
 | `166` | Oakey State School | ok | ok | ok |
 | `1660` | Innisfail East State School | ok | ok | ok |
-| `1663` | Biddeston State School | ok | ok | partial |
-| `1667` | Durong South State School | partial | ok | ok |
+| `1663` | Biddeston State School | ok | ok | ok |
+| `1667` | Durong South State School | ok | ok | ok |
 | `1668` | Centenary State High School | ok | ok | ok |
 | `1669` | Brighton State School | ok | ok | ok |
 | `167` | Mossman State School | ok | ok | ok |
-| `1670` | Dajarra State School | ok | partial | partial |
+| `1670` | Dajarra State School | ok | ok | ok |
 | `1672` | Beaconsfield State School | ok | ok | ok |
 | `1673` | Mena Creek State School | ok | ok | ok |
 | `1674` | Grand Avenue State School | ok | ok | ok |
@@ -338,16 +338,16 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1699` | Calamvale Community College | ok | ok | ok |
 | `17` | Bulimba State School | ok | ok | ok |
 | `170` | Fernvale State School | ok | ok | ok |
-| `1704` | Pozieres State School | partial | partial | partial |
-| `1707` | Kia-Ora State School | partial | partial | partial |
+| `1704` | Pozieres State School | ok | ok | ok |
+| `1707` | Kia-Ora State School | ok | ok | ok |
 | `171` | Clare State School | ok | ok | ok |
 | `1711` | Maroochydore State School | ok | ok | ok |
 | `1712` | Peregian Springs State School | ok | ok | ok |
 | `1714` | The Summit State School | ok | ok | ok |
-| `1719` | Amamoor State School | ok | partial | partial |
+| `1719` | Amamoor State School | ok | ok | ok |
 | `172` | Clinton State School | ok | ok | ok |
 | `1721` | Isabella State School | ok | ok | ok |
-| `1722` | Chevallum State School | partial | partial | partial |
+| `1722` | Chevallum State School | ok | ok | ok |
 | `1723` | Injune P-10 State School | ok | ok | ok |
 | `1724` | Wamuran State School | ok | ok | ok |
 | `1725` | Narangba Valley State School | ok | ok | ok |
@@ -367,16 +367,16 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1752` | Gaven State School | ok | ok | ok |
 | `1753` | Moreton Downs State School | ok | ok | ok |
 | `1754` | Sandy Strait State School | ok | ok | ok |
-| `1755` | Urandangi State School | partial | partial | failed |
-| `1758` | El Arish State School | ok | partial | partial |
+| `1755` | Urandangi State School | partial | ok | ok |
+| `1758` | El Arish State School | ok | ok | ok |
 | `1759` | Varsity College | ok | ok | ok |
 | `176` | Millmerran State School | ok | ok | ok |
 | `1765` | Wynnum West State School | ok | ok | ok |
 | `1768` | Bellenden Ker State School | ok | ok | ok |
 | `177` | Cooktown State School | ok | ok | ok |
 | `1777` | Toobanna State School | ok | ok | ok |
-| `1779` | Dundula State School | partial | ok | ok |
-| `178` | Georgetown State School | partial | ok | ok |
+| `1779` | Dundula State School | ok | ok | ok |
+| `178` | Georgetown State School | ok | ok | ok |
 | `1780` | Koumala State School | ok | ok | ok |
 | `1786` | Rockville State School | ok | ok | ok |
 | `1789` | Churchill State School | ok | ok | ok |
@@ -399,7 +399,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `184` | Nebo State School | ok | ok | ok |
 | `1840` | Thangool State School | ok | ok | ok |
 | `1844` | Wellers Hill State School | ok | ok | ok |
-| `1849` | Hannaford State School | partial | ok | ok |
+| `1849` | Hannaford State School | ok | ok | ok |
 | `185` | Charleville State School | ok | ok | ok |
 | `1853` | Slade Point State School | ok | ok | ok |
 | `1854` | Camp Hill State Infants and Primary School | ok | ok | ok |
@@ -435,7 +435,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1891` | Blackwater North State School | ok | ok | ok |
 | `1892` | Albany Hills State School | ok | ok | ok |
 | `1893` | Tropical North Learning Academy - Trinity Beach State School | ok | ok | ok |
-| `1897` | Forrest Beach State School | partial | partial | ok |
+| `1897` | Forrest Beach State School | ok | ok | ok |
 | `1898` | Coppabella State School | ok | ok | ok |
 | `1899` | Robertson State School | ok | ok | ok |
 | `19` | Bundamba State School | ok | ok | ok |
@@ -457,8 +457,8 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1915` | Birkdale South State School | ok | ok | ok |
 | `1916` | Shailer Park State School | ok | ok | ok |
 | `1917` | Sunshine Beach State School | ok | ok | ok |
-| `1918` | Glenden State School | ok | partial | partial |
-| `1919` | Mistake Creek State School | partial | ok | ok |
+| `1918` | Glenden State School | ok | ok | ok |
+| `1919` | Mistake Creek State School | ok | ok | ok |
 | `192` | MacGregor State School | ok | ok | ok |
 | `1920` | Golden Beach State School | ok | ok | ok |
 | `1921` | Tannum Sands State School | ok | ok | ok |
@@ -487,7 +487,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `196` | Cambooya State School | ok | ok | ok |
 | `1960` | Kelso State School | ok | ok | ok |
 | `1961` | Beachmere State School | ok | ok | ok |
-| `1962` | Hamilton Island State School | ok | partial | partial |
+| `1962` | Hamilton Island State School | ok | ok | ok |
 | `1963` | Alexandra Bay State School | ok | ok | ok |
 | `1966` | Burrowes State School | ok | ok | ok |
 | `1967` | Caningeraba State School | ok | ok | ok |
@@ -498,7 +498,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1972` | William Duncan State School | ok | ok | ok |
 | `1974` | Eagleby State School | ok | ok | ok |
 | `1975` | Mount Fox State School | ok | ok | ok |
-| `1977` | Rossville State School | partial | ok | ok |
+| `1977` | Rossville State School | ok | ok | ok |
 | `1978` | White Rock State School | ok | ok | ok |
 | `1979` | Port Douglas State School | ok | ok | ok |
 | `198` | Mount Gravatt State School | ok | ok | ok |
@@ -632,7 +632,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `2125` | Holland Park State High School | ok | ok | ok |
 | `2128` | Woodridge State High School | ok | ok | ok |
 | `2129` | Palm Beach-Currumbin State High School | ok | ok | ok |
-| `213` | Halifax State School | partial | ok | ok |
+| `213` | Halifax State School | ok | ok | ok |
 | `2130` | Bundamba State Secondary College | ok | ok | ok |
 | `2131` | Gin Gin State High School | ok | ok | ok |
 | `2132` | Kenmore State High School | ok | ok | ok |
@@ -673,7 +673,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `2167` | Runcorn State High School | ok | ok | ok |
 | `2168` | Pioneer State High School | ok | ok | ok |
 | `2169` | Nerang State High School | ok | ok | ok |
-| `217` | Mungar State School | partial | ok | ok |
+| `217` | Mungar State School | ok | ok | ok |
 | `2171` | Collinsville State High School | ok | ok | ok |
 | `2172` | Thuringowa State High School | ok | ok | ok |
 | `2173` | Bray Park State High School | ok | ok | ok |
@@ -698,7 +698,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `22` | Cleveland State School | ok | ok | ok |
 | `222` | Eulo State School | ok | ok | ok |
 | `223` | Buderim Mountain State School | ok | ok | ok |
-| `224` | Tivoli State School | ok | ok | partial |
+| `224` | Tivoli State School | ok | ok | ok |
 | `225` | Warwick East State School | ok | ok | ok |
 | `226` | Belmont State School | ok | ok | ok |
 | `2265` | Tamborine Mountain State High School | ok | ok | ok |
@@ -706,7 +706,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `228` | Newmarket State School | ok | ok | ok |
 | `2282` | Chancellor State College | ok | ok | ok |
 | `229` | Redland Bay State School | ok | ok | ok |
-| `2294` | Brisbane Youth Education and Training Centre | partial | partial | partial |
+| `2294` | Brisbane Youth Education and Training Centre | ok | ok | ok |
 | `23` | Ormiston State School | ok | ok | ok |
 | `231` | Tannum Sands State High School | ok | ok | ok |
 | `232` | Healy State School | ok | ok | ok |
@@ -719,8 +719,8 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `236` | St Helens State School | ok | ok | ok |
 | `237` | Deception Bay State School | ok | ok | ok |
 | `2376` | Townsville Community Learning Centre - A State Special School | ok | ok | ok |
-| `238` | Prenzlau State School | partial | partial | partial |
-| `24` | Condamine State School | ok | partial | partial |
+| `238` | Prenzlau State School | ok | ok | ok |
+| `24` | Condamine State School | ok | ok | ok |
 | `240` | Palm Beach State School | ok | ok | ok |
 | `2409` | Kelvin Grove State College | ok | ok | ok |
 | `241` | Homestead State School | ok | ok | ok |
@@ -739,7 +739,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `27` | Mitchell State School | ok | ok | ok |
 | `271` | Tarampa State School | ok | ok | ok |
 | `273` | Wellington Point State School | ok | ok | ok |
-| `274` | Aurukun State School | partial | partial | ok |
+| `274` | Aurukun State School | ok | ok | ok |
 | `275` | Zillmere State School | ok | ok | ok |
 | `276` | Jamboree Heights State School | ok | ok | ok |
 | `277` | Kalkie State School | ok | ok | ok |
@@ -752,17 +752,17 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `286` | Payne Road State School | ok | ok | ok |
 | `287` | The Willows State School | ok | ok | ok |
 | `289` | Cunnamulla P-12 State School | ok | ok | ok |
-| `29` | Ramsay State School | partial | partial | ok |
-| `291` | Mornington Island State School | partial | partial | partial |
-| `292` | Windera State School | partial | partial | partial |
+| `29` | Ramsay State School | ok | ok | ok |
+| `291` | Mornington Island State School | ok | ok | ok |
+| `292` | Windera State School | ok | ok | ok |
 | `293` | Crow's Nest State School | ok | ok | ok |
 | `294` | Minden State School | ok | ok | ok |
 | `296` | Ascot State School | ok | ok | ok |
 | `297` | Gowrie State School | ok | ok | ok |
 | `298` | Gin Gin State School | ok | ok | ok |
-| `299` | Blackall State School | ok | ok | partial |
+| `299` | Blackall State School | ok | ok | ok |
 | `3` | Allora P-10 State School | ok | ok | ok |
-| `300` | Mount Larcom State School | ok | partial | partial |
+| `300` | Mount Larcom State School | ok | ok | ok |
 | `3001` | Logan City Special School | ok | ok | ok |
 | `3002` | Rosella Park School | ok | ok | ok |
 | `3003` | Burdekin School | ok | ok | ok |
@@ -812,31 +812,31 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `309` | Mooloolah State School | ok | ok | ok |
 | `31` | Drayton State School | ok | ok | ok |
 | `310` | Eton State School | ok | ok | ok |
-| `3102` | Queensland Children's Hospital School | partial | failed | failed |
-| `311` | Brookstead State School | ok | ok | partial |
+| `3102` | Queensland Children's Hospital School | ok | ok | ok |
+| `311` | Brookstead State School | ok | ok | ok |
 | `312` | Aramac State School | ok | ok | ok |
 | `313` | Glenella State School | ok | ok | ok |
 | `3140` | Narbethong State Special School | ok | ok | ok |
-| `316` | Blenheim State School | partial | partial | partial |
-| `3160` | Cleveland Education and Training Centre | partial | partial | partial |
+| `316` | Blenheim State School | ok | ok | ok |
+| `3160` | Cleveland Education and Training Centre | ok | ok | ok |
 | `317` | Back Plains State School | ok | ok | ok |
 | `318` | Dalveen State School | ok | ok | ok |
 | `319` | Burnett Heads State School | ok | ok | ok |
-| `32` | Coowonga State School | partial | partial | partial |
-| `320` | Marburg State School | partial | ok | ok |
+| `32` | Coowonga State School | ok | ok | ok |
+| `320` | Marburg State School | ok | ok | ok |
 | `324` | Macknade State School | ok | ok | ok |
 | `329` | Lawnton State School | ok | ok | ok |
-| `33` | Hendra State School | partial | ok | ok |
-| `330` | Doomadgee State School | partial | partial | ok |
+| `33` | Hendra State School | ok | ok | ok |
+| `330` | Doomadgee State School | ok | ok | ok |
 | `331` | Oakleigh State School | ok | ok | ok |
 | `333` | Boonah State School | ok | ok | ok |
-| `334` | Greenvale State School | partial | partial | partial |
+| `334` | Greenvale State School | ok | ok | ok |
 | `336` | Ormeau State School | ok | ok | ok |
 | `337` | Glenview State School | ok | ok | ok |
 | `339` | Bray Park State School | ok | ok | ok |
 | `34` | Eight Mile Plains State School | ok | ok | ok |
 | `341` | Miles State School | ok | ok | ok |
-| `342` | Duaringa State School | partial | partial | ok |
+| `342` | Duaringa State School | ok | ok | ok |
 | `343` | Kalbar State School | ok | ok | ok |
 | `344` | Bluff State School | ok | ok | ok |
 | `345` | Howard State School | ok | ok | ok |
@@ -853,27 +853,27 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `359` | Harris Fields State School | ok | ok | ok |
 | `36` | Fig Tree Pocket State School | ok | ok | ok |
 | `360` | Normanton State School | ok | ok | ok |
-| `3601` | Cairns School of Distance Education | partial | partial | partial |
-| `3602` | Charleville School of Distance Education | partial | partial | partial |
-| `3604` | Mount Isa School of the Air | partial | partial | partial |
-| `3605` | Brisbane School of Distance Education | partial | partial | partial |
+| `3601` | Cairns School of Distance Education | ok | ok | ok |
+| `3602` | Charleville School of Distance Education | ok | ok | ok |
+| `3604` | Mount Isa School of the Air | ok | ok | ok |
+| `3605` | Brisbane School of Distance Education | ok | ok | ok |
 | `361` | Two Mile State School | ok | ok | ok |
-| `3610` | Charters Towers School of Distance Education | partial | partial | partial |
-| `3611` | Longreach School of Distance Education | partial | partial | partial |
-| `3612` | Capricornia (Emerald Campus) School of Distance Education | partial | partial | partial |
+| `3610` | Charters Towers School of Distance Education | ok | ok | ok |
+| `3611` | Longreach School of Distance Education | ok | ok | ok |
+| `3612` | Capricornia (Emerald Campus) School of Distance Education | ok | ok | ok |
 | `366` | Ipswich West State School | ok | ok | ok |
 | `368` | Southport State School | ok | ok | ok |
 | `369` | Caboolture State School | ok | ok | ok |
 | `370` | Woodford State School | ok | ok | ok |
 | `371` | Kedron State School | ok | ok | ok |
-| `372` | Yuleba State School | partial | partial | partial |
+| `372` | Yuleba State School | ok | ok | ok |
 | `373` | Pittsworth State School | ok | ok | ok |
 | `377` | Mount Samson State School | ok | ok | ok |
 | `378` | McDowall State School | ok | ok | ok |
 | `379` | Bwgcolman Community School | ok | ok | ok |
 | `38` | Albert State School | ok | ok | ok |
-| `381` | Mount Alford State School | partial | partial | ok |
-| `383` | Ma Ma Creek State School | partial | partial | ok |
+| `381` | Mount Alford State School | ok | ok | ok |
+| `383` | Ma Ma Creek State School | ok | ok | ok |
 | `386` | Warra State School | ok | ok | ok |
 | `387` | Bauhinia State School | ok | ok | ok |
 | `388` | Hughenden State School | ok | ok | ok |
@@ -884,15 +884,15 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `394` | Wilsonton State School | ok | ok | ok |
 | `395` | Weir State School | ok | ok | ok |
 | `396` | Blackwater State School | ok | ok | ok |
-| `399` | Crawford State School | partial | partial | ok |
+| `399` | Crawford State School | ok | ok | ok |
 | `4` | Bald Hills State School | ok | ok | ok |
-| `40` | Freestone State School | ok | partial | partial |
+| `40` | Freestone State School | ok | ok | ok |
 | `400` | Sharon State School | ok | ok | ok |
 | `402` | Jindalee State School | ok | ok | ok |
-| `403` | Valkyrie State School | partial | partial | ok |
+| `403` | Valkyrie State School | ok | ok | ok |
 | `405` | Alexandra Hills State School | ok | ok | ok |
 | `407` | Gooburrum State School | ok | ok | ok |
-| `409` | Thargomindah State School | partial | ok | partial |
+| `409` | Thargomindah State School | ok | ok | ok |
 | `41` | Gatton State School | ok | ok | ok |
 | `410` | Capella State School | ok | ok | ok |
 | `411` | Cloncurry State School P-12 | ok | ok | ok |
@@ -900,17 +900,17 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `415` | Kioma State School | ok | ok | ok |
 | `416` | Wondall Heights State School | ok | ok | ok |
 | `417` | Monkland State School | ok | ok | ok |
-| `418` | Lundavra State School | partial | failed | failed |
+| `418` | Lundavra State School | ok | failed | ok |
 | `419` | Pialba State School | ok | ok | ok |
 | `42` | Gayndah State School | ok | ok | ok |
 | `420` | Tresswell State School | failed | failed | failed |
 | `422` | Pilton State School | ok | ok | ok |
-| `425` | Bollon State School | ok | partial | ok |
+| `425` | Bollon State School | ok | ok | ok |
 | `43` | Nundah State School | ok | ok | ok |
-| `430` | Alloway State School | partial | partial | ok |
+| `430` | Alloway State School | ok | ok | ok |
 | `436` | Mundingburra State School | ok | ok | ok |
 | `437` | Texas P-10 State School | ok | ok | ok |
-| `439` | Coningsby State School | partial | partial | partial |
+| `439` | Coningsby State School | ok | ok | ok |
 | `44` | Gladstone Central State School | ok | ok | ok |
 | `440` | Annandale State School | ok | ok | ok |
 | `442` | Yeppoon State School | ok | ok | ok |
@@ -922,18 +922,18 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `450` | Ingham State School | ok | ok | ok |
 | `451` | Ayr State School | ok | ok | ok |
 | `452` | Bentley Park College | ok | ok | ok |
-| `454` | Rocklea State School | partial | partial | partial |
+| `454` | Rocklea State School | ok | ok | ok |
 | `455` | Ithaca Creek State School | ok | ok | ok |
 | `456` | Woodcrest State College | ok | ok | ok |
 | `457` | Pormpuraaw State School | ok | ok | ok |
-| `458` | Wallangarra State School | ok | ok | partial |
+| `458` | Wallangarra State School | ok | ok | ok |
 | `46` | Goondiwindi State School | ok | ok | ok |
-| `460` | Kowanyama State School | ok | partial | partial |
+| `460` | Kowanyama State School | ok | ok | ok |
 | `461` | Windorah State School | ok | ok | ok |
 | `462` | Talara Primary College | ok | ok | ok |
 | `464` | Mount Sylvia State School | ok | ok | ok |
 | `465` | Mary Valley State College | ok | ok | ok |
-| `466` | Brandon State School | partial | partial | partial |
+| `466` | Brandon State School | ok | ok | ok |
 | `467` | Pentland State School | ok | ok | ok |
 | `468` | Wilsonton State High School | ok | ok | ok |
 | `469` | North Arm State School | ok | ok | ok |
@@ -943,7 +943,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `472` | Runcorn Heights State School | ok | ok | ok |
 | `473` | Emu Park State School | ok | ok | ok |
 | `474` | Anakie State School | ok | ok | ok |
-| `475` | Scottville State School | partial | partial | partial |
+| `475` | Scottville State School | ok | ok | ok |
 | `476` | Woombye State School | ok | ok | ok |
 | `478` | Winton State School | ok | ok | ok |
 | `479` | Nashville State School | ok | ok | ok |
@@ -963,12 +963,12 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `499` | Toowoomba East State School | ok | ok | ok |
 | `50` | Gilston State School | ok | ok | ok |
 | `501` | Mackay West State School | ok | ok | ok |
-| `505` | Lockhart State School | partial | partial | ok |
+| `505` | Lockhart State School | ok | ok | ok |
 | `506` | Dutton Park State School | ok | ok | ok |
 | `507` | Mungallala State School | ok | ok | ok |
 | `509` | Belgian Gardens State School | ok | ok | ok |
 | `51` | One Mile State School | ok | ok | ok |
-| `511` | Moonie State School | partial | partial | partial |
+| `511` | Moonie State School | ok | ok | ok |
 | `512` | Ashwell State School | ok | ok | ok |
 | `514` | Junction Park State School | ok | ok | ok |
 | `5147` | Spinifex State College - Mount Isa Education and Training Precinct | ok | ok | ok |
@@ -978,10 +978,10 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `5180` | Earnshaw State College | ok | ok | ok |
 | `519` | Irvinebank State School | ok | ok | ok |
 | `52` | Helidon State School | ok | ok | ok |
-| `520` | Darlington State School | partial | partial | ok |
+| `520` | Darlington State School | ok | ok | ok |
 | `521` | Banana State School | ok | ok | ok |
 | `522` | Torbanlea State School | ok | ok | ok |
-| `523` | Forsayth State School | partial | ok | ok |
+| `523` | Forsayth State School | ok | ok | ok |
 | `524` | Wyreema State School | ok | ok | ok |
 | `525` | Morven State School | ok | ok | ok |
 | `526` | Mount Morgan Central State School | ok | ok | ok |
@@ -997,13 +997,13 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `54` | Geham State School | ok | ok | ok |
 | `540` | Bribie Island State School | ok | ok | ok |
 | `541` | Hillview State School | ok | ok | ok |
-| `544` | Glen Aplin State School | ok | partial | partial |
+| `544` | Glen Aplin State School | ok | ok | ok |
 | `545` | Eimeo Road State School | ok | ok | ok |
 | `546` | Sarina State School | ok | ok | ok |
 | `547` | Wulguru State School | ok | ok | ok |
-| `55` | Inglewood State School | ok | partial | partial |
+| `55` | Inglewood State School | ok | ok | ok |
 | `551` | Milton State School | ok | ok | ok |
-| `552` | Gogango State School | ok | partial | failed |
+| `552` | Gogango State School | ok | ok | ok |
 | `5534` | Capalaba State College | ok | ok | ok |
 | `5553` | Burpengary Meadows State School | ok | ok | ok |
 | `5554` | Stretton State College | ok | ok | ok |
@@ -1030,9 +1030,9 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `576` | Richmond State School | ok | ok | ok |
 | `577` | Tin Can Bay State School | ok | ok | ok |
 | `579` | Theebine State School | ok | ok | ok |
-| `58` | Gunalda State School | partial | ok | partial |
+| `58` | Gunalda State School | ok | ok | ok |
 | `581` | Eidsvold State School | ok | ok | ok |
-| `582` | Roadvale State School | partial | partial | partial |
+| `582` | Roadvale State School | ok | ok | ok |
 | `583` | Laura State School | ok | ok | ok |
 | `584` | Watson Road State School | ok | ok | ok |
 | `585` | Indooroopilly State School | ok | ok | ok |
@@ -1042,13 +1042,13 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `591` | Abercorn State School | ok | ok | ok |
 | `592` | Palmwoods State School | ok | ok | ok |
 | `593` | Eatons Hill State School | ok | ok | ok |
-| `595` | Boulia State School | partial | ok | partial |
-| `598` | Airville State School | ok | partial | partial |
+| `595` | Boulia State School | ok | ok | ok |
+| `598` | Airville State School | ok | ok | ok |
 | `6` | Beenleigh State School | ok | ok | ok |
 | `60` | Craigslea State School | ok | ok | ok |
 | `601` | Burpengary State School | ok | ok | ok |
 | `602` | Cooran State School | ok | ok | ok |
-| `603` | Winfield State School | failed | failed | failed |
+| `603` | Winfield State School | failed | failed | ok |
 | `604` | Jimboomba State School | ok | ok | ok |
 | `605` | Kallangur State School | ok | ok | ok |
 | `606` | Clarke Creek State School | ok | ok | ok |
@@ -1056,26 +1056,26 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `61` | Ipswich North State School | ok | ok | ok |
 | `610` | Aspley State School | ok | ok | ok |
 | `612` | Bluewater State School | ok | ok | ok |
-| `613` | Ropeley State School | partial | failed | failed |
+| `613` | Ropeley State School | ok | ok | ok |
 | `6134` | Bounty Boulevard State School | ok | ok | ok |
 | `6135` | Highland Reserve State School | ok | ok | ok |
 | `6136` | Ormeau Woods State High School | ok | ok | ok |
 | `614` | Greenslopes State School | ok | ok | ok |
-| `615` | Woodstock State School | ok | partial | partial |
+| `615` | Woodstock State School | ok | ok | ok |
 | `616` | Kippa-Ring State School | ok | ok | ok |
-| `617` | Woorabinda State School | ok | ok | partial |
+| `617` | Woorabinda State School | ok | ok | ok |
 | `62` | Sunnybank State School | ok | ok | ok |
 | `620` | Oakwood State School | ok | ok | ok |
-| `621` | Harrisville State School | partial | partial | partial |
+| `621` | Harrisville State School | ok | ok | ok |
 | `622` | Sunbury State School | ok | ok | ok |
-| `628` | Victoria Plantation State School | partial | partial | ok |
+| `628` | Victoria Plantation State School | ok | ok | ok |
 | `629` | Tolga State School | ok | ok | ok |
-| `63` | Isisford State School | partial | partial | ok |
+| `63` | Isisford State School | ok | ok | ok |
 | `633` | Wishart State School | ok | ok | ok |
 | `637` | Bundaberg South State School | ok | ok | ok |
 | `638` | Coolabunia State School | ok | ok | ok |
 | `639` | Parramatta State School | ok | ok | ok |
-| `64` | Jondaryan State School | partial | ok | partial |
+| `64` | Jondaryan State School | ok | ok | ok |
 | `640` | Maroon State School | ok | ok | ok |
 | `6463` | Innisfail State College | ok | ok | ok |
 | `647` | Woodridge North State School | ok | ok | ok |
@@ -1087,21 +1087,21 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `661` | Ingleside State School | ok | ok | ok |
 | `663` | Mudgeeraba State School | ok | ok | ok |
 | `666` | Biggenden State School | ok | ok | ok |
-| `669` | Widgee State School | ok | ok | partial |
+| `669` | Widgee State School | ok | ok | ok |
 | `67` | Lakes Creek State School | ok | ok | ok |
-| `670` | Keppel Sands State School | ok | partial | partial |
+| `670` | Keppel Sands State School | ok | ok | ok |
 | `671` | Dalby South State School | — | ok | ok |
 | `672` | Peachester State School | ok | ok | ok |
-| `676` | Theodore State School | ok | ok | partial |
+| `676` | Theodore State School | ok | ok | ok |
 | `677` | Chelona State School | ok | ok | ok |
 | `679` | Kilcoy State School | ok | ok | ok |
-| `68` | Leyburn State School | ok | ok | partial |
+| `68` | Leyburn State School | ok | ok | ok |
 | `681` | Beechmont State School | ok | ok | ok |
 | `682` | Eudlo State School | ok | ok | ok |
 | `683` | Delaneys Creek State School | ok | ok | ok |
 | `687` | Clifton State School | ok | ok | ok |
 | `69` | Logan Reserve State School | ok | ok | ok |
-| `690` | Mount Mee State School | partial | partial | partial |
+| `690` | Mount Mee State School | ok | ok | ok |
 | `692` | Somerset Hills State School | ok | ok | ok |
 | `695` | Greenbank State School | ok | ok | ok |
 | `697` | Forest Hill State School | ok | ok | ok |
@@ -1112,9 +1112,9 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `702` | Bargara State School | ok | ok | ok |
 | `704` | Woodridge State School | ok | ok | ok |
 | `708` | Marshall Road State School | ok | ok | ok |
-| `709` | Gindie State School | partial | ok | ok |
+| `709` | Gindie State School | ok | ok | ok |
 | `71` | Mackay Central State School | ok | ok | ok |
-| `710` | Kentville State School | partial | ok | partial |
+| `710` | Kentville State School | ok | ok | ok |
 | `711` | Longreach State School | ok | ok | ok |
 | `7120` | Augusta State School | ok | ok | ok |
 | `7121` | WoodLinks State School | ok | ok | ok |
@@ -1127,7 +1127,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `72` | Maryborough Central State School | ok | ok | ok |
 | `720` | Pomona State School | ok | ok | ok |
 | `721` | Richlands East State School | ok | ok | ok |
-| `722` | Mundoo State School | ok | partial | partial |
+| `722` | Mundoo State School | ok | ok | ok |
 | `726` | Eagle Junction State School | ok | ok | ok |
 | `73` | Moggill State School | ok | ok | ok |
 | `731` | North Eton State School | ok | ok | ok |
@@ -1138,9 +1138,9 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `74` | Osborne State School | ok | ok | ok |
 | `740` | Gladstone West State School | ok | ok | ok |
 | `746` | Mackay North State School | ok | ok | ok |
-| `749` | Givelda State School | failed | failed | failed |
-| `75` | Mount Perry State School | ok | partial | partial |
-| `753` | Kindon State School | partial | ok | ok |
+| `749` | Givelda State School | failed | failed | ok |
+| `75` | Mount Perry State School | ok | ok | ok |
+| `753` | Kindon State School | ok | ok | ok |
 | `757` | Yorkeys Knob State School | ok | ok | ok |
 | `7573` | Brightwater State School | ok | ok | ok |
 | `7574` | Murrumba State Secondary College | ok | ok | ok |
@@ -1148,11 +1148,11 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `758` | Machans Beach State School | ok | ok | ok |
 | `759` | Rosedale State School | ok | ok | ok |
 | `76` | Murphy's Creek State School | ok | ok | ok |
-| `760` | Walkamin State School | ok | partial | partial |
+| `760` | Walkamin State School | ok | ok | ok |
 | `762` | Crescent Lagoon State School | ok | ok | ok |
 | `77` | Nanango State School | ok | ok | ok |
 | `770` | Glennie Heights State School | ok | ok | ok |
-| `771` | Millaa Millaa State School | ok | ok | partial |
+| `771` | Millaa Millaa State School | ok | ok | ok |
 | `772` | Bracken Ridge State School | ok | ok | ok |
 | `773` | Alligator Creek State School | ok | ok | ok |
 | `775` | Currumbin Valley State School | ok | ok | ok |
@@ -1163,7 +1163,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `781` | Bell State School | ok | ok | ok |
 | `784` | Dunwich State School | ok | ok | ok |
 | `785` | Numinbah Valley State School | ok | ok | ok |
-| `787` | Kilcummin State School | partial | partial | partial |
+| `787` | Kilcummin State School | ok | ok | ok |
 | `7873` | Mackay Northern Beaches State High School | ok | ok | ok |
 | `789` | Atherton State School | ok | ok | ok |
 | `79` | Oxley State School | ok | ok | ok |
@@ -1180,7 +1180,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `806` | Merinda State School | ok | ok | ok |
 | `807` | Goondi State School | ok | ok | ok |
 | `81` | Pimpama State School | ok | ok | ok |
-| `810` | Feluga State School | partial | partial | partial |
+| `810` | Feluga State School | ok | ok | ok |
 | `813` | Arcadia Valley State School | ok | ok | ok |
 | `815` | Bowenville State School | ok | ok | ok |
 | `821` | Gundiah State School | ok | ok | ok |
@@ -1190,13 +1190,13 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `84` | Gabbinbar State School | ok | ok | ok |
 | `843` | Happy Valley State School | ok | ok | ok |
 | `844` | Vale View State School | ok | ok | ok |
-| `845` | Flying Fish Point State School | partial | partial | partial |
+| `845` | Flying Fish Point State School | ok | ok | ok |
 | `853` | Bunker's Hill State School | ok | ok | ok |
 | `855` | Wellcamp State School | ok | ok | ok |
 | `859` | Caloundra State School | ok | ok | ok |
 | `86` | Peak Crossing State School | ok | ok | ok |
 | `864` | Tingoora State School | ok | ok | ok |
-| `866` | Chillagoe State School | partial | ok | ok |
+| `866` | Chillagoe State School | ok | ok | ok |
 | `867` | Millaroo State School | ok | ok | ok |
 | `868` | Kennedy State School | ok | ok | ok |
 | `869` | Veresdale Scrub State School | ok | ok | ok |
@@ -1205,24 +1205,24 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `873` | Hermit Park State School | ok | ok | ok |
 | `877` | East Brisbane State School | ok | ok | ok |
 | `878` | Mapleton State School | ok | ok | ok |
-| `879` | Ubobo State School | failed | failed | failed |
+| `879` | Ubobo State School | failed | failed | ok |
 | `88` | Redbank Plains State School | ok | ok | ok |
-| `881` | Wolvi State School | partial | partial | partial |
+| `881` | Wolvi State School | ok | ok | ok |
 | `882` | Lota State School | ok | ok | ok |
-| `889` | Drillham State School | ok | ok | partial |
-| `892` | Dagun State School | ok | partial | partial |
+| `889` | Drillham State School | ok | ok | ok |
+| `892` | Dagun State School | ok | ok | ok |
 | `894` | Buranda State School | ok | ok | ok |
 | `896` | Moranbah State School | ok | ok | ok |
-| `899` | Bororen State School | partial | partial | ok |
-| `902` | Harlin State School | ok | partial | partial |
-| `906` | Bajool State School | partial | partial | partial |
+| `899` | Bororen State School | ok | ok | ok |
+| `902` | Harlin State School | ok | ok | ok |
+| `906` | Bajool State School | ok | ok | ok |
 | `908` | East Ayr State School | ok | ok | ok |
-| `910` | Jundah State School | ok | partial | partial |
+| `910` | Jundah State School | ok | ok | ok |
 | `913` | Tamborine Mountain State School | ok | ok | ok |
 | `915` | Chatsworth State School | ok | ok | ok |
 | `917` | Glenmorgan State School | ok | ok | ok |
-| `919` | Wowan State School | partial | ok | ok |
-| `92` | Rolleston State School | partial | partial | partial |
+| `919` | Wowan State School | ok | ok | ok |
+| `92` | Rolleston State School | ok | ok | ok |
 | `922` | Parkhurst State School | ok | ok | ok |
 | `923` | Kenmore State School | ok | ok | ok |
 | `925` | Greenlands State School | ok | ok | ok |
@@ -1239,39 +1239,39 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `9339` | Griffin State School | ok | ok | ok |
 | `934` | Dunkeld State School | ok | ok | ok |
 | `9340` | Highfields State Secondary College | ok | ok | ok |
-| `939` | Goodwood State School | partial | ok | partial |
+| `939` | Goodwood State School | ok | ok | ok |
 | `94` | Samford State School | ok | ok | ok |
 | `940` | Frenchville State School | ok | ok | ok |
 | `943` | New Farm State School | ok | ok | ok |
 | `944` | Mount Garnet State School | ok | ok | ok |
 | `945` | Torquay State School | ok | ok | ok |
-| `947` | Wooroolin State School | partial | partial | partial |
+| `947` | Wooroolin State School | ok | ok | ok |
 | `948` | Vincent State School | ok | ok | ok |
-| `950` | Dallarnil State School | partial | partial | partial |
+| `950` | Dallarnil State School | ok | ok | ok |
 | `952` | Bli Bli State School | ok | ok | ok |
 | `953` | Elimbah State School | ok | ok | ok |
 | `954` | Hebel State School | ok | ok | ok |
 | `957` | Mourilyan State School | ok | ok | ok |
 | `958` | Quinalow Prep-10 State School | ok | ok | ok |
 | `959` | Durack State School | ok | ok | ok |
-| `962` | Bullyard State School | partial | partial | partial |
+| `962` | Bullyard State School | ok | ok | ok |
 | `965` | Sunset State School | ok | ok | ok |
-| `966` | Bauple State School | partial | partial | partial |
+| `966` | Bauple State School | ok | ok | ok |
 | `967` | Yarraman State School | ok | ok | ok |
 | `9676` | Burpengary State Secondary College | ok | ok | ok |
 | `968` | Runcorn State School | ok | ok | ok |
 | `97` | Dysart State School | ok | ok | ok |
 | `975` | Raceview State School | ok | ok | ok |
-| `976` | Greenmount State School | — | ok | partial |
+| `976` | Greenmount State School | — | ok | ok |
 | `978` | Harlaxton State School | ok | ok | ok |
-| `9790` | Calliope State High School | partial | partial | ok |
-| `980` | Linville State School | partial | partial | partial |
-| `981` | Bloomsbury State School | ok | ok | partial |
+| `9790` | Calliope State High School | ok | ok | ok |
+| `980` | Linville State School | ok | ok | ok |
+| `981` | Bloomsbury State School | ok | ok | ok |
 | `983` | Park Avenue State School | ok | ok | ok |
 | `989` | Cherbourg State School | ok | ok | ok |
 | `99` | Daisy Hill State School | ok | ok | ok |
 | `9916` | Deebing Heights State School | ok | ok | ok |
-| `993` | Mutchilba State School | partial | ok | ok |
+| `993` | Mutchilba State School | ok | ok | ok |
 | `995` | Kingaroy State School | ok | ok | ok |
 | `996` | Biboohra State School | ok | ok | ok |
 | `9969` | Fernbrooke State School | ok | ok | ok |
@@ -1280,14 +1280,14 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `A069` | North Shore State School | ok | ok | ok |
 | `A109` | Baringa State Primary School | ok | ok | ok |
 | `A657` | Spring Mountain State School | ok | ok | ok |
-| `A722` | Fortitude Valley State Secondary College | ok | partial | partial |
-| `A787` | Mango Hill State Secondary College | partial | partial | ok |
-| `A788` | Foxwell State Secondary College | ok | partial | partial |
-| `A789` | Yarrabilba State Secondary College | partial | partial | ok |
+| `A722` | Fortitude Valley State Secondary College | ok | ok | ok |
+| `A787` | Mango Hill State Secondary College | ok | ok | ok |
+| `A788` | Foxwell State Secondary College | ok | ok | ok |
+| `A789` | Yarrabilba State Secondary College | ok | ok | ok |
 | `A790` | Ripley Valley State School | ok | ok | ok |
 | `A791` | Lee Street State Special School | ok | ok | ok |
 | `A792` | Brisbane South State Secondary College | ok | ok | ok |
-| `A797` | Ripley Valley State Secondary College | partial | partial | ok |
+| `A797` | Ripley Valley State Secondary College | ok | ok | ok |
 | `A905` | Palmview State Special School | ok | ok | ok |
 | `A906` | Palmview State Secondary College | ok | ok | ok |
 | `A907` | Palmview State Primary School | ok | ok | ok |
@@ -1305,22 +1305,19 @@ Percentage of reports where the field has at least one non-null, non-empty value
 
 ## Failures grouped by cause
 
-366 reports with issues, 675 issues total.
+20 reports with issues, 37 issues total.
 
 | Cause | Count | Examples |
 |---|---:|---|
-| class_sizes_table | 319 | `430 2023: class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 20 18', got 2`<br />`274 2023: class_sizes: expected 3 numeric cells in 'Year 7 – Year 10 22 7', got 2`<br />`906 2023: class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 18', got 1` |
-| census_years_detection | 132 | `1129 2023: census_years: no year triple near Table 1`<br />`1129 2023: enrolments: census_years not detected; can't align columns`<br />`1129 2023: workforce: census_years not detected; can't align columns` |
-| attendance_table | 99 | `3605 2023: overall_attendance: data row not found`<br />`3605 2023: attendance_by_year: Table 9 year-header row not found`<br />`2294 2023: overall_attendance: data row not found` |
-| sda_table | 70 | `1508 2023: sda: expected 3 numeric cells in 'Short suspension 0', got 1`<br />`1508 2023: sda: expected 3 numeric cells in 'Long suspension 0', got 1`<br />`1508 2023: sda: expected 3 numeric cells in 'Exclusion 0', got 1` |
-| other | 20 | `1508 2023: survey Table 3: no data rows parsed`<br />`1508 2023: survey Table 4: no data rows parsed`<br />`1508 2023: survey Table 5: no data rows parsed` |
-| student_survey_table | 12 | `1508 2023: overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 87% 84% DW', got 2`<br />`2055 2023: survey: Table 4 (Student Survey) heading not found`<br />`418 2023: overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 92%', got 1` |
-| school_context_block | 12 | `2055 2023: school_context: coeducational line not found`<br />`2055 2023: school_context: Independent Public School line not found`<br />`2055 2023: school_context: year levels offered line not found` |
-| contact_block | 4 | `2055 2023: contact: section heading not found`<br />`5727 2023: contact: section heading not found`<br />`2055 2024: contact: section heading not found` |
-| parent_survey_table | 2 | `2055 2023: survey: Table 3 (Parent/Caregiver Survey) heading not found`<br />`2055 2024: survey: Table 3 (Parent/Caregiver Survey) heading not found` |
-| staff_survey_table | 2 | `2055 2023: survey: Table 5 (Staff Survey) heading not found`<br />`2055 2024: survey: Table 5 (Staff Survey) heading not found` |
-| enrolments_table | 2 | `1755 2023: enrolments: Table 1 year-header row not found on any page`<br />`1271 2025: enrolments: Table 1 year-header row not found on any page` |
-| workforce_table | 1 | `5727 2023: workforce: Table 7 year-header row not found on any page` |
+| workforce_table | 10 | `749 2023: workforce: Table 7 year-header row not found on any page`<br />`1056 2023: workforce: Table 7 year-header row not found on any page`<br />`5727 2023: workforce: Table 7 year-header row not found on any page` |
+| school_context_block | 6 | `5727 2023: school_context: coeducational line not found`<br />`5727 2023: school_context: Independent Public School line not found`<br />`5727 2023: school_context: year levels offered line not found` |
+| other | 6 | `1508 2024: survey Table 3: no data rows parsed`<br />`1508 2024: survey Table 5: no data rows parsed`<br />`B118 2024: survey Table 4: Table 4 year-header row not found` |
+| attendance_table | 5 | `5727 2023: overall_attendance: Table 8 heading not found`<br />`5727 2023: attendance_by_year: Table 9 year-header row not found`<br />`5727 2024: overall_attendance: data row not found` |
+| census_years_detection | 3 | `420 2023: census_years: every table in this report says its data is not available`<br />`420 2024: census_years: every table in this report says its data is not available`<br />`420 2025: census_years: every table in this report says its data is not available` |
+| non_standard_layout | 2 | `2055 2023: layout: not the department's report template (no numbered tables); figures not read`<br />`2055 2024: layout: not the department's report template (no numbered tables); figures not read` |
+| contact_block | 2 | `5727 2023: contact: section heading not found`<br />`5727 2024: contact: section heading not found` |
+| sda_table | 2 | `5727 2023: sda: Table 6 heading not found`<br />`2166 2025: sda: Table 6 year-header row not found` |
+| enrolments_table | 1 | `1755 2023: enrolments: Table 1 year-header row not found on any page` |
 
 ## Legitimate empty states
 

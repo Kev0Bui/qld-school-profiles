@@ -1,7 +1,7 @@
 {
   "source_url": "https://victoriaplantationss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "fc559b9493215fef72a3cca39b81cd97ef32b996df204d61c169a24b82470aa1",
-  "fetched_at": "2026-11-25T07:09:18.005695+00:00",
+  "fetched_at": "2026-12-27T15:07:47.890870+00:00",
   "centre_code": "628",
   "school_name": "Victoria Plantation State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 14', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 788 Ingham 4850",
     "phone": "(07) 4776 9888",
@@ -140,6 +138,14 @@
         17,
         10
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
+        null,
+        14
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

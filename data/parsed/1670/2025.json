@@ -1,7 +1,7 @@
 {
   "source_url": "https://dajarrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
   "sha256": "740d80f668a81f8e2a7d76f5a19e5d77cec21d04d5b8f115c204ce65a1fe7e13",
-  "fetched_at": "2026-11-25T05:46:37.381849+00:00",
+  "fetched_at": "2026-12-27T13:48:22.734168+00:00",
   "centre_code": "1670",
   "school_name": "Dajarra State School",
   "year": 2025,
@@ -10,10 +10,8 @@
     2024,
     2025
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 2', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Matheson Street Dajarra 4825",
     "phone": "(07) 4748 4914",
@@ -140,13 +138,21 @@
         8,
         8
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
+        2,
+        null
+      ]
     }
   ],
   "parent_survey": [],
   "student_survey": [],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

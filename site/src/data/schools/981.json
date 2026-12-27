@@ -27,7 +27,7 @@
     {
       "source_url": "https://bloomsbuss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "daeda828c2516f712c1bbb3f4802a3acf76b069acfd6a2f012cc94736d8990dc",
-      "fetched_at": "2026-11-25T05:26:33.779496+00:00",
+      "fetched_at": "2026-12-27T13:29:42.447583+00:00",
       "centre_code": "981",
       "school_name": "Bloomsbury State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://bloomsbuss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "838ea15f89af7adac033e6a05a3a6d38d03439e0690adce542109c98c1417bd5",
-      "fetched_at": "2026-11-25T05:26:35.970842+00:00",
+      "fetched_at": "2026-12-27T13:29:44.597379+00:00",
       "centre_code": "981",
       "school_name": "Bloomsbury State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://bloomsbuss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cbdb261dcb1a45d6b147d9a279c6ddb8ef04b1c948ea90d5a7f979fbf0558f3d",
-      "fetched_at": "2026-11-25T05:26:36.732800+00:00",
+      "fetched_at": "2026-12-27T13:29:45.309596+00:00",
       "centre_code": "981",
       "school_name": "Bloomsbury State School",
       "year": 2025,
@@ -1306,10 +1306,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 26', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Community Mail Bag Bloomsbury 4799",
         "phone": "(07) 4947 5736",
@@ -1435,6 +1433,14 @@
             20,
             15,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            26
           ]
         }
       ],
@@ -1687,7 +1693,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1960,6 +1966,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

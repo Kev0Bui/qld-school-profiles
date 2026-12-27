@@ -1,7 +1,7 @@
 {
   "source_url": "https://prospectcreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "beeceea1a410b64e4b883a9e3524797cb76adb9c0f48453881689db66f391d91",
-  "fetched_at": "2026-11-25T06:48:07.331451+00:00",
+  "fetched_at": "2026-12-27T14:45:24.435712+00:00",
   "centre_code": "1655",
   "school_name": "Prospect Creek State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 15 10', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 180 Biloela 4715",
     "phone": "(07) 4992 1490",
@@ -140,6 +138,14 @@
         8,
         11
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        15,
+        10,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

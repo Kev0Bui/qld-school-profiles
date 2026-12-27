@@ -27,7 +27,7 @@
     {
       "source_url": "https://tanduringiess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f46e04f3e2c399fd2aae9df96a10e1cfa8ea2a488da67c433a0df19e98614678",
-      "fetched_at": "2026-11-25T07:01:36.220068+00:00",
+      "fetched_at": "2026-12-27T15:00:02.832606+00:00",
       "centre_code": "1446",
       "school_name": "Tanduringie State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 10', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "32 Tanduringie School Road Maidenwell 4615",
         "phone": "(07) 4164 6146",
@@ -166,6 +164,14 @@
             11,
             13
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            10,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.3,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://tanduringiess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e820fe2ce931de780be960bc334252a324e83d809a48cb3ef42acfe83a11497c",
-      "fetched_at": "2026-11-25T07:01:38.523518+00:00",
+      "fetched_at": "2026-12-27T15:00:05.088678+00:00",
       "centre_code": "1446",
       "school_name": "Tanduringie State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 10 8', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "32 Tanduringie School Road Maidenwell 4615",
         "phone": "(07) 4164 6146",
@@ -802,6 +806,14 @@
             11,
             13,
             14
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            10,
+            null,
+            8
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://tanduringiess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c76af6a2fdcb467e3d90953f0b53e74723e6673d1779a053a3f72a443027f131",
-      "fetched_at": "2026-11-25T07:01:39.271068+00:00",
+      "fetched_at": "2026-12-27T15:00:05.795038+00:00",
       "centre_code": "1446",
       "school_name": "Tanduringie State School",
       "year": 2025,
@@ -1310,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 8', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "32 Tanduringie School Road Maidenwell 4615",
         "phone": "(07) 4164 6146",
@@ -1439,6 +1449,14 @@
             13,
             14,
             5
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            8,
+            null
           ]
         }
       ],
@@ -1582,7 +1600,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1875,6 +1893,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

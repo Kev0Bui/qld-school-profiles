@@ -1,7 +1,7 @@
 {
   "source_url": "https://wooroolinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "2f55667bee1dc7b1d49fd91c9813f17a34e60a6d18a491910deffc2ae3b506e1",
-  "fetched_at": "2026-11-25T07:16:58.988423+00:00",
+  "fetched_at": "2026-12-27T15:15:46.276253+00:00",
   "centre_code": "947",
   "school_name": "Wooroolin State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 11 20', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 12 Wooroolin 4608",
     "phone": "(07) 4164 2230",
@@ -139,6 +137,14 @@
         20,
         18,
         18
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        11,
+        null,
+        20
       ]
     }
   ],
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

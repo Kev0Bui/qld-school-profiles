@@ -27,7 +27,7 @@
     {
       "source_url": "https://orionss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3bb30ccf79fd16a605426d270b915467723bb11f5c27e8746258a2dabe77dc23",
-      "fetched_at": "2026-11-25T06:42:48.246139+00:00",
+      "fetched_at": "2026-12-27T14:40:36.704092+00:00",
       "centre_code": "1271",
       "school_name": "Orion State School",
       "year": 2023,
@@ -196,8 +196,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             null,
@@ -280,7 +280,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -511,7 +511,7 @@
     {
       "source_url": "https://orionss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1fa6cbae8d9b7813c45fe2a8cf9d2f02e97be8ab38441a8178f3a36b4d641158",
-      "fetched_at": "2026-11-25T06:42:50.351804+00:00",
+      "fetched_at": "2026-12-27T14:40:38.717882+00:00",
       "centre_code": "1271",
       "school_name": "Orion State School",
       "year": 2024,
@@ -641,7 +641,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -880,7 +880,7 @@
     {
       "source_url": "https://orionss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "baee04f6208227b919e3ad067b89faf2918d3822a14e5dfef0b6f1ba8a62a908",
-      "fetched_at": "2026-11-25T06:42:51.085221+00:00",
+      "fetched_at": "2026-12-27T14:40:39.437446+00:00",
       "centre_code": "1271",
       "school_name": "Orion State School",
       "year": 2025,
@@ -889,21 +889,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "enrolments: Table 1 year-header row not found on any page",
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 4 4', got 2",
-        "class_sizes: no data rows parsed",
-        "survey Table 5: no data rows parsed",
-        "sda: expected 3 numeric cells in 'Short Suspension 0 0', got 2",
-        "sda: expected 3 numeric cells in 'Long Suspension 0 0', got 2",
-        "sda: expected 3 numeric cells in 'Exclusion 0 0', got 2",
-        "sda: expected 3 numeric cells in 'Total 0 0', got 2",
-        "sda: no data rows parsed",
-        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 87% 82%', got 2",
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "1002 Ten Chain Road Orion via Springsure 4722",
         "phone": "(07) 4984 6126",
@@ -916,12 +903,246 @@
         "independent_public_school": false,
         "year_levels_offered": "Early Childhood \u2013 Year 6"
       },
-      "enrolments": [],
-      "class_sizes": [],
+      "enrolments": [
+        {
+          "year_level": "Year 1",
+          "february": [
+            null,
+            1,
+            null
+          ],
+          "august": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "february": [
+            null,
+            null,
+            null
+          ],
+          "august": [
+            1,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "february": [
+            1,
+            2,
+            null
+          ],
+          "august": [
+            1,
+            1,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "february": [
+            null,
+            1,
+            null
+          ],
+          "august": [
+            null,
+            1,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "february": [
+            2,
+            null,
+            null
+          ],
+          "august": [
+            2,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "february": [
+            null,
+            2,
+            2
+          ],
+          "august": [
+            null,
+            2,
+            null
+          ]
+        },
+        {
+          "year_level": "Total",
+          "february": [
+            3,
+            6,
+            2
+          ],
+          "august": [
+            4,
+            4,
+            null
+          ]
+        }
+      ],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            4,
+            4,
+            null
+          ]
+        }
+      ],
       "parent_survey": [],
       "student_survey": [],
-      "staff_survey": [],
-      "sda": [],
+      "staff_survey": [
+        {
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
+          "nationally_agreed": false,
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "I enjoy working at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "I feel this school is a safe place in which to work.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "I receive useful feedback about my work at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "Students are encouraged to do their best at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "Students are treated fairly at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "Staff are well supported at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "This school takes staff opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            100.0,
+            null
+          ]
+        }
+      ],
+      "sda": [
+        {
+          "category": "Short Suspension",
+          "values": [
+            0,
+            0,
+            null
+          ]
+        },
+        {
+          "category": "Long Suspension",
+          "values": [
+            0,
+            0,
+            null
+          ]
+        },
+        {
+          "category": "Exclusion",
+          "values": [
+            0,
+            0,
+            null
+          ]
+        },
+        {
+          "category": "Total",
+          "values": [
+            0,
+            0,
+            null
+          ]
+        }
+      ],
       "workforce": [
         {
           "measure": "Headcount",
@@ -960,16 +1181,80 @@
           ]
         }
       ],
-      "overall_attendance": [],
-      "attendance_by_year_level": []
+      "overall_attendance": [
+        87.0,
+        82.0,
+        null
+      ],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Year 1",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 2",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 3",
+          "values": [
+            null,
+            87.0,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 4",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 5",
+          "values": [
+            89.0,
+            null,
+            null
+          ]
+        },
+        {
+          "year_level": "Year 6",
+          "values": [
+            null,
+            80.0,
+            null
+          ]
+        }
+      ]
     }
   ],
   "insights": {
-    "from_year": null,
-    "to_year": null,
-    "small_school": false,
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
     "students_per_teacher": null,
-    "items": [],
-    "note": "There aren't enough figures in the school's 2025 annual report to compare across years. Some figures in that report couldn't be read."
+    "items": [
+      {
+        "text": "Enrolment fell from 3 students in 2023 to 2 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

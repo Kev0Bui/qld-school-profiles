@@ -27,7 +27,7 @@
     {
       "source_url": "https://inglewoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c1f100fce94a549bbf04209f3de0b9f7a48984356ad8986e1f25332ca5449f90",
-      "fetched_at": "2026-11-25T06:08:24.495722+00:00",
+      "fetched_at": "2026-12-27T14:09:01.196853+00:00",
       "centre_code": "55",
       "school_name": "Inglewood State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.0,
             92.0,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -786,7 +786,7 @@
     {
       "source_url": "https://inglewoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0cc5f1b34984a5ad16cd1a5ab39577a6d4fd9db64145a0c60ad7ba9df3b6c6a9",
-      "fetched_at": "2026-11-25T06:08:26.414348+00:00",
+      "fetched_at": "2026-12-27T14:09:03.229056+00:00",
       "centre_code": "55",
       "school_name": "Inglewood State School",
       "year": 2024,
@@ -795,10 +795,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 12 11', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 203 Inglewood 4387",
         "phone": "(07) 4652 0111",
@@ -984,6 +982,14 @@
             19,
             19,
             19
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            12,
+            11,
+            null
           ]
         }
       ],
@@ -1236,7 +1242,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1539,7 +1545,7 @@
     {
       "source_url": "https://inglewoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b4f5264f73bbf0e6898dfbe838d905a24baed18021e73d45dfaa4d772b46b18f",
-      "fetched_at": "2026-11-25T06:08:27.261388+00:00",
+      "fetched_at": "2026-12-27T14:09:04.075407+00:00",
       "centre_code": "55",
       "school_name": "Inglewood State School",
       "year": 2025,
@@ -1548,10 +1554,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 11 13', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 203 Inglewood 4387",
         "phone": "(07) 4652 0111",
@@ -1737,6 +1741,14 @@
             19,
             19,
             14
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            11,
+            null,
+            13
           ]
         }
       ],
@@ -1989,7 +2001,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2349,6 +2361,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

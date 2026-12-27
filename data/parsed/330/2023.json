@@ -1,7 +1,7 @@
 {
   "source_url": "https://doomadgeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "91a46a7f0cea8717be9ef07147a762efdb76b93a8a1b550f1e98cfacf04c7bb6",
-  "fetched_at": "2026-11-25T05:48:49.732821+00:00",
+  "fetched_at": "2026-12-27T13:50:23.408959+00:00",
   "centre_code": "330",
   "school_name": "Doomadgee State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 7 – Year 10 17', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "c/-Post Office Doomadgee 4830",
     "phone": "(07) 4742 9111",
@@ -200,6 +198,14 @@
         17,
         32
       ]
+    },
+    {
+      "phase_range": "Year 7 – Year 10",
+      "values": [
+        null,
+        null,
+        17
+      ]
     }
   ],
   "parent_survey": [
@@ -258,8 +264,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         95.5,
         100.0,
@@ -451,7 +457,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

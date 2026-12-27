@@ -27,7 +27,7 @@
     {
       "source_url": "https://leyburnss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9c3d084c21e608c850177d7ca967bfce4663982a9f8cce8253f9fe9ea577ef2c",
-      "fetched_at": "2026-11-25T06:19:26.195883+00:00",
+      "fetched_at": "2026-12-27T14:19:00.390928+00:00",
       "centre_code": "68",
       "school_name": "Leyburn State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.7,
             75.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://leyburnss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "46728bc1116093b717f70bae7fb4d2ececeec035424ef0d8cb2d256e3b6ab3ff",
-      "fetched_at": "2026-11-25T06:19:28.394411+00:00",
+      "fetched_at": "2026-12-27T14:19:02.551334+00:00",
       "centre_code": "68",
       "school_name": "Leyburn State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://leyburnss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0ba6581ff5636b6e426307bcbc25a3d9d24350cab8eae48c011b0edf3ea30613",
-      "fetched_at": "2026-11-25T06:19:29.121057+00:00",
+      "fetched_at": "2026-12-27T14:19:03.284071+00:00",
       "centre_code": "68",
       "school_name": "Leyburn State School",
       "year": 2025,
@@ -1306,10 +1306,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "c/- Post Office Leyburn 4365",
         "phone": "(07) 4695 0444",
@@ -1435,6 +1433,14 @@
             14,
             10,
             8
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            3
           ]
         }
       ],
@@ -1687,7 +1693,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1960,6 +1966,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

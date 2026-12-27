@@ -27,7 +27,7 @@
     {
       "source_url": "https://duaringass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "61b40c04d239f34c8046bd97c804ee2fe76cdb2e2ba84b11222ef0079915b946",
-      "fetched_at": "2026-11-25T05:49:06.747627+00:00",
+      "fetched_at": "2026-12-27T13:50:38.611798+00:00",
       "centre_code": "342",
       "school_name": "Duaringa State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 17', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 6 Duaringa 4712",
         "phone": "(07) 4925 6333",
@@ -166,6 +164,14 @@
             17,
             15
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            17
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.0,
             87.5,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://duaringass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "86b45486b472adda6a3a3042da1979241ac81a233101eb5613b103b178461e03",
-      "fetched_at": "2026-11-25T05:49:08.789495+00:00",
+      "fetched_at": "2026-12-27T13:50:40.550689+00:00",
       "centre_code": "342",
       "school_name": "Duaringa State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 17 12', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 6 Duaringa 4712",
         "phone": "(07) 4925 6333",
@@ -802,6 +806,14 @@
             17,
             15,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            17,
+            12
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             50.0,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://duaringass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "83477d908edb2b26f3a027c5945c3e5153bb673a6c43390e0e8842e9e7e2477f",
-      "fetched_at": "2026-11-25T05:49:09.664571+00:00",
+      "fetched_at": "2026-12-27T13:50:41.404476+00:00",
       "centre_code": "342",
       "school_name": "Duaringa State School",
       "year": 2025,
@@ -1697,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1950,6 +1962,16 @@
         ]
       },
       {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 100% in 2023 to 57.1% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
         "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (100% to 70%), students (100% to 76.9%) and parents (100% to 80%) between 2023 and 2025.",
         "caveat": "This is a small school, so survey results can swing from year to year.",
         "links": [
@@ -1964,20 +1986,6 @@
           {
             "anchor": "parent-survey",
             "label": "parent survey"
-          }
-        ]
-      },
-      {
-        "text": "Agreement with \u201cThis school looks for ways to improve\u201d fell among staff (100% to 70%) and students (100% to 92.3%) between 2023 and 2025.",
-        "caveat": "This is a small school, so survey results can swing from year to year.",
-        "links": [
-          {
-            "anchor": "staff-survey",
-            "label": "staff survey"
-          },
-          {
-            "anchor": "student-survey",
-            "label": "student survey"
           }
         ]
       },

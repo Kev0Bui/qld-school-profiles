@@ -27,7 +27,7 @@
     {
       "source_url": "https://silkwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1c3237d0112084d132f70d2da5a5cd01222a4e61af5c5fe660e9f33b9792aa90",
-      "fetched_at": "2026-11-25T06:56:26.401212+00:00",
+      "fetched_at": "2026-12-27T14:54:16.388648+00:00",
       "centre_code": "1528",
       "school_name": "Silkwood State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.0,
             null,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://silkwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bf832be7d269b9ba139155e58064878cc0a747a9cdcfc62bf26dc3e73a390ffc",
-      "fetched_at": "2026-11-25T06:56:28.647718+00:00",
+      "fetched_at": "2026-12-27T14:54:18.599559+00:00",
       "centre_code": "1528",
       "school_name": "Silkwood State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://silkwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c48e35bca3a214425a14a0bb57be6691064164e9f5328e370eca02a2c4d69d71",
-      "fetched_at": "2026-11-25T06:56:29.402519+00:00",
+      "fetched_at": "2026-12-27T14:54:19.386617+00:00",
       "centre_code": "1528",
       "school_name": "Silkwood State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 19 18', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 255 Silkwood 4856",
         "phone": "(07) 4065 1333",
@@ -1451,6 +1449,14 @@
             13,
             20,
             27
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            19,
+            18,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1990,6 +1996,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

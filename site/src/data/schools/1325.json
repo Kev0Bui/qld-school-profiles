@@ -27,7 +27,7 @@
     {
       "source_url": "https://rollingstoness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "64cced4ec5ff360a81f6ebca5c5cfaf09fad2165c7a5d7ba360e90638e8224a6",
-      "fetched_at": "2026-11-25T06:53:17.438379+00:00",
+      "fetched_at": "2026-12-27T14:50:46.813493+00:00",
       "centre_code": "1325",
       "school_name": "Rollingstone State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.5,
             88.9,
@@ -314,7 +314,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -561,7 +561,7 @@
     {
       "source_url": "https://rollingstoness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9e0acf9f729b06b767e9f7c7a8948acd8bd3559e8660ae59cce07cb973f9ea1a",
-      "fetched_at": "2026-11-25T06:53:19.636665+00:00",
+      "fetched_at": "2026-12-27T14:50:48.950079+00:00",
       "centre_code": "1325",
       "school_name": "Rollingstone State School",
       "year": 2024,
@@ -957,7 +957,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1204,7 +1204,7 @@
     {
       "source_url": "https://rollingstoness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "45adb07a8e7224f1721a03ecf404dac5a35c68f155a79d8f2a4123aed99d69f8",
-      "fetched_at": "2026-11-25T06:53:20.523056+00:00",
+      "fetched_at": "2026-12-27T14:50:49.812323+00:00",
       "centre_code": "1325",
       "school_name": "Rollingstone State School",
       "year": 2025,
@@ -1213,10 +1213,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 23 22', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 165 Rollingstone 4816",
         "phone": "(07) 4770 7313",
@@ -1342,6 +1340,14 @@
             21,
             20,
             23
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            23,
+            22,
+            null
           ]
         }
       ],
@@ -1594,7 +1600,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1880,6 +1886,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

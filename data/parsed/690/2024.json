@@ -1,7 +1,7 @@
 {
   "source_url": "https://mtmeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "630d79126ab59014bc4ed851e5564bbd24befef550811820c6e1808fd1b5ce3f",
-  "fetched_at": "2026-11-25T06:33:45.843780+00:00",
+  "fetched_at": "2026-12-27T14:32:24.840463+00:00",
   "centre_code": "690",
   "school_name": "Mount Mee State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 27 20', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "1368 Mt Mee Road Mount Mee 4521",
     "phone": "(07) 5433 5333",
@@ -138,6 +136,14 @@
       "values": [
         18,
         21,
+        20
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        27,
+        null,
         20
       ]
     }
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

@@ -27,7 +27,7 @@
     {
       "source_url": "https://harrisvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9384e02410db2eea778c7d577ce84bdcc2d950765f7c17180bcb894afe1c2343",
-      "fetched_at": "2026-11-25T06:04:49.525104+00:00",
+      "fetched_at": "2026-12-27T14:05:37.779577+00:00",
       "centre_code": "621",
       "school_name": "Harrisville State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 16 15', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "17 Hall Street Harrisville 4307",
         "phone": "(07) 5467 1288",
@@ -166,6 +164,14 @@
             18,
             26
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            16,
+            15,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://harrisvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "260e4bfdc0f176a1573a835d5a6ddeea39aae898d31085e568838abb65ef9cfd",
-      "fetched_at": "2026-11-25T06:04:51.772027+00:00",
+      "fetched_at": "2026-12-27T14:05:39.881264+00:00",
       "centre_code": "621",
       "school_name": "Harrisville State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 15 22', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "17 Hall Street Harrisville 4307",
         "phone": "(07) 5467 1288",
@@ -802,6 +806,14 @@
             18,
             26,
             16
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            15,
+            null,
+            22
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://harrisvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e14a8b4ac11b60653a068a10d3c51b55164d3f69f4626f018bc35faf07b16217",
-      "fetched_at": "2026-11-25T06:04:52.641101+00:00",
+      "fetched_at": "2026-12-27T14:05:40.710754+00:00",
       "centre_code": "621",
       "school_name": "Harrisville State School",
       "year": 2025,
@@ -1310,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 20', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "17 Hall Street Harrisville 4307",
         "phone": "(07) 5467 1288",
@@ -1439,6 +1449,14 @@
             26,
             16,
             21
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            22,
+            20
           ]
         }
       ],
@@ -1691,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1984,6 +2002,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

@@ -27,7 +27,7 @@
     {
       "source_url": "https://biddestonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c893779d38c7f2c4b25f1e3bc318c8545656a0db5976b22b324aa2ef430ecb77",
-      "fetched_at": "2026-11-25T05:24:46.412423+00:00",
+      "fetched_at": "2026-12-27T13:28:07.096049+00:00",
       "centre_code": "1663",
       "school_name": "Biddeston State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.3,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://biddestonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "58bc7649b7910b4fe81cf6dba4715178dae84b5f800cab3c76fb286146ce1752",
-      "fetched_at": "2026-11-25T05:24:48.520832+00:00",
+      "fetched_at": "2026-12-27T13:28:09.157666+00:00",
       "centre_code": "1663",
       "school_name": "Biddeston State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://biddestonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6ab0175adb7033d64cf2ea2a33c71badfaba6a90ad8eeab5c861dc61d1dfb3b5",
-      "fetched_at": "2026-11-25T05:24:49.203162+00:00",
+      "fetched_at": "2026-12-27T13:28:09.823532+00:00",
       "centre_code": "1663",
       "school_name": "Biddeston State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 7 5', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "2425 Toowoomba-Cecil Plains Road Biddeston 4401",
         "phone": "(07) 4691 6145",
@@ -1451,6 +1449,14 @@
             9,
             6,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            7,
+            5,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1956,17 +1962,17 @@
         ]
       },
       {
-        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d fell from 100% in 2023 to 90% in 2025.",
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 66.7% in 2023 to 100% in 2025.",
         "caveat": "This is a small school, so survey results can swing from year to year.",
         "links": [
           {
-            "anchor": "parent-survey",
-            "label": "parent survey"
+            "anchor": "staff-survey",
+            "label": "staff survey"
           }
         ]
       },
       {
-        "text": "Parent agreement with \u201cThis is a good school\u201d fell from 100% in 2023 to 90.9% in 2025.",
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d fell from 100% in 2023 to 90% in 2025.",
         "caveat": "This is a small school, so survey results can swing from year to year.",
         "links": [
           {
@@ -1996,6 +2002,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

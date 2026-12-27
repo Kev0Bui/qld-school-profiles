@@ -1,7 +1,7 @@
 {
   "source_url": "https://gogangoss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "a76ececaa5331216f003a080b76af195be6b742cf5f7f7d49833900bff207feb",
-  "fetched_at": "2026-11-25T05:59:51.379354+00:00",
+  "fetched_at": "2026-12-27T14:00:41.577358+00:00",
   "centre_code": "552",
   "school_name": "Gogango State School",
   "year": 2024,
@@ -10,16 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "survey Table 3: no data rows parsed",
-    "survey Table 5: no data rows parsed",
-    "sda: expected 3 numeric cells in 'Short suspension 0 0', got 2",
-    "sda: expected 3 numeric cells in 'Long suspension 0 0', got 2",
-    "sda: expected 3 numeric cells in 'Exclusion 0 0', got 2",
-    "sda: expected 3 numeric cells in 'Total 0 0', got 2",
-    "sda: no data rows parsed"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "10 Wills Street Gogango 4702",
     "phone": "(07) 4934 7597",
@@ -148,10 +140,288 @@
       ]
     }
   ],
-  "parent_survey": [],
+  "parent_survey": [
+    {
+      "statement": "This is a good school.",
+      "nationally_agreed": false,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "My child likes being at this school.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "My child feels safe at this school.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "My child's learning needs are being met at this school.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "My child is making good progress at this school.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Teachers at this school expect my child to do their best.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Teachers at this school provide my child with useful feedback about their schoolwork.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Teachers at this school motivate my child to learn.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Teachers at this school treat students fairly.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "I can talk to my child’s teachers about my concerns.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school works with me to support my child's learning.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school takes parents’ opinions seriously.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Student behaviour is well managed at this school.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school looks for ways to improve.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school is well maintained.",
+      "nationally_agreed": true,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    }
+  ],
   "student_survey": [],
-  "staff_survey": [],
-  "sda": [],
+  "staff_survey": [
+    {
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
+      "nationally_agreed": false,
+      "values": [
+        null,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "I enjoy working at this school.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "I feel this school is a safe place in which to work.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "I receive useful feedback about my work at this school.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Students are encouraged to do their best at this school.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Students are treated fairly at this school.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Student behaviour is well managed at this school.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "Staff are well supported at this school.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school takes staff opinions seriously.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school looks for ways to improve.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school is well maintained.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    },
+    {
+      "statement": "This school gives me opportunities to do interesting things.",
+      "nationally_agreed": true,
+      "values": [
+        83.3,
+        100.0,
+        null
+      ]
+    }
+  ],
+  "sda": [
+    {
+      "category": "Short suspension",
+      "values": [
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "category": "Long suspension",
+      "values": [
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "category": "Exclusion",
+      "values": [
+        0,
+        0,
+        null
+      ]
+    },
+    {
+      "category": "Total",
+      "values": [
+        0,
+        0,
+        null
+      ]
+    }
+  ],
   "workforce": [
     {
       "measure": "Headcount",

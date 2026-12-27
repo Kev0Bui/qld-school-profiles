@@ -27,7 +27,7 @@
     {
       "source_url": "https://wolviss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ff5485e31c450cdbf0a727423c8b86bb40e26edbcdec35427e86f9a3d7da03e1",
-      "fetched_at": "2026-11-25T07:15:05.726546+00:00",
+      "fetched_at": "2026-12-27T15:13:49.896857+00:00",
       "centre_code": "881",
       "school_name": "Wolvi State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 13 7', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "936 Kin Kin Road Wolvi via Gympie 4570",
         "phone": "(07) 5487 6777",
@@ -166,6 +164,14 @@
             12,
             9
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            13,
+            null,
+            7
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://wolviss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1318aeb19e3ed0267584e479b6e889885fa94d0f4008192dbcb0ef7a4deabb2d",
-      "fetched_at": "2026-11-25T07:15:07.966759+00:00",
+      "fetched_at": "2026-12-27T15:13:52.000853+00:00",
       "centre_code": "881",
       "school_name": "Wolvi State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 7 8', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "936 Kin Kin Road Wolvi via Gympie 4570",
         "phone": "(07) 5487 6777",
@@ -802,6 +806,14 @@
             12,
             9,
             5
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            7,
+            8
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://wolviss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "fa17e9f32996c4639f751cc68cbf96a4b7ce0704804a1ca9a7d0b544750fc7f2",
-      "fetched_at": "2026-11-25T07:15:08.879519+00:00",
+      "fetched_at": "2026-12-27T15:13:52.849990+00:00",
       "centre_code": "881",
       "school_name": "Wolvi State School",
       "year": 2025,
@@ -1310,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 7 8', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "936 Kin Kin Road Wolvi via Gympie 4570",
         "phone": "(07) 5487 6777",
@@ -1439,6 +1449,14 @@
             9,
             5,
             10
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            7,
+            8,
+            null
           ]
         }
       ],
@@ -1691,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1974,6 +1992,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

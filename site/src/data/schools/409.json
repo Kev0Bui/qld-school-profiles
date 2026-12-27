@@ -27,7 +27,7 @@
     {
       "source_url": "https://thargomindahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "4354fd343af2f56c39699f69d64af04ab4e7de8d86c75a0adc76800dc674411d",
-      "fetched_at": "2026-11-25T07:02:57.378461+00:00",
+      "fetched_at": "2026-12-27T15:01:25.677578+00:00",
       "centre_code": "409",
       "school_name": "Thargomindah State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 11', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 303 Thargomindah 4492",
         "phone": "(07) 4655 3132",
@@ -166,6 +164,14 @@
             10,
             19
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            11,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             87.5,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://thargomindahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "078eeab02369dd60d42877e35a2e352d362829e41c8306b9e49b17398422bd79",
-      "fetched_at": "2026-11-25T07:02:59.545768+00:00",
+      "fetched_at": "2026-12-27T15:01:30.027931+00:00",
       "centre_code": "409",
       "school_name": "Thargomindah State School",
       "year": 2024,
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://thargomindahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b7afe73238b1e9e6c1aaa3201108459cf9c98fed9939717dc909f9d60cbbb474",
-      "fetched_at": "2026-11-25T07:03:00.418915+00:00",
+      "fetched_at": "2026-12-27T15:01:31.275934+00:00",
       "centre_code": "409",
       "school_name": "Thargomindah State School",
       "year": 2025,
@@ -1308,10 +1314,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 4', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 303 Thargomindah 4492",
         "phone": "(07) 4655 3132",
@@ -1437,6 +1441,14 @@
             19,
             21,
             5
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            4
           ]
         }
       ],
@@ -1689,7 +1701,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1972,6 +1984,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

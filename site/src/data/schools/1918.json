@@ -27,7 +27,7 @@
     {
       "source_url": "https://glendenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1f780749b8e58bb60aa3beb7792c85fc2ee7f0b7ec389e5eb141eac4bbae870b",
-      "fetched_at": "2026-11-25T05:58:45.438956+00:00",
+      "fetched_at": "2026-12-27T13:59:35.991538+00:00",
       "centre_code": "1918",
       "school_name": "Glenden State School",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.5,
             70.6,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             63.6,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://glendenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0f31a7f1557abd90bb159d45b93a716f58bea468b31090fdf0ad0ea751561460",
-      "fetched_at": "2026-11-25T05:58:47.823792+00:00",
+      "fetched_at": "2026-12-27T13:59:38.256975+00:00",
       "centre_code": "1918",
       "school_name": "Glenden State School",
       "year": 2024,
@@ -829,10 +829,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 18 12', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 51 Glenden 4743",
         "phone": "(07) 4964 2333",
@@ -1036,6 +1034,14 @@
             16,
             10,
             13
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            18,
+            12,
+            null
           ]
         },
         {
@@ -1304,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -1607,7 +1613,7 @@
     {
       "source_url": "https://glendenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ab5a033bd80d3f80675e45e92f030b188f9427c8e4f4202a6cc26e2dbd8f09d6",
-      "fetched_at": "2026-11-25T05:58:49.040232+00:00",
+      "fetched_at": "2026-12-27T13:59:39.412922+00:00",
       "centre_code": "1918",
       "school_name": "Glenden State School",
       "year": 2025,
@@ -1616,10 +1622,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 51 Glenden 4743",
         "phone": "(07) 4964 2333",
@@ -1823,6 +1827,14 @@
             10,
             13,
             13
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            12,
+            null,
+            null
           ]
         },
         {
@@ -2091,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -2443,6 +2455,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

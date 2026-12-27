@@ -27,19 +27,18 @@
     {
       "source_url": "https://winfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8141661441f59578f525bbc68feea909f49a1d7bd145e1fd4c49e2b85f19c74a",
-      "fetched_at": "2026-11-25T07:14:40.938807+00:00",
+      "fetched_at": "2026-12-27T15:13:25.838473+00:00",
       "centre_code": "603",
       "school_name": "Winfield State School",
       "year": 2023,
-      "census_years": [],
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "1091 Winfield Road MS 1247 Winfield 4670",
@@ -66,19 +65,18 @@
     {
       "source_url": "https://winfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9867731f38cda3a1e65f62822b5061b745fdde89b61d7992d82bec66ed58927b",
-      "fetched_at": "2026-11-25T07:14:43.898988+00:00",
+      "fetched_at": "2026-12-27T15:13:28.831433+00:00",
       "centre_code": "603",
       "school_name": "Winfield State School",
       "year": 2024,
-      "census_years": [],
+      "census_years": [
+        2022,
+        2023,
+        2024
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "1091 Winfield Road MS 1247 Winfield 4670",
@@ -105,20 +103,17 @@
     {
       "source_url": "https://winfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e9cbec2a6fa37bf92e3c5a4e775b3ca02aab1b10a7d4af41a6dcdabf947288c0",
-      "fetched_at": "2026-11-25T07:14:44.609109+00:00",
+      "fetched_at": "2026-12-27T15:13:29.572064+00:00",
       "centre_code": "603",
       "school_name": "Winfield State School",
       "year": 2025,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2023,
+        2024,
+        2025
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "1091 Winfield Road MS 1247 Winfield 4670",
         "phone": "(07) 4155 7550",
@@ -137,7 +132,44 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
@@ -148,6 +180,6 @@
     "small_school": false,
     "students_per_teacher": null,
     "items": [],
-    "note": "The school's 2025 annual report couldn't be read automatically."
+    "note": "There aren't enough figures in the school's 2025 annual report to compare across years."
   }
 }

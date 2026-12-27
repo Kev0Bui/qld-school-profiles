@@ -27,7 +27,7 @@
     {
       "source_url": "https://mooniess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "76d3349eb47a544430b3f4461cb4aded30783cc35b6df9fefb218f5db3d53d73",
-      "fetched_at": "2026-11-25T06:30:47.256362+00:00",
+      "fetched_at": "2026-12-27T14:29:44.348908+00:00",
       "centre_code": "511",
       "school_name": "Moonie State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "11305 Moonie Highway Moonie 4406",
         "phone": "(07) 4665 0133",
@@ -166,6 +164,14 @@
             14,
             4
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            3
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.9,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://mooniess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "31558c61f735a1d7e4168774ea0231931132b38f8b8acc2322bf183a0712ca2d",
-      "fetched_at": "2026-11-25T06:30:49.434921+00:00",
+      "fetched_at": "2026-12-27T14:29:46.522858+00:00",
       "centre_code": "511",
       "school_name": "Moonie State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "11305 Moonie Highway Moonie 4406",
         "phone": "(07) 4665 0133",
@@ -802,6 +806,14 @@
             14,
             4,
             15
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            3,
+            null
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://mooniess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6bf26b2a4c17ca662e84bb43b5d12382c99651583f7ca33fb631abdf6efcdff3",
-      "fetched_at": "2026-11-25T06:30:50.314538+00:00",
+      "fetched_at": "2026-12-27T14:29:47.370012+00:00",
       "centre_code": "511",
       "school_name": "Moonie State School",
       "year": 2025,
@@ -1310,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "11305 Moonie Highway Moonie 4406",
         "phone": "(07) 4665 0133",
@@ -1439,6 +1449,14 @@
             4,
             15,
             11
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            3,
+            null,
+            null
           ]
         }
       ],
@@ -1582,7 +1600,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1855,6 +1873,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

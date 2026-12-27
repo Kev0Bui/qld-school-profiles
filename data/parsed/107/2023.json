@@ -1,7 +1,7 @@
 {
   "source_url": "https://tiaross.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "3dd5679aea0794aa6ca5ff3abfb5731834cd95a64672ca2211c227918123f68c",
-  "fetched_at": "2026-11-25T07:04:24.205126+00:00",
+  "fetched_at": "2026-12-27T15:02:49.237608+00:00",
   "centre_code": "107",
   "school_name": "Tiaro State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 22 7', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "c/- Post Office Tiaro 4650",
     "phone": "(07) 4129 2196",
@@ -140,6 +138,14 @@
         22,
         16
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        22,
+        null,
+        7
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         66.7,
         77.8,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

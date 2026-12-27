@@ -27,7 +27,7 @@
     {
       "source_url": "https://nagoorinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "520846634a749b1eab2b6a687ff0ab47104a514c9a10d4050a8e6b780cd41b22",
-      "fetched_at": "2026-11-25T06:38:32.544279+00:00",
+      "fetched_at": "2026-12-27T14:36:45.980992+00:00",
       "centre_code": "1481",
       "school_name": "Nagoorin State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://nagoorinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "14d47bc3f50403de5a63eef490f726e76cc5bcf227c9ba5da3b2397d501c60af",
-      "fetched_at": "2026-11-25T06:38:34.751001+00:00",
+      "fetched_at": "2026-12-27T14:36:48.053487+00:00",
       "centre_code": "1481",
       "school_name": "Nagoorin State School",
       "year": 2024,
@@ -671,10 +671,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 8', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "2 Ubobo Street Nagoorin 4680",
         "phone": "(07) 4974 1198",
@@ -800,6 +798,14 @@
             9,
             15,
             6
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            8
           ]
         }
       ],
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://nagoorinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "81520ed81878a550f87b6c7cfa09c17399689e4be25bb706b3f72f46c3ebb830",
-      "fetched_at": "2026-11-25T06:38:35.630207+00:00",
+      "fetched_at": "2026-12-27T14:36:48.905779+00:00",
       "centre_code": "1481",
       "school_name": "Nagoorin State School",
       "year": 2025,
@@ -1308,10 +1314,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 8', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "2 Ubobo Street Boyne Valley 4680",
         "phone": "(07) 4974 1198",
@@ -1437,6 +1441,14 @@
             15,
             6,
             4
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            8,
+            null
           ]
         }
       ],
@@ -1689,7 +1701,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1976,6 +1988,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

@@ -1,7 +1,7 @@
 {
   "source_url": "https://mtlarcomss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "da6795d9aaf3c20259455cafa2a2df598e5a759225249c885b5f13cfa32112e1",
-  "fetched_at": "2026-11-25T06:33:34.395944+00:00",
+  "fetched_at": "2026-12-27T14:32:14.866276+00:00",
   "centre_code": "300",
   "school_name": "Mount Larcom State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 20 21', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Raglan Street Mount Larcom 4695",
     "phone": "(07) 4970 2333",
@@ -191,6 +189,14 @@
         6,
         15,
         9
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        20,
+        21,
+        null
       ]
     },
     {
@@ -451,7 +457,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

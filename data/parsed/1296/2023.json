@@ -1,7 +1,7 @@
 {
   "source_url": "https://wandoanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "355e333b69d149b31810d113d833bc70ebacc4d508fe46128672af0183a85aa7",
-  "fetched_at": "2026-11-25T07:10:36.489310+00:00",
+  "fetched_at": "2026-12-27T15:09:10.998353+00:00",
   "centre_code": "1296",
   "school_name": "Wandoan State School P-10",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 7 – Year 10 8', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 103 Wandoan 4419",
     "phone": "(07) 4628 8888",
@@ -200,6 +198,14 @@
         13,
         14
       ]
+    },
+    {
+      "phase_range": "Year 7 – Year 10",
+      "values": [
+        8,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -258,8 +264,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         87.5,
         85.7,
@@ -451,7 +457,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         60.0,
