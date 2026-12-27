@@ -1905,5 +1905,69 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.3,
+      "latest": 10.7
+    },
+    "items": [
+      {
+        "text": "Year 10 attendance fell from 86% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (80.8% to 42.2%) and parents (70.6% to 62.1%) and rose among students (54.9% to 60%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (86.5% to 63.5%) and students (77.3% to 72.2%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 12 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -7,6 +7,7 @@ Python 3.12. Fetches openly licensed Queensland school data and builds JSON for 
 - `fetch_directory.py` — discover current CKAN resources and build `data/directory.json`.
 - `fetch_reports.py` — download state school annual report PDFs into a local cache.
 - `parse_reports.py` — rule-based extraction from cached PDFs (no LLMs).
+- `insights.py` — rules behind the "What changed" summary on each state school page (no LLMs).
 - `build_site_data.py` — merge directory + parsed reports into site inputs and a coverage report.
 
 ## Conventions

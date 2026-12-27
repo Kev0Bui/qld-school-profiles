@@ -101,6 +101,21 @@ export interface ParsedReport {
   attendance_by_year_level: AttendanceRow[];
 }
 
+/** Rule-based summary of the latest report, from `pipeline/insights.py`. */
+export interface Insights {
+  /** Null when the latest report couldn't be read or has too few figures to compare. */
+  from_year: number | null;
+  to_year: number | null;
+  small_school: boolean;
+  students_per_teacher: { first: number; latest: number } | null;
+  items: {
+    text: string;
+    caveat: string | null;
+    links: { anchor: string; label: string }[];
+  }[];
+  note: string;
+}
+
 export interface SchoolRecord {
   centre_code: string;
   name: string;
@@ -126,6 +141,7 @@ export interface SchoolRecord {
   source_dataset: string;
   source_resource_id: string;
   reports: ParsedReport[];
+  insights: Insights | null;
 }
 
 const schoolsByCode = new Map<string, SchoolRecord>();
