@@ -1,7 +1,7 @@
 {
   "source_url": "https://durongsouthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "7b5a95c47a4932b00f542a4fc34b4e86897950d9e99ac4c57ce3236ab8724f40",
-  "fetched_at": "2026-11-25T05:49:40.336395+00:00",
+  "fetched_at": "2026-12-27T13:51:09.889053+00:00",
   "centre_code": "1667",
   "school_name": "Durong South State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 3', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "10463 Mundubbera Durong Road Durong Via Kingaroy 4610",
     "phone": "(07) 4168 0259",
@@ -140,6 +138,14 @@
         12,
         12
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        3,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         87.5,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

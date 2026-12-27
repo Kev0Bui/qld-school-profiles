@@ -27,7 +27,7 @@
     {
       "source_url": "https://yulebass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "66d858287dac6b4469b8a683d9b5a4a254da55702d1ab7ed4e0703c21bf49e27",
-      "fetched_at": "2026-11-25T07:19:35.779485+00:00",
+      "fetched_at": "2026-12-27T15:18:32.586912+00:00",
       "centre_code": "372",
       "school_name": "Yuleba State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Perry Street Yuleba 4427",
         "phone": "(07) 4623 5100",
@@ -166,6 +164,14 @@
             16,
             11
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            12
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             60.0,
             80.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://yulebass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c76bbe441a0e4442833bf3409fb3fa30c3ac7860bfbea0fc7d1dd99aab64fd90",
-      "fetched_at": "2026-11-25T07:19:38.036432+00:00",
+      "fetched_at": "2026-12-27T15:18:34.733214+00:00",
       "centre_code": "372",
       "school_name": "Yuleba State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Perry Street Yuleba 4427",
         "phone": "(07) 4629 9444",
@@ -802,6 +806,14 @@
             16,
             11,
             23
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            12,
+            null
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             50.0,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://yulebass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0ca7038b2258809fe64f0291b4808d734e3136ca69d94c88b4c5a7446e37c12d",
-      "fetched_at": "2026-11-25T07:19:38.934943+00:00",
+      "fetched_at": "2026-12-27T15:18:35.591011+00:00",
       "centre_code": "372",
       "school_name": "Yuleba State School",
       "year": 2025,
@@ -1310,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "9-17 Perry Street Yuleba 4427",
         "phone": "(07) 4629 9444",
@@ -1439,6 +1449,14 @@
             11,
             23,
             15
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            12,
+            null,
+            null
           ]
         }
       ],
@@ -1691,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1984,6 +2002,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

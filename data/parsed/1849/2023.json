@@ -1,7 +1,7 @@
 {
   "source_url": "https://hannafordss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "511bcf2c590cd4438ba5a87ca986281b2d0b2ec97443b25994755e879130b794",
-  "fetched_at": "2026-11-25T06:04:10.695895+00:00",
+  "fetched_at": "2026-12-27T14:05:00.369449+00:00",
   "centre_code": "1849",
   "school_name": "Hannaford State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 11', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "c/- Post Office Hannaford 4406",
     "phone": "(07) 4665 9239",
@@ -140,6 +138,14 @@
         9,
         17
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        11,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         null,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

@@ -1,7 +1,7 @@
 {
   "source_url": "https://kilcumminss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "2e5cd44439f07bd8a230eb246d8d893c45b63b1d2b452cc4cb0780754685d0e3",
-  "fetched_at": "2026-11-25T06:15:35.199431+00:00",
+  "fetched_at": "2026-12-27T14:15:33.390507+00:00",
   "centre_code": "787",
   "school_name": "Kilcummin State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 20', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Mail Service 605 via Clermont 4721",
     "phone": "(07) 4983 5178",
@@ -140,6 +138,14 @@
         22,
         13
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
+        null,
+        20
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         71.4,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

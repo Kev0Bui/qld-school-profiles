@@ -27,7 +27,7 @@
     {
       "source_url": "https://millaamillaass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "df1a405a47da30e282daff922fa1b2328ab28f7fd6fd41d2e3936f4f9a024e72",
-      "fetched_at": "2026-11-25T06:27:58.862488+00:00",
+      "fetched_at": "2026-12-27T14:27:12.941221+00:00",
       "centre_code": "771",
       "school_name": "Millaa Millaa State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.9,
             85.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://millaamillaass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e71d0ffe921bab9796e47a929eb0aa03c8445f58e03bdfb500a8c89575cb3eda",
-      "fetched_at": "2026-11-25T06:28:00.838590+00:00",
+      "fetched_at": "2026-12-27T14:27:14.950415+00:00",
       "centre_code": "771",
       "school_name": "Millaa Millaa State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://millaamillaass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a09f358a703e19a872fba2e83e38363834c5712f6c96b6f0d459d168a2341350",
-      "fetched_at": "2026-11-25T06:28:01.670428+00:00",
+      "fetched_at": "2026-12-27T14:27:15.811650+00:00",
       "centre_code": "771",
       "school_name": "Millaa Millaa State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12 16', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 31 Millaa Millaa 4886",
         "phone": "(07) 4097 2167",
@@ -1451,6 +1449,14 @@
             18,
             14,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            12,
+            16,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1986,6 +1992,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

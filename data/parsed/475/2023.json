@@ -1,7 +1,7 @@
 {
   "source_url": "https://scottvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "edc946d68be88fcff81a95b8662031c8d40d53f58b4d8071f3781bf02b13a0a0",
-  "fetched_at": "2026-11-25T06:55:17.336765+00:00",
+  "fetched_at": "2026-12-27T14:52:55.700851+00:00",
   "centre_code": "475",
   "school_name": "Scottville State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 20 18', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "21 Eleventh Avenue Collinsville 4804",
     "phone": "(07) 4785 5288",
@@ -140,6 +138,14 @@
         13,
         14
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        20,
+        18,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         85.7,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         66.7,

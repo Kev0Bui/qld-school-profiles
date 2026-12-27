@@ -27,7 +27,7 @@
     {
       "source_url": "https://foxwellssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "bebe4bbaff9c56529563ed1445d9cb9ab30e971b9d5ca04530eda690002eb7b7",
-      "fetched_at": "2026-11-25T05:56:05.193174+00:00",
+      "fetched_at": "2026-12-27T13:57:09.087306+00:00",
       "centre_code": "A788",
       "school_name": "Foxwell State Secondary College",
       "year": 2023,
@@ -183,8 +183,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.4,
             88.1,
@@ -376,7 +376,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.1,
@@ -607,7 +607,7 @@
     {
       "source_url": "https://foxwellssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "fee97c29ecf9eac132946f1130e0903f4e7c442f158ae159326cd756eb14a554",
-      "fetched_at": "2026-11-25T05:56:07.582234+00:00",
+      "fetched_at": "2026-12-27T13:57:11.317719+00:00",
       "centre_code": "A788",
       "school_name": "Foxwell State Secondary College",
       "year": 2024,
@@ -616,10 +616,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 11 \u2013 Year 12 19', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "282 Foxwell Rd Coomera PO Box 604 Upper Coomera 4209",
         "phone": "(07) 5555 3333",
@@ -719,6 +717,14 @@
             24,
             25,
             24
+          ]
+        },
+        {
+          "phase_range": "Year 11 \u2013 Year 12",
+          "values": [
+            null,
+            null,
+            19
           ]
         }
       ],
@@ -971,7 +977,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.1,
@@ -1210,7 +1216,7 @@
     {
       "source_url": "https://foxwellssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "899318aa2d43e1a119c996cd31d37073767eeae37d1b0c45a1e043bbbaa03df2",
-      "fetched_at": "2026-11-25T05:56:08.814296+00:00",
+      "fetched_at": "2026-12-27T13:57:12.460266+00:00",
       "centre_code": "A788",
       "school_name": "Foxwell State Secondary College",
       "year": 2025,
@@ -1219,10 +1225,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 11 \u2013 Year 12 19 19', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 604 Upper Coomera 4209",
         "phone": "(07) 5555 3333",
@@ -1335,6 +1339,14 @@
             25,
             24,
             24
+          ]
+        },
+        {
+          "phase_range": "Year 11 \u2013 Year 12",
+          "values": [
+            null,
+            19,
+            19
           ]
         }
       ],
@@ -1587,7 +1599,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.5,
@@ -1871,6 +1883,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

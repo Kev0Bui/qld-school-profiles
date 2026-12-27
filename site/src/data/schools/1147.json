@@ -27,7 +27,7 @@
     {
       "source_url": "https://wheatvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "bb70ab90784a4e4e3a088a662effa98bf8e52bcdb52521b81ea7c6c234427924",
-      "fetched_at": "2026-11-25T07:13:08.889384+00:00",
+      "fetched_at": "2026-12-27T15:11:42.206977+00:00",
       "centre_code": "1147",
       "school_name": "Wheatvale State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.6,
             77.8,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://wheatvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "97eac09515a62c59f9192572a0aeaba1db4bf34a2ac0c79bedcc158461741473",
-      "fetched_at": "2026-11-25T07:13:11.107930+00:00",
+      "fetched_at": "2026-12-27T15:11:44.323446+00:00",
       "centre_code": "1147",
       "school_name": "Wheatvale State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://wheatvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "7b0c2fdc815433f1bab1d1c4c41710160ce17ad49d606d3a5a81aa2b451918ac",
-      "fetched_at": "2026-11-25T07:13:11.997092+00:00",
+      "fetched_at": "2026-12-27T15:11:45.215272+00:00",
       "centre_code": "1147",
       "school_name": "Wheatvale State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 13 12', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "4194 Leyburn Cunningham Road Wheatvale via Warwick 4370",
         "phone": "(07) 4667 4786",
@@ -1451,6 +1449,14 @@
             18,
             18,
             19
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            13,
+            12,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1980,6 +1986,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

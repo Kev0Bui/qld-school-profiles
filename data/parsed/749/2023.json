@@ -1,19 +1,18 @@
 {
   "source_url": "https://giveldass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "2c7a70978bf1b732850e0f4fcb85c0131258fb47fce484ec2aa37552c3851cab",
-  "fetched_at": "2026-11-25T05:57:53.198983+00:00",
+  "fetched_at": "2026-12-27T13:58:47.316683+00:00",
   "centre_code": "749",
   "school_name": "Givelda State School",
   "year": 2023,
-  "census_years": [],
+  "census_years": [
+    2021,
+    2022,
+    2023
+  ],
   "parse_status": "failed",
   "parse_issues": [
-    "census_years: no year triple near Table 1",
-    "enrolments: census_years not detected; can't align columns",
-    "sda: no data rows parsed",
-    "workforce: census_years not detected; can't align columns",
-    "overall_attendance: data row not found",
-    "attendance_by_year: census_years not detected"
+    "workforce: Table 7 year-header row not found on any page"
   ],
   "contact": {
     "postal_address": "754 Pine Creek Road Pine Creek 4670",

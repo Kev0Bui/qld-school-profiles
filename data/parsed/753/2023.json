@@ -1,7 +1,7 @@
 {
   "source_url": "https://kindonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "cc5f59efa351e165db2f5d9c6667960afc8d6f61f93dff79617c71a93e935f6e",
-  "fetched_at": "2026-11-25T06:16:09.828841+00:00",
+  "fetched_at": "2026-12-27T14:16:03.922749+00:00",
   "centre_code": "753",
   "school_name": "Kindon State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 1', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Gore Highway via Goondiwindi 4390",
     "phone": "(07) 4675 4142",
@@ -127,6 +125,14 @@
         8,
         8
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        1,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -185,8 +191,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         null,
         66.7,
@@ -269,7 +275,7 @@
   "student_survey": [],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

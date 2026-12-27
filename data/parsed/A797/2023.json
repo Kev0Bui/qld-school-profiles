@@ -1,7 +1,7 @@
 {
   "source_url": "https://ripleyvalleyssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "0979dedaf7786f176c9e16512cad2a8ad6fcfdd17924c23c4015f97609968f4d",
-  "fetched_at": "2026-11-25T06:51:48.342727+00:00",
+  "fetched_at": "2026-12-27T14:49:19.559084+00:00",
   "centre_code": "A797",
   "school_name": "Ripley Valley State Secondary College",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 11 – Year 12 17', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 4852 Springfield 4300",
     "phone": "(07) 3819 5333",
@@ -114,6 +112,14 @@
         25,
         24
       ]
+    },
+    {
+      "phase_range": "Year 11 – Year 12",
+      "values": [
+        null,
+        null,
+        17
+      ]
     }
   ],
   "parent_survey": [
@@ -172,8 +178,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         78.8,
         86.2,
@@ -365,7 +371,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         78.6,

@@ -1,7 +1,7 @@
 {
   "source_url": "https://lockhartss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "58f5334b9e5c2b5824dcf899b4f7e7966e5ea217bd0255143e8f703a4a5dcd16",
-  "fetched_at": "2026-11-25T06:19:47.052657+00:00",
+  "fetched_at": "2026-12-27T14:19:19.488406+00:00",
   "centre_code": "505",
   "school_name": "Lockhart State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 11 – Year 12 5', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "c/- Post Office Lockhart 4892",
     "phone": "(07) 4083 3888",
@@ -225,6 +223,14 @@
         12,
         22,
         14
+      ]
+    },
+    {
+      "phase_range": "Year 11 – Year 12",
+      "values": [
+        5,
+        null,
+        null
       ]
     }
   ],
@@ -477,7 +483,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         88.9,

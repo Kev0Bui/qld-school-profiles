@@ -1,7 +1,7 @@
 {
   "source_url": "https://kentvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "60d2a76c32360e4f73bf5720bb2f6428e12c96f5b63b782dd25f92ab254bf5fc",
-  "fetched_at": "2026-11-25T06:14:59.653358+00:00",
+  "fetched_at": "2026-12-27T14:15:00.531565+00:00",
   "centre_code": "710",
   "school_name": "Kentville State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 24', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "MS 546 Forest Hill 4342",
     "phone": "(07) 5411 5111",
@@ -140,6 +138,14 @@
         21,
         16
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        24,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         94.7,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

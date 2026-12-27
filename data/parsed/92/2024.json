@@ -1,7 +1,7 @@
 {
   "source_url": "https://rollestonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "9382695c26d40968cb3edb065e9fb47cb310e0b3c45b6085f1e31adaee1c8086",
-  "fetched_at": "2026-11-25T06:53:14.128765+00:00",
+  "fetched_at": "2026-12-27T14:50:42.845476+00:00",
   "centre_code": "92",
   "school_name": "Rolleston State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 17 14', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "16 Warrijo Street Rolleston 4702",
     "phone": "(07) 4988 9333",
@@ -138,6 +136,14 @@
       "values": [
         12,
         14,
+        14
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        17,
+        null,
         14
       ]
     }
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

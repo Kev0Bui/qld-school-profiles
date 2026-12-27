@@ -1,7 +1,7 @@
 {
   "source_url": "https://kulpss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "956c849e05e36b6604c5926a10ffb3b2f0251523e217801bda5510830aeffba8",
-  "fetched_at": "2026-11-25T06:17:40.990187+00:00",
+  "fetched_at": "2026-12-27T14:17:26.123978+00:00",
   "centre_code": "1472",
   "school_name": "Kulpi State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 4 5', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "MS 1945 Peranga 4352",
     "phone": "(07) 4692 8239",
@@ -137,6 +135,14 @@
       "phase_range": "Prep – Year 3",
       "values": [
         15,
+        4,
+        5
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
         4,
         5
       ]
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         33.3,

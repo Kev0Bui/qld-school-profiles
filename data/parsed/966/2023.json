@@ -1,7 +1,7 @@
 {
   "source_url": "https://baupless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "433376526aa17d2fd73c00d6dc0bdd3f7ee0ba6c59621199d8eb11ade84c19c2",
-  "fetched_at": "2026-11-25T05:22:00.505048+00:00",
+  "fetched_at": "2026-12-27T13:25:25.815932+00:00",
   "centre_code": "966",
   "school_name": "Bauple State School",
   "year": 2023,
@@ -10,11 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Prep – Year 3 19 26', got 2",
-    "class_sizes: no data rows parsed"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "44 Forestry Road Bauple 4650",
     "phone": "(07) 4193 8222",
@@ -133,7 +130,16 @@
       ]
     }
   ],
-  "class_sizes": [],
+  "class_sizes": [
+    {
+      "phase_range": "Prep – Year 3",
+      "values": [
+        19,
+        26,
+        null
+      ]
+    }
+  ],
   "parent_survey": [
     {
       "statement": "This is a good school.",
@@ -190,8 +196,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         null,
         80.0,
@@ -383,7 +389,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

@@ -27,7 +27,7 @@
     {
       "source_url": "https://woorabindass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "424d97bed124ff2555c397dc5ed39c33923770be8e1a035d4f8eb1e3421ce7f7",
-      "fetched_at": "2026-11-25T07:16:51.464995+00:00",
+      "fetched_at": "2026-12-27T15:15:39.089915+00:00",
       "centre_code": "617",
       "school_name": "Woorabinda State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.0,
             null,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://woorabindass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9575b1f0e331c680cc9ebcb293758aa66227be678a6f94f4f5981f930450abde",
-      "fetched_at": "2026-11-25T07:16:53.583959+00:00",
+      "fetched_at": "2026-12-27T15:15:41.124625+00:00",
       "centre_code": "617",
       "school_name": "Woorabinda State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://woorabindass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cbbfe02df946804592ddfe64e6437019435751ec28b2e2acac43df0c246cf74b",
-      "fetched_at": "2026-11-25T07:16:54.325176+00:00",
+      "fetched_at": "2026-12-27T15:15:42.113621+00:00",
       "centre_code": "617",
       "school_name": "Woorabinda State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 19', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Carbine Street Woorabinda 4713",
         "phone": "(07) 4913 2222",
@@ -1451,6 +1449,14 @@
             18,
             19,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            22,
+            19,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -1993,6 +1999,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }
