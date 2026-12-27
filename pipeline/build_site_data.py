@@ -126,6 +126,7 @@ def _pct(n: int, d: int) -> str:
 _ISSUE_PATTERNS: tuple[tuple[str, str], ...] = (
     ("pdf open failed", "pdf_open_failed"),
     ("cached PDF missing", "pdf_cache_missing"),
+    ("layout:", "non_standard_layout"),
     ("census_years", "census_years_detection"),
     ("enrolments", "enrolments_table"),
     ("class size", "class_sizes_table"),
@@ -318,6 +319,8 @@ def build_coverage_md() -> Path:
     lines.append("")
     lines.append("- `class_sizes` — `\"Class size data is not available for this school.\"` (special schools, some P-12s).")
     lines.append("- `parent_survey` / `student_survey` / `staff_survey` — `\"Survey data is not available for this school.\"` (tiny schools, special schools).")
+    lines.append("- `enrolments`, `sda`, `overall_attendance`, `attendance_by_year_level` — the same sentence for each (schools with no students, or whose students are enrolled elsewhere).")
+    lines.append("- Any cell can be `null` where the report has no column for that year, because the school had no students then.")
     lines.append("- Any survey cell can be `null` where the PDF shows `DW` (data withheld — small cohort).")
     lines.append("- Enrolment / workforce / year-level attendance cells can be `null` where the PDF leaves the cell visually blank (small-school privacy / zero counts).")
     lines.append("- `workforce.indigenous` values can be the string `\"<5\"` when the Department suppresses counts under 5.")

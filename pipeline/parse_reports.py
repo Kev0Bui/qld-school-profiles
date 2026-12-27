@@ -20,6 +20,7 @@ from pipeline.config import DATA_DIR, REPO_ROOT
 from pipeline.models import ParsedReport
 from pipeline.parsers import (
     detect_census_years,
+    has_numbered_tables,
     parse_attendance_by_year_positional,
     parse_class_sizes,
     parse_contact,
@@ -89,6 +90,14 @@ def parse_one(
             text = page.extract_text() or ""
             lines.extend(text.splitlines())
 
+        if not has_numbered_tables(lines):
+            report.parse_status = "failed"
+            report.parse_issues.append(
+                "layout: not the department's report template (no numbered tables); "
+                "figures not read"
+            )
+            return report
+
         years, reason = detect_census_years(lines)
         if not years:
             report.parse_issues.append(f"census_years: {reason}")
@@ -107,39 +116,45 @@ def parse_one(
         report.contact = contact
         report.parse_issues.extend(c_issues)
 
-        enrolments, en_issues = parse_enrolments_positional(pdf, report.census_years)
+        enrolments, en_issues = parse_enrolments_positional(
+            lines, pdf, report.census_years
+        )
         report.enrolments = enrolments
         report.parse_issues.extend(en_issues)
 
-        class_sizes, cs_issues = parse_class_sizes(lines)
+        class_sizes, cs_issues = parse_class_sizes(lines, pdf, report.census_years)
         report.class_sizes = class_sizes
         report.parse_issues.extend(cs_issues)
 
-        parent_survey, p_issues = parse_parent_survey(lines)
+        parent_survey, p_issues = parse_parent_survey(lines, pdf, report.census_years)
         report.parent_survey = parent_survey
         report.parse_issues.extend(p_issues)
 
-        student_survey, st_issues = parse_student_survey(lines)
+        student_survey, st_issues = parse_student_survey(lines, pdf, report.census_years)
         report.student_survey = student_survey
         report.parse_issues.extend(st_issues)
 
-        staff_survey, sf_issues = parse_staff_survey(lines)
+        staff_survey, sf_issues = parse_staff_survey(lines, pdf, report.census_years)
         report.staff_survey = staff_survey
         report.parse_issues.extend(sf_issues)
 
-        sda, sda_issues = parse_sda(lines)
+        sda, sda_issues = parse_sda(lines, pdf, report.census_years)
         report.sda = sda
         report.parse_issues.extend(sda_issues)
 
-        workforce, wf_issues = parse_workforce_positional(pdf, report.census_years)
+        workforce, wf_issues = parse_workforce_positional(
+            lines, pdf, report.census_years
+        )
         report.workforce = workforce
         report.parse_issues.extend(wf_issues)
 
-        overall, oa_issues = parse_overall_attendance(lines)
+        overall, oa_issues = parse_overall_attendance(lines, pdf, report.census_years)
         report.overall_attendance = overall
         report.parse_issues.extend(oa_issues)
 
-        att, att_issues = parse_attendance_by_year_positional(pdf, report.census_years)
+        att, att_issues = parse_attendance_by_year_positional(
+            lines, pdf, report.census_years
+        )
         report.attendance_by_year_level = att
         report.parse_issues.extend(att_issues)
     finally:
@@ -153,7 +168,9 @@ def parse_one(
             and not report.parent_survey
             and not report.workforce
         )
-        report.parse_status = "failed" if core_empty else "partial"
+        # Without its years, nothing in the report can be labelled on the site.
+        unusable = core_empty or not report.census_years
+        report.parse_status = "failed" if unusable else "partial"
     else:
         report.parse_status = "ok"
 
