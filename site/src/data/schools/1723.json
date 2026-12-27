@@ -2244,5 +2244,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 6.3,
+      "latest": 5.7
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 87% in 2023 to 91% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 70.6% in 2023 to 91.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school gives me opportunities to do interesting things\u201d fell from 94.1% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 7 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

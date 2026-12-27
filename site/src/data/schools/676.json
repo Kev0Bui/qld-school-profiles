@@ -2222,5 +2222,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.7,
+      "latest": 10.9
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d rose from 48.1% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 53.3% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+  }
 }

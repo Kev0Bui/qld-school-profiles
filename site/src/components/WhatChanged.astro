@@ -1,0 +1,64 @@
+---
+import type { Insights } from "../data/schools";
+
+export interface Props {
+  insights: Insights;
+}
+
+const { insights } = Astro.props;
+const { from_year, to_year, items, note } = insights;
+---
+
+<section class="card" aria-labelledby="changed-heading">
+  <h2 id="changed-heading">
+    {from_year ? `What changed, ${from_year} to ${to_year}` : "What changed"}
+  </h2>
+  {items.length > 0 && (
+    <>
+      <p class="explainer">
+        The biggest shifts in this school's own figures. They show what moved,
+        not why, and they don't compare it with other schools.
+      </p>
+      <ul>
+        {items.map((item) => (
+          <li>
+            {item.text}
+            {item.caveat && <span class="caveat">{item.caveat}</span>}
+            <span class="links">
+              See{" "}
+              {item.links.map((link, i) => (
+                <>{i > 0 && ", "}<a href={`#${link.anchor}`}>{link.label}</a></>
+              ))}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </>
+  )}
+  {from_year && items.length === 0 && (
+    <p>
+      There are no changes to list. Small shifts, and swings in very small
+      groups of students, are left out. The charts below show every year.
+    </p>
+  )}
+  <p class="explainer note">{note}</p>
+</section>
+
+<style>
+  ul {
+    margin: 0 0 0.75rem;
+    padding-left: 1.25rem;
+  }
+  li + li {
+    margin-top: 0.75rem;
+  }
+  .caveat,
+  .links {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--fg-muted);
+  }
+  .note {
+    margin-bottom: 0;
+  }
+</style>

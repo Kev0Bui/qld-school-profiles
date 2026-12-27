@@ -23,6 +23,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from pipeline.config import DATA_DIR, REPO_ROOT
+from pipeline.insights import build_insights
 
 log = logging.getLogger("pipeline.build_site_data")
 
@@ -75,6 +76,9 @@ def build() -> dict:
             **school,
             "slug": slugify(school["name"]),
             "reports": reports,
+            "insights": (
+                build_insights(max(reports, key=lambda r: r["year"])) if reports else None
+            ),
         }
         out = SITE_SCHOOLS_DIR / f"{school['centre_code']}.json"
         out.write_text(json.dumps(record, indent=2))
