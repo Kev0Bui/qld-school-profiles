@@ -9,6 +9,11 @@ export interface Props {
 const { school } = Astro.props;
 const reports: ParsedReport[] = school.reports ?? [];
 const directorySource = sources.datasets["state-and-non-state-school-details"];
+// Newer state schools aren't in the main directory file. Their details come from
+// the Queensland Schools Directory, and their map point from the location files.
+const isNewerSchool = school.source_dataset === "queensland-schools-directory";
+const schoolsDirectory = sources.datasets["queensland-schools-directory"];
+const locations = sources.datasets["queensland-state-schools-geographic-information"];
 ---
 
 <section class="card" aria-labelledby="sources-heading">
@@ -20,14 +25,31 @@ const directorySource = sources.datasets["state-and-non-state-school-details"];
   </p>
 
   <h3>Directory</h3>
-  <ul>
-    <li>
-      {directorySource?.dataset_title ?? "State and non-state school details"} —
-      <a href={directorySource?.url ?? "#"}>Queensland Open Data Portal</a>{" "}
-      ({directorySource?.license_title ?? directorySource?.license_id ?? "CC BY"},
-      data dated {directorySource?.last_modified?.slice(0, 10) ?? "unknown"}).
-    </li>
-  </ul>
+  {isNewerSchool ? (
+    <ul>
+      <li>
+        School details —{" "}
+        <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>{" "}
+        ({schoolsDirectory?.license_title},
+        read on {schoolsDirectory?.fetched_at?.slice(0, 10)}).
+      </li>
+      <li>
+        Map location — {locations?.dataset_title},{" "}
+        <a href={locations?.url}>Queensland Open Data Portal</a>{" "}
+        ({locations?.license_title},
+        data dated {locations?.last_modified?.slice(0, 10)}).
+      </li>
+    </ul>
+  ) : (
+    <ul>
+      <li>
+        {directorySource?.dataset_title ?? "State and non-state school details"} —
+        <a href={directorySource?.url ?? "#"}>Queensland Open Data Portal</a>{" "}
+        ({directorySource?.license_title ?? directorySource?.license_id ?? "CC BY"},
+        data dated {directorySource?.last_modified?.slice(0, 10) ?? "unknown"}).
+      </li>
+    </ul>
+  )}
 
   {reports.length > 0 && (
     <>
@@ -49,7 +71,7 @@ const directorySource = sources.datasets["state-and-non-state-school-details"];
         Department of Education publications are licensed{" "}
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{" "}
         under the{" "}
-        <a href="https://education.qld.gov.au/copyright">
+        <a href="https://qed.qld.gov.au/copyright-statement">
           Department's copyright policy
         </a>
         , unless noted otherwise on the document.

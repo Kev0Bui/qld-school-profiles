@@ -1,15 +1,15 @@
 # Parser coverage
 
-Generated 2026-11-25 07:34 UTC from 3702 parsed state school annual reports.
+Generated 2026-12-27 13:44 UTC from 3744 parsed state school annual reports.
 
 ## Parse status by year
 
 | Year | ok | partial | failed | total |
 |---:|---:|---:|---:|---:|
-| 2023 | 1100 | 115 | 8 | 1223 |
-| 2024 | 1114 | 111 | 11 | 1236 |
-| 2025 | 1123 | 107 | 13 | 1243 |
-| **All** | **3337** | **333** | **32** | **3702** |
+| 2023 | 1112 | 115 | 8 | 1235 |
+| 2024 | 1127 | 112 | 11 | 1250 |
+| 2025 | 1139 | 107 | 13 | 1259 |
+| **All** | **3378** | **334** | **32** | **3744** |
 
 ## Field fill rate
 
@@ -17,22 +17,22 @@ Percentage of reports where the field has at least one non-null, non-empty value
 
 | Field | Fill rate |
 |---|---:|
-| `contact.postal_address` | 100% (3698/3702) |
-| `contact.phone` | 100% (3694/3702) |
-| `contact.email` | 100% (3698/3702) |
-| `contact.website` | 100% (3698/3702) |
-| `school_context.coeducational_or_single_sex` | 100% (3698/3702) |
-| `school_context.independent_public_school` | 100% (3698/3702) |
-| `school_context.year_levels_offered` | 100% (3698/3702) |
-| `enrolments (any row)` | 99% (3667/3702) |
-| `class_sizes (any row) †` | 94% (3498/3702) |
-| `parent_survey (any item) †` | 97% (3581/3702) |
-| `student_survey (any item) †` | 91% (3379/3702) |
-| `staff_survey (any item) †` | 99% (3649/3702) |
-| `sda (any row)` | 99% (3660/3702) |
-| `workforce (any row)` | 99% (3668/3702) |
-| `overall_attendance` | 98% (3633/3702) |
-| `attendance_by_year_level (any row)` | 98% (3639/3702) |
+| `contact.postal_address` | 100% (3740/3744) |
+| `contact.phone` | 100% (3736/3744) |
+| `contact.email` | 100% (3740/3744) |
+| `contact.website` | 100% (3740/3744) |
+| `school_context.coeducational_or_single_sex` | 100% (3740/3744) |
+| `school_context.independent_public_school` | 100% (3740/3744) |
+| `school_context.year_levels_offered` | 100% (3740/3744) |
+| `enrolments (any row)` | 99% (3709/3744) |
+| `class_sizes (any row) †` | 94% (3534/3744) |
+| `parent_survey (any item) †` | 97% (3623/3744) |
+| `student_survey (any item) †` | 91% (3414/3744) |
+| `staff_survey (any item) †` | 99% (3691/3744) |
+| `sda (any row)` | 99% (3702/3744) |
+| `workforce (any row)` | 99% (3710/3744) |
+| `overall_attendance` | 98% (3675/3744) |
+| `attendance_by_year_level (any row)` | 98% (3681/3744) |
 
 ## Per-school summary
 
@@ -1231,6 +1231,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `9324` | Pumicestone State School | ok | ok | ok |
 | `933` | Stonehenge State School | ok | ok | ok |
 | `9331` | Pimpama State Primary College | ok | ok | ok |
+| `9334` | Gainsborough State School | ok | ok | ok |
 | `9339` | Griffin State School | ok | ok | ok |
 | `934` | Dunkeld State School | ok | ok | ok |
 | `9340` | Highfields State Secondary College | ok | ok | ok |
@@ -1281,11 +1282,26 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `A789` | Yarrabilba State Secondary College | partial | partial | ok |
 | `A790` | Ripley Valley State School | ok | ok | ok |
 | `A791` | Lee Street State Special School | ok | ok | ok |
+| `A792` | Brisbane South State Secondary College | ok | ok | ok |
 | `A797` | Ripley Valley State Secondary College | partial | partial | ok |
+| `A905` | Palmview State Special School | ok | ok | ok |
+| `A906` | Palmview State Secondary College | ok | ok | ok |
+| `A907` | Palmview State Primary School | ok | ok | ok |
+| `A908` | Baringa State Secondary College | ok | ok | ok |
+| `A918` | Woogaroo Creek State School | ok | ok | ok |
+| `B016` | Coomera State Special School | ok | ok | ok |
+| `B017` | Everleigh State School | ok | ok | ok |
+| `B018` | Nirimba State Primary School | ok | ok | ok |
+| `B118` | Ripley Central State School | ok | partial | ok |
+| `B119` | South Rock State School | ok | ok | ok |
+| `B260` | Bellbird Park State School | — | ok | ok |
+| `B261` | Scenic Shores State School | — | ok | ok |
+| `B421` | Collingwood Park State Secondary College | — | — | ok |
+| `B422` | Corymbia State School | — | — | ok |
 
 ## Failures grouped by cause
 
-365 reports with issues, 674 issues total.
+366 reports with issues, 675 issues total.
 
 | Cause | Count | Examples |
 |---|---:|---|
@@ -1293,7 +1309,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | census_years_detection | 132 | `1129 2023: census_years: no year triple near Table 1`<br />`1129 2023: enrolments: census_years not detected; can't align columns`<br />`1129 2023: workforce: census_years not detected; can't align columns` |
 | attendance_table | 99 | `3605 2023: overall_attendance: data row not found`<br />`3605 2023: attendance_by_year: Table 9 year-header row not found`<br />`2294 2023: overall_attendance: data row not found` |
 | sda_table | 70 | `1508 2023: sda: expected 3 numeric cells in 'Short suspension 0', got 1`<br />`1508 2023: sda: expected 3 numeric cells in 'Long suspension 0', got 1`<br />`1508 2023: sda: expected 3 numeric cells in 'Exclusion 0', got 1` |
-| other | 19 | `1508 2023: survey Table 3: no data rows parsed`<br />`1508 2023: survey Table 4: no data rows parsed`<br />`1508 2023: survey Table 5: no data rows parsed` |
+| other | 20 | `1508 2023: survey Table 3: no data rows parsed`<br />`1508 2023: survey Table 4: no data rows parsed`<br />`1508 2023: survey Table 5: no data rows parsed` |
 | student_survey_table | 12 | `1508 2023: overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 87% 84% DW', got 2`<br />`2055 2023: survey: Table 4 (Student Survey) heading not found`<br />`418 2023: overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 92%', got 1` |
 | school_context_block | 12 | `2055 2023: school_context: coeducational line not found`<br />`2055 2023: school_context: Independent Public School line not found`<br />`2055 2023: school_context: year levels offered line not found` |
 | contact_block | 4 | `2055 2023: contact: section heading not found`<br />`5727 2023: contact: section heading not found`<br />`2055 2024: contact: section heading not found` |
@@ -1308,6 +1324,8 @@ These sections can appear with `[]` and no `parse_issues`. The parser detects th
 
 - `class_sizes` — `"Class size data is not available for this school."` (special schools, some P-12s).
 - `parent_survey` / `student_survey` / `staff_survey` — `"Survey data is not available for this school."` (tiny schools, special schools).
+- `enrolments`, `sda`, `overall_attendance`, `attendance_by_year_level` — the same sentence for each (schools with no students, or whose students are enrolled elsewhere).
+- Any cell can be `null` where the report has no column for that year, because the school had no students then.
 - Any survey cell can be `null` where the PDF shows `DW` (data withheld — small cohort).
 - Enrolment / workforce / year-level attendance cells can be `null` where the PDF leaves the cell visually blank (small-school privacy / zero counts).
 - `workforce.indigenous` values can be the string `"<5"` when the Department suppresses counts under 5.

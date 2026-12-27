@@ -161,6 +161,7 @@ export const sources = sourcesJson as {
       dataset_title: string;
       url: string;
       last_modified: string | null;
+      fetched_at: string | null;
       license_id: string | null;
       license_title: string | null;
       license_url: string | null;

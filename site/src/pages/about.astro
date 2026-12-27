@@ -3,6 +3,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { sources } from "../data/schools";
 
 const directorySource = sources.datasets["state-and-non-state-school-details"];
+const schoolsDirectory = sources.datasets["queensland-schools-directory"];
+const locations = sources.datasets["queensland-state-schools-geographic-information"];
 ---
 
 <BaseLayout title="About — QLD School Profiles">
@@ -64,11 +66,20 @@ const directorySource = sources.datasets["state-and-non-state-school-details"];
         follows the latest resource the API returns.
       </li>
       <li>
+        State schools that opened after that file was made —{" "}
+        <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>{" "}
+        ({schoolsDirectory?.license_title}, read on{" "}
+        {schoolsDirectory?.fetched_at?.slice(0, 10)}) for their details, and{" "}
+        <a href={locations?.url}>{locations?.dataset_title}</a>{" "}
+        ({locations?.license_title}, data dated{" "}
+        {locations?.last_modified?.slice(0, 10)}) for their map locations.
+      </li>
+      <li>
         Annual reports — each school's own PDF, hosted on its <code>eq.edu.au</code>
         site. Department of Education publications are
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{" "}
         under the
-        <a href="https://education.qld.gov.au/copyright">Department's copyright policy</a>.
+        <a href="https://qed.qld.gov.au/copyright-statement">Department's copyright policy</a>.
       </li>
       <li>
         Map tiles —

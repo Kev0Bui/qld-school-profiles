@@ -10,6 +10,7 @@ export interface Props {
 const { title, description } = Astro.props;
 
 const directorySource = sources.datasets["state-and-non-state-school-details"];
+const locations = sources.datasets["queensland-state-schools-geographic-information"];
 const dataDate = directorySource?.last_modified
   ? new Date(directorySource.last_modified).toISOString().slice(0, 10)
   : null;
@@ -52,7 +53,15 @@ const dataDate = directorySource?.last_modified
             School directory from the
             <a href={directorySource.url}>Queensland Open Data Portal</a>
             ({directorySource.license_title ?? directorySource.license_id ?? "CC BY"},
-            data dated {dataDate ?? "unknown"}).
+            data dated {dataDate ?? "unknown"}).{" "}
+            {locations && (
+              <>
+                Newer state schools from the{" "}
+                <a href={sources.datasets["queensland-schools-directory"]?.url}>Queensland Schools Directory</a>{" "}
+                and the portal's <a href={locations.url}>state school location files</a>{" "}
+                ({locations.license_title}, data dated {locations.last_modified?.slice(0, 10)}).
+              </>
+            )}
           </p>
         )}
         <p>
