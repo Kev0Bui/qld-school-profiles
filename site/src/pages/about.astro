@@ -4,7 +4,6 @@ import { sources } from "../data/schools";
 
 const directorySource = sources.datasets["state-and-non-state-school-details"];
 const schoolsDirectory = sources.datasets["queensland-schools-directory"];
-const locations = sources.datasets["queensland-state-schools-geographic-information"];
 ---
 
 <BaseLayout title="About — QLD School Profiles">
@@ -21,7 +20,7 @@ const locations = sources.datasets["queensland-state-schools-geographic-informat
       <li>
         Directory details for every Queensland school — name, sector, phase,
         address, website, and location — from the
-        {directorySource?.dataset_title ?? "Queensland Open Data Portal"}.
+        Department of Education and the Queensland Open Data Portal.
       </li>
       <li>
         For Queensland <strong>state schools</strong>, three years of trends
@@ -58,21 +57,19 @@ const locations = sources.datasets["queensland-state-schools-geographic-informat
     <h2>Sources</h2>
     <ul>
       <li>
-        School directory —
-        <a href={directorySource?.url ?? "#"}>Queensland Open Data Portal</a>,{" "}
-        {directorySource?.license_title ?? directorySource?.license_id}, data
-        dated {directorySource?.last_modified?.slice(0, 10) ?? "unknown"}.
-        Resources on the portal are refreshed from time to time, and this site
-        follows the latest resource the API returns.
+        State school details —{" "}
+        <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>,{" "}
+        {schoolsDirectory?.license_title}, read on{" "}
+        {schoolsDirectory?.fetched_at?.slice(0, 10)}. This is the Department of
+        Education's own current list.
       </li>
       <li>
-        State schools that opened after that file was made —{" "}
-        <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>{" "}
-        ({schoolsDirectory?.license_title}, read on{" "}
-        {schoolsDirectory?.fetched_at?.slice(0, 10)}) for their details, and{" "}
-        <a href={locations?.url}>{locations?.dataset_title}</a>{" "}
-        ({locations?.license_title}, data dated{" "}
-        {locations?.last_modified?.slice(0, 10)}) for their map locations.
+        Catholic and independent school details —{" "}
+        <a href={directorySource?.url ?? "#"}>Queensland Open Data Portal</a>,{" "}
+        {directorySource?.license_title ?? directorySource?.license_id}, data
+        dated {directorySource?.last_modified?.slice(0, 10) ?? "unknown"}. This
+        file is several years old, so newer schools may be missing and some
+        details, such as regions, may have changed.
       </li>
       <li>
         Annual reports — each school's own PDF, hosted on its <code>eq.edu.au</code>

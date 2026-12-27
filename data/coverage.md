@@ -1,15 +1,15 @@
 # Parser coverage
 
-Generated 2026-12-27 13:44 UTC from 3744 parsed state school annual reports.
+Generated 2026-12-27 13:53 UTC from 3756 parsed state school annual reports.
 
 ## Parse status by year
 
 | Year | ok | partial | failed | total |
 |---:|---:|---:|---:|---:|
-| 2023 | 1112 | 115 | 8 | 1235 |
-| 2024 | 1127 | 112 | 11 | 1250 |
-| 2025 | 1139 | 107 | 13 | 1259 |
-| **All** | **3378** | **334** | **32** | **3744** |
+| 2023 | 1116 | 115 | 8 | 1239 |
+| 2024 | 1131 | 112 | 11 | 1254 |
+| 2025 | 1143 | 107 | 13 | 1263 |
+| **All** | **3390** | **334** | **32** | **3756** |
 
 ## Field fill rate
 
@@ -17,22 +17,22 @@ Percentage of reports where the field has at least one non-null, non-empty value
 
 | Field | Fill rate |
 |---|---:|
-| `contact.postal_address` | 100% (3740/3744) |
-| `contact.phone` | 100% (3736/3744) |
-| `contact.email` | 100% (3740/3744) |
-| `contact.website` | 100% (3740/3744) |
-| `school_context.coeducational_or_single_sex` | 100% (3740/3744) |
-| `school_context.independent_public_school` | 100% (3740/3744) |
-| `school_context.year_levels_offered` | 100% (3740/3744) |
-| `enrolments (any row)` | 99% (3709/3744) |
-| `class_sizes (any row) †` | 94% (3534/3744) |
-| `parent_survey (any item) †` | 97% (3623/3744) |
-| `student_survey (any item) †` | 91% (3414/3744) |
-| `staff_survey (any item) †` | 99% (3691/3744) |
-| `sda (any row)` | 99% (3702/3744) |
-| `workforce (any row)` | 99% (3710/3744) |
-| `overall_attendance` | 98% (3675/3744) |
-| `attendance_by_year_level (any row)` | 98% (3681/3744) |
+| `contact.postal_address` | 100% (3752/3756) |
+| `contact.phone` | 100% (3748/3756) |
+| `contact.email` | 100% (3752/3756) |
+| `contact.website` | 100% (3752/3756) |
+| `school_context.coeducational_or_single_sex` | 100% (3752/3756) |
+| `school_context.independent_public_school` | 100% (3752/3756) |
+| `school_context.year_levels_offered` | 100% (3752/3756) |
+| `enrolments (any row)` | 99% (3721/3756) |
+| `class_sizes (any row) †` | 94% (3543/3756) |
+| `parent_survey (any item) †` | 97% (3635/3756) |
+| `student_survey (any item) †` | 91% (3426/3756) |
+| `staff_survey (any item) †` | 99% (3703/3756) |
+| `sda (any row)` | 99% (3714/3756) |
+| `workforce (any row)` | 99% (3722/3756) |
+| `overall_attendance` | 98% (3687/3756) |
+| `attendance_by_year_level (any row)` | 98% (3693/3756) |
 
 ## Per-school summary
 
@@ -222,6 +222,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `1415` | Ambrose State School | ok | ok | ok |
 | `1418` | Mulgildie State School | ok | ok | ok |
 | `142` | Surat State School | ok | ok | ok |
+| `1420` | Mundubbera State College | ok | ok | ok |
 | `1423` | Kumbia State School | ok | ok | ok |
 | `1425` | St Bernard State School | ok | ok | ok |
 | `1427` | Butchers Creek State School | ok | ok | ok |
@@ -798,6 +799,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `3051` | Beenleigh Special School | ok | ok | ok |
 | `3054` | Currimundi Special School | ok | ok | ok |
 | `3055` | Calamvale Special School | ok | ok | ok |
+| `3056` | Millenba | ok | ok | ok |
 | `3057` | Hervey Bay Special School | ok | ok | ok |
 | `3066` | Claremont Special School | ok | ok | ok |
 | `3077` | Geebung Special School | ok | ok | ok |
@@ -937,6 +939,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `469` | North Arm State School | ok | ok | ok |
 | `47` | Gracemere State School | ok | ok | ok |
 | `470` | Homebush State School | ok | ok | ok |
+| `471` | Flagstone State School | ok | ok | ok |
 | `472` | Runcorn Heights State School | ok | ok | ok |
 | `473` | Emu Park State School | ok | ok | ok |
 | `474` | Anakie State School | ok | ok | ok |
@@ -1034,6 +1037,7 @@ Percentage of reports where the field has at least one non-null, non-empty value
 | `584` | Watson Road State School | ok | ok | ok |
 | `585` | Indooroopilly State School | ok | ok | ok |
 | `589` | Cannonvale State School | ok | ok | ok |
+| `59` | Ipswich Central State School | ok | ok | ok |
 | `590` | Serviceton South State School | ok | ok | ok |
 | `591` | Abercorn State School | ok | ok | ok |
 | `592` | Palmwoods State School | ok | ok | ok |

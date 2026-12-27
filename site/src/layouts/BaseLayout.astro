@@ -10,7 +10,7 @@ export interface Props {
 const { title, description } = Astro.props;
 
 const directorySource = sources.datasets["state-and-non-state-school-details"];
-const locations = sources.datasets["queensland-state-schools-geographic-information"];
+const schoolsDirectory = sources.datasets["queensland-schools-directory"];
 const dataDate = directorySource?.last_modified
   ? new Date(directorySource.last_modified).toISOString().slice(0, 10)
   : null;
@@ -50,18 +50,13 @@ const dataDate = directorySource?.last_modified
         </p>
         {directorySource && (
           <p>
-            School directory from the
-            <a href={directorySource.url}>Queensland Open Data Portal</a>
+            State school details from the{" "}
+            <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>{" "}
+            ({schoolsDirectory?.license_title}, read on{" "}
+            {schoolsDirectory?.fetched_at?.slice(0, 10)}). Other school details from the{" "}
+            <a href={directorySource.url}>Queensland Open Data Portal</a>{" "}
             ({directorySource.license_title ?? directorySource.license_id ?? "CC BY"},
-            data dated {dataDate ?? "unknown"}).{" "}
-            {locations && (
-              <>
-                Newer state schools from the{" "}
-                <a href={sources.datasets["queensland-schools-directory"]?.url}>Queensland Schools Directory</a>{" "}
-                and the portal's <a href={locations.url}>state school location files</a>{" "}
-                ({locations.license_title}, data dated {locations.last_modified?.slice(0, 10)}).
-              </>
-            )}
+            data dated {dataDate ?? "unknown"}).
           </p>
         )}
         <p>

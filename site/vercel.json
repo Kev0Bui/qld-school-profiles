@@ -2,6 +2,18 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "astro",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/schools/barrett-adolescent-centre-special-school/",
+      "destination": "/schools/millenba/",
+      "permanent": true
+    },
+    {
+      "source": "/schools/mundubbera-state-school/",
+      "destination": "/schools/mundubbera-state-college/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/_astro/(.*)",

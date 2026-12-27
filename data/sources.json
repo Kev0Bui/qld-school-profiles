@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:44:09.355994+00:00",
+  "generated_at": "2026-12-27T13:53:18.102549+00:00",
   "datasets": {
     "state-and-non-state-school-details": {
       "dataset_id": "state-and-non-state-school-details",
@@ -16,8 +16,7 @@
       "access_method": "datastore_search",
       "api_url": "https://www.data.qld.gov.au/api/3/action/datastore_search?resource_id=5b39065c-df32-415c-994c-5ff12f8de997",
       "row_count": 1774,
-      "fetched_at": "2026-12-27T13:43:03.062091+00:00",
-      "files": []
+      "fetched_at": "2026-12-27T13:52:47.680245+00:00"
     },
     "non-state-school-and-governing-body-details": {
       "dataset_id": "non-state-school-and-governing-body-details",
@@ -34,57 +33,7 @@
       "access_method": "datastore_search",
       "api_url": "https://www.data.qld.gov.au/api/3/action/datastore_search?resource_id=912f9893-1048-4d72-9b63-4955cce4f6a6",
       "row_count": 628,
-      "fetched_at": "2026-12-27T13:43:05.973325+00:00",
-      "files": []
-    },
-    "queensland-state-schools-geographic-information": {
-      "dataset_id": "queensland-state-schools-geographic-information",
-      "dataset_title": "Queensland state schools\u2014geographic information",
-      "resource_id": "b01b50fc-b8ab-4c88-bc4a-34d42930fea8",
-      "resource_name": "State school location files",
-      "url": "https://www.data.qld.gov.au/dataset/queensland-state-schools-geographic-information",
-      "format": "KML",
-      "last_modified": "2026-04-01T23:46:18.959161",
-      "created": null,
-      "license_id": "CC-BY-4.0",
-      "license_title": "Creative Commons Attribution 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "access_method": "download",
-      "api_url": null,
-      "row_count": 1288,
-      "fetched_at": "2026-12-27T13:44:09.342601+00:00",
-      "files": [
-        {
-          "id": "145b0e94-dfce-42b3-872b-8866b29b20ee",
-          "name": "Primary sites - 2026",
-          "url": "https://www.data.qld.gov.au/dataset/b01b50fc-b8ab-4c88-bc4a-34d42930fea8/resource/145b0e94-dfce-42b3-872b-8866b29b20ee/download/primary_sites_2026.kml",
-          "last_modified": "2026-04-01T23:32:07.076959"
-        },
-        {
-          "id": "827b0eae-12f3-4604-831d-97cde7d021dc",
-          "name": "Junior secondary sites - 2026",
-          "url": "https://www.data.qld.gov.au/dataset/b01b50fc-b8ab-4c88-bc4a-34d42930fea8/resource/827b0eae-12f3-4604-831d-97cde7d021dc/download/junior_secondary_sites_2026.kml",
-          "last_modified": "2026-04-01T23:33:39.389334"
-        },
-        {
-          "id": "9ca39d88-29ca-43ab-a928-3372024163b9",
-          "name": "Senior Secondary sites - 2026",
-          "url": "https://www.data.qld.gov.au/dataset/b01b50fc-b8ab-4c88-bc4a-34d42930fea8/resource/9ca39d88-29ca-43ab-a928-3372024163b9/download/senior_secondary_sites_2026.kml",
-          "last_modified": "2026-04-01T23:34:52.991043"
-        },
-        {
-          "id": "0326e768-c990-4450-83e8-17949245e08b",
-          "name": "Miscellaneous secondary sites - 2026",
-          "url": "https://www.data.qld.gov.au/dataset/b01b50fc-b8ab-4c88-bc4a-34d42930fea8/resource/0326e768-c990-4450-83e8-17949245e08b/download/miscellaneous_sites_2026.kml",
-          "last_modified": "2026-04-01T23:45:42.447835"
-        },
-        {
-          "id": "39610a9a-dc1d-4d24-a51c-b55b81685c9c",
-          "name": "Special school sites - 2026",
-          "url": "https://www.data.qld.gov.au/dataset/b01b50fc-b8ab-4c88-bc4a-34d42930fea8/resource/39610a9a-dc1d-4d24-a51c-b55b81685c9c/download/special_school_sites_2026.kml",
-          "last_modified": "2026-04-01T23:46:18.959161"
-        }
-      ]
+      "fetched_at": "2026-12-27T13:52:50.607735+00:00"
     },
     "queensland-schools-directory": {
       "dataset_id": "queensland-schools-directory",
@@ -92,17 +41,16 @@
       "resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
       "resource_name": "The Queensland Schools Directory",
       "url": "https://schoolsdirectory.eq.edu.au/",
-      "format": "HTML",
+      "format": "CSV",
       "last_modified": null,
       "created": null,
       "license_id": "CC-BY-4.0",
       "license_title": "Creative Commons Attribution 4.0",
       "license_url": "https://creativecommons.org/licenses/by/4.0/",
-      "access_method": "download",
+      "access_method": "centre profile download",
       "api_url": null,
-      "row_count": 16,
-      "fetched_at": "2026-12-27T13:44:09.342601+00:00",
-      "files": []
+      "row_count": 1265,
+      "fetched_at": "2026-12-27T13:53:18.087086+00:00"
     }
   }
 }

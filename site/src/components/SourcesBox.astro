@@ -9,11 +9,8 @@ export interface Props {
 const { school } = Astro.props;
 const reports: ParsedReport[] = school.reports ?? [];
 const directorySource = sources.datasets["state-and-non-state-school-details"];
-// Newer state schools aren't in the main directory file. Their details come from
-// the Queensland Schools Directory, and their map point from the location files.
-const isNewerSchool = school.source_dataset === "queensland-schools-directory";
+// State schools use the Department's current directory; others use the portal's file.
 const schoolsDirectory = sources.datasets["queensland-schools-directory"];
-const locations = sources.datasets["queensland-state-schools-geographic-information"];
 ---
 
 <section class="card" aria-labelledby="sources-heading">
@@ -25,19 +22,12 @@ const locations = sources.datasets["queensland-state-schools-geographic-informat
   </p>
 
   <h3>Directory</h3>
-  {isNewerSchool ? (
+  {school.source_dataset === "queensland-schools-directory" ? (
     <ul>
       <li>
-        School details —{" "}
-        <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>{" "}
+        <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>, Department of Education{" "}
         ({schoolsDirectory?.license_title},
         read on {schoolsDirectory?.fetched_at?.slice(0, 10)}).
-      </li>
-      <li>
-        Map location — {locations?.dataset_title},{" "}
-        <a href={locations?.url}>Queensland Open Data Portal</a>{" "}
-        ({locations?.license_title},
-        data dated {locations?.last_modified?.slice(0, 10)}).
       </li>
     </ul>
   ) : (
