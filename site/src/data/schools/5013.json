@@ -14,15 +14,112 @@
   "address_line2": "102 Sparkes Road",
   "address_line3": "Bray Park",
   "postcode": "4500",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.293943,
   "longitude": 152.970934,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "holy-spirit-school-bray-park",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      484,
+      493,
+      498,
+      480,
+      493
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          70,
+          72,
+          74,
+          71,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          75,
+          70,
+          69,
+          68,
+          71
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          73,
+          78,
+          70,
+          67,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          69,
+          73,
+          79,
+          65,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          61,
+          66,
+          75,
+          79,
+          66
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          70,
+          67,
+          66,
+          65,
+          70
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          66,
+          67,
+          65,
+          65,
+          66
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

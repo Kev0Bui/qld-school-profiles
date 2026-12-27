@@ -1,14 +1,14 @@
 {
   "centre_code": "9757",
-  "name": "Southport Flexible Learning Centre (Southport)",
+  "name": "Southport Flexible School (Southport)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Year 7",
-  "high_year": "Year 11",
+  "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.youthplus.edu.au",
+  "website": "https://www.ereafsn.edu.au/southportflc/",
   "phone": "(07) 5657 8950",
   "address_line1": "",
   "address_line2": "2 Nakina Street",
@@ -16,13 +16,100 @@
   "postcode": "4215",
   "region": "South East",
   "local_government_area": "Gold Coast (C)",
-  "latitude": -27.960354,
-  "longitude": 153.393653,
+  "latitude": -27.959111,
+  "longitude": 153.392551,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "southport-flexible-learning-centre-southport",
+  "slug": "southport-flexible-school-southport",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      82,
+      75,
+      83,
+      78,
+      87
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          "<5",
+          "<5",
+          "<5",
+          "<5",
+          6
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          11,
+          11,
+          9,
+          9,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          17,
+          16,
+          24,
+          10,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          22,
+          13,
+          21,
+          33,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          19,
+          18,
+          12,
+          13,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          11,
+          13,
+          14,
+          12,
+          18
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

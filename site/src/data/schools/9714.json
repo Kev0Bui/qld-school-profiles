@@ -14,15 +14,113 @@
   "address_line2": "2 King Street",
   "address_line3": "Caboolture",
   "postcode": "4510",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.085624,
   "longitude": 152.954193,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "horizons-college-of-learning-and-enrichment-caboolture",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 17%, from 195 students in 2024 to 228 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      138,
+      169,
+      195,
+      228,
+      228
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          19,
+          20,
+          22,
+          38,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          18,
+          36,
+          39,
+          42,
+          35
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          30,
+          29,
+          45,
+          51,
+          47
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          30,
+          37,
+          40,
+          40,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          23,
+          29,
+          32,
+          29,
+          33
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          18,
+          18,
+          17,
+          28,
+          22
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

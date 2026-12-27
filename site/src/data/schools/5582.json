@@ -19,10 +19,181 @@
   "latitude": -28.097227,
   "longitude": 153.397209,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "king-s-christian-college-reedy-creek",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 18%, from 4,696 students in 2024 to 5,529 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      3838,
+      4282,
+      4696,
+      5078,
+      5529
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          369,
+          393,
+          419,
+          440,
+          435
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          355,
+          371,
+          403,
+          418,
+          438
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          313,
+          356,
+          384,
+          394,
+          421
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          305,
+          340,
+          370,
+          394,
+          420
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          291,
+          330,
+          371,
+          406,
+          439
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          285,
+          330,
+          360,
+          406,
+          449
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          259,
+          316,
+          351,
+          383,
+          430
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          343,
+          363,
+          428,
+          464,
+          526
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          322,
+          341,
+          372,
+          426,
+          470
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          282,
+          313,
+          347,
+          390,
+          444
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          318,
+          301,
+          307,
+          365,
+          397
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          224,
+          319,
+          293,
+          308,
+          379
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          172,
+          209,
+          291,
+          284,
+          281
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Chambers Flat",
+      "Pimpama"
+    ],
+    "distance_education": false
+  }
 }

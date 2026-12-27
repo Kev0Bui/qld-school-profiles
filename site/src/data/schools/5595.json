@@ -8,21 +8,189 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.kingsley.qld.edu.au",
+  "website": "https://kingsley.qld.edu.au",
   "phone": "(07) 4921 0580",
   "address_line1": "",
   "address_line2": "2 Schoolhouse Street",
-  "address_line3": "North Rockhampton",
+  "address_line3": "Berserker",
   "postcode": "4701",
   "region": "Central Queensland",
   "local_government_area": "Rockhampton (R)",
   "latitude": -23.372351,
   "longitude": 150.516419,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kingsley-college-north-rockhampton",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 12%, from 251 students in 2024 to 280 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      195,
+      234,
+      251,
+      274,
+      280
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          14,
+          17,
+          16,
+          18,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          12,
+          18,
+          14,
+          17,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          14,
+          11,
+          15,
+          11,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          13,
+          11,
+          14,
+          16,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          16,
+          14,
+          17,
+          13,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          12,
+          14,
+          14,
+          17,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          17,
+          16,
+          16,
+          21,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          29,
+          32,
+          30,
+          29,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          20,
+          33,
+          34,
+          28,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          17,
+          25,
+          33,
+          35,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          16,
+          25,
+          21,
+          39,
+          30
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          8,
+          12,
+          17,
+          19,
+          28
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          7,
+          6,
+          10,
+          11,
+          16
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": true
+  }
 }

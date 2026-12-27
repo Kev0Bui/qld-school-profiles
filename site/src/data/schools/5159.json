@@ -19,10 +19,107 @@
   "latitude": -27.540239,
   "longitude": 151.931423,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "sacred-heart-primary-school-toowoomba",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      214,
+      232,
+      241,
+      244,
+      251
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          34,
+          46,
+          43,
+          37,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          35,
+          36,
+          42,
+          40,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          24,
+          38,
+          35,
+          42,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          30,
+          26,
+          39,
+          30,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          35,
+          31,
+          27,
+          38,
+          28
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          30,
+          28,
+          29,
+          28,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          26,
+          27,
+          26,
+          29,
+          28
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

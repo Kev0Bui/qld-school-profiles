@@ -14,15 +14,172 @@
   "address_line2": "303A Broadwater Road",
   "address_line3": "Mansfield",
   "postcode": "4122",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.544597,
   "longitude": 153.09761,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brisbane-adventist-college-mansfield",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      557,
+      569,
+      592,
+      583,
+      564
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          38,
+          36,
+          45,
+          31,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          26,
+          37,
+          37,
+          43,
+          34
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          32,
+          32,
+          39,
+          38,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          35,
+          36,
+          41,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          39,
+          49,
+          35,
+          40,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          38,
+          38,
+          53,
+          39,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          41,
+          41,
+          41,
+          52,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          59,
+          52,
+          61,
+          54,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          48,
+          61,
+          51,
+          61,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          63,
+          49,
+          57,
+          38,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          31,
+          53,
+          49,
+          57,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          53,
+          33,
+          55,
+          42,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          41,
+          53,
+          33,
+          47,
+          43
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

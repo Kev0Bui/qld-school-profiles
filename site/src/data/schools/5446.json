@@ -14,15 +14,172 @@
   "address_line2": "Oaklands Parade",
   "address_line3": "East Brisbane",
   "postcode": "4169",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.48166,
   "longitude": 153.051077,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "anglican-church-grammar-school-east-brisbane",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1840,
+      1882,
+      1873,
+      1890,
+      1895
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          44,
+          44,
+          43,
+          44,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          46,
+          44,
+          45,
+          45,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          75,
+          77,
+          72,
+          78,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          80,
+          78,
+          81,
+          79,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          126,
+          131,
+          125,
+          132,
+          131
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          132,
+          130,
+          129,
+          129,
+          132
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          217,
+          211,
+          198,
+          231,
+          196
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          201,
+          227,
+          217,
+          210,
+          242
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          209,
+          215,
+          227,
+          221,
+          221
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          245,
+          224,
+          219,
+          241,
+          228
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          210,
+          252,
+          222,
+          218,
+          243
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          211,
+          205,
+          251,
+          218,
+          214
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

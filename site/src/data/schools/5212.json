@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.sjwl.rok.catholic.edu.au",
+  "website": "https://www.sjwlrok.catholic.edu.au",
   "phone": "(07) 4994 8230",
   "address_line1": "",
   "address_line2": "4 Herbert Street",
@@ -19,10 +19,107 @@
   "latitude": -23.37291,
   "longitude": 150.494019,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-catholic-primary-school-wandal",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      350,
+      357,
+      359,
+      368,
+      376
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          48,
+          47,
+          48,
+          50,
+          58
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          47,
+          49,
+          49,
+          53,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          51,
+          49,
+          49,
+          52,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          54,
+          54,
+          51,
+          52,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          53,
+          54,
+          54,
+          53,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          50,
+          50,
+          55,
+          52,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          47,
+          54,
+          53,
+          56,
+          53
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

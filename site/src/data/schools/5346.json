@@ -14,15 +14,113 @@
   "address_line2": "John Fisher Drive",
   "address_line3": "Bracken Ridge",
   "postcode": "4017",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.313393,
   "longitude": 153.043823,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-john-fisher-college-bracken-ridge",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 12%, from 677 students in 2024 to 760 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      621,
+      643,
+      677,
+      711,
+      760
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          137,
+          136,
+          135,
+          133,
+          141
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          116,
+          141,
+          133,
+          136,
+          134
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          97,
+          110,
+          130,
+          130,
+          132
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          97,
+          90,
+          104,
+          128,
+          131
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          85,
+          87,
+          88,
+          98,
+          126
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          89,
+          79,
+          87,
+          86,
+          96
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -14,15 +14,112 @@
   "address_line2": "115 Darra Station Road",
   "address_line3": "Darra",
   "postcode": "4076",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.568091,
   "longitude": 152.952203,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "our-lady-of-the-sacred-heart-catholic-primary-school-darra",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      499,
+      515,
+      523,
+      512,
+      505
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          79,
+          82,
+          79,
+          79,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          74,
+          78,
+          80,
+          79,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          69,
+          73,
+          80,
+          79,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          73,
+          70,
+          77,
+          78,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          75,
+          69,
+          70,
+          67,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          77,
+          68,
+          69,
+          68,
+          61
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          52,
+          75,
+          68,
+          62,
+          62
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

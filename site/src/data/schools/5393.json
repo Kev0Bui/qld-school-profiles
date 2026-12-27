@@ -19,10 +19,97 @@
   "latitude": -28.225162,
   "longitude": 152.027987,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "assumption-college-warwick",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      457,
+      474,
+      477,
+      464,
+      441
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          88,
+          101,
+          92,
+          83,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          75,
+          91,
+          97,
+          87,
+          74
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          83,
+          72,
+          87,
+          92,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          88,
+          85,
+          71,
+          76,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          70,
+          76,
+          68,
+          64,
+          66
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          53,
+          49,
+          62,
+          62,
+          58
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

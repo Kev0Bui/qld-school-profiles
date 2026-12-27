@@ -16,13 +16,110 @@
   "postcode": "4818",
   "region": "North Queensland",
   "local_government_area": "Townsville (C)",
-  "latitude": -19.29032,
-  "longitude": 146.68796,
+  "latitude": -19.289733,
+  "longitude": 146.700276,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-benedict-s-catholic-school-shaw",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      476,
+      523,
+      596,
+      626,
+      624
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          98,
+          95,
+          89,
+          99,
+          99
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          98,
+          97,
+          98,
+          93,
+          95
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          75,
+          91,
+          99,
+          98,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          74,
+          71,
+          96,
+          97,
+          99
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          67,
+          66,
+          73,
+          96,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          36,
+          68,
+          73,
+          73,
+          99
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          28,
+          35,
+          68,
+          70,
+          68
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

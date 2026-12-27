@@ -1,6 +1,6 @@
 {
   "centre_code": "5459",
-  "name": "St John's Anglican College (College Ave, Forest Lake)",
+  "name": "St John's Anglican College (College Ave - Forest Lake)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -14,15 +14,174 @@
   "address_line2": "College Avenue",
   "address_line3": "Forest Lake",
   "postcode": "4078",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.621602,
   "longitude": 152.971181,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-john-s-anglican-college-college-ave-forest-lake",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1098,
+      1168,
+      1205,
+      1265,
+      1320
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          76,
+          97,
+          75,
+          76,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          75,
+          73,
+          98,
+          74,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          76,
+          74,
+          71,
+          97,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          70,
+          74,
+          72,
+          74,
+          100
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          77,
+          74,
+          74,
+          73,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          78,
+          73,
+          69,
+          74,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          71,
+          76,
+          75,
+          71,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          140,
+          127,
+          144,
+          141,
+          134
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          109,
+          139,
+          128,
+          137,
+          140
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          83,
+          109,
+          130,
+          126,
+          135
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          73,
+          84,
+          112,
+          129,
+          118
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          91,
+          78,
+          83,
+          113,
+          130
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          79,
+          90,
+          74,
+          80,
+          113
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Forest Lake"
+    ],
+    "distance_education": false
+  }
 }

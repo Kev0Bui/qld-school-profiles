@@ -14,15 +14,102 @@
   "address_line2": "54 Prospect Road",
   "address_line3": "Mitchelton",
   "postcode": "4053",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.411487,
   "longitude": 152.977479,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mt-maria-college-mitchelton",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1121,
+      1115,
+      1145,
+      1163,
+      1167
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          193,
+          201,
+          195,
+          200,
+          198
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          192,
+          198,
+          193,
+          193,
+          198
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          195,
+          187,
+          204,
+          201,
+          196
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          184,
+          187,
+          186,
+          191,
+          200
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          178,
+          176,
+          198,
+          188,
+          190
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          179,
+          166,
+          169,
+          190,
+          185
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

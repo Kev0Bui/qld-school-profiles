@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.sjwarok.catholic.edu.au",
-  "phone": "(07) 4959 2445",
+  "phone": "(07) 4994 8280",
   "address_line1": "",
   "address_line2": "23 Creek Street",
   "address_line3": "Walkerston",
@@ -18,11 +18,108 @@
   "local_government_area": "Mackay (R)",
   "latitude": -21.16128,
   "longitude": 149.066349,
-  "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "remoteness": "Inner Regional Australia",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-john-s-catholic-primary-school-walkerston",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      308,
+      320,
+      348,
+      354,
+      351
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          47,
+          51,
+          51,
+          52,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          51,
+          44,
+          53,
+          54,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          42,
+          53,
+          49,
+          52,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          47,
+          44,
+          53,
+          52,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          38,
+          46,
+          47,
+          53,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          35,
+          44,
+          46,
+          47,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          48,
+          38,
+          49,
+          44,
+          43
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

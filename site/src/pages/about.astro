@@ -2,7 +2,8 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sources } from "../data/schools";
 
-const directorySource = sources.datasets["state-and-non-state-school-details"];
+const schoolsDirectory = sources.datasets["queensland-schools-directory"];
+const enrolmentSource = sources.datasets["non-state-school-enrolments"];
 ---
 
 <BaseLayout title="About — QLD School Profiles">
@@ -18,14 +19,18 @@ const directorySource = sources.datasets["state-and-non-state-school-details"];
     <ul>
       <li>
         Directory details for every Queensland school — name, sector, phase,
-        address, website, and location — from the
-        {directorySource?.dataset_title ?? "Queensland Open Data Portal"}.
+        address, website, and location — from the Department of Education.
       </li>
       <li>
         For Queensland <strong>state schools</strong>, three years of trends
         drawn from each school's own standard-template annual report:
         average class size, attendance, parent/student/staff survey results,
         disciplinary absences and workforce composition.
+      </li>
+      <li>
+        For <strong>Catholic and independent schools</strong>, up to five years
+        of full-time enrolments by year level. Their annual reports don't share
+        a template, so their other figures aren't here.
       </li>
       <li>
         For every school, a link out to that school's record on
@@ -56,19 +61,25 @@ const directorySource = sources.datasets["state-and-non-state-school-details"];
     <h2>Sources</h2>
     <ul>
       <li>
-        School directory —
-        <a href={directorySource?.url ?? "#"}>Queensland Open Data Portal</a>,{" "}
-        {directorySource?.license_title ?? directorySource?.license_id}, data
-        dated {directorySource?.last_modified?.slice(0, 10) ?? "unknown"}.
-        Resources on the portal are refreshed from time to time, and this site
-        follows the latest resource the API returns.
+        School details —{" "}
+        <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>,{" "}
+        {schoolsDirectory?.license_title}, read on{" "}
+        {schoolsDirectory?.fetched_at?.slice(0, 10)}. This is the Department of
+        Education's own current list.
+      </li>
+      <li>
+        Catholic and independent school enrolments —{" "}
+        <a href={enrolmentSource?.page_url}>Non-State Schools Accreditation Board open data</a>,{" "}
+        {enrolmentSource?.license_title}, data dated{" "}
+        {enrolmentSource?.last_modified ?? "unknown"}. We add up each school's
+        campuses.
       </li>
       <li>
         Annual reports — each school's own PDF, hosted on its <code>eq.edu.au</code>
         site. Department of Education publications are
         <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{" "}
         under the
-        <a href="https://education.qld.gov.au/copyright">Department's copyright policy</a>.
+        <a href="https://qed.qld.gov.au/copyright-statement">Department's copyright policy</a>.
       </li>
       <li>
         Map tiles —
@@ -88,8 +99,8 @@ const directorySource = sources.datasets["state-and-non-state-school-details"];
     <p>
       The source for this site is on GitHub:{" "}
       <a href="https://github.com/Kev0Bui/qld-school-profiles">Kev0Bui/qld-school-profiles</a>.
-      A Python pipeline reads the open data portal, downloads each state
-      school's annual report, and extracts trend fields with rule-based
+      A Python pipeline reads the school directory and enrolment files,
+      downloads each state school's annual report, and extracts trend fields with rule-based
       parsing. No language models are used for extraction; a value that
       cannot be read confidently is left blank rather than guessed.
     </p>

@@ -19,10 +19,107 @@
   "latitude": -20.71559,
   "longitude": 139.507213,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-kieran-s-catholic-school-mount-isa",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      144,
+      157,
+      137,
+      137,
+      131
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          17,
+          22,
+          18,
+          15,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          20,
+          23,
+          21,
+          21,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          18,
+          20,
+          19,
+          22,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          18,
+          22,
+          17,
+          19,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          24,
+          19,
+          20,
+          16,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          23,
+          25,
+          19,
+          25,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          24,
+          26,
+          23,
+          19,
+          24
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -1,28 +1,196 @@
 {
   "centre_code": "5859",
-  "name": "The Glenleighden School (Fig Tree Pocket)",
+  "name": "Mancel College (Fig Tree Pocket - Cubberla Street)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 11",
-  "school_phase": "combined",
-  "website": "https://www.glenleighden.org.au",
+  "high_year": "Year 12",
+  "school_phase": "special",
+  "website": "https://www.mancelcollege.qld.edu.au",
   "phone": "(07) 3378 8625",
   "address_line1": "",
   "address_line2": "33 Cubberla Street",
   "address_line3": "Fig Tree Pocket",
   "postcode": "4069",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.527407,
   "longitude": 152.963434,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "the-glenleighden-school-fig-tree-pocket",
+  "slug": "mancel-college-fig-tree-pocket-cubberla-street",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 40%, from 176 students in 2024 to 247 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      130,
+      137,
+      176,
+      206,
+      247
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          10,
+          24,
+          19,
+          14,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          8,
+          10,
+          23,
+          21,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          12,
+          "<5",
+          6,
+          20,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          17,
+          9,
+          13,
+          9,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          16,
+          16,
+          11,
+          21,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          11,
+          18,
+          18,
+          13,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          8,
+          8,
+          22,
+          20,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          9,
+          9,
+          14,
+          27,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          16,
+          7,
+          12,
+          13,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          6,
+          16,
+          10,
+          13,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          "<5",
+          6,
+          18,
+          11,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          8,
+          "<5",
+          6,
+          18,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          5,
+          6,
+          "<5",
+          6,
+          15
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

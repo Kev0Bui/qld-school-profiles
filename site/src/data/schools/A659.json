@@ -6,8 +6,8 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 5",
-  "school_phase": "combined",
+  "high_year": "Year 6",
+  "school_phase": "primary",
   "website": "https://www.gooragansteiner.qld.edu.au",
   "phone": "(07) 4974 7734",
   "address_line1": "",
@@ -16,13 +16,121 @@
   "postcode": "4677",
   "region": "North Coast",
   "local_government_area": "Gladstone (R)",
-  "latitude": -24.19533,
-  "longitude": 151.89437,
+  "latitude": -24.195661,
+  "longitude": 151.897891,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "goora-gan-steiner-school-agnes-water",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 11%, from 62 students in 2024 to 69 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      56,
+      61,
+      62,
+      70,
+      69
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          9,
+          9,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          7,
+          9,
+          9,
+          11,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          8,
+          9,
+          10,
+          9,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          10,
+          9,
+          8,
+          11,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          8,
+          9,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          8,
+          8,
+          9,
+          10,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          6,
+          8,
+          8,
+          9,
+          9
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

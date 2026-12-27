@@ -1,14 +1,14 @@
 {
   "centre_code": "A683",
-  "name": "Shalom Christian College Condon Campus (Condon)",
+  "name": "Carinity Education - Shalom (Condon)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 7",
-  "school_phase": "primary",
-  "website": "https://www.shalomcollege.qld.edu.au",
+  "high_year": "Year 12",
+  "school_phase": "p-12",
+  "website": "https://www.carinity.qld.edu.au/shalom/",
   "phone": "(07) 4445 2100",
   "address_line1": "",
   "address_line2": "190 Hervey Range Road",
@@ -19,10 +19,178 @@
   "latitude": -19.319738,
   "longitude": 146.711001,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "shalom-christian-college-condon-campus-condon",
+  "slug": "carinity-education-shalom-condon",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 46%, from 185 students in 2024 to 270 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      148,
+      187,
+      185,
+      230,
+      270
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          8,
+          14,
+          9,
+          16,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          12,
+          9,
+          14,
+          10,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          17,
+          18,
+          14,
+          20,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          17,
+          20,
+          22,
+          18,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          12,
+          22,
+          15,
+          26,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          9,
+          15,
+          20,
+          19,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          12,
+          8,
+          11,
+          22,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          21,
+          21,
+          12,
+          14,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          12,
+          20,
+          17,
+          21,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          9,
+          18,
+          18,
+          23,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          19,
+          12,
+          11,
+          18,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          0,
+          10,
+          14,
+          11,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          0,
+          0,
+          8,
+          12,
+          7
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

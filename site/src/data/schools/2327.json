@@ -19,10 +19,178 @@
   "latitude": -27.71577,
   "longitude": 153.035613,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "parklands-christian-college-park-ridge",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 16%, from 881 students in 2024 to 1,020 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      760,
+      822,
+      881,
+      965,
+      1020
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          59,
+          78,
+          72,
+          81,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          59,
+          60,
+          76,
+          79,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          59,
+          60,
+          60,
+          78,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          56,
+          60,
+          60,
+          82,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          59,
+          60,
+          60,
+          60,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          60,
+          59,
+          60,
+          61,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          60,
+          62,
+          58,
+          60,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          59,
+          83,
+          88,
+          90,
+          90
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          61,
+          60,
+          88,
+          87,
+          88
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          57,
+          61,
+          60,
+          89,
+          89
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          71,
+          61,
+          76,
+          73,
+          86
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          52,
+          71,
+          57,
+          72,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          48,
+          47,
+          66,
+          53,
+          71
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

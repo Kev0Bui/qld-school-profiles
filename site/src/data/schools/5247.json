@@ -19,10 +19,137 @@
   "latitude": -20.70148,
   "longitude": 140.50566,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-catholic-school-cloncurry",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      171,
+      190,
+      189,
+      188,
+      185
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          30,
+          19,
+          27,
+          26,
+          28
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          27,
+          32,
+          19,
+          24,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          18,
+          27,
+          32,
+          16,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          18,
+          26,
+          27,
+          28,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          18,
+          20,
+          22,
+          26,
+          28
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          13,
+          20,
+          18,
+          21,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          12,
+          13,
+          16,
+          17,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          13,
+          13,
+          10,
+          12,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          11,
+          10,
+          13,
+          8,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          11,
+          10,
+          5,
+          10,
+          6
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

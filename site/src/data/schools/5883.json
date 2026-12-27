@@ -1,28 +1,187 @@
 {
   "centre_code": "5883",
-  "name": "Brisbane Christian College (Golda Ave, Salisbury)",
+  "name": "Brisbane Christian College (Golda Ave - Salisbury)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
   "high_year": "Year 5",
-  "school_phase": "combined",
+  "school_phase": "primary",
   "website": "https://www.brisbanechristiancollege.com.au",
   "phone": "(07) 3719 3111",
   "address_line1": "",
   "address_line2": "109 Golda Avenue",
   "address_line3": "Salisbury",
   "postcode": "4107",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.557803,
   "longitude": 153.039059,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brisbane-christian-college-golda-ave-salisbury",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1014,
+      1013,
+      1061,
+      1092,
+      1137
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          83,
+          83,
+          84,
+          81,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          81,
+          82,
+          82,
+          84,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          84,
+          79,
+          83,
+          83,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          67,
+          83,
+          78,
+          83,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          77,
+          71,
+          84,
+          82,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          83,
+          80,
+          79,
+          81,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          77,
+          81,
+          81,
+          81,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          85,
+          81,
+          101,
+          103,
+          106
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          72,
+          84,
+          83,
+          96,
+          106
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          83,
+          70,
+          88,
+          84,
+          93
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          80,
+          87,
+          71,
+          94,
+          90
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          71,
+          73,
+          75,
+          70,
+          90
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          71,
+          59,
+          72,
+          70,
+          69
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Salisbury"
+    ],
+    "distance_education": false
+  }
 }

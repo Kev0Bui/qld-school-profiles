@@ -19,10 +19,118 @@
   "latitude": -25.235986,
   "longitude": 152.281186,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-school-childers",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 23%, from 133 students in 2024 to 164 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      88,
+      117,
+      133,
+      147,
+      164
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          16,
+          22,
+          19,
+          21,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          17,
+          21,
+          27,
+          20,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          14,
+          17,
+          20,
+          29,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          10,
+          18,
+          18,
+          22,
+          34
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          13,
+          13,
+          20,
+          21,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          8,
+          15,
+          15,
+          19,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          10,
+          11,
+          14,
+          15,
+          18
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

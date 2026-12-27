@@ -18,7 +18,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse
+from urllib.parse import ParseResult, urlparse
 
 import httpx
 from tenacity import (
@@ -128,9 +128,10 @@ class PoliteClient:
             time.sleep(wait)
         self._last_hit[host] = time.monotonic()
 
-    # --- public API --------------------------------------------------------
+    # --- policy ------------------------------------------------------------
 
-    def fetch(self, url: str, *, use_cache: bool = True) -> FetchResult:
+    @staticmethod
+    def _check_host(url: str) -> ParseResult:
         parsed = urlparse(url)
         if not parsed.scheme or not parsed.netloc:
             raise ValueError(f"not an absolute URL: {url!r}")
@@ -138,6 +139,35 @@ class PoliteClient:
             raise ForbiddenHostError(
                 f"host {parsed.netloc!r} is on the forbidden list (ACARA / My School)"
             )
+        return parsed
+
+    def _wait_for_turn(self, url: str, parsed: ParseResult) -> None:
+        """Check robots.txt, then hold until the host's rate limit allows a request."""
+        if not any(url.startswith(p) for p in ROBOTS_EXEMPT_PREFIXES):
+            rp = self._robots_for(parsed.netloc, parsed.scheme)
+            if rp is not None and not rp.can_fetch(self.user_agent, url):
+                raise DisallowedByRobotsError(f"robots.txt disallows {url}")
+        self._rate_limit(parsed.netloc)
+
+    # --- public API --------------------------------------------------------
+
+    def post_form(self, url: str, data: dict[str, Any]) -> FetchResult:
+        """POST a form, under the same rules as ``fetch``. Never cached."""
+        self._wait_for_turn(url, self._check_host(url))
+        resp = self._request_with_retry("POST", url, data=data)
+        return FetchResult(
+            url=url,
+            status=resp.status_code,
+            content=resp.content,
+            sha256=hashlib.sha256(resp.content).hexdigest(),
+            from_cache=False,
+            content_type=resp.headers.get("content-type", ""),
+            final_url=str(resp.url),
+            fetched_at=datetime.now(timezone.utc).isoformat(),
+        )
+
+    def fetch(self, url: str, *, use_cache: bool = True) -> FetchResult:
+        parsed = self._check_host(url)
 
         bin_path, meta_path = self._cache_paths(url)
         if use_cache and bin_path.exists() and meta_path.exists():
@@ -155,13 +185,8 @@ class PoliteClient:
                 or _iso_from_epoch(meta.get("fetched_at")),
             )
 
-        if not any(url.startswith(p) for p in ROBOTS_EXEMPT_PREFIXES):
-            rp = self._robots_for(parsed.netloc, parsed.scheme)
-            if rp is not None and not rp.can_fetch(self.user_agent, url):
-                raise DisallowedByRobotsError(f"robots.txt disallows {url}")
-
-        self._rate_limit(parsed.netloc)
-        resp = self._get_with_retry(url)
+        self._wait_for_turn(url, parsed)
+        resp = self._request_with_retry("GET", url)
         content = resp.content
         sha256 = hashlib.sha256(content).hexdigest()
         now_iso = datetime.now(timezone.utc).isoformat()
@@ -197,8 +222,8 @@ class PoliteClient:
             (httpx.TransportError, httpx.HTTPStatusError, httpx.ReadTimeout)
         ),
     )
-    def _get_with_retry(self, url: str) -> httpx.Response:
-        resp = self._client.get(url)
+    def _request_with_retry(self, method: str, url: str, **kwargs: Any) -> httpx.Response:
+        resp = self._client.request(method, url, **kwargs)
         if resp.status_code in {429, 500, 502, 503, 504}:
             resp.raise_for_status()
         return resp

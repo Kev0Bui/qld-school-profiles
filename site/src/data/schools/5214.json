@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.smnrrok.catholic.edu.au",
-  "phone": "(07) 4928 5658",
+  "phone": "(07) 4994 8210",
   "address_line1": "",
   "address_line2": "135 Nobbs Street",
   "address_line3": "North Rockhampton",
@@ -19,10 +19,107 @@
   "latitude": -23.365294,
   "longitude": 150.52788,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-mary-s-catholic-primary-school-north-rockhampton",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      355,
+      352,
+      345,
+      339,
+      341
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          46,
+          49,
+          46,
+          44,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          52,
+          47,
+          48,
+          47,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          52,
+          52,
+          48,
+          48,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          54,
+          53,
+          53,
+          48,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          45,
+          52,
+          52,
+          55,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          53,
+          45,
+          50,
+          50,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          53,
+          54,
+          48,
+          47,
+          50
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

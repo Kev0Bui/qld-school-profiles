@@ -6,8 +6,8 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 11",
-  "school_phase": "combined",
+  "high_year": "Year 12",
+  "school_phase": "p-12",
   "website": "https://www.chinchillacc.qld.edu.au",
   "phone": "(07) 4668 9777",
   "address_line1": "",
@@ -19,10 +19,167 @@
   "latitude": -26.737896,
   "longitude": 150.641055,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "chinchilla-christian-college-chinchilla",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      468,
+      434,
+      447,
+      459,
+      481
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          47,
+          27,
+          34,
+          46,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          35,
+          31,
+          18,
+          27,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          48,
+          31,
+          33,
+          15,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          42,
+          27,
+          35,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          28,
+          44,
+          47,
+          30,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          25,
+          30,
+          45,
+          49,
+          30
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          30,
+          26,
+          30,
+          42,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          56,
+          37,
+          38,
+          41,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          51,
+          49,
+          40,
+          36,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          41,
+          45,
+          46,
+          36,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          25,
+          33,
+          45,
+          37,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          24,
+          17,
+          30,
+          37,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          10,
+          22,
+          14,
+          28,
+          34
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -84,6 +84,11 @@ jobs:
           QLD_SCHOOL_PROFILES_CONTACT: ${{ secrets.QLD_SCHOOL_PROFILES_CONTACT }}
         run: uv run python -m pipeline.fetch_directory
 
+      - name: Refresh Catholic and independent school enrolments
+        env:
+          QLD_SCHOOL_PROFILES_CONTACT: ${{ secrets.QLD_SCHOOL_PROFILES_CONTACT }}
+        run: uv run python -m pipeline.fetch_enrolments
+
       - name: Fetch reports (all state schools)
         if: ${{ inputs.skip_fetch != 'true' }}
         env:
@@ -137,6 +142,7 @@ jobs:
           git add \
             data/directory.json \
             data/sources.json \
+            data/nonstate_enrolments.json \
             data/full_reports_log.json \
             data/parsed \
             data/coverage.md \

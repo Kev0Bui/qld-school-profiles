@@ -14,15 +14,102 @@
   "address_line2": "21 St Benedict's Close",
   "address_line3": "Mango Hill",
   "postcode": "4509",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.23256,
   "longitude": 153.03418,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-benedict-s-college-mango-hill",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      959,
+      1029,
+      1019,
+      1000,
+      1012
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          176,
+          198,
+          178,
+          176,
+          194
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          169,
+          170,
+          191,
+          177,
+          172
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          167,
+          171,
+          171,
+          186,
+          174
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          167,
+          166,
+          167,
+          167,
+          173
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          163,
+          168,
+          151,
+          155,
+          146
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          117,
+          156,
+          161,
+          139,
+          153
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

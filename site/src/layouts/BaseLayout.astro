@@ -9,10 +9,8 @@ export interface Props {
 
 const { title, description } = Astro.props;
 
-const directorySource = sources.datasets["state-and-non-state-school-details"];
-const dataDate = directorySource?.last_modified
-  ? new Date(directorySource.last_modified).toISOString().slice(0, 10)
-  : null;
+const schoolsDirectory = sources.datasets["queensland-schools-directory"];
+const enrolmentSource = sources.datasets["non-state-school-enrolments"];
 ---
 
 <!doctype html>
@@ -47,14 +45,16 @@ const dataDate = directorySource?.last_modified
           Education), licensed under
           <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
         </p>
-        {directorySource && (
-          <p>
-            School directory from the
-            <a href={directorySource.url}>Queensland Open Data Portal</a>
-            ({directorySource.license_title ?? directorySource.license_id ?? "CC BY"},
-            data dated {dataDate ?? "unknown"}).
-          </p>
-        )}
+        <p>
+          School details from the{" "}
+          <a href={schoolsDirectory?.url}>Queensland Schools Directory</a>{" "}
+          ({schoolsDirectory?.license_title}, read on{" "}
+          {schoolsDirectory?.fetched_at?.slice(0, 10)}). Catholic and independent
+          school enrolments from the{" "}
+          <a href={enrolmentSource?.page_url}>Non-State Schools Accreditation Board</a>{" "}
+          ({enrolmentSource?.license_title}, data dated{" "}
+          {enrolmentSource?.last_modified ?? "unknown"}).
+        </p>
         <p>
           Not affiliated with the Department of Education or ACARA. No ICSEA,
           NAPLAN, or My School data on this site —

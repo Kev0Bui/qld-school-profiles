@@ -1,6 +1,6 @@
 {
   "centre_code": "5268",
-  "name": "Our Lady of the Sacred Heart School (Thursday Island)",
+  "name": "Our Lady of the Sacred Heart School Waiben (Thursday Island)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.olsh.qld.edu.au/",
-  "phone": "(07) 4069 2203",
+  "phone": "(07) 4213 0050",
   "address_line1": "",
   "address_line2": "Normanby Street",
   "address_line3": "Thursday Island",
@@ -19,10 +19,109 @@
   "latitude": -10.583081,
   "longitude": 142.215733,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "our-lady-of-the-sacred-heart-school-thursday-island",
+  "slug": "our-lady-of-the-sacred-heart-school-waiben-thursday-island",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      136,
+      154,
+      146,
+      130,
+      155
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          19,
+          13,
+          24,
+          16,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          25,
+          27,
+          14,
+          25,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          20,
+          27,
+          23,
+          16,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          22,
+          24,
+          20,
+          21,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          26,
+          27,
+          23,
+          20,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          15,
+          26,
+          20,
+          18,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          9,
+          10,
+          22,
+          14,
+          17
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Hammond Island"
+    ],
+    "distance_education": false
+  }
 }

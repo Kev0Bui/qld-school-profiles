@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.mogc.qld.edu.au",
-  "phone": "(07) 4053 6133",
+  "phone": "(07) 4053 9700",
   "address_line1": "",
   "address_line2": "394 Sheridan Street",
   "address_line3": "Cairns North",
@@ -19,10 +19,107 @@
   "latitude": -16.899406,
   "longitude": 145.75583,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mother-of-good-counsel-school-cairns-north",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      351,
+      361,
+      352,
+      353,
+      362
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          47,
+          40,
+          53,
+          50,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          55,
+          51,
+          41,
+          53,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          51,
+          56,
+          50,
+          43,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          56,
+          53,
+          50,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          57,
+          50,
+          55,
+          52,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          45,
+          58,
+          44,
+          55,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          48,
+          50,
+          56,
+          50,
+          54
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

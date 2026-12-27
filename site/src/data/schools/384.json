@@ -19,10 +19,178 @@
   "latitude": -24.867733,
   "longitude": 152.407598,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bundaberg-christian-college-bundaberg",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 21%, from 787 students in 2024 to 950 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      696,
+      784,
+      787,
+      854,
+      950
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          49,
+          50,
+          45,
+          52,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          46,
+          52,
+          50,
+          52,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          42,
+          49,
+          52,
+          50,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          46,
+          45,
+          43,
+          56,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          46,
+          56,
+          51,
+          55,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          38,
+          56,
+          56,
+          58,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          36,
+          50,
+          58,
+          58,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          74,
+          83,
+          82,
+          87,
+          86
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          74,
+          81,
+          82,
+          85,
+          87
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          76,
+          82,
+          79,
+          87,
+          85
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          64,
+          77,
+          81,
+          73,
+          87
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          54,
+          51,
+          64,
+          80,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          51,
+          52,
+          44,
+          61,
+          77
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

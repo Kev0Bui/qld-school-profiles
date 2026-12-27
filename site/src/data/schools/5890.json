@@ -19,10 +19,178 @@
   "latitude": -21.102654,
   "longitude": 149.172108,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "whitsunday-anglican-school-beaconsfield",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 13%, from 1,042 students in 2024 to 1,182 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      778,
+      865,
+      1042,
+      1128,
+      1182
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          67,
+          62,
+          75,
+          72,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          48,
+          63,
+          68,
+          75,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          51,
+          52,
+          74,
+          77,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          53,
+          61,
+          81,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          47,
+          55,
+          71,
+          72,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          51,
+          65,
+          66,
+          83,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          62,
+          55,
+          77,
+          84,
+          87
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          80,
+          96,
+          103,
+          105,
+          112
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          84,
+          84,
+          103,
+          103,
+          103
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          62,
+          87,
+          92,
+          111,
+          107
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          68,
+          71,
+          112,
+          94,
+          113
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          58,
+          70,
+          73,
+          102,
+          98
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          52,
+          52,
+          67,
+          69,
+          97
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -1,6 +1,6 @@
 {
   "centre_code": "5513",
-  "name": "Ipswich Girls' Grammar School (East Ipswich)",
+  "name": "Ipswich Girls' Grammar School including Ipswich Junior Grammar School (East Ipswich)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -14,15 +14,172 @@
   "address_line2": "Cnr Queen Victoria Parade & Chermside Road",
   "address_line3": "East Ipswich",
   "postcode": "4305",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.614163,
   "longitude": 152.771246,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "ipswich-girls-grammar-school-east-ipswich",
+  "slug": "ipswich-girls-grammar-school-including-ipswich-junior-grammar-school-east-ipswich",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      921,
+      984,
+      1030,
+      1055,
+      1048
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          74,
+          74,
+          80,
+          88,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          85,
+          73,
+          69,
+          81,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          62,
+          85,
+          79,
+          67,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          65,
+          69,
+          87,
+          83,
+          66
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          47,
+          67,
+          73,
+          93,
+          85
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          52,
+          61,
+          73,
+          77,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          71,
+          56,
+          71,
+          71,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          96,
+          97,
+          65,
+          98,
+          100
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          77,
+          91,
+          96,
+          60,
+          97
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          82,
+          81,
+          88,
+          88,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          79,
+          83,
+          81,
+          82,
+          92
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          67,
+          81,
+          86,
+          81,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          64,
+          66,
+          82,
+          86,
+          80
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

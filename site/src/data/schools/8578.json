@@ -1,6 +1,6 @@
 {
   "centre_code": "8578",
-  "name": "Inala Flexible Learning Centre (Inala)",
+  "name": "Inala Flexible School (Inala)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -8,21 +8,108 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.youthplus.edu.au",
-  "phone": "0417 795 906",
+  "website": "https://www.ereafsn.edu.au/inala-flc/",
+  "phone": "(07) 3548 5800",
   "address_line1": "",
-  "address_line2": "79 Poinsettia Street",
+  "address_line2": "67 Poinsettia Street",
   "address_line3": "Inala",
   "postcode": "4077",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.59786,
   "longitude": 152.96655,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "inala-flexible-learning-centre-inala",
+  "slug": "inala-flexible-school-inala",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      62,
+      70,
+      74,
+      67,
+      77
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          "<5",
+          6,
+          "<5",
+          "<5",
+          7
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          13,
+          10,
+          7,
+          7,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          10,
+          14,
+          15,
+          9,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          13,
+          18,
+          20,
+          19,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          11,
+          11,
+          15,
+          15,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          12,
+          11,
+          14,
+          15,
+          12
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -14,15 +14,102 @@
   "address_line2": "45 Hurdcotte Street",
   "address_line3": "Enoggera",
   "postcode": "4051",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.416726,
   "longitude": 152.989454,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "hillbrook-anglican-school-enoggera",
   "reports": [],
-  "insights": null
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      839,
+      860,
+      890,
+      896,
+      924
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          150,
+          150,
+          150,
+          150,
+          166
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          149,
+          149,
+          149,
+          150,
+          164
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          150,
+          150,
+          149,
+          148,
+          150
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          150,
+          150,
+          147,
+          147,
+          149
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          120,
+          145,
+          154,
+          149,
+          153
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          120,
+          116,
+          141,
+          152,
+          142
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }
