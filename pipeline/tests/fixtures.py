@@ -166,3 +166,178 @@ COOKTOWN_2025 = {
     # Expect exactly 2 `<5` entries and 1 `None` across the three indigenous cells.
     "workforce_indigenous_counts_headcount": {"<5": 2, "None": 1},
 }
+
+
+# ===========================================================================
+# Reports outside the 15-school sample. Values typed in from the rendered PDF
+# pages. To put these PDFs in the local cache:
+#
+#   uv run python -m pipeline.fetch_reports \
+#     --from-samples docs/edge_case_samples.json --years 2024 2025 --out <any path>
+# ===========================================================================
+
+
+# --- Wrapped survey statements ---------------------------------------------
+# The statement takes two lines and the values sit beside the first. The ²
+# (nationally agreed) marker, if there is one, is at the end of the second.
+
+# Brisbane State High School 2025, page 5, all of Table 5
+BRISBANE_SHS_2025_STAFF_SURVEY = [
+    (
+        "I feel confident embedding Aboriginal and Torres Strait Islander "
+        "perspectives across the learning areas.",
+        False,
+        [70.3, 72.9, 77.8],
+    ),
+    ("I enjoy working at this school.", True, [91.3, 88.0, 93.3]),
+    ("I feel this school is a safe place in which to work.", True, [90.4, 87.9, 97.3]),
+    ("I receive useful feedback about my work at this school.", True, [69.8, 64.6, 79.5]),
+    ("Students are encouraged to do their best at this school.", True, [96.9, 97.1, 100.0]),
+    ("Students are treated fairly at this school.", True, [88.1, 87.0, 94.5]),
+    ("Student behaviour is well managed at this school.", True, [59.3, 52.2, 72.5]),
+    ("Staff are well supported at this school.", True, [60.6, 60.3, 77.7]),
+    ("This school takes staff opinions seriously.", True, [46.1, 57.1, 75.8]),
+    ("This school looks for ways to improve.", True, [89.8, 86.1, 93.9]),
+    ("This school is well maintained.", True, [87.6, 83.9, 83.7]),
+]
+
+# Brisbane State High School 2023, page 4, rows 6 to 8 of Table 3's 15
+BRISBANE_SHS_2023_PARENT_SURVEY_ROWS_6_TO_8 = [
+    ("Teachers at this school expect my child to do his or her best.", True, [97.9, 97.0, 97.9]),
+    (
+        "Teachers at this school provide my child with useful feedback about "
+        "his or her school work.",
+        True,
+        [94.3, 92.8, 94.0],
+    ),
+    ("Teachers at this school motivate my child to learn.", True, [92.7, 92.0, 92.9]),
+]
+
+
+# --- Gogango State School 2025: no students in 2025 -------------------------
+# Tables 1, 8 and 9 have no 2025 column. The others have one, left blank.
+# "DW" and blank cells are both None.
+
+GOGANGO_2025 = {
+    "centre_code": "552",
+    "year": 2025,
+    "census_years": [2023, 2024, 2025],
+    "enrolments": {
+        # year level: (February, August; the PDF labels August "CEN")
+        "Prep Year": ([2, 2, None], [2, 1, None]),
+        "Year 1": ([None, 1, None], [None, None, None]),
+        "Year 2": ([3, None, None], [3, None, None]),
+        "Year 3": ([1, 3, None], [1, 1, None]),
+        "Year 4": ([None, 1, None], [None, 1, None]),
+        "Year 6": ([1, None, None], [1, None, None]),
+        "Total": ([7, 7, None], [7, 3, None]),
+    },
+    # The Year 4 – Year 6 row is printed with no values at all.
+    "class_sizes": {"Prep – Year 3": [7, 3, None]},
+    # Every parent and staff item is 100.0% in 2023 and blank after that.
+    "survey_values": [100.0, None, None],
+    "parent_survey_count": 15,
+    "staff_survey_count": 11,
+    "staff_survey_first": (
+        "I feel confident embedding Aboriginal and Torres Strait Islander "
+        "perspectives across the learning areas."
+    ),
+    "sda": {
+        "Short Suspension": [0, None, None],
+        "Long Suspension": [0, None, None],
+        "Exclusion": [0, None, None],
+        "Total": [0, None, None],
+    },
+    "workforce": (["<5", "<5", "<5"], ["<5", "<5", "<5"], [None, None, None]),
+    "overall_attendance": [85.0, 89.0, None],
+    "attendance_by_year": {
+        "Prep Year": [None, 86.0, None],
+        "Year 1": [None, None, None],
+        "Year 2": [92.0, None, None],
+        "Year 3": [None, 92.0, None],
+        "Year 4": [None, None, None],
+        "Year 6": [None, None, None],
+    },
+}
+
+
+# --- Urandangi State School 2025: students in February 2023 only -----------
+# Table 1 has a single column. Table 6 lists the categories with no counts.
+
+URANDANGI_2025 = {
+    "centre_code": "1755",
+    "year": 2025,
+    "census_years": [2023, 2024, 2025],
+    "enrolments_february": {
+        "Year 2": [1, None, None],
+        "Year 3": [1, None, None],
+        "Year 4": [1, None, None],
+        "Year 5": [1, None, None],
+        "Year 6": [1, None, None],
+        "Total": [5, None, None],
+    },
+    "workforce": (["<5", None, None], ["<5", None, None], [None, None, None]),
+    "overall_attendance": [69.0, None, None],
+    "attendance_year_levels": ["Year 2", "Year 3", "Year 4", "Year 5", "Year 6"],
+}
+
+
+# --- Bungunya State School 2025: attendance withheld -----------------------
+# Table 8 has one column, 2023, showing DW. Table 9 has one row, Year 4, also DW.
+
+BUNGUNYA_2025 = {
+    "centre_code": "1508",
+    "year": 2025,
+    "census_years": [2023, 2024, 2025],
+    "workforce": ([None, None, None], ["<5", None, None], [None, None, None]),
+    "overall_attendance": [None, None, None],
+    "attendance_by_year": {"Year 4": [None, None, None]},
+}
+
+
+# --- Reports with nothing but Table 7 --------------------------------------
+# Every other table says "... data is not available for this school."
+
+QLD_CHILDRENS_HOSPITAL_2025 = {
+    "centre_code": "3102",
+    "year": 2025,
+    "census_years": [2023, 2024, 2025],
+    "workforce_by_measure": {
+        "Headcount": ([60, 64, 67], [31, 32, 34], ["<5", None, "<5"]),
+        "FTE": ([51, 54, 59], [21, 21, 23], ["<5", None, "<5"]),
+    },
+}
+
+# Table 7 is printed too, but all its cells are blank.
+GROSMONT_2025 = {
+    "centre_code": "1056",
+    "year": 2025,
+    "census_years": [2023, 2024, 2025],
+    "workforce_by_measure": {
+        "Headcount": ([None, None, None], [None, None, None], [None, None, None]),
+        "FTE": ([None, None, None], [None, None, None], [None, None, None]),
+    },
+}
+
+
+# --- Reports that stay failed ----------------------------------------------
+
+# Table 7 is "* data not yet available" with no year columns, and every other
+# table is marked not available, so there isn't a year anywhere in the tables.
+TRESSWELL_2025 = {"centre_code": "420", "year": 2025, "reason": "every table"}
+
+# The school's own 58-page document rather than the department's template.
+CORINDA_2024 = {"centre_code": "2055", "year": 2024, "reason": "not the department's"}
+
+EDGE_CASE_REPORTS = [
+    (r["centre_code"], r["year"])
+    for r in (
+        GOGANGO_2025,
+        URANDANGI_2025,
+        BUNGUNYA_2025,
+        QLD_CHILDRENS_HOSPITAL_2025,
+        GROSMONT_2025,
+        TRESSWELL_2025,
+        CORINDA_2024,
+    )
+]

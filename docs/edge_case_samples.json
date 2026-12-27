@@ -1,0 +1,13 @@
+{
+  "description": "State schools whose annual reports have missing year columns, no data, or a non-standard layout. Used by the edge-case parser fixtures in pipeline/tests/fixtures.py, alongside the 15 schools in samples.json.",
+  "selection_date": "2026-12-27",
+  "schools": [
+    {"centre_code": "552", "name": "Gogango State School", "subdomain": "gogangoss", "notes": "No students in 2025: some tables have two year columns, others a blank third"},
+    {"centre_code": "1755", "name": "Urandangi State School", "subdomain": "urandangiss", "notes": "Students in February 2023 only"},
+    {"centre_code": "1508", "name": "Bungunya State School", "subdomain": "bungunyass", "notes": "Attendance withheld; most tables not available"},
+    {"centre_code": "3102", "name": "Queensland Children's Hospital School", "subdomain": "qchschool", "notes": "Only the workforce table has data"},
+    {"centre_code": "1056", "name": "Grosmont State School", "subdomain": "grosmontss", "notes": "No data in any table"},
+    {"centre_code": "420", "name": "Tresswell State School", "subdomain": "tresswelss", "notes": "No data and no year columns in any table"},
+    {"centre_code": "2055", "name": "Corinda State High School", "subdomain": "corindashs", "notes": "Own report layout, not the department's template"}
+  ]
+}
