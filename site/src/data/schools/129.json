@@ -27,7 +27,7 @@
     {
       "source_url": "https://stanwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d885c06106e84a3d0409c0b6197617b6b8ded59f319246d326158946e96d6011",
-      "fetched_at": "2026-11-25T06:59:07.695029+00:00",
+      "fetched_at": "2026-12-27T14:57:20.441753+00:00",
       "centre_code": "129",
       "school_name": "Stanwell State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://stanwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2c448e6c5ff1c8aec14a9b7cceb74cf89b3002715d0f8d182f0604800d1a823e",
-      "fetched_at": "2026-11-25T06:59:09.904208+00:00",
+      "fetched_at": "2026-12-27T14:57:24.744321+00:00",
       "centre_code": "129",
       "school_name": "Stanwell State School",
       "year": 2024,
@@ -679,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 16 16', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "10 Teakle Street Stanwell 4702",
         "phone": "(07) 4934 7174",
@@ -808,6 +806,14 @@
             23,
             14,
             19
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            16,
+            16,
+            null
           ]
         }
       ],
@@ -1060,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1307,7 +1313,7 @@
     {
       "source_url": "https://stanwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1337b14d5f38b55ad76a83bf136f65fed44636ebaf5fc5f1bf637c97d4342636",
-      "fetched_at": "2026-11-25T06:59:10.801732+00:00",
+      "fetched_at": "2026-12-27T14:57:25.653154+00:00",
       "centre_code": "129",
       "school_name": "Stanwell State School",
       "year": 2025,
@@ -1316,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 16', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "10 Teakle Street Stanwell 4702",
         "phone": "(07) 4934 7174",
@@ -1445,6 +1449,14 @@
             14,
             19,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            16,
+            null,
+            null
           ]
         }
       ],
@@ -1697,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1988,6 +2000,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

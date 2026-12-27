@@ -27,19 +27,18 @@
     {
       "source_url": "https://grosmontss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3a6bbc9c16afda8a2307f6375f94f4f55c493441b7d57e304a197a623e9a25f2",
-      "fetched_at": "2026-11-25T06:02:21.010713+00:00",
+      "fetched_at": "2026-12-27T14:03:12.866642+00:00",
       "centre_code": "1056",
       "school_name": "Grosmont State School",
       "year": 2023,
-      "census_years": [],
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "2524 Grosmont Road Wandoan 4419",
@@ -66,19 +65,18 @@
     {
       "source_url": "https://grosmontss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "408c913977dca62adc2856626ac1261fc2d61e39a50c855566d6c0050162eed6",
-      "fetched_at": "2026-11-25T06:02:23.240438+00:00",
+      "fetched_at": "2026-12-27T14:03:15.013554+00:00",
       "centre_code": "1056",
       "school_name": "Grosmont State School",
       "year": 2024,
-      "census_years": [],
+      "census_years": [
+        2022,
+        2023,
+        2024
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "2524 Grosmont Road Wandoan 4419",
@@ -105,20 +103,17 @@
     {
       "source_url": "https://grosmontss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1ac9cc2e88e888342d12836db230dab21f2580123feea3e1c1cc38cedbbc6346",
-      "fetched_at": "2026-11-25T06:02:23.951889+00:00",
+      "fetched_at": "2026-12-27T14:03:15.691717+00:00",
       "centre_code": "1056",
       "school_name": "Grosmont State School",
       "year": 2025,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2023,
+        2024,
+        2025
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "2524 Grosmont Road Wandoan 4419",
         "phone": "(07) 4627 4978",
@@ -137,7 +132,44 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
@@ -148,6 +180,6 @@
     "small_school": false,
     "students_per_teacher": null,
     "items": [],
-    "note": "The school's 2025 annual report couldn't be read automatically."
+    "note": "There aren't enough figures in the school's 2025 annual report to compare across years."
   }
 }

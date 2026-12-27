@@ -27,7 +27,7 @@
     {
       "source_url": "https://chevallumss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5819604173e9758b90768f8f092a5eb38581d941991b573ed5cc625fc6f9cb07",
-      "fetched_at": "2026-11-25T05:39:05.367353+00:00",
+      "fetched_at": "2026-12-27T13:41:28.642314+00:00",
       "centre_code": "1722",
       "school_name": "Chevallum State School",
       "year": 2023,
@@ -36,12 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 23 23', got 2",
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 24 22', got 2",
-        "class_sizes: no data rows parsed"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "460 Chevallum Road Chevallum 4555",
         "phone": "(07) 5453 2333",
@@ -160,7 +156,24 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            23,
+            23,
+            null
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            24,
+            22,
+            null
+          ]
+        }
+      ],
       "parent_survey": [
         {
           "statement": "This is a good school.",
@@ -217,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             97.2,
             97.0,
@@ -410,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -657,7 +670,7 @@
     {
       "source_url": "https://chevallumss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1e81a4560ad1749195eebe06fb15375f740c8939942b4b4015c69ef33d394074",
-      "fetched_at": "2026-11-25T05:39:07.371629+00:00",
+      "fetched_at": "2026-12-27T13:41:30.552513+00:00",
       "centre_code": "1722",
       "school_name": "Chevallum State School",
       "year": 2024,
@@ -666,12 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 23 23', got 2",
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 24', got 2",
-        "class_sizes: no data rows parsed"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "460 Chevallum Road Chevallum 4555",
         "phone": "(07) 5453 2333",
@@ -790,7 +799,24 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            23,
+            null,
+            23
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            22,
+            null,
+            24
+          ]
+        }
+      ],
       "parent_survey": [
         {
           "statement": "This is a good school.",
@@ -1040,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1287,7 +1313,7 @@
     {
       "source_url": "https://chevallumss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "3ec1917614973c70b165ee760c9023ba1e87177d5594c68946690739489da938",
-      "fetched_at": "2026-11-25T05:39:08.269460+00:00",
+      "fetched_at": "2026-12-27T13:41:31.419968+00:00",
       "centre_code": "1722",
       "school_name": "Chevallum State School",
       "year": 2025,
@@ -1296,12 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 23 23', got 2",
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 24 23', got 2",
-        "class_sizes: no data rows parsed"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "460 Chevallum Road Chevallum 4555",
         "phone": "(07) 5453 2333",
@@ -1420,7 +1442,24 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            null,
+            23,
+            23
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            24,
+            23
+          ]
+        }
+      ],
       "parent_survey": [
         {
           "statement": "This is a good school.",
@@ -1670,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1940,6 +1979,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

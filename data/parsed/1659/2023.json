@@ -1,7 +1,7 @@
 {
   "source_url": "https://jambinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "8b5fa74c44e2ca0ea076d55eb260ad8a6736577b8eff67e9dff6ef669a896350",
-  "fetched_at": "2026-11-25T06:11:07.862525+00:00",
+  "fetched_at": "2026-12-27T14:11:36.699038+00:00",
   "centre_code": "1659",
   "school_name": "Jambin State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 13 5', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 22 Jambin 4702",
     "phone": "(07) 4996 5272",
@@ -140,6 +138,14 @@
         10,
         10
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        13,
+        null,
+        5
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         88.9,
         94.4,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

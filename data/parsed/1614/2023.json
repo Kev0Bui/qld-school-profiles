@@ -1,7 +1,7 @@
 {
   "source_url": "https://wongabchss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "dbae61eda963818e82f024fa982aa3e3a28327b19114c4fa35cf20678e0baf33",
-  "fetched_at": "2026-11-25T07:15:24.120289+00:00",
+  "fetched_at": "2026-12-27T15:14:07.000451+00:00",
   "centre_code": "1614",
   "school_name": "Wonga Beach State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 23 15', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "48-74 Snapper Island Drive Wonga 4873",
     "phone": "(07) 4099 9777",
@@ -140,6 +138,14 @@
         18,
         12
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
+        23,
+        15
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         88.9,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

@@ -1,19 +1,18 @@
 {
   "source_url": "https://uboboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "23d1d03b878a50b9b8eb8c2706de1f543836d918c68bd7ad51aefeb4f8e87278",
-  "fetched_at": "2026-11-25T07:08:00.883252+00:00",
+  "fetched_at": "2026-12-27T15:06:27.099730+00:00",
   "centre_code": "879",
   "school_name": "Ubobo State School",
   "year": 2024,
-  "census_years": [],
+  "census_years": [
+    2022,
+    2023,
+    2024
+  ],
   "parse_status": "failed",
   "parse_issues": [
-    "census_years: no year triple near Table 1",
-    "enrolments: census_years not detected; can't align columns",
-    "sda: no data rows parsed",
-    "workforce: census_years not detected; can't align columns",
-    "overall_attendance: data row not found",
-    "attendance_by_year: census_years not detected"
+    "workforce: Table 7 year-header row not found on any page"
   ],
   "contact": {
     "postal_address": "Cedarvale Road Ubobo 4680",

@@ -1,7 +1,7 @@
 {
   "source_url": "https://allowayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "d943873a814fc3cf9e4a501ee5b71801a9da86b530de3193b981d4c08b09c647",
-  "fetched_at": "2026-11-25T05:16:15.866697+00:00",
+  "fetched_at": "2026-12-27T13:19:49.596033+00:00",
   "centre_code": "430",
   "school_name": "Alloway State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 20 18', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "4334 Goodwood Road Bundaberg 4670",
     "phone": "(07) 4159 7352",
@@ -140,6 +138,14 @@
         19,
         24
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        20,
+        null,
+        18
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         75.0,

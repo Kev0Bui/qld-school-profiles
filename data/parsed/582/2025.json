@@ -1,7 +1,7 @@
 {
   "source_url": "https://roadvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
   "sha256": "80d0e2ad1d103676d1956115ea3dea5897eed3d01a1d3fa9bfb30ee12b3c9d26",
-  "fetched_at": "2026-11-25T06:52:03.540893+00:00",
+  "fetched_at": "2026-12-27T14:49:34.025734+00:00",
   "centre_code": "582",
   "school_name": "Roadvale State School",
   "year": 2025,
@@ -10,10 +10,8 @@
     2024,
     2025
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 23 7', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "111 Roadvale Road Roadvale 4310",
     "phone": "(07) 5463 5755",
@@ -139,6 +137,14 @@
         14,
         20,
         9
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        23,
+        null,
+        7
       ]
     }
   ],
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         80.0,

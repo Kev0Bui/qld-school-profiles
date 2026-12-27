@@ -27,19 +27,18 @@
     {
       "source_url": "https://giveldass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2c7a70978bf1b732850e0f4fcb85c0131258fb47fce484ec2aa37552c3851cab",
-      "fetched_at": "2026-11-25T05:57:53.198983+00:00",
+      "fetched_at": "2026-12-27T13:58:47.316683+00:00",
       "centre_code": "749",
       "school_name": "Givelda State School",
       "year": 2023,
-      "census_years": [],
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "754 Pine Creek Road Pine Creek 4670",
@@ -66,19 +65,18 @@
     {
       "source_url": "https://giveldass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3c70662881a305d324ff5647371ea15c5670946aa617f5a663245e9443df6bef",
-      "fetched_at": "2026-11-25T05:57:55.180286+00:00",
+      "fetched_at": "2026-12-27T13:58:49.245426+00:00",
       "centre_code": "749",
       "school_name": "Givelda State School",
       "year": 2024,
-      "census_years": [],
+      "census_years": [
+        2022,
+        2023,
+        2024
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "754 Pine Creek Road Pine Creek 4670",
@@ -105,20 +103,17 @@
     {
       "source_url": "https://giveldass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "71da34fde889f04cd4f65c7aed6c900a5a840f5401da9e8c0c46f4bec171a78e",
-      "fetched_at": "2026-11-25T05:57:56.065099+00:00",
+      "fetched_at": "2026-12-27T13:58:50.061163+00:00",
       "centre_code": "749",
       "school_name": "Givelda State School",
       "year": 2025,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2023,
+        2024,
+        2025
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "754 Pine Creek Road Pine Creek 4670",
         "phone": "(07) 4157 9548",
@@ -137,7 +132,44 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
@@ -148,6 +180,6 @@
     "small_school": false,
     "students_per_teacher": null,
     "items": [],
-    "note": "The school's 2025 annual report couldn't be read automatically."
+    "note": "There aren't enough figures in the school's 2025 annual report to compare across years."
   }
 }

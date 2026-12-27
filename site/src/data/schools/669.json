@@ -27,7 +27,7 @@
     {
       "source_url": "https://widgeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "855cd1040ab2e25be9b1d7730fad6a5fa89908c8e9f2436adf57100892d0a8ec",
-      "fetched_at": "2026-11-25T07:13:32.839923+00:00",
+      "fetched_at": "2026-12-27T15:12:13.071024+00:00",
       "centre_code": "669",
       "school_name": "Widgee State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             90.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://widgeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7db78855505467b968ab172c4f5bf37512cf028c34351bff70f13cc5b198ed5e",
-      "fetched_at": "2026-11-25T07:13:35.073022+00:00",
+      "fetched_at": "2026-12-27T15:12:16.022434+00:00",
       "centre_code": "669",
       "school_name": "Widgee State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://widgeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "479d867e8d65bd4e7da68481595dc12e2191e189991158b1a83cf0b039a7af70",
-      "fetched_at": "2026-11-25T07:13:35.964537+00:00",
+      "fetched_at": "2026-12-27T15:12:17.163768+00:00",
       "centre_code": "669",
       "school_name": "Widgee State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 20', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "2156 Gympie-Woolooga Road Widgee 4570",
         "phone": "(07) 5484 0888",
@@ -1451,6 +1449,14 @@
             17,
             17,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            22,
+            20,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1986,6 +1992,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

@@ -1,7 +1,7 @@
 {
   "source_url": "https://georgetownss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "259fd9b4b42c16ee52c1fb4697a43f8eed0e035fcf311a011206ad32067863d9",
-  "fetched_at": "2026-11-25T05:57:17.391699+00:00",
+  "fetched_at": "2026-12-27T13:58:16.223335+00:00",
   "centre_code": "178",
   "school_name": "Georgetown State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 16', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 1 Georgetown 4871",
     "phone": "(07) 4062 1139",
@@ -140,6 +138,14 @@
         22,
         21
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        16,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         null,
         80.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         75.0,

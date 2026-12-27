@@ -27,7 +27,7 @@
     {
       "source_url": "https://dagunss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "30dcee0f761e8cc9da89aea37290b4cdd950c1c350934b680fc95abf0aa1c86e",
-      "fetched_at": "2026-11-25T05:46:15.814086+00:00",
+      "fetched_at": "2026-12-27T13:48:04.315434+00:00",
       "centre_code": "892",
       "school_name": "Dagun State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.7,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://dagunss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8ddd9b77971b02a4eb8988c4225a2146be61445ddb77cb9dad7af91c20f27b9f",
-      "fetched_at": "2026-11-25T05:46:18.040264+00:00",
+      "fetched_at": "2026-12-27T13:48:06.377348+00:00",
       "centre_code": "892",
       "school_name": "Dagun State School",
       "year": 2024,
@@ -671,10 +671,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 4', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "39 Dagun Road Dagun 4570",
         "phone": "(07) 5484 3232",
@@ -800,6 +798,14 @@
             18,
             28,
             11
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            4
           ]
         }
       ],
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://dagunss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "db9dacb624712359ff1e07aa526165a9de96c81016392a26d52bd9d298ab6b38",
-      "fetched_at": "2026-11-25T05:46:18.937193+00:00",
+      "fetched_at": "2026-12-27T13:48:07.176282+00:00",
       "centre_code": "892",
       "school_name": "Dagun State School",
       "year": 2025,
@@ -1308,10 +1314,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 4 19', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "39 Dagun Road Dagun 4570",
         "phone": "(07) 5401 1222",
@@ -1437,6 +1441,14 @@
             28,
             11,
             16
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            4,
+            19
           ]
         }
       ],
@@ -1689,7 +1701,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1972,6 +1984,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

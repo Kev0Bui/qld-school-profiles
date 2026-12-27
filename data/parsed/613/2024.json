@@ -1,20 +1,17 @@
 {
   "source_url": "https://ropeleyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "a1de362dbb8ff0c43efcbfd0dce5edd9b827d3020294fd418e5e92fe02ccee06",
-  "fetched_at": "2026-11-25T06:53:31.513101+00:00",
+  "fetched_at": "2026-12-27T14:51:00.476729+00:00",
   "centre_code": "613",
   "school_name": "Ropeley State School",
   "year": 2024,
-  "census_years": [],
-  "parse_status": "failed",
-  "parse_issues": [
-    "census_years: no year triple near Table 1",
-    "enrolments: census_years not detected; can't align columns",
-    "sda: no data rows parsed",
-    "workforce: census_years not detected; can't align columns",
-    "overall_attendance: data row not found",
-    "attendance_by_year: census_years not detected"
+  "census_years": [
+    2022,
+    2023,
+    2024
   ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "4 Hoger Road Ropeley 4343",
     "phone": "(07) 5462 7126",
@@ -33,7 +30,44 @@
   "student_survey": [],
   "staff_survey": [],
   "sda": [],
-  "workforce": [],
+  "workforce": [
+    {
+      "measure": "Headcount",
+      "teaching": [
+        "<5",
+        "<5",
+        null
+      ],
+      "non_teaching": [
+        "<5",
+        null,
+        null
+      ],
+      "indigenous": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "measure": "FTE",
+      "teaching": [
+        "<5",
+        "<5",
+        null
+      ],
+      "non_teaching": [
+        "<5",
+        null,
+        null
+      ],
+      "indigenous": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
   "overall_attendance": [],
   "attendance_by_year_level": []
 }

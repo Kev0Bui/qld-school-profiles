@@ -27,7 +27,7 @@
     {
       "source_url": "https://harlinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "84a5ca3349afa69f082db8eed5adc9416a6c1adc878afe4bbfc002220316376b",
-      "fetched_at": "2026-11-25T06:04:26.920408+00:00",
+      "fetched_at": "2026-12-27T14:05:16.738655+00:00",
       "centre_code": "902",
       "school_name": "Harlin State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://harlinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4c9f621447ac827b61fbb017217fab1a687d994ca82a662adbd26275f2d06b3c",
-      "fetched_at": "2026-11-25T06:04:29.130716+00:00",
+      "fetched_at": "2026-12-27T14:05:18.808649+00:00",
       "centre_code": "902",
       "school_name": "Harlin State School",
       "year": 2024,
@@ -671,10 +671,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 550 Toogoolawah 4314",
         "phone": "(07) 5423 5117",
@@ -800,6 +798,14 @@
             11,
             17,
             15
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            12
           ]
         }
       ],
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://harlinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "99e9351d8c49a18298b4b5558aa2bdfd83f134f6bd5ff1cbdc78d27fd1cd25fe",
-      "fetched_at": "2026-11-25T06:04:29.871732+00:00",
+      "fetched_at": "2026-12-27T14:05:19.468892+00:00",
       "centre_code": "902",
       "school_name": "Harlin State School",
       "year": 2025,
@@ -1308,10 +1314,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12 12', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 550 Toogoolawah 4314",
         "phone": "(07) 5423 5117",
@@ -1437,6 +1441,14 @@
             17,
             15,
             8
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            12,
+            12
           ]
         }
       ],
@@ -1689,7 +1701,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1982,6 +1994,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

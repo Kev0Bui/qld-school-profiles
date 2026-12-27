@@ -1,7 +1,7 @@
 {
   "source_url": "https://mamacreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "652ce2e8f7ebd3b227caaeb5763ae8a301a0140b8586a9c8ef67a18f936b5444",
-  "fetched_at": "2026-11-25T06:21:26.306106+00:00",
+  "fetched_at": "2026-12-27T14:20:50.139562+00:00",
   "centre_code": "383",
   "school_name": "Ma Ma Creek State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 1', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "803 Gatton Clifton Road Ma Ma Creek Via Grantham 4347",
     "phone": "(07) 5462 7271",
@@ -140,6 +138,14 @@
         3,
         16
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
+        1,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         85.7,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

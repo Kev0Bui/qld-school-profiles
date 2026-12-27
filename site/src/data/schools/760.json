@@ -27,7 +27,7 @@
     {
       "source_url": "https://walkaminss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5b18645d3e5f667282c4ccd6fb64c93bb54782eacae6d2cfb9ded2051f011982",
-      "fetched_at": "2026-11-25T07:09:51.030540+00:00",
+      "fetched_at": "2026-12-27T15:08:22.486382+00:00",
       "centre_code": "760",
       "school_name": "Walkamin State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.3,
             88.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://walkaminss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5317f669f8cbc6cd39b6ee900d43b3f874819a48e8e43e889f50dd07904606f2",
-      "fetched_at": "2026-11-25T07:09:53.223820+00:00",
+      "fetched_at": "2026-12-27T15:08:25.388493+00:00",
       "centre_code": "760",
       "school_name": "Walkamin State School",
       "year": 2024,
@@ -679,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 11', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 218 Walkamin 4872",
         "phone": "(07) 4093 3704",
@@ -808,6 +806,14 @@
             17,
             14,
             19
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            22,
+            11,
+            null
           ]
         }
       ],
@@ -1060,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1307,7 +1313,7 @@
     {
       "source_url": "https://walkaminss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d90573bf764502ef83f7f889228d91e111513ee3ad2d7ed0d27a01a88b31d399",
-      "fetched_at": "2026-11-25T07:09:54.142621+00:00",
+      "fetched_at": "2026-12-27T15:08:26.502041+00:00",
       "centre_code": "760",
       "school_name": "Walkamin State School",
       "year": 2025,
@@ -1316,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 11 14', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 218 Walkamin 4872",
         "phone": "(07) 4093 3704",
@@ -1445,6 +1449,14 @@
             14,
             19,
             16
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            11,
+            null,
+            14
           ]
         }
       ],
@@ -1697,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1990,6 +2002,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

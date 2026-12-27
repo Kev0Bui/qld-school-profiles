@@ -1,7 +1,7 @@
 {
   "source_url": "https://chevallumss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "5819604173e9758b90768f8f092a5eb38581d941991b573ed5cc625fc6f9cb07",
-  "fetched_at": "2026-11-25T05:39:05.367353+00:00",
+  "fetched_at": "2026-12-27T13:41:28.642314+00:00",
   "centre_code": "1722",
   "school_name": "Chevallum State School",
   "year": 2023,
@@ -10,12 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Prep – Year 3 23 23', got 2",
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 24 22', got 2",
-    "class_sizes: no data rows parsed"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "460 Chevallum Road Chevallum 4555",
     "phone": "(07) 5453 2333",
@@ -134,7 +130,24 @@
       ]
     }
   ],
-  "class_sizes": [],
+  "class_sizes": [
+    {
+      "phase_range": "Prep – Year 3",
+      "values": [
+        23,
+        23,
+        null
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        24,
+        22,
+        null
+      ]
+    }
+  ],
   "parent_survey": [
     {
       "statement": "This is a good school.",
@@ -191,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         97.2,
         97.0,
@@ -384,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

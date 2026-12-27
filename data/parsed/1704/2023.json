@@ -1,7 +1,7 @@
 {
   "source_url": "https://pozieresss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "889c5e4e00ab4d903f4f3b24c79885ad738800e367a4fbf8dbf1381478e9cd5a",
-  "fetched_at": "2026-11-25T06:47:36.834572+00:00",
+  "fetched_at": "2026-12-27T14:44:57.459412+00:00",
   "centre_code": "1704",
   "school_name": "Pozieres State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 3 5', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Pozieres School Road Pozieres 4352",
     "phone": "(07) 4685 3251",
@@ -140,6 +138,14 @@
         29,
         4
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        3,
+        null,
+        5
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         null,

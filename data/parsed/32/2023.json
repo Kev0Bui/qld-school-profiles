@@ -1,7 +1,7 @@
 {
   "source_url": "https://coowongass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "fc5702125efd3880131e1c909f719115e6177ead83629cd11aec9aed46a281d7",
-  "fetched_at": "2026-11-25T05:43:56.486201+00:00",
+  "fetched_at": "2026-12-27T13:45:55.111616+00:00",
   "centre_code": "32",
   "school_name": "Coowonga State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 2 12', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "269 Coowonga Road Coowonga 4702",
     "phone": "(07) 4934 4192",
@@ -140,6 +138,14 @@
         21,
         13
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        2,
+        null,
+        12
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         null,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

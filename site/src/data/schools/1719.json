@@ -27,7 +27,7 @@
     {
       "source_url": "https://amamoorss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0935881a319016cbd14c1e862ca69ccb2423b116307ab40c944640c4c2d850b9",
-      "fetched_at": "2026-11-25T05:16:33.069386+00:00",
+      "fetched_at": "2026-12-27T13:20:07.203010+00:00",
       "centre_code": "1719",
       "school_name": "Amamoor State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             93.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://amamoorss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "475cb91e936bffa8742d8bbf1cedec46d94b2c23ffa2113eae5726839eeb5805",
-      "fetched_at": "2026-11-25T05:16:35.348158+00:00",
+      "fetched_at": "2026-12-27T13:20:09.393453+00:00",
       "centre_code": "1719",
       "school_name": "Amamoor State School",
       "year": 2024,
@@ -679,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 23', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "c/- Post Office Amamoor 4570",
         "phone": "(07) 5401 1333",
@@ -808,6 +806,14 @@
             19,
             17,
             15
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            22,
+            23,
+            null
           ]
         }
       ],
@@ -1060,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -1307,7 +1313,7 @@
     {
       "source_url": "https://amamoorss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "89850a4883d4358ca17ef7dcbdad791d8477e5485974c99a15257974b82fac96",
-      "fetched_at": "2026-11-25T05:16:36.213233+00:00",
+      "fetched_at": "2026-12-27T13:20:10.233558+00:00",
       "centre_code": "1719",
       "school_name": "Amamoor State School",
       "year": 2025,
@@ -1316,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 23 11', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "c/- Post Office Amamoor 4570",
         "phone": "(07) 5401 1333",
@@ -1445,6 +1449,14 @@
             17,
             15,
             15
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            23,
+            null,
+            11
           ]
         }
       ],
@@ -1697,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1940,22 +1952,22 @@
     "students_per_teacher": null,
     "items": [
       {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 66.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
         "text": "Parent agreement with \u201cTeachers at this school motivate my child to learn\u201d rose from 69.2% in 2023 to 100% in 2025.",
         "caveat": "This is a small school, so survey results can swing from year to year.",
         "links": [
           {
             "anchor": "parent-survey",
             "label": "parent survey"
-          }
-        ]
-      },
-      {
-        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 100% in 2023 to 71.4% in 2025.",
-        "caveat": "This is a small school, so survey results can swing from year to year.",
-        "links": [
-          {
-            "anchor": "staff-survey",
-            "label": "staff survey"
           }
         ]
       },
@@ -1970,6 +1982,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

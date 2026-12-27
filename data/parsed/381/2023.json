@@ -1,7 +1,7 @@
 {
   "source_url": "https://mtalfordss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "8eceb91a13426901af4df302d7b8f07738cc0ba1dc331462e77814ec0d4e781b",
-  "fetched_at": "2026-11-25T06:32:15.795443+00:00",
+  "fetched_at": "2026-12-27T14:31:03.713156+00:00",
   "centre_code": "381",
   "school_name": "Mount Alford State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 22 22', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "942 Reckumpilla Street Mount Alford 4310",
     "phone": "(07) 5469 4333",
@@ -140,6 +138,14 @@
         17,
         18
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        22,
+        22,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         88.9,
         66.7,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

@@ -1,7 +1,7 @@
 {
   "source_url": "https://coominyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "9d04998b95d902577d75a4a7a3f1745318bd6d7afa4678a6b73c4f12b9b1e28f",
-  "fetched_at": "2026-11-25T05:43:25.267307+00:00",
+  "fetched_at": "2026-12-27T13:45:25.072076+00:00",
   "centre_code": "1359",
   "school_name": "Coominya State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 26 22', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "c/- Coominya Post Office Coominya 4311",
     "phone": "(07) 5426 5111",
@@ -139,6 +137,14 @@
         21,
         18,
         19
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        26,
+        22,
+        null
       ]
     }
   ],
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

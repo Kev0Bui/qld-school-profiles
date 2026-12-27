@@ -27,7 +27,7 @@
     {
       "source_url": "https://drillhamss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8b0763026d742d4c9bdf9d13275237c66942cb32f4641fec127a463736795f7d",
-      "fetched_at": "2026-11-25T05:49:01.231032+00:00",
+      "fetched_at": "2026-12-27T13:50:33.491129+00:00",
       "centre_code": "889",
       "school_name": "Drillham State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://drillhamss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3cbff597e1625de235be3ac356b92568542d3db5de5d3f77c5c106600eb2b489",
-      "fetched_at": "2026-11-25T05:49:03.461550+00:00",
+      "fetched_at": "2026-12-27T13:50:35.616506+00:00",
       "centre_code": "889",
       "school_name": "Drillham State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://drillhamss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c5984c22bc70305237f498a73ebbf5abb0935253181d7d09d29ee768bb4fcb69",
-      "fetched_at": "2026-11-25T05:49:04.336125+00:00",
+      "fetched_at": "2026-12-27T13:50:36.446895+00:00",
       "centre_code": "889",
       "school_name": "Drillham State School",
       "year": 2025,
@@ -1306,10 +1306,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 15', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "13 Jardine Street Drillham 4424",
         "phone": "(07) 4627 6289",
@@ -1435,6 +1433,14 @@
             22,
             20,
             11
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            15
           ]
         }
       ],
@@ -1687,7 +1693,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1964,6 +1970,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }

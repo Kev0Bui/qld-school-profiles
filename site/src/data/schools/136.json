@@ -27,7 +27,7 @@
     {
       "source_url": "https://cardwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "16c52172996d522d3a78050892c0e8e8118529382b8bf9efccaffee0a6725cf7",
-      "fetched_at": "2026-11-25T05:37:02.764474+00:00",
+      "fetched_at": "2026-12-27T13:39:29.305563+00:00",
       "centre_code": "136",
       "school_name": "Cardwell State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             85.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://cardwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0c83140a1e371c2f62a53b8216015b19c9854c56ebf01ced27df166819412a80",
-      "fetched_at": "2026-11-25T05:37:04.852899+00:00",
+      "fetched_at": "2026-12-27T13:39:31.288685+00:00",
       "centre_code": "136",
       "school_name": "Cardwell State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://cardwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "fc5989b3db362be354f7f706f8208887c01de4a454ac019d03528facc6c5ad83",
-      "fetched_at": "2026-11-25T05:37:05.558915+00:00",
+      "fetched_at": "2026-12-27T13:39:31.981465+00:00",
       "centre_code": "136",
       "school_name": "Cardwell State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 20 26', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "43 Victoria Street Cardwell 4849",
         "phone": "(07) 4063 6222",
@@ -1451,6 +1449,14 @@
             30,
             17,
             25
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            20,
+            26,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1983,6 +1989,6 @@
         ]
       }
     ],
-    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025. Some figures in that report couldn't be read."
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
   }
 }
