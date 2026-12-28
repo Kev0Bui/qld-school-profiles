@@ -1,0 +1,227 @@
+---
+/**
+ * "At a glance": the first figures on a school page. State schools have six, each with the
+ * typical range for similar schools where there is one. Catholic and independent schools
+ * only have student numbers.
+ *
+ * A range looks the same whichever side of it the school is on. Don't add colours, arrows
+ * or words that say which side that is: see hard rule 2 in CLAUDE.md.
+ */
+import { FIGURE_BLANKS, type FigureBlank } from "../data/blanks";
+import { latestReport, type KeyFigure, type KeyFigures, type SchoolRecord } from "../data/schools";
+
+export interface Props {
+  school: SchoolRecord;
+}
+
+interface Tile {
+  label: string;
+  /** Null when `sizes` is used instead. */
+  value: string | null;
+  sizes?: KeyFigures["class_sizes"];
+  /** The figure can't be shown, so `value` is a reason. */
+  blank?: boolean;
+  /** The typical range, such as "85% to 94%". */
+  range?: string;
+  /** What the figure tells you, and what it doesn't. */
+  note: string;
+}
+
+const { school } = Astro.props;
+const { key_figures: figures, enrolments } = school;
+const report = latestReport(school);
+const number = (value: number) => Intl.NumberFormat("en-AU").format(value);
+
+function ranged(label: string, { value, typical }: KeyFigure, unit: string, note: string): Tile {
+  if (typeof value === "string") {
+    const { cell, meaning } = FIGURE_BLANKS[value];
+    return { label, value: cell, blank: true, note: meaning };
+  }
+  return {
+    label,
+    // Whole numbers, like the ranges.
+    value: `${number(Math.round(value))}${unit}`,
+    range: typical ? `${typical[0]}${unit} to ${typical[1]}${unit}` : undefined,
+    note,
+  };
+}
+
+const tiles: Tile[] = [];
+let year = enrolments?.years.at(-1);
+
+if (figures && report) {
+  year = figures.year;
+  const notGiven = (label: string): Tile => ({
+    label,
+    value: FIGURE_BLANKS.not_given.cell,
+    blank: true,
+    note: FIGURE_BLANKS.not_given.meaning,
+  });
+
+  tiles.push(
+    figures.students === null
+      ? notGiven("Students")
+      : {
+          label: "Students",
+          value: number(figures.students),
+          note: "Enrolled in February, full-time and part-time.",
+        },
+    ranged(
+      "Attendance",
+      figures.attendance,
+      "%",
+      "Share of school days attended. Every absence counts, whatever the reason.",
+    ),
+  );
+
+  tiles.push(
+    figures.class_sizes.every((size) => typeof size.average === "string")
+      ? notGiven("Average class size")
+      : {
+          label: "Average class size",
+          value: null,
+          sizes: figures.class_sizes,
+          note: "Your child's class could be bigger or smaller. Targets are the Department of Education's.",
+        },
+  );
+
+  const recorded = report.sda.find((row) => row.category === "Total")?.values.at(-1);
+  const kinds = report.sda.some((row) => row.category === "Cancellation")
+    ? "suspensions, exclusions and cancelled enrolments"
+    : "suspensions and exclusions";
+  tiles.push(
+    ranged(
+      "Suspensions for every 100 students",
+      figures.suspensions,
+      "",
+      `${number(recorded ?? 0)} recorded, counting ${kinds}.${
+        recorded ? " One student can be counted more than once." : ""
+      }`,
+    ),
+    ranged(
+      "Parents who say their child feels safe",
+      figures.safety_parent,
+      "%",
+      "How the parents who answered feel. It doesn't say what's behind their answers.",
+    ),
+    ranged(
+      "Parents who say learning needs are met",
+      figures.learning_needs_parent,
+      "%",
+      "How the parents who answered feel. It doesn't measure results or teaching.",
+    ),
+  );
+} else if (enrolments) {
+  const total = enrolments.total.at(-1);
+  if (total !== undefined) {
+    tiles.push({
+      label: "Full-time students",
+      value: typeof total === "number" ? number(total) : total,
+      note: `Enrolled in February${
+        enrolments.other_campuses.length > 0 ? ", across all of the school's campuses" : ""
+      }. Part-time students aren't counted.`,
+    });
+  }
+}
+---
+
+{tiles.length > 0 && (
+  <section class="card" aria-labelledby="glance-heading">
+    <h2 id="glance-heading">At a glance ({year})</h2>
+    {figures && (
+      <p class="intro">
+        {figures.similar ? (
+          <>
+            “Similar schools” is the typical range: the middle half of{" "}
+            {figures.similar}. Plenty of schools sit outside it.
+          </>
+        ) : (
+          "We couldn't work out a typical range for this school."
+        )}
+        {school.insights?.small_school && (
+          <> This is a small school, so its figures can swing a lot from year to year.</>
+        )}
+      </p>
+    )}
+    <dl>
+      {tiles.map((tile) => (
+        <div>
+          <dt>{tile.label}</dt>
+          {tile.sizes?.map(({ years, average, target }) =>
+            typeof average === "number" ? (
+              <dd class="size">
+                <span class="value">{number(average)}</span>{" "}
+                <span class="years">
+                  {years}
+                  <span class="target">Target: {target}</span>
+                </span>
+              </dd>
+            ) : (
+              <dd class="range">{years}: {FIGURE_BLANKS[average].cell.toLowerCase()}</dd>
+            )
+          )}
+          {tile.value && <dd class:list={["value", { blank: tile.blank }]}>{tile.value}</dd>}
+          {tile.range && (
+            <dd class="range">Similar schools: <span class="nowrap">{tile.range}</span></dd>
+          )}
+          <dd class="note">{tile.note}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+)}
+
+<style>
+  .intro {
+    margin: 0 0 1rem;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.75rem), 1fr));
+    gap: 1.25rem 1rem;
+    margin: 0;
+  }
+  @media (min-width: 720px) {
+    dl {
+      grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+      gap: 1.5rem 2rem;
+    }
+  }
+  dt {
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+  dd {
+    margin: 0;
+  }
+  .value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.3;
+    font-variant-numeric: tabular-nums;
+  }
+  .value.blank {
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+  .size {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    margin-top: 0.25rem;
+  }
+  .years,
+  .range {
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+  .target {
+    display: block;
+  }
+  .note {
+    margin-top: 0.25rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: var(--fg-muted);
+  }
+</style>

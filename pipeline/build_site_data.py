@@ -27,6 +27,7 @@ from pathlib import Path
 from pipeline.compare import build_comparison
 from pipeline.config import DATA_DIR, REPO_ROOT
 from pipeline.insights import build_enrolment_insights, build_insights
+from pipeline.key_figures import build_key_figures
 from pipeline.look_into import build_look_into, typical_ranges
 
 log = logging.getLogger("pipeline.build_site_data")
@@ -91,6 +92,7 @@ def build() -> dict:
             "slug": slugify(school["name"]),
             "reports": reports,
             "insights": build_insights(latest) if latest else None,
+            "key_figures": build_key_figures(school, latest, ranges) if latest else None,
             "look_into": build_look_into(school, latest, ranges) if latest else None,
         }
         if school["sector"] != "state":

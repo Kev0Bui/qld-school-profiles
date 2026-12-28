@@ -13,6 +13,7 @@ const SITE = join(import.meta.dirname, "..");
 const DIST = join(SITE, "dist");
 const SCHOOLS = join(SITE, "src/data/schools");
 const SCRIPTS = join(SITE, "src/scripts");
+const BLANKS = join(SITE, "src/data/blanks.ts");
 
 const JUDGING = new RegExp(
   [
@@ -181,10 +182,12 @@ test("no page ranks schools or calls them good or bad", () => {
 });
 
 test("no script adds words that rank schools or call them good or bad", () => {
-  const files = readdirSync(SCRIPTS).filter((file) => file.endsWith(".ts"));
-  assert.ok(files.length > 0);
+  const scripts = readdirSync(SCRIPTS).filter((file) => file.endsWith(".ts"));
+  assert.ok(scripts.length > 0);
+  // The compare script also uses the wording in blanks.ts.
+  const files = [...scripts.map((file) => join(SCRIPTS, file)), BLANKS];
   const found = files.flatMap((file) =>
-    scriptText(readFileSync(join(SCRIPTS, file), "utf8"))
+    scriptText(readFileSync(file, "utf8"))
       .filter((text) => judgingWords(text).length > 0)
       .map((text) => `${file}: ${text}`),
   );

@@ -54,7 +54,8 @@ def _students_per_teacher(report: dict) -> float | str:
     return round(students / teachers, 1) if students and teachers else NOT_GIVEN
 
 
-def _figures(school: dict, report: dict) -> dict[str, float | str]:
+def latest_school_figures(school: dict, report: dict) -> dict[str, float | str]:
+    """The report's latest figures, each a number or the reason it's blank."""
     figures: dict[str, float | str] = {"students_per_teacher": _students_per_teacher(report)}
 
     sizes = {row["phase_range"]: latest_value(row["values"]) for row in report["class_sizes"]}
@@ -117,7 +118,7 @@ def build_comparison(
         record |= {
             "year": report["year"],
             "students": latest_students(report),
-            "figures": _figures(school, report),
+            "figures": latest_school_figures(school, report),
         }
     elif school["sector"] == "state":
         keys = [

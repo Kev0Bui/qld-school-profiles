@@ -6,22 +6,14 @@
  * address (`?schools=59,471`), so nothing is stored on the visitor's device.
  */
 
+import { FIGURE_BLANKS, type FigureBlank } from "../data/blanks";
 import { phaseLabel, sectorLabel, type Phase, type Sector } from "../data/labels";
 
 const MAX_SCHOOLS = 4;
 const MAX_RESULTS = 8;
 const SMALL_SCHOOL_STUDENTS = 200;
 
-/** Why a figure is blank, from `pipeline/compare.py`. */
-type Blank =
-  | "not_given"
-  | "no_enrolments"
-  | "few_answers"
-  | "few_students"
-  | "few_teachers"
-  | "not_taught"
-  | "no_report"
-  | "not_available";
+type Blank = FigureBlank | "no_enrolments" | "not_available";
 
 interface School {
   code: string;
@@ -46,34 +38,12 @@ interface Row {
   format: (value: number) => string;
 }
 
+// The page explains the blanks it used in this order.
 const BLANKS: Record<Blank, { cell: string; meaning: string }> = {
-  not_given: {
-    cell: "Not given",
-    meaning: "The school's annual report doesn't give this figure, or we couldn't read it.",
-  },
+  ...FIGURE_BLANKS,
   no_enrolments: {
     cell: "None yet",
     meaning: "We don't have enrolment figures for this school yet.",
-  },
-  few_answers: {
-    cell: "Too few answers",
-    meaning: "Fewer than 10 people may have answered, so one person could shift the result a lot.",
-  },
-  few_students: {
-    cell: "Too few students",
-    meaning: "The school has fewer than 15 students, so one student could shift the figure a lot.",
-  },
-  few_teachers: {
-    cell: "Under 5 teachers",
-    meaning: "The school's annual report doesn't give exact staff numbers under 5.",
-  },
-  not_taught: {
-    cell: "Not taught",
-    meaning: "The school doesn't teach these year levels.",
-  },
-  no_report: {
-    cell: "No report",
-    meaning: "We couldn't find the school's annual report.",
   },
   not_available: {
     cell: "Not available",

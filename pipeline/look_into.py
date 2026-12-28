@@ -93,7 +93,7 @@ def latest_students(report: dict) -> int | None:
     return latest_value(enrolment(report, "Total"))
 
 
-def _similar_schools(school: dict, students: int | None) -> str | None:
+def similar_schools(school: dict, students: int | None) -> str | None:
     if school["centre_type"] == "Special School":
         return "state special schools"
     if students is None or school["centre_type"] not in MAINSTREAM:
@@ -131,7 +131,7 @@ def typical_ranges(schools: list[tuple[dict, list[dict]]]) -> Ranges:
     values: dict[tuple[int, str, Figure], list[float]] = {}
     for school, reports in schools:
         for report in reports:
-            similar = _similar_schools(school, latest_students(report))
+            similar = similar_schools(school, latest_students(report))
             if similar:
                 for figure, value in latest_figures(report).items():
                     values.setdefault((report["year"], similar, figure), []).append(value)
@@ -194,7 +194,7 @@ def build_look_into(school: dict, report: dict, ranges: Ranges) -> dict | None:
     if school["centre_type"] == "Educational Unit":
         return None
     students = latest_students(report)
-    similar = _similar_schools(school, students)
+    similar = similar_schools(school, students)
     small = students is not None and students < SMALL_SCHOOL_STUDENTS
 
     has_class_sizes, over_target = _class_sizes(report)

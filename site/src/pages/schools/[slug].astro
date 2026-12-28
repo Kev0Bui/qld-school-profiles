@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TrendChart from "../../components/TrendChart.astro";
+import KeyFigures from "../../components/KeyFigures.astro";
 import WhatChanged from "../../components/WhatChanged.astro";
 import WhatToAsk from "../../components/WhatToAsk.astro";
 import SchoolQuestions from "../../components/SchoolQuestions.astro";
@@ -34,76 +35,12 @@ const enrolments = school.enrolments;
 const parentSurveyItems = latest?.parent_survey ?? [];
 const years = latest?.census_years ?? [];
 
-// Prepare at-a-glance values from the latest report.
-const atGlance: { label: string; value: string; explainer?: string }[] = [];
-if (latest) {
-  const total = latest.enrolments.find((r) => r.year_level === "Total");
-  if (total && total.february.at(-1) !== null) {
-    atGlance.push({
-      label: `Enrolments (${years.at(-1)}, February)`,
-      value: Intl.NumberFormat("en-AU").format(total.february.at(-1)!),
-      explainer: "Headcount of all full- and part-time students at February census.",
-    });
-  }
-  const overallLatest = latest.overall_attendance.at(-1);
-  if (typeof overallLatest === "number") {
-    atGlance.push({
-      label: `Overall attendance (${years.at(-1)})`,
-      value: `${overallLatest.toFixed(0)}%`,
-      explainer:
-        "Share of enrolled school days that full- and part-time students attended.",
-    });
-  }
-  const ratio = insights?.students_per_teacher;
-  if (ratio) {
-    const change =
-      ratio.latest === ratio.first
-        ? `The same as in ${years[0]}.`
-        : `${ratio.latest > ratio.first ? "Up" : "Down"} from ${ratio.first.toFixed(1)} in ${years[0]}.`;
-    atGlance.push({
-      label: `Students per teacher (${years.at(-1)})`,
-      value: ratio.latest.toFixed(1),
-      explainer: `${change} Students divided by full-time equivalent teaching staff. Teaching staff includes school leaders, so this isn't the same as class size.`,
-    });
-  }
-  if (latest.school_context.year_levels_offered) {
-    atGlance.push({
-      label: "Year levels offered",
-      value: latest.school_context.year_levels_offered,
-    });
-  }
-  if (latest.school_context.coeducational_or_single_sex) {
-    atGlance.push({
-      label: "Co-ed or single sex",
-      value: latest.school_context.coeducational_or_single_sex,
-    });
-  }
-  if (latest.school_context.independent_public_school !== null) {
-    atGlance.push({
-      label: "Independent Public School",
-      value: latest.school_context.independent_public_school ? "Yes" : "No",
-    });
-  }
-}
-
-if (school.sector !== "state") {
-  const latestTotal = enrolments?.total.at(-1);
-  if (enrolments && latestTotal !== undefined) {
-    atGlance.push({
-      label: `Full-time students (${enrolments.years.at(-1)}, February)`,
-      value:
-        typeof latestTotal === "number"
-          ? Intl.NumberFormat("en-AU").format(latestTotal)
-          : latestTotal,
-      explainer: enrolments.other_campuses.length > 0 ? "Across all of the school's campuses." : undefined,
-    });
-  }
-  atGlance.push({
-    label: "Year levels",
-    value: [...new Set([school.low_year, school.high_year])].join(" – "),
-  });
-}
-const glanceYear = latest?.year ?? enrolments?.years.at(-1);
+const yearLevels =
+  latest?.school_context.year_levels_offered ??
+  [...new Set([school.low_year, school.high_year])].join(" – ");
+const coed = latest?.school_context.coeducational_or_single_sex;
+const independentPublic = latest?.school_context.independent_public_school ?? null;
+const ratio = insights?.students_per_teacher;
 
 const enrolmentExplainer = enrolments && [
   "Full-time students in February each year. Part-time students aren't counted. It shows whether the school is growing or shrinking, not why.",
@@ -178,6 +115,8 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
       {insights?.small_school && <span class="tag">Small school (under 200 students)</span>}
     </p>
     <p>
+      <strong>Year levels:</strong> {yearLevels}{coed && ` (${coed.toLowerCase()})`}<br />
+      {independentPublic !== null && (<><strong>Independent Public School:</strong> {independentPublic ? "Yes" : "No"}<br /></>)}
       <strong>Address:</strong> {formatAddress(school)}<br />
       {school.phone && (<><strong>Phone:</strong> <a href={`tel:${school.phone.replace(/[^0-9+]/g, "")}`}>{school.phone}</a><br /></>)}
       {school.website && (<><strong>Website:</strong> <a href={school.website} rel="noopener">{school.website}</a></>)}
@@ -186,6 +125,8 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
       <p><a class="button" href={`/compare/?schools=${school.centre_code}`}>Compare with other schools</a></p>
     )}
   </header>
+
+  <KeyFigures school={school} />
 
   {school.sector !== "state" && (
     <section class="notice" aria-labelledby="coverage-heading">
@@ -209,23 +150,6 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
   {insights && <WhatChanged insights={insights} />}
   {school.look_into && <WhatToAsk lookInto={school.look_into} />}
   {canChoose && <SchoolQuestions school={school} />}
-
-  {atGlance.length > 0 && (
-    <section class="card" aria-labelledby="atglance-heading">
-      <h2 id="atglance-heading">At a glance{glanceYear && ` (${glanceYear})`}</h2>
-      <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0;">
-        {atGlance.map((item) => (
-          <div>
-            <dt style="color:var(--fg-muted);font-size:0.85rem;">{item.label}</dt>
-            <dd style="margin:0.15rem 0 0;">
-              <span style="font-size:1.1rem;font-weight:500;">{item.value}</span>
-              {item.explainer && <p class="explainer" style="margin-top:4px;">{item.explainer}</p>}
-            </dd>
-          </div>
-        ))}
-      </dl>
-    </section>
-  )}
 
   {enrolments && enrolmentExplainer && (
     <TrendChart
@@ -338,6 +262,16 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
         under 5 are shown as "&lt;5" to protect privacy. Blank cells (—)
         mean no staff in that category that year.
       </p>
+      {ratio && (
+        <p>
+          <strong>{ratio.latest.toFixed(1)} students per teacher in {years.at(-1)}</strong>,{" "}
+          {ratio.latest === ratio.first
+            ? `the same as in ${years[0]}.`
+            : `${ratio.latest > ratio.first ? "up" : "down"} from ${ratio.first.toFixed(1)} in ${years[0]}.`}{" "}
+          This is students divided by full-time equivalent teachers, including
+          school leaders, so it isn't the same as class size.
+        </p>
+      )}
       <table class="data-table">
         <thead>
           <tr>
