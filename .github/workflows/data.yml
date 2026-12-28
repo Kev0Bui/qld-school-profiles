@@ -18,9 +18,9 @@ on:
         required: false
         default: "0"
       years:
-        description: "Space-separated years to fetch (default 2023 2024 2025)."
+        description: "Space-separated years to fetch (blank = every year due so far)."
         required: false
-        default: "2023 2024 2025"
+        default: ""
       skip_fetch:
         description: "Skip fetch_reports and reuse the existing cache + log."
         required: false
@@ -93,11 +93,13 @@ jobs:
         if: ${{ inputs.skip_fetch != 'true' }}
         env:
           QLD_SCHOOL_PROFILES_CONTACT: ${{ secrets.QLD_SCHOOL_PROFILES_CONTACT }}
+          YEARS: ${{ inputs.years }}
         run: |
+          # With no years given, fetch_reports.py works out which reports are due.
           # shellcheck disable=SC2086
           uv run python -m pipeline.fetch_reports \
             --from-directory data/directory.json \
-            --years ${{ inputs.years || '2023 2024 2025' }} \
+            ${YEARS:+--years $YEARS} \
             --limit ${{ inputs.limit || '0' }}
 
       - name: Parse reports

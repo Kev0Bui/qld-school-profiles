@@ -22,7 +22,7 @@ import json
 import logging
 import sys
 from dataclasses import asdict, dataclass
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -31,7 +31,7 @@ from pipeline.http_client import DisallowedByRobotsError, PoliteClient
 
 log = logging.getLogger("pipeline.fetch_reports")
 
-DEFAULT_YEARS: tuple[int, ...] = (2023, 2024, 2025)
+FIRST_YEAR = 2023
 
 
 @dataclass(slots=True)
@@ -49,6 +49,16 @@ class ReportAttempt:
     ok: bool
     fetched_at: str | None = None
     error: str | None = None
+
+
+def years_due(today: date) -> tuple[int, ...]:
+    """Every report year from ``FIRST_YEAR`` to the latest one due.
+
+    Reports are due by 30 June of the next year, and the 2024 and 2025 ones we checked were
+    all made that June. Asking from 1 July avoids months of requests for missing reports.
+    """
+    latest = today.year - (1 if today.month >= 7 else 2)
+    return tuple(range(FIRST_YEAR, latest + 1))
 
 
 def subdomain_from_website(website: str) -> str | None:
@@ -195,7 +205,7 @@ def main(argv: list[str] | None = None) -> int:
         "--years",
         type=int,
         nargs="+",
-        help=f"Years to fetch (default {' '.join(str(y) for y in DEFAULT_YEARS)}).",
+        help=f"Years to fetch (default: every year due so far, from {FIRST_YEAR}).",
     )
     parser.add_argument(
         "--limit",
@@ -212,7 +222,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("positional", nargs="?", type=Path, help=argparse.SUPPRESS)
     args = parser.parse_args(argv or sys.argv[1:])
 
-    years = tuple(args.years) if args.years else DEFAULT_YEARS
+    years = tuple(args.years) if args.years else years_due(date.today())
 
     if args.from_directory:
         schools = load_directory_state_schools(args.from_directory)
