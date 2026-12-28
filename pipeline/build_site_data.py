@@ -7,6 +7,7 @@ Outputs:
   for Catholic and independent schools up to 5 years of enrolments.
 - ``data/site/index.json`` — slim list for the home page (name, sector, phase,
   suburb, lat/lng, website).
+- ``data/site/compare.json`` — each school's latest figures, for the compare page.
 - ``data/coverage.md`` — per-year parse status breakdown and per-field fill rate.
 """
 
@@ -23,6 +24,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
+from pipeline.compare import build_comparison
 from pipeline.config import DATA_DIR, REPO_ROOT
 from pipeline.insights import build_enrolment_insights, build_insights
 from pipeline.look_into import build_look_into, typical_ranges
@@ -80,6 +82,7 @@ def build() -> dict:
     )
 
     index: list[dict] = []
+    comparisons: list[dict] = []
     for school in directory:
         reports = parsed.get(school["centre_code"], [])
         latest = max(reports, key=lambda r: r["year"]) if reports else None
@@ -94,6 +97,9 @@ def build() -> dict:
             record["enrolments"] = enrolments["schools"].get(school["centre_code"])
             if record["enrolments"]:
                 record["insights"] = build_enrolment_insights(record["enrolments"])
+        comparison = build_comparison(school, record["slug"], latest, record.get("enrolments"))
+        if comparison:
+            comparisons.append(comparison)
         out = SITE_SCHOOLS_DIR / f"{school['centre_code']}.json"
         out.write_text(json.dumps(record, indent=2))
         index.append(
@@ -114,6 +120,9 @@ def build() -> dict:
         )
 
     (SITE_DIR / "index.json").write_text(json.dumps(index, indent=2))
+    # One school per line, so a data refresh is easy to review.
+    lines = ",\n".join(json.dumps(c, ensure_ascii=False) for c in comparisons)
+    (SITE_DIR / "compare.json").write_text(f"[\n{lines}\n]\n")
     (SITE_DIR / "sources.json").write_text(json.dumps(sources, indent=2))
     log.info(
         "wrote %d school records to %s (indexed in index.json)",
@@ -177,7 +186,7 @@ def _issue_bucket(issue: str) -> str:
 
 
 def sync_to_site_src() -> int:
-    """Mirror data/site/{schools,index.json,sources.json} → site/src/data/.
+    """Mirror data/site/{schools,index.json,compare.json,sources.json} → site/src/data/.
 
     The Astro site reads from site/src/data via import.meta.glob at build
     time, so this step is what makes a fresh pipeline run visible to the
@@ -201,8 +210,8 @@ def sync_to_site_src() -> int:
         shutil.copyfile(src, dst)
         copied += 1
 
-    shutil.copyfile(SITE_DIR / "index.json", SITE_SRC_DATA / "index.json")
-    shutil.copyfile(SITE_DIR / "sources.json", SITE_SRC_DATA / "sources.json")
+    for name in ("index.json", "compare.json", "sources.json"):
+        shutil.copyfile(SITE_DIR / name, SITE_SRC_DATA / name)
 
     log.info("synced %d schools → %s", copied, target_dir)
     return copied

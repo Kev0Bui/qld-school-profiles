@@ -25,6 +25,8 @@ export function getStaticPaths() {
 const { school } = Astro.props as { school: SchoolRecord };
 const latest = latestReport(school);
 const insights = school.insights;
+// Families don't choose the two schools in youth detention centres.
+const canChoose = school.centre_type !== "Educational Unit";
 // Catholic and independent schools have enrolments but no annual reports here.
 const enrolments = school.enrolments;
 
@@ -180,6 +182,9 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
       {school.phone && (<><strong>Phone:</strong> <a href={`tel:${school.phone.replace(/[^0-9+]/g, "")}`}>{school.phone}</a><br /></>)}
       {school.website && (<><strong>Website:</strong> <a href={school.website} rel="noopener">{school.website}</a></>)}
     </p>
+    {canChoose && (
+      <p><a class="button" href={`/compare/?schools=${school.centre_code}`}>Compare with other schools</a></p>
+    )}
   </header>
 
   {school.sector !== "state" && (
@@ -203,8 +208,7 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
 
   {insights && <WhatChanged insights={insights} />}
   {school.look_into && <WhatToAsk lookInto={school.look_into} />}
-  {/* Families don't choose the two schools in youth detention centres. */}
-  {school.centre_type !== "Educational Unit" && <SchoolQuestions school={school} />}
+  {canChoose && <SchoolQuestions school={school} />}
 
   {atGlance.length > 0 && (
     <section class="card" aria-labelledby="atglance-heading">

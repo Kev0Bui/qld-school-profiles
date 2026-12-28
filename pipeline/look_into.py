@@ -79,18 +79,18 @@ Figure = tuple[str, str]  # (topic, source)
 Ranges = dict[tuple[int, str, Figure], tuple[int, int]]
 
 
-def _whole(value: float) -> int:
+def whole(value: float) -> int:
     """Round half up. Python's ``round`` takes 82.5 down to 82."""
     return int(value + 0.5)
 
 
-def _latest(values: list | None) -> float | None:
+def latest_value(values: list | None) -> float | None:
     value = values[-1] if values else None
     return value if isinstance(value, int | float) else None
 
 
-def _students(report: dict) -> int | None:
-    return _latest(enrolment(report, "Total"))
+def latest_students(report: dict) -> int | None:
+    return latest_value(enrolment(report, "Total"))
 
 
 def _similar_schools(school: dict, students: int | None) -> str | None:
@@ -101,22 +101,23 @@ def _similar_schools(school: dict, students: int | None) -> str | None:
     return SIMILAR_SCHOOLS.get((school["school_phase"], students < SMALL_SCHOOL_STUDENTS))
 
 
-def _suspensions(report: dict) -> int | None:
-    return _latest(next((r["values"] for r in report["sda"] if r["category"] == "Total"), None))
+def latest_suspensions(report: dict) -> int | None:
+    total = next((r["values"] for r in report["sda"] if r["category"] == "Total"), None)
+    return latest_value(total)
 
 
-def _figures(report: dict) -> dict[Figure, float]:
+def latest_figures(report: dict) -> dict[Figure, float]:
     """The report's latest figures that can have a typical range."""
     figures = {}
     for (topic, source), statement in SURVEY_STATEMENTS.items():
         if few_responses(report[source], -1):
             continue
         row = next((r for r in report[source] if r["statement"] == statement), None)
-        figures[topic, source] = _latest(row and row["values"])
-    students = _students(report)
+        figures[topic, source] = latest_value(row and row["values"])
+    students = latest_students(report)
     if students and students >= MIN_COHORT:
-        figures[ATTENDANCE] = _latest(report["overall_attendance"])
-        suspensions = _suspensions(report)
+        figures[ATTENDANCE] = latest_value(report["overall_attendance"])
+        suspensions = latest_suspensions(report)
         if suspensions is not None:
             figures[SUSPENSIONS] = 100 * suspensions / students
     return {figure: value for figure, value in figures.items() if value is not None}
@@ -130,20 +131,20 @@ def typical_ranges(schools: list[tuple[dict, list[dict]]]) -> Ranges:
     values: dict[tuple[int, str, Figure], list[float]] = {}
     for school, reports in schools:
         for report in reports:
-            similar = _similar_schools(school, _students(report))
+            similar = _similar_schools(school, latest_students(report))
             if similar:
-                for figure, value in _figures(report).items():
+                for figure, value in latest_figures(report).items():
                     values.setdefault((report["year"], similar, figure), []).append(value)
     ranges = {}
     for key, group in values.items():
         if len(group) >= MIN_SIMILAR_SCHOOLS:
             low, _, high = quantiles(group, n=4, method="inclusive")
-            ranges[key] = (_whole(low), _whole(high))
+            ranges[key] = (whole(low), whole(high))
     return ranges
 
 
 def _outside(figure: Figure, value: float, low: int, high: int) -> bool:
-    return _whole(value) > high if figure == SUSPENSIONS else _whole(value) < low
+    return whole(value) > high if figure == SUSPENSIONS else whole(value) < low
 
 
 def _text(figure: Figure, value: float, low: int, high: int, report: dict) -> str:
@@ -153,8 +154,8 @@ def _text(figure: Figure, value: float, low: int, high: int, report: dict) -> st
         if any(row["category"] == "Cancellation" for row in report["sda"]):
             kinds = "suspensions, exclusions and cancelled enrolments"
         return (
-            f"The school recorded {_suspensions(report):,} {kinds} in {year}, or "
-            f"{_whole(value)} for every 100 students. Similar schools: {low} to {high}."
+            f"The school recorded {latest_suspensions(report):,} {kinds} in {year}, or "
+            f"{whole(value)} for every 100 students. Similar schools: {low} to {high}."
         )
     if figure == ATTENDANCE:
         text = f"Students attended {value:g}% of school days in {year}."
@@ -166,7 +167,7 @@ def _text(figure: Figure, value: float, low: int, high: int, report: dict) -> st
 
 def _class_sizes(report: dict) -> tuple[bool, list[dict]]:
     """Whether the report has class sizes, and those over the Department's target."""
-    sizes = [(r["phase_range"], _latest(r["values"])) for r in report["class_sizes"]]
+    sizes = [(r["phase_range"], latest_value(r["values"])) for r in report["class_sizes"]]
     sizes = [(phase, size) for phase, size in sizes if size is not None]
     over = [
         {
@@ -192,7 +193,7 @@ def build_look_into(school: dict, report: dict, ranges: Ranges) -> dict | None:
     """
     if school["centre_type"] == "Educational Unit":
         return None
-    students = _students(report)
+    students = latest_students(report)
     similar = _similar_schools(school, students)
     small = students is not None and students < SMALL_SCHOOL_STUDENTS
 
@@ -201,7 +202,7 @@ def build_look_into(school: dict, report: dict, ranges: Ranges) -> dict | None:
     listed["class_size"] = over_target
     checked = {"class_size"} if has_class_sizes else set()
     has_range = False
-    for figure, value in _figures(report).items():
+    for figure, value in latest_figures(report).items():
         typical = ranges.get((report["year"], similar, figure))
         if not typical:
             continue

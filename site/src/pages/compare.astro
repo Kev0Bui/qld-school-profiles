@@ -1,0 +1,203 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import compare from "../data/compare.json";
+
+// "<" is escaped so no school's details could close the script tag early.
+const payload = JSON.stringify(compare).replaceAll("<", "\\u003c");
+---
+
+<BaseLayout
+  title="Compare schools — QLD School Profiles"
+  description="Put 2 to 4 Queensland schools side by side, in the order you pick them. No rankings or scores."
+>
+  <section class="card" style="margin-top: 1.5rem;">
+    <h1>Compare schools</h1>
+    <p>
+      Pick 2 to 4 schools to see their own figures side by side, in the order you
+      pick them. The figures can't tell you which school suits your child, but
+      they can help you decide what to ask.
+    </p>
+    <noscript>
+      <p>
+        This page needs JavaScript. You can still see each school's figures on{" "}
+        <a href="/">its own page</a>.
+      </p>
+    </noscript>
+
+    <div id="compare-app" hidden>
+      <h2>Your schools</h2>
+      <ul id="compare-picked" class="compare-list"></ul>
+      <div id="compare-add">
+        <label for="compare-q">Add a school by name or suburb</label>
+        <input type="search" id="compare-q" placeholder="e.g. Brisbane, Cairns" autocomplete="off" />
+      </div>
+      <p id="compare-status" class="explainer" role="status"></p>
+      <ul id="compare-results" class="compare-list"></ul>
+      <p class="explainer">
+        This page's address keeps your choice, so you can save it or send it to
+        someone.
+      </p>
+    </div>
+  </section>
+
+  <div id="compare-output" hidden>
+    <section class="notice" id="compare-notes" aria-labelledby="compare-notes-heading">
+      <h2 id="compare-notes-heading">Before you compare</h2>
+      <ul></ul>
+    </section>
+    <section class="card" aria-labelledby="compare-table-heading">
+      <h2 id="compare-table-heading" tabindex="-1">Side by side</h2>
+      <table id="compare-table" class="compare-table" role="table" aria-labelledby="compare-table-heading"></table>
+      <div id="compare-blanks">
+        <h3>What the blanks mean</h3>
+        <ul></ul>
+      </div>
+      <p class="explainer" id="compare-source">
+        State school figures come from each school's latest annual report, which is
+        linked on its page.
+      </p>
+    </section>
+  </div>
+
+  <script type="application/json" id="compare-data" set:html={payload} />
+</BaseLayout>
+
+<script>
+  import "../scripts/compare";
+</script>
+
+<!-- Global because the script creates most of these elements. -->
+<style is:global>
+  #compare-add label {
+    display: block;
+    font-weight: 500;
+  }
+  #compare-add input {
+    width: 100%;
+    max-width: 420px;
+    margin: 4px 0 0.5rem;
+    padding: 8px;
+    font: inherit;
+    background: var(--surface);
+    color: var(--fg);
+    border: 1px solid var(--fg-muted);
+    border-radius: 4px;
+  }
+  .compare-list {
+    list-style: none;
+    margin: 0 0 0.75rem;
+    padding: 0;
+  }
+  .compare-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .compare-meta,
+  .compare-note {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--fg-muted);
+  }
+  #compare-notes ul,
+  #compare-blanks ul {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+  #compare-blanks {
+    margin: 1rem 0;
+  }
+
+  .compare-table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+  }
+  .compare-table th,
+  .compare-table td {
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--border);
+    overflow-wrap: anywhere;
+  }
+  .compare-table th {
+    font-weight: 500;
+  }
+  .compare-table thead th {
+    position: sticky;
+    top: 0;
+    background: var(--surface);
+    border-bottom: 2px solid var(--border);
+  }
+  .compare-table thead th:first-child {
+    width: 32%;
+  }
+  .compare-table .compare-group th {
+    padding-top: 20px;
+    font-weight: 600;
+  }
+  .compare-blank {
+    color: var(--fg-muted);
+    font-size: 0.9rem;
+  }
+
+  /* On a phone, each figure's name sits above its values so four schools still fit. */
+  @media (max-width: 640px) {
+    .compare-table,
+    .compare-table thead,
+    .compare-table tbody {
+      display: block;
+    }
+    .compare-table thead {
+      position: sticky;
+      top: 0;
+      background: var(--surface);
+    }
+    .compare-table tr {
+      display: grid;
+      grid-template-columns: repeat(var(--compare-schools), minmax(0, 1fr));
+      border-bottom: 1px solid var(--border);
+    }
+    .compare-table th,
+    .compare-table td,
+    .compare-table thead th {
+      padding: 6px 2px 6px 0;
+      border-bottom: 0;
+    }
+    .compare-table td,
+    .compare-table thead th {
+      font-size: 0.78rem;
+    }
+    .compare-table thead th {
+      position: static;
+    }
+    /* The pinned names stay short. "Your schools" has them in full. */
+    .compare-table thead a {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      overflow: hidden;
+    }
+    .compare-table thead th:first-child {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .compare-table tbody th {
+      grid-column: 1 / -1;
+      padding-bottom: 0;
+    }
+    .compare-table .compare-group th {
+      padding: 20px 0 6px;
+    }
+  }
+</style>
