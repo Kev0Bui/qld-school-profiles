@@ -14,6 +14,7 @@ Python 3.12. Fetches openly licensed Queensland school data and builds JSON for 
 - `insights.py` — rules behind the "What changed" summary on each school page (no LLMs).
 - `look_into.py` — rules behind "What to look into and ask" on each state school page, including
   the typical ranges. The questions themselves are in the site's components.
+- `compare.py` — each school's latest figures for the compare page, with a reason for every blank.
 - `build_site_data.py` — merge directory + parsed reports into site inputs and a coverage report.
 
 ## Conventions

@@ -4,6 +4,7 @@
  */
 
 import indexJson from "./index.json";
+import type { Phase, Sector } from "./labels";
 import sourcesJson from "./sources.json";
 
 // Vite's import.meta.glob pulls every school file into the bundle statically.
@@ -12,8 +13,7 @@ const schoolModules = import.meta.glob<SchoolRecord>(
   { eager: true, import: "default" },
 );
 
-export type Sector = "state" | "catholic" | "independent" | "other";
-export type Phase = "primary" | "secondary" | "p-12" | "combined" | "special";
+export { phaseLabel, sectorLabel, type Phase, type Sector } from "./labels";
 
 export interface IndexEntry {
   centre_code: string;
@@ -232,34 +232,4 @@ export function formatAddress(school: SchoolRecord): string {
 export function latestReport(school: SchoolRecord): ParsedReport | null {
   if (!school.reports || school.reports.length === 0) return null;
   return [...school.reports].sort((a, b) => b.year - a.year)[0] ?? null;
-}
-
-export function sectorLabel(sector: Sector): string {
-  switch (sector) {
-    case "state":
-      return "State";
-    case "catholic":
-      return "Catholic";
-    case "independent":
-      return "Independent";
-    default:
-      return "Other";
-  }
-}
-
-export function phaseLabel(phase: Phase): string {
-  switch (phase) {
-    case "primary":
-      return "Primary";
-    case "secondary":
-      return "Secondary";
-    case "p-12":
-      return "P–12";
-    case "combined":
-      return "Combined";
-    case "special":
-      return "Special";
-    default:
-      return String(phase);
-  }
 }
