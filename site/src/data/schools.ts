@@ -4,6 +4,7 @@
  */
 
 import indexJson from "./index.json";
+import type { FigureBlank } from "./blanks";
 import type { Phase, Sector } from "./labels";
 import sourcesJson from "./sources.json";
 
@@ -127,6 +128,26 @@ export interface Insights {
   note: string;
 }
 
+export interface KeyFigure {
+  value: number | FigureBlank;
+  /** The middle half of similar schools; null when it couldn't be worked out. */
+  typical: [number, number] | null;
+}
+
+/** The figures at the top of a state school's page, from `pipeline/key_figures.py`. */
+export interface KeyFigures {
+  year: number;
+  /** The schools behind the typical ranges; null when no figure has one. */
+  similar: string | null;
+  students: number | null;
+  /** The year levels the school teaches, with the Department of Education's targets. */
+  class_sizes: { years: string; average: number | FigureBlank; target: number }[];
+  attendance: KeyFigure;
+  suspensions: KeyFigure;
+  safety_parent: KeyFigure;
+  learning_needs_parent: KeyFigure;
+}
+
 export type LookIntoTopic =
   | "safety"
   | "behaviour"
@@ -177,6 +198,8 @@ export interface SchoolRecord {
   reports: ParsedReport[];
   insights: Insights | null;
   /** Null for Catholic and independent schools, and state schools with no report. */
+  key_figures: KeyFigures | null;
+  /** Null for the same schools as `key_figures`. */
   look_into: LookInto | null;
   /** Catholic and independent schools only; null when there are no figures. */
   enrolments?: Enrolments | null;
