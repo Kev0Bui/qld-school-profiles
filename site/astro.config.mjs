@@ -2,7 +2,7 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "http://localhost:4321",
+  site: "https://qld-school-profiles.vercel.app",
   trailingSlash: "always",
   server: {
     port: 4321,
