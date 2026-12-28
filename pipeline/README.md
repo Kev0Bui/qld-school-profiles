@@ -12,6 +12,8 @@ Python 3.12. Fetches openly licensed Queensland school data and builds JSON for 
 - `fetch_reports.py` — download state school annual report PDFs into a local cache.
 - `parse_reports.py` — rule-based extraction from cached PDFs (no LLMs).
 - `insights.py` — rules behind the "What changed" summary on each school page (no LLMs).
+- `look_into.py` — rules behind "What to look into and ask" on each state school page, including
+  the typical ranges. The questions themselves are in the site's components.
 - `build_site_data.py` — merge directory + parsed reports into site inputs and a coverage report.
 
 ## Conventions

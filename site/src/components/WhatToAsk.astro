@@ -1,0 +1,230 @@
+---
+/**
+ * "What to look into and ask": figures outside the typical range for similar state
+ * schools, with questions to take to the school. `pipeline/look_into.py` picks them.
+ */
+import type { LookInto, LookIntoTopic } from "../data/schools";
+
+export interface Props {
+  lookInto: LookInto;
+}
+
+interface TopicCopy {
+  title: string;
+  /** How the topic reads in the middle of a sentence. */
+  name: string;
+  /** Where the topic's figures are on the page. */
+  anchor: string;
+  /** What the figures tell you, and what they don't. */
+  about: string;
+  questions: string[];
+}
+
+const { lookInto } = Astro.props;
+const { year, similar, topics, more, unchecked } = lookInto;
+
+const behaviourSources =
+  topics.find((t) => t.topic === "behaviour")?.figures.map((f) => f.source) ?? [];
+const suspensionsListed = behaviourSources.includes("suspensions");
+const behaviourSurveyListed = behaviourSources.some((s) => s !== "suspensions");
+
+const COPY: Record<LookIntoTopic, TopicCopy> = {
+  safety: {
+    title: "Safety",
+    name: "safety",
+    anchor: "parent-survey",
+    about:
+      "This is how safe the school feels to the parents and students who answered. It doesn't say what's behind their answers.",
+    questions: [
+      "What do students say makes them feel unsafe, and what are you doing about it?",
+      "Who can my child go to if something happens?",
+    ],
+  },
+  behaviour: {
+    title: "Behaviour and suspensions",
+    name: "behaviour",
+    anchor: "parent-survey",
+    about: [
+      behaviourSurveyListed && "The surveys show how people feel behaviour is handled.",
+      suspensionsListed &&
+        "One student can be suspended more than once, so the count isn't the number of students. A higher count can mean more incidents, a stricter approach, or both.",
+    ].filter(Boolean).join(" "),
+    questions: [
+      "How do you respond when a student disrupts class?",
+      ...(suspensionsListed
+        ? ["What usually leads to a suspension, and what happens when the student comes back?"]
+        : []),
+    ],
+  },
+  attendance: {
+    title: "Attendance",
+    name: "attendance",
+    anchor: "attendance",
+    about:
+      "This counts every day missed, whatever the reason, so it can't tell you why students were away.",
+    questions: [
+      "What's behind the absences, and how do you follow them up?",
+      "How soon would I hear from you if my child wasn't at school?",
+    ],
+  },
+  learning_needs: {
+    title: "Learning needs",
+    name: "learning needs",
+    anchor: "parent-survey",
+    about:
+      "This is whether parents feel the school is working for their child. It doesn't measure results or teaching.",
+    questions: [
+      "How would you find out what my child needs, and how would you tell me?",
+      "What changes if my child finds the work too hard or too easy?",
+    ],
+  },
+  listening: {
+    title: "Listening to parents",
+    name: "listening to parents",
+    anchor: "parent-survey",
+    about:
+      "This is whether parents feel heard. It doesn't show what they raised or how the school responded.",
+    questions: [
+      "What have you changed recently because of parent feedback?",
+      "If I had a concern, who would I contact, and when would I hear back?",
+    ],
+  },
+  class_size: {
+    title: "Class size",
+    name: "class size",
+    anchor: "class-size",
+    about: "This is an average, so your child's class could be bigger or smaller.",
+    questions: [
+      "How big would my child's class be next year?",
+      "Will any classes in my child's year combine year levels?",
+    ],
+  },
+  staff_support: {
+    title: "Staff support",
+    name: "staff support",
+    anchor: "staff-survey",
+    about:
+      "This is how staff feel about working at the school. It doesn't measure teaching, or show whether staff plan to leave.",
+    questions: [
+      "How many teachers left last year?",
+      "How do you keep classes settled when a teacher is away or leaves?",
+    ],
+  },
+};
+
+const list = new Intl.ListFormat("en-AU");
+const uncheckedNames = list.format(unchecked.map((t) => COPY[t].name));
+const noRange = !similar && topics.length === 0;
+---
+
+<section class="card" aria-labelledby="look-into-heading">
+  <h2 id="look-into-heading">What to look into and ask</h2>
+
+  {topics.length > 0 && (
+    <p>
+      These points come from this school's {year} annual report. They're reasons
+      to ask a question, not marks against the school.
+    </p>
+  )}
+  {topics.length === 0 && similar && (
+    <p>
+      None of the figures we checked in this school's {year} report are on this
+      list. That isn't an all-clear. We only check seven topics, and annual
+      reports leave out things like bullying and costs. The questions below are
+      worth asking at any school.
+    </p>
+  )}
+  {noRange && (
+    <p>
+      We couldn't work out a typical range for this school. Either there aren't
+      enough similar state schools, or its report doesn't have enough figures.
+      The questions below are worth asking at any school.
+    </p>
+  )}
+
+  {(similar || topics.length > 0) && (
+    <details>
+      <summary>How we choose these</summary>
+      <p>
+        For each figure, we look at the middle half of similar state schools. We
+        call this the typical range.
+        {similar && <> For this school, similar means {similar}.</>}
+      </p>
+      <p>
+        We list survey results and attendance when they're lower than the typical
+        range, and suspensions when they're higher. We list class size when it's
+        over the Department of Education's target.
+      </p>
+      <p>
+        About a quarter of schools will always be below a typical range, even if
+        every school is doing well. Topics are in the same order on every page,
+        so the first one isn't the most serious.
+      </p>
+    </details>
+  )}
+
+  {topics.map(({ topic, figures }) => (
+    <div class="topic">
+      <h3>{COPY[topic].title}</h3>
+      <ul>
+        {figures.map((figure) => (
+          <li>
+            {figure.text}
+            {figure.caveat && <span class="caveat">{figure.caveat}</span>}
+          </li>
+        ))}
+      </ul>
+      <p class="explainer">{COPY[topic].about}</p>
+      <p class="ask">Ask the school</p>
+      <ul>
+        {COPY[topic].questions.map((question) => <li>{question}</li>)}
+      </ul>
+    </div>
+  ))}
+
+  {more.length > 0 && (
+    <p>
+      We show five topics at most. This school also has{" "}
+      {more.length === 1 ? "a figure" : "figures"} to ask about under{" "}
+      {more.map((topic, i) => (
+        <>{i > 0 && " and "}<a href={`#${COPY[topic].anchor}`}>{COPY[topic].name}</a></>
+      ))}.
+    </p>
+  )}
+  {!noRange && unchecked.length > 0 && (
+    <p class="explainer">
+      We couldn't check {uncheckedNames}, because there weren't enough figures to use.
+    </p>
+  )}
+</section>
+
+<style>
+  .topic {
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .topic h3 {
+    margin-top: 0;
+  }
+  ul {
+    margin: 0 0 0.75rem;
+    padding-left: 1.25rem;
+  }
+  li + li {
+    margin-top: 0.4rem;
+  }
+  .caveat {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--fg-muted);
+  }
+  .ask {
+    margin: 0 0 0.25rem;
+    font-weight: 600;
+  }
+  section > :last-child,
+  .topic > :last-child {
+    margin-bottom: 0;
+  }
+</style>

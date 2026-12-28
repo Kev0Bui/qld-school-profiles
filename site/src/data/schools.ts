@@ -127,6 +127,29 @@ export interface Insights {
   note: string;
 }
 
+export type LookIntoTopic =
+  | "safety"
+  | "behaviour"
+  | "attendance"
+  | "learning_needs"
+  | "listening"
+  | "class_size"
+  | "staff_support";
+
+/** Figures worth asking a state school about, from `pipeline/look_into.py`. */
+export interface LookInto {
+  year: number;
+  /** The schools behind the typical ranges; null when there were too few. */
+  similar: string | null;
+  topics: {
+    topic: LookIntoTopic;
+    figures: { source: string; text: string; caveat: string | null }[];
+  }[];
+  /** Topics past the five shown. */
+  more: LookIntoTopic[];
+  unchecked: LookIntoTopic[];
+}
+
 export interface SchoolRecord {
   centre_code: string;
   name: string;
@@ -153,6 +176,8 @@ export interface SchoolRecord {
   source_resource_id: string;
   reports: ParsedReport[];
   insights: Insights | null;
+  /** Null for Catholic and independent schools, and state schools with no report. */
+  look_into: LookInto | null;
   /** Catholic and independent schools only; null when there are no figures. */
   enrolments?: Enrolments | null;
 }

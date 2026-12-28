@@ -2,6 +2,8 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TrendChart from "../../components/TrendChart.astro";
 import WhatChanged from "../../components/WhatChanged.astro";
+import WhatToAsk from "../../components/WhatToAsk.astro";
+import SchoolQuestions from "../../components/SchoolQuestions.astro";
 import SourcesBox from "../../components/SourcesBox.astro";
 import MySchoolBox from "../../components/MySchoolBox.astro";
 import {
@@ -47,7 +49,7 @@ if (latest) {
       label: `Overall attendance (${years.at(-1)})`,
       value: `${overallLatest.toFixed(0)}%`,
       explainer:
-        "Share of enrolled school days attended by full-time students.",
+        "Share of enrolled school days that full- and part-time students attended.",
     });
   }
   const ratio = insights?.students_per_teacher;
@@ -200,6 +202,9 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
   )}
 
   {insights && <WhatChanged insights={insights} />}
+  {school.look_into && <WhatToAsk lookInto={school.look_into} />}
+  {/* Families don't choose the two schools in youth detention centres. */}
+  {school.centre_type !== "Educational Unit" && <SchoolQuestions school={school} />}
 
   {atGlance.length > 0 && (
     <section class="card" aria-labelledby="atglance-heading">
@@ -271,7 +276,7 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
       id={`${school.slug}-attendance`}
       anchor="attendance"
       caption="Student attendance (%)"
-      explainer="Attendance is the share of enrolled school days attended by full-time students. Small schools can swing a lot year to year because a single student's absences move the rate by several percentage points."
+      explainer="Attendance is the share of enrolled school days that full- and part-time students attended. Small schools can swing a lot year to year because a single student's absences move the rate by several percentage points."
       years={years}
       series={attendanceSeries}
       format="percent"
