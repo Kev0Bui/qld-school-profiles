@@ -3,12 +3,17 @@
 A free, non-commercial public website with a profile page for every Queensland school,
 built from openly licensed Queensland Government data.
 
-**Status**: pre-release. No site is live yet.
+**Live site**: <https://qld-school-profiles.vercel.app>
 
 ## What this is
 
-- A profile page per Queensland school: directory details, and for state schools, a few
-  trends from their own public annual reports (class size, attendance, survey results).
+- A profile page per Queensland school: directory details, and for state schools, three
+  years of figures from their own public annual reports (enrolments, class size,
+  attendance, suspensions, staff and survey results). Catholic and independent schools have
+  enrolments only.
+- "What to look into and ask" on state school pages, which lists figures outside the
+  typical range for similar schools, and general questions to ask any school.
+- A page to compare 2 to 4 schools the visitor picks, in the order they pick them.
 - Everything on the site comes from openly licensed Queensland Government sources, and
   every figure is attributed to its source document.
 

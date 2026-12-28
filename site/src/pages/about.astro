@@ -15,50 +15,82 @@ const enrolmentSource = sources.datasets["non-state-school-enrolments"];
       Government data.
     </p>
 
-    <h2>What is on this site</h2>
+    <h2>What's on this site</h2>
     <ul>
       <li>
-        Directory details for every Queensland school — name, sector, phase,
-        address, website, and location — from the Department of Education.
-      </li>
-      <li>
-        For Queensland <strong>state schools</strong>, three years of trends
-        drawn from each school's own standard-template annual report:
-        average class size, attendance, parent/student/staff survey results,
-        disciplinary absences and workforce composition.
-      </li>
-      <li>
-        For <strong>Catholic and independent schools</strong>, up to five years
-        of full-time enrolments by year level. Their annual reports don't share
-        a template, so their other figures aren't here.
-      </li>
-      <li>
-        For every school, a link out to that school's record on{" "}
+        <strong>Every school:</strong> name, sector, type, year levels, address,
+        contact details and a link to look it up on{" "}
         <a href="https://www.myschool.edu.au/">My School</a>.
+      </li>
+      <li>
+        <strong>State schools:</strong> three years of figures from the school's
+        own annual report. They cover enrolments, class sizes, attendance,
+        suspensions and exclusions, staff numbers, and what parents, students
+        and staff said in surveys.
+      </li>
+      <li>
+        <strong>Catholic and independent schools:</strong> up to five years of
+        full-time enrolments by year level. Their annual reports don't share a
+        template, so their other figures aren't here.
+      </li>
+      <li>
+        <strong>Questions to ask:</strong> a short list for each type of school.
+        The two schools in youth detention centres don't have one, because
+        families don't choose them.
       </li>
     </ul>
 
-    <h2>What is <em>not</em> on this site</h2>
+    <h2>How we choose what to look into</h2>
+    <p>
+      State school pages can list figures worth asking the school about. We
+      compare each figure with the <strong>typical range</strong>, which is the
+      middle half of state schools of the same type and a similar size.
+    </p>
+    <ul>
+      <li>Survey results and attendance are listed when they're lower than the typical range.</li>
+      <li>Suspensions and exclusions are listed when they're higher.</li>
+      <li>Class size is listed when it's over the Department of Education's target.</li>
+    </ul>
+    <p>
+      A figure on the list is a reason to ask a question, not a mark against the
+      school. About a quarter of schools will always be below a typical range. An
+      empty list isn't an all-clear either, because annual reports leave out
+      things like bullying and costs.
+    </p>
+
+    <h2>Comparing schools</h2>
+    <p>
+      You can <a href="/compare/">compare 2 to 4 schools</a> that you pick. They
+      stay in the order you picked them. We don't sort them by their figures,
+      highlight any of them or suggest others. Small gaps between schools often
+      don't mean much, and a small school's figures can swing a lot from year to
+      year.
+    </p>
+
+    <h2>What's not on this site</h2>
     <ul>
       <li>
         <strong>No ICSEA, no NAPLAN, no My School enrolment or staff figures.</strong>{" "}
-        Those are collected and licensed by ACARA and shown on their own site.
-        Publishing them here would require ACARA's written permission, which
-        this project does not have.
+        ACARA collects and licenses those and shows them on My School. We'd need
+        its written permission to publish them here, and we don't have it.
       </li>
       <li>
         <strong>No rankings, league tables, composite scores, or "best
-        schools" lists.</strong> Each school's figures are shown on their own
-        page with trends over time. You can also{" "}
-        <a href="/compare/">compare up to four schools</a>, shown in the order you
-        pick them.
+        schools" lists.</strong> We never show a school's position or give it a
+        score.
       </li>
       <li>
-        <strong>No reviews or ratings.</strong> If you spot a mistake in the
-        data, please open an issue on{" "}
-        <a href="https://github.com/Kev0Bui/qld-school-profiles/issues">GitHub</a>.
+        <strong>No reviews or ratings.</strong>
       </li>
     </ul>
+
+    <h2>Report a mistake</h2>
+    <p>
+      If a figure looks wrong, first check the annual report linked under
+      "Sources" on the school's page. If it doesn't match ours, please open an
+      issue on{" "}
+      <a href="https://github.com/Kev0Bui/qld-school-profiles/issues">GitHub</a>.
+    </p>
 
     <h2>Sources</h2>
     <ul>
@@ -101,10 +133,10 @@ const enrolmentSource = sources.datasets["non-state-school-enrolments"];
     <p>
       The source for this site is on GitHub:{" "}
       <a href="https://github.com/Kev0Bui/qld-school-profiles">Kev0Bui/qld-school-profiles</a>.
-      A Python pipeline reads the school directory and enrolment files,
-      downloads each state school's annual report, and extracts trend fields with rule-based
-      parsing. No language models are used for extraction; a value that
-      cannot be read confidently is left blank rather than guessed.
+      A program reads the school directory and enrolment files, downloads each
+      state school's annual report and copies out the figures using fixed rules.
+      It doesn't use AI to read the reports. If it can't read a figure reliably,
+      we leave it blank instead of guessing.
     </p>
   </article>
 </BaseLayout>

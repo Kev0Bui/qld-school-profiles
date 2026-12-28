@@ -164,7 +164,7 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
 <BaseLayout title={`${school.name} — QLD School Profiles`}
   description={`Profile of ${school.name} built from openly licensed government data.`}>
 
-  <nav aria-label="Breadcrumb" style="margin:1rem 0;">
+  <nav aria-label="Breadcrumb" class="breadcrumb">
     <a href="/">← All schools</a>
   </nav>
 
@@ -217,8 +217,10 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
         {atGlance.map((item) => (
           <div>
             <dt style="color:var(--fg-muted);font-size:0.85rem;">{item.label}</dt>
-            <dd style="margin:0.15rem 0 0;font-size:1.1rem;font-weight:500;">{item.value}</dd>
-            {item.explainer && <p class="explainer" style="margin-top:4px;">{item.explainer}</p>}
+            <dd style="margin:0.15rem 0 0;">
+              <span style="font-size:1.1rem;font-weight:500;">{item.value}</span>
+              {item.explainer && <p class="explainer" style="margin-top:4px;">{item.explainer}</p>}
+            </dd>
           </div>
         ))}
       </dl>
@@ -268,7 +270,7 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
 
   {latest && classSizeSeries.length === 0 && (
     <section class="card">
-      <h3>Average class size</h3>
+      <h2 class="figure-heading">Average class size</h2>
       <p class="no-data">
         Class size data is not available in this school's annual report.
       </p>
@@ -279,6 +281,8 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
     <TrendChart
       id={`${school.slug}-attendance`}
       anchor="attendance"
+      maxLines={1}
+      moreRowsNote="The chart shows the whole school. The table also shows each year level."
       caption="Student attendance (%)"
       explainer="Attendance is the share of enrolled school days that full- and part-time students attended. Small schools can swing a lot year to year because a single student's absences move the rate by several percentage points."
       years={years}
@@ -328,7 +332,7 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
 
   {latest && latest.workforce.length > 0 && (
     <section class="card" aria-labelledby="workforce-heading">
-      <h3 id="workforce-heading">Workforce composition</h3>
+      <h2 id="workforce-heading" class="figure-heading">Workforce composition</h2>
       <p class="explainer">
         Headcount and full-time equivalent (FTE) staff by category. Counts
         under 5 are shown as "&lt;5" to protect privacy. Blank cells (—)
@@ -365,7 +369,7 @@ const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
 
   {latest && latest.sda.length > 0 && (
     <section class="card" aria-labelledby="sda-heading">
-      <h3 id="sda-heading">School disciplinary absences</h3>
+      <h2 id="sda-heading" class="figure-heading">School disciplinary absences</h2>
       <p class="explainer">
         Counts of short suspensions, long suspensions, exclusions and
         cancellations. One student can account for several entries in a year.
