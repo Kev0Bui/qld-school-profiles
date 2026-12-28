@@ -15,6 +15,7 @@ const SMALL_SCHOOL_STUDENTS = 200;
 /** Why a figure is blank, from `pipeline/compare.py`. */
 type Blank =
   | "not_given"
+  | "no_enrolments"
   | "few_answers"
   | "few_students"
   | "few_teachers"
@@ -49,6 +50,10 @@ const BLANKS: Record<Blank, { cell: string; meaning: string }> = {
   not_given: {
     cell: "Not given",
     meaning: "The school's annual report doesn't give this figure, or we couldn't read it.",
+  },
+  no_enrolments: {
+    cell: "None yet",
+    meaning: "We don't have enrolment figures for this school yet.",
   },
   few_answers: {
     cell: "Too few answers",
@@ -295,7 +300,10 @@ const row = (label: string, note: string | undefined, cells: (Node | string)[]) 
     "tr",
     { role: "row" },
     el("th", { scope: "row", role: "rowheader" }, label, ...(note ? [el("span", { class: "compare-note" }, note)] : [])),
-    ...cells.map((cell) => el("td", { role: "cell" }, cell)),
+    ...cells.map((cell) => {
+      const isNumber = typeof cell === "string" && /^<?[\d.,]+%?$/.test(cell);
+      return el("td", { role: "cell", class: isNumber ? "compare-number" : "" }, cell);
+    }),
   );
 
 function groupHeading(title: string, note?: string): HTMLTableRowElement {
@@ -320,10 +328,12 @@ function renderTable() {
   };
   const students = (s: School) => {
     if (typeof s.students === "number") return whole(s.students);
-    return s.students ?? blank(s.sector !== "state" || s.year ? "not_given" : "no_report");
+    if (s.students) return s.students;
+    if (s.sector !== "state") return blank("no_enrolments");
+    return blank(s.year ? "not_given" : "no_report");
   };
   const source = (s: School) => {
-    if (!s.year) return s.sector === "state" ? blank("no_report") : blank("not_given");
+    if (!s.year) return blank(s.sector === "state" ? "no_report" : "no_enrolments");
     return s.sector === "state" ? `${s.year} annual report` : `February ${s.year} enrolments`;
   };
 

@@ -11,9 +11,9 @@ import {
   LinearScale,
   CategoryScale,
   Tooltip,
-  Legend,
   Filler,
 } from "chart.js";
+import { MARKERS } from "../data/chart-markers";
 
 Chart.register(
   LineController,
@@ -22,7 +22,6 @@ Chart.register(
   LinearScale,
   CategoryScale,
   Tooltip,
-  Legend,
   Filler,
 );
 
@@ -33,21 +32,14 @@ interface Payload {
   format: "integer" | "percent";
 }
 
-const palette = [
-  "#1a5bb8",
-  "#b8551a",
-  "#1c6a3a",
-  "#7a1ab8",
-  "#b81a5b",
-  "#8a5300",
-];
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function styleFor(root: HTMLElement) {
   const styles = getComputedStyle(root);
   return {
-    text: styles.getPropertyValue("--fg").trim() || "#141821",
     muted: styles.getPropertyValue("--fg-muted").trim() || "#51576a",
     border: styles.getPropertyValue("--border").trim() || "#e3e5ea",
+    lines: MARKERS.map((_, i) => styles.getPropertyValue(`--series-${i + 1}`).trim()),
   };
 }
 
@@ -60,11 +52,13 @@ function initChart(canvas: HTMLCanvasElement) {
   const theme = styleFor(root);
 
   const datasets = series.map((s, idx) => ({
-    label: s.label,
+    label: s.label.replace(/\.$/, ""),
     data: s.values.map((v) => (v === null ? null : v)),
-    borderColor: palette[idx % palette.length],
-    backgroundColor: palette[idx % palette.length] + "22",
-    pointBackgroundColor: palette[idx % palette.length],
+    borderColor: theme.lines[idx],
+    backgroundColor: theme.lines[idx],
+    pointStyle: MARKERS[idx].shape,
+    pointRadius: 5,
+    pointHoverRadius: 7,
     spanGaps: false,
     tension: 0.2,
     borderWidth: 2,
@@ -78,19 +72,19 @@ function initChart(canvas: HTMLCanvasElement) {
     },
     options: {
       responsive: true,
+      animation: reducedMotion ? false : undefined,
       maintainAspectRatio: false,
       interaction: { mode: "index", intersect: false },
       plugins: {
-        legend: {
-          display: datasets.length > 1,
-          labels: { color: theme.text, boxWidth: 10 },
-        },
         tooltip: {
+          usePointStyle: true,
           callbacks: {
             label(ctx) {
               const v = ctx.parsed.y;
               if (v === null || v === undefined) return `${ctx.dataset.label}: —`;
               const num = format === "percent" ? `${v.toFixed(1)}%` : v;
+              // On a phone the labels don't fit, and the marker already says which line it is.
+              if (datasets.length > 1 && ctx.chart.width < 600) return ` ${num}`;
               return `${ctx.dataset.label}: ${num}${format !== "percent" ? ` ${unit}` : ""}`;
             },
           },

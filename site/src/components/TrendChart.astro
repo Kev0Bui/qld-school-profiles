@@ -5,6 +5,8 @@
  * screen readers, printouts, and viewers without JavaScript.
  */
 
+import { MARKERS } from "../data/chart-markers";
+
 export interface Props {
   id: string;
   /** Section id, so other parts of the page can link here. */
@@ -19,7 +21,7 @@ export interface Props {
   explainer?: string;
   /** Formatter for cell display. */
   format?: "integer" | "percent";
-  /** Draw only the first N rows as lines; the table always shows every row. */
+  /** Draw only the first N rows as lines, up to one per marker. The table shows every row. */
   maxLines?: number;
   /** Replaces the usual note when the table has more rows than the chart. */
   moreRowsNote?: string;
@@ -34,7 +36,7 @@ const {
   unit = "",
   explainer,
   format = "integer",
-  maxLines = series.length,
+  maxLines = Math.min(series.length, MARKERS.length),
   moreRowsNote = `The chart shows the first ${maxLines} statements. The table lists all ${series.length}.`,
 } = Astro.props;
 
@@ -58,10 +60,23 @@ const payload = {
 ---
 
 <section class="card" id={anchor}>
-  <h3>{caption}</h3>
+  <h2 class="figure-heading">{caption}</h2>
   {explainer && <p class="explainer">{explainer}</p>}
   {hasAnyData ? (
     <>
+      {payload.series.length > 1 && (
+        // Hidden from screen readers, because the table has the same labels.
+        <ul class="chart-key" aria-hidden="true">
+          {payload.series.map((s, i) => (
+            <li>
+              <svg viewBox="0 0 14 14" width="14" height="14" style={`--line: var(--series-${i + 1})`}>
+                <path d={MARKERS[i]?.path} />
+              </svg>
+              {s.label.replace(/\.$/, "")}
+            </li>
+          ))}
+        </ul>
+      )}
       <div class="chart-wrap">
         <canvas
           id={id}
@@ -98,6 +113,26 @@ const payload = {
 </section>
 
 <style>
+  .chart-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin: 0 0 0.5rem;
+    padding: 0;
+    list-style: none;
+    font-size: 0.85rem;
+  }
+  .chart-key li {
+    display: flex;
+    gap: 6px;
+  }
+  .chart-key svg {
+    flex: none;
+    margin-top: 3px;
+    fill: var(--line);
+    stroke: var(--line);
+    stroke-width: 2;
+  }
   .visually-hidden {
     position: absolute;
     width: 1px;

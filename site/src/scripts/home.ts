@@ -1,30 +1,12 @@
 /**
  * Home-page client-side behaviour:
  * - Reads the schools payload baked into the page
- * - Filters the list by name/suburb/sector/phase/region
+ * - Filters the list by name/suburb/sector/type/region, and says how many match
  * - Renders a Leaflet + OpenStreetMap map that reflects the active filter
  */
 
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
-
-// Fix Leaflet's default marker icon paths under Vite bundling.
-// `?url` makes Vite return a plain URL string instead of a module object.
-// We replace the default marker icon entirely so Leaflet doesn't prepend
-// its default imagePath to the URL we pass.
-import iconUrl from "leaflet/dist/images/marker-icon.png?url";
-import iconRetinaUrl from "leaflet/dist/images/marker-icon-2x.png?url";
-import shadowUrl from "leaflet/dist/images/marker-shadow.png?url";
-const defaultIcon = L.icon({
-  iconUrl,
-  iconRetinaUrl,
-  shadowUrl,
-  iconSize: [25, 41],
-  iconAnchor: [12, 41],
-  popupAnchor: [1, -34],
-  shadowSize: [41, 41],
-});
-L.Marker.prototype.options.icon = defaultIcon;
 
 interface Entry {
   centre_code: string;
@@ -49,11 +31,18 @@ const qInput = document.getElementById("q") as HTMLInputElement;
 const sectorSelect = document.getElementById("sector") as HTMLSelectElement;
 const phaseSelect = document.getElementById("phase") as HTMLSelectElement;
 const regionSelect = document.getElementById("region") as HTMLSelectElement;
+const listHeading = document.getElementById("list-heading")!;
 const listCount = document.getElementById("list-count")!;
 const mapCount = document.getElementById("map-count")!;
-const listItems = Array.from(
-  document.querySelectorAll<HTMLLIElement>("#school-list > li"),
+const status = document.getElementById("filter-status")!;
+const listItems = new Map(
+  Array.from(document.querySelectorAll<HTMLLIElement>("#school-list > li")).map(
+    (li) => [li.dataset.name, li],
+  ),
 );
+const number = new Intl.NumberFormat("en-AU");
+
+const isTouch = matchMedia("(pointer: coarse)").matches;
 
 // Initialise map
 const map = L.map("map", {
@@ -61,6 +50,9 @@ const map = L.map("map", {
   center: [-23.5, 146],
   zoom: 5,
   scrollWheelZoom: false,
+  // On a touch screen, one finger scrolls the page and two move the map. Otherwise the
+  // map traps anyone trying to scroll past it.
+  dragging: !isTouch,
 });
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution:
@@ -69,6 +61,26 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }).addTo(map);
 
 const markerLayer = L.layerGroup().addTo(map);
+
+// One canvas holds every school. About 1,800 separate pins froze Safari on an iPhone, and
+// each was a stop for the Tab key. The list under the map has the same schools and links.
+const renderer = L.canvas({ tolerance: isTouch ? 10 : 2 });
+const markers = new Map<Entry, L.CircleMarker>();
+for (const entry of entries) {
+  if (entry.lat === null || entry.lng === null) continue;
+  const marker = L.circleMarker([entry.lat, entry.lng], {
+    renderer,
+    radius: 6,
+    weight: 1.5,
+    color: "#ffffff",
+    fillColor: "#1a5bb8",
+    fillOpacity: 0.9,
+  });
+  marker.bindPopup(
+    `<a href="/schools/${entry.slug}/">${entry.name}</a><br />${entry.suburb ?? ""}`,
+  );
+  markers.set(entry, marker);
+}
 
 function matches(entry: Entry): boolean {
   const q = qInput.value.trim().toLowerCase();
@@ -83,32 +95,49 @@ function matches(entry: Entry): boolean {
 }
 
 function applyFilter() {
-  markerLayer.clearLayers();
   let visible = 0;
   const bounds: L.LatLngTuple[] = [];
   for (const entry of entries) {
     const ok = matches(entry);
-    const li = listItems.find((n) => n.dataset.name === entry.name.toLowerCase());
+    const li = listItems.get(entry.name.toLowerCase());
     if (li) li.hidden = !ok;
-    if (ok) {
-      visible++;
-      if (entry.lat !== null && entry.lng !== null) {
-        const marker = L.marker([entry.lat, entry.lng]).bindPopup(
-          `<a href="/schools/${entry.slug}/">${entry.name}</a><br />${
-            entry.suburb ?? ""
-          }`,
-        );
-        marker.addTo(markerLayer);
-        bounds.push([entry.lat, entry.lng]);
-      }
+    if (ok) visible++;
+    const marker = markers.get(entry);
+    if (!marker) continue;
+    // Only touch the dots that change.
+    if (ok !== markerLayer.hasLayer(marker)) {
+      if (ok) markerLayer.addLayer(marker);
+      else markerLayer.removeLayer(marker);
     }
+    if (ok) bounds.push([entry.lat!, entry.lng!]);
   }
-  listCount.textContent = `(${visible} matching)`;
-  mapCount.textContent = String(visible);
+  listCount.textContent = `(${number.format(visible)} matching)`;
+  mapCount.textContent = number.format(visible);
+  const message =
+    visible === 0
+      ? "No schools match. Try fewer letters, or change a filter."
+      : `${number.format(visible)} ${visible === 1 ? "school matches" : "schools match"}.`;
+  // Setting it again, even to the same words, can make a screen reader repeat it.
+  if (status.textContent !== message) status.textContent = message;
   if (bounds.length > 0) {
-    map.fitBounds(bounds, { padding: [24, 24], maxZoom: 11 });
+    // Without animation, because Leaflet ignores a move made while it's still zooming.
+    map.fitBounds(bounds, { padding: [24, 24], maxZoom: 11, animate: false });
   }
 }
 
-form.addEventListener("input", applyFilter);
+// Wait for a pause in typing, so the count is read out once and not after every letter.
+let pending: number | undefined;
+form.addEventListener("input", () => {
+  clearTimeout(pending);
+  pending = window.setTimeout(applyFilter, 250);
+});
+
+// Enter would otherwise reload the page and clear the search. Go to the results instead.
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  clearTimeout(pending);
+  applyFilter();
+  listHeading.focus();
+});
+
 applyFilter();

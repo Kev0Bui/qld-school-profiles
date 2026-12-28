@@ -22,7 +22,8 @@ const indexPayload = JSON.stringify(index);
       Look up {Intl.NumberFormat("en-AU").format(index.length)} state, Catholic
       and independent schools. Each page has the school's details and, where
       available, its own figures over several years, from openly licensed
-      Queensland Government data.
+      Queensland Government data. You'll also find questions to ask the school,
+      and you can <a href="/compare/">compare 2 to 4 schools</a> side by side.
       <br />
       <strong>No ICSEA. No NAPLAN. No rankings.</strong>
     </p>
@@ -36,8 +37,8 @@ const indexPayload = JSON.stringify(index);
   </section>
 
   <section class="card">
-    <h2 style="margin-top: 0;">Filter</h2>
-    <form id="filter-form" class="filters" role="search" aria-label="Filter schools">
+    <h2 style="margin-top: 0;">Search</h2>
+    <form id="filter-form" class="filters" role="search" aria-label="Schools">
       <label>
         Name or suburb
         <input type="search" id="q" placeholder="e.g. Brisbane, Cairns" autocomplete="off" />
@@ -50,9 +51,9 @@ const indexPayload = JSON.stringify(index);
         </select>
       </label>
       <label>
-        Phase
+        School type
         <select id="phase">
-          <option value="">All phases</option>
+          <option value="">All types</option>
           {phases.map((p) => <option value={p}>{phaseLabel(p)}</option>)}
         </select>
       </label>
@@ -64,27 +65,31 @@ const indexPayload = JSON.stringify(index);
         </select>
       </label>
     </form>
+    <p style="margin: 0;">
+      <span id="filter-status" role="status">{Intl.NumberFormat("en-AU").format(index.length)} schools match.</span>{" "}
+      <a href="#list-heading">Go to the list</a>
+    </p>
   </section>
 
   <section class="card">
     <h2 style="margin-top: 0;">Map</h2>
     <p class="explainer">
-      Showing <span id="map-count">{index.length}</span> schools matching
-      your filters. Tiles by{" "}
-      <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{" "}
-      contributors.
+      Showing <span id="map-count">{Intl.NumberFormat("en-AU").format(index.length)}</span>{" "}
+      schools. The list below has the same schools and is easier to use with a
+      keyboard or screen reader.{" "}
+      <span class="touch-only">Use two fingers to move the map.</span>
     </p>
-    <div id="map" role="region" aria-label="Map of filtered schools" tabindex="0"></div>
+    <div id="map" role="region" aria-label="Map of schools. The list below has the same schools." tabindex="0"></div>
     <noscript>
       <p class="explainer">Map requires JavaScript. The full list below is unaffected.</p>
     </noscript>
   </section>
 
   <section class="card">
-    <h2 style="margin-top: 0;">
-      Schools
+    <h2 id="list-heading" tabindex="-1" style="margin-top: 0;">
+      Schools{" "}
       <span class="meta" id="list-count" style="font-size:0.9rem; font-weight:400; color:var(--fg-muted);">
-        ({index.length} matching)
+        ({Intl.NumberFormat("en-AU").format(index.length)} matching)
       </span>
     </h2>
     <ul id="school-list" class="school-list">

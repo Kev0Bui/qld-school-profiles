@@ -117,6 +117,10 @@ jobs:
         working-directory: site
         run: npm run build
 
+      - name: Check no page ranks or judges schools
+        working-directory: site
+        run: npm test
+
       - name: Upload coverage artefact
         if: always()
         uses: actions/upload-artifact@v4

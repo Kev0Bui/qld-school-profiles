@@ -13,6 +13,12 @@ const { title, description } = Astro.props;
 // others, such as a preview deployment. The domain is `site` in astro.config.mjs.
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
 
+const nav = [
+  { href: "/", label: "Schools" },
+  { href: "/compare/", label: "Compare" },
+  { href: "/about/", label: "About" },
+];
+
 const schoolsDirectory = sources.datasets["queensland-schools-directory"];
 const enrolmentSource = sources.datasets["non-state-school-enrolments"];
 ---
@@ -33,9 +39,9 @@ const enrolmentSource = sources.datasets["non-state-school-enrolments"];
       <div class="inner container">
         <a href="/" class="brand">QLD School Profiles</a>
         <nav aria-label="Primary">
-          <a href="/">Schools</a>
-          <a href="/compare/">Compare</a>
-          <a href="/about">About</a>
+          {nav.map(({ href, label }) => (
+            <a href={href} aria-current={Astro.url.pathname === href ? "page" : undefined}>{label}</a>
+          ))}
         </nav>
       </div>
     </header>
@@ -78,7 +84,7 @@ const enrolmentSource = sources.datasets["non-state-school-enrolments"];
         left: -9999px;
         top: 0;
         background: var(--accent);
-        color: #fff;
+        color: var(--bg);
         padding: 8px 12px;
         z-index: 100;
       }

@@ -60,6 +60,10 @@ jobs:
         # refresh workflow (data.yml) is what updates those files.
         run: npm run build
 
+      - name: Check no page ranks or judges schools
+        working-directory: site
+        run: npm test
+
       - name: Upload build output
         uses: actions/upload-artifact@v4
         with:
