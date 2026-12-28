@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.millmerranss.eq.edu.au",
+  "website": "https://millmerranss.eq.edu.au",
   "phone": "(07) 4695 3333",
   "address_line1": "",
   "address_line2": "19 Simmons Street",
@@ -19,15 +19,15 @@
   "latitude": -27.878235,
   "longitude": 151.265453,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "millmerran-state-school",
   "reports": [
     {
       "source_url": "https://millmerranss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "213d692e3dbb959950a512738d5f61b6eea112009ae7fb0f6f04d943800c06fc",
-      "fetched_at": "2026-11-25T06:28:17.691342+00:00",
+      "fetched_at": "2026-12-27T14:27:28.180205+00:00",
       "centre_code": "176",
       "school_name": "Millmerran State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.3,
             90.5,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.5,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://millmerranss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "68efc4302049f2cbb4d89d7f17fcbf45a597214cd31ecdc89a742322eba0cef9",
-      "fetched_at": "2026-11-25T06:28:19.667869+00:00",
+      "fetched_at": "2026-12-27T14:27:30.154022+00:00",
       "centre_code": "176",
       "school_name": "Millmerran State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://millmerranss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "821f7640325a961f76c699da735157695a90d89fa03c42a5f1ca64dc6824d559",
-      "fetched_at": "2026-11-25T06:28:20.526971+00:00",
+      "fetched_at": "2026-12-27T14:27:30.997408+00:00",
       "centre_code": "176",
       "school_name": "Millmerran State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -2244,5 +2244,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.8,
+      "latest": 10.8
+    },
+    "items": [
+      {
+        "text": "Year 3 attendance fell from 91% in 2024 to 88% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (25.8% to 92.9%) and parents (45.8% to 84.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 32.3% in 2023 to 82.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 30 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

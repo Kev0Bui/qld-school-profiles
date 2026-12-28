@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.whiteshillsc.eq.edu.au",
+  "website": "https://whiteshillsc.eq.edu.au",
   "phone": "(07) 3900 8333",
   "address_line1": "",
   "address_line2": "138 Burn Street",
   "address_line3": "Camp Hill",
   "postcode": "4152",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.500677,
   "longitude": 153.082127,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "whites-hill-state-college",
   "reports": [
     {
       "source_url": "https://whiteshillsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3bab739f76806ffb413708f01692e8e319a1dc841421e1f677555f17ee6daa35",
-      "fetched_at": "2026-11-25T07:13:20.623238+00:00",
+      "fetched_at": "2026-12-27T15:11:56.377011+00:00",
       "centre_code": "2410",
       "school_name": "Whites Hill State College",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.3,
             85.7,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.6,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://whiteshillsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "188cd83629056e8f45df37f673f8b5b777c6a273c0ce6d619ea8a7591aa097ad",
-      "fetched_at": "2026-11-25T07:13:23.006046+00:00",
+      "fetched_at": "2026-12-27T15:12:00.764157+00:00",
       "centre_code": "2410",
       "school_name": "Whites Hill State College",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.7,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://whiteshillsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "04b83302c57b99600adbf1c246d3e94a77b7e95f34bdfce05ffc8e3c26edd91c",
-      "fetched_at": "2026-11-25T07:13:24.257503+00:00",
+      "fetched_at": "2026-12-27T15:12:02.049254+00:00",
       "centre_code": "2410",
       "school_name": "Whites Hill State College",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.2,
@@ -2394,5 +2394,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.2,
+      "latest": 10.5
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 92% in 2024 to 86% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 59.8% in 2023 to 46.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school gives me opportunities to do interesting things\u201d fell from 79.2% in 2023 to 68.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 28 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

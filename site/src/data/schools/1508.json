@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.bungunyass.eq.edu.au",
+  "website": "https://bungunyass.eq.edu.au",
   "phone": "(07) 4677 1281",
   "address_line1": "",
   "address_line2": "George Street",
@@ -19,15 +19,15 @@
   "latitude": -28.427099,
   "longitude": 149.654509,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bungunya-state-school",
   "reports": [
     {
       "source_url": "https://bungunyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c33ba6f085bcd07bf513cd5e248adb28417f2af29299641249158feaef959575",
-      "fetched_at": "2026-11-25T05:32:18.252687+00:00",
+      "fetched_at": "2026-12-27T13:34:58.726720+00:00",
       "centre_code": "1508",
       "school_name": "Bungunya State School",
       "year": 2023,
@@ -36,21 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 8 17', got 2",
-        "class_sizes: no data rows parsed",
-        "survey Table 3: no data rows parsed",
-        "survey Table 4: no data rows parsed",
-        "survey Table 5: no data rows parsed",
-        "sda: expected 3 numeric cells in 'Short suspension 0', got 1",
-        "sda: expected 3 numeric cells in 'Long suspension 0', got 1",
-        "sda: expected 3 numeric cells in 'Exclusion 0', got 1",
-        "sda: expected 3 numeric cells in 'Total 0', got 1",
-        "sda: no data rows parsed",
-        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 87% 84% DW', got 2",
-        "overall_attendance: data row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "George Street Bungunya 4494",
         "phone": "(07) 4677 1281",
@@ -169,11 +156,407 @@
           ]
         }
       ],
-      "class_sizes": [],
-      "parent_survey": [],
-      "student_survey": [],
-      "staff_survey": [],
-      "sda": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            8,
+            17,
+            null
+          ]
+        }
+      ],
+      "parent_survey": [
+        {
+          "statement": "This is a good school.",
+          "nationally_agreed": false,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My child likes being at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My child feels safe at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My child's learning needs are being met at this school.",
+          "nationally_agreed": true,
+          "values": [
+            80.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My child is making good progress at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Teachers at this school expect my child to do his or her best.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Teachers at this school motivate my child to learn.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Teachers at this school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "I can talk to my child\u2019s teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school works with me to support my child's learning.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school takes parents\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        }
+      ],
+      "student_survey": [
+        {
+          "statement": "I like being at my school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "I feel safe at my school.",
+          "nationally_agreed": true,
+          "values": [
+            75.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My teachers motivate me to learn.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My teachers expect me to do my best.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My teachers provide me with useful feedback about my school work.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Teachers at my school treat students fairly.",
+          "nationally_agreed": true,
+          "values": [
+            75.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "I can talk to my teachers about my concerns.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My school takes students\u2019 opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            75.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at my school.",
+          "nationally_agreed": true,
+          "values": [
+            75.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "My school gives me opportunities to do interesting things.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        }
+      ],
+      "staff_survey": [
+        {
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
+          "nationally_agreed": false,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "I enjoy working at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "I feel this school is a safe place in which to work.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "I receive useful feedback about my work at this school.",
+          "nationally_agreed": true,
+          "values": [
+            83.3,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Students are encouraged to do their best at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Students are treated fairly at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Student behaviour is well managed at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "Staff are well supported at this school.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school takes staff opinions seriously.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school looks for ways to improve.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school is well maintained.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        },
+        {
+          "statement": "This school gives me opportunities to do interesting things.",
+          "nationally_agreed": true,
+          "values": [
+            100.0,
+            null,
+            null
+          ]
+        }
+      ],
+      "sda": [
+        {
+          "category": "Short suspension",
+          "values": [
+            0,
+            null,
+            null
+          ]
+        },
+        {
+          "category": "Long suspension",
+          "values": [
+            0,
+            null,
+            null
+          ]
+        },
+        {
+          "category": "Exclusion",
+          "values": [
+            0,
+            null,
+            null
+          ]
+        },
+        {
+          "category": "Total",
+          "values": [
+            0,
+            null,
+            null
+          ]
+        }
+      ],
       "workforce": [
         {
           "measure": "Headcount",
@@ -212,7 +595,11 @@
           ]
         }
       ],
-      "overall_attendance": [],
+      "overall_attendance": [
+        87.0,
+        84.0,
+        null
+      ],
       "attendance_by_year_level": [
         {
           "year_level": "Prep Year",
@@ -275,7 +662,7 @@
     {
       "source_url": "https://bungunyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5e506e60f11989333ca3f20ba2cff5aef3a8e750b92ec7fb097ef2d583523039",
-      "fetched_at": "2026-11-25T05:32:20.209513+00:00",
+      "fetched_at": "2026-12-27T13:35:00.625368+00:00",
       "centre_code": "1508",
       "school_name": "Bungunya State School",
       "year": 2024,
@@ -286,13 +673,8 @@
       ],
       "parse_status": "partial",
       "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 17', got 1",
-        "class_sizes: no data rows parsed",
         "survey Table 3: no data rows parsed",
-        "survey Table 5: no data rows parsed",
-        "sda: no data rows parsed",
-        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 84% DW', got 1",
-        "overall_attendance: data row not found"
+        "survey Table 5: no data rows parsed"
       ],
       "contact": {
         "postal_address": "George Street Bungunya 4494",
@@ -412,7 +794,16 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            17,
+            null,
+            null
+          ]
+        }
+      ],
       "parent_survey": [],
       "student_survey": [],
       "staff_survey": [],
@@ -455,7 +846,11 @@
           ]
         }
       ],
-      "overall_attendance": [],
+      "overall_attendance": [
+        84.0,
+        null,
+        null
+      ],
       "attendance_by_year_level": [
         {
           "year_level": "Prep Year",
@@ -518,21 +913,17 @@
     {
       "source_url": "https://bungunyass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5a5728d8f68d14f387664d359d5ef5a3815005e8f34644d9a42412c292b7604a",
-      "fetched_at": "2026-11-25T05:32:20.917782+00:00",
+      "fetched_at": "2026-12-27T13:35:01.291624+00:00",
       "centre_code": "1508",
       "school_name": "Bungunya State School",
       "year": 2025,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school DW', got 0",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2023,
+        2024,
+        2025
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "George Street Bungunya 4494",
         "phone": "(07) 4677 1281",
@@ -551,9 +942,67 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
-      "overall_attendance": [],
-      "attendance_by_year_level": []
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
+      "overall_attendance": [
+        null,
+        null,
+        null
+      ],
+      "attendance_by_year_level": [
+        {
+          "year_level": "Year 4",
+          "values": [
+            null,
+            null,
+            null
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": null,
+    "to_year": null,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "There aren't enough figures in the school's 2025 annual report to compare across years."
+  }
 }

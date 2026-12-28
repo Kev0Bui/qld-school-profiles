@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.watsonroadss.eq.edu.au",
+  "website": "https://watsonroadss.eq.edu.au",
   "phone": "(07) 3715 2333",
   "address_line1": "",
   "address_line2": "210 Watson Road",
   "address_line3": "Acacia Ridge",
   "postcode": "4110",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.593107,
   "longitude": 153.018482,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "watson-road-state-school",
   "reports": [
     {
       "source_url": "https://watsonroadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5afe6ed9f2e08f4f3dd5b73b4eef29141d711f9c51d60e5a68c990f282ef946d",
-      "fetched_at": "2026-11-25T07:11:44.773261+00:00",
+      "fetched_at": "2026-12-27T15:10:16.790989+00:00",
       "centre_code": "584",
       "school_name": "Watson Road State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.0,
             80.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://watsonroadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a82bfa43cee04ef86e93021b10671b7c82a79b446c5d3c624737f877be691dd6",
-      "fetched_at": "2026-11-25T07:11:46.818504+00:00",
+      "fetched_at": "2026-12-27T15:10:18.789663+00:00",
       "centre_code": "584",
       "school_name": "Watson Road State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://watsonroadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "97f868fa99af59da5be6a81c8d26466ae2a75eae2b7c0cef9800d189e208ce41",
-      "fetched_at": "2026-11-25T07:11:47.687893+00:00",
+      "fetched_at": "2026-12-27T15:10:19.978320+00:00",
       "centre_code": "584",
       "school_name": "Watson Road State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 13.3,
+      "latest": 10.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 81% in 2023 to 83% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 6 attendance fell from 84% in 2024 to 79% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among parents (80% to 42.9%) and staff (91.7% to 77.8%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d rose from 73.3% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

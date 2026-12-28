@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.beerwahshs.eq.edu.au",
+  "website": "https://beerwahshs.eq.edu.au",
   "phone": "(07) 5436 5333",
   "address_line1": "",
   "address_line2": "35 Roberts Road",
@@ -19,15 +19,15 @@
   "latitude": -26.862792,
   "longitude": 152.954038,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "beerwah-state-high-school",
   "reports": [
     {
       "source_url": "https://beerwahshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "fa144ce03eaa540c18a9c14dfd5d95da23aae5f3996665b603ef52526fba457f",
-      "fetched_at": "2026-11-25T05:23:05.957181+00:00",
+      "fetched_at": "2026-12-27T13:26:30.391000+00:00",
       "centre_code": "2109",
       "school_name": "Beerwah State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             78.3,
             80.3,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://beerwahshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a4f67bd77aba470f17eb6068fb963f35b0c57805348ce81789e1db7f1f091ec0",
-      "fetched_at": "2026-11-25T05:23:08.237167+00:00",
+      "fetched_at": "2026-12-27T13:26:32.547759+00:00",
       "centre_code": "2109",
       "school_name": "Beerwah State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.9,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://beerwahshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "21a03b9674fb5b9159569ad103e19a4fa35267e2e31d255f33001579c2f995b0",
-      "fetched_at": "2026-11-25T05:23:09.411071+00:00",
+      "fetched_at": "2026-12-27T13:26:33.700907+00:00",
       "centre_code": "2109",
       "school_name": "Beerwah State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.3,
@@ -1905,5 +1905,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.4,
+      "latest": 11.2
+    },
+    "items": [
+      {
+        "text": "Year 10 attendance fell from 83% in 2024 to 78% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school looks for ways to improve\u201d fell among parents (88.5% to 72.1%) and staff (96.7% to 89.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 77.4% in 2023 to 67.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

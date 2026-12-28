@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.longreachsde.eq.edu.au",
+  "website": "https://longreachsde.eq.edu.au",
   "phone": "(07) 4658 4222",
   "address_line1": "",
   "address_line2": "Sir James Walker Drive",
@@ -19,15 +19,15 @@
   "latitude": -23.441361,
   "longitude": 144.282598,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "longreach-school-of-distance-education",
   "reports": [
     {
       "source_url": "https://longreachsde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "821063a0288365fee7eb272db9829a28bbd6d4b234d820b89e5e574f7890bf5f",
-      "fetched_at": "2026-11-25T06:20:33.862487+00:00",
+      "fetched_at": "2026-12-27T14:20:01.287242+00:00",
       "centre_code": "3611",
       "school_name": "Longreach School of Distance Education",
       "year": 2023,
@@ -36,11 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 600 Longreach 4730",
         "phone": "(07) 4658 4222",
@@ -268,8 +265,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.0,
             93.3,
@@ -461,7 +458,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -655,7 +652,7 @@
     {
       "source_url": "https://longreachsde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "701969deb803b3412e131bbbf95bcfa760e6b50383e3d38ece894c88be4f5b4e",
-      "fetched_at": "2026-11-25T06:20:35.825284+00:00",
+      "fetched_at": "2026-12-27T14:20:03.246087+00:00",
       "centre_code": "3611",
       "school_name": "Longreach School of Distance Education",
       "year": 2024,
@@ -664,11 +661,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 600 Longreach 4730",
         "phone": "(07) 4658 4222",
@@ -1089,7 +1083,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1283,7 +1277,7 @@
     {
       "source_url": "https://longreachsde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "20c1223b66e9e9f4617cb28621663061638fa31d987919025849c95b407b989f",
-      "fetched_at": "2026-11-25T06:20:36.644294+00:00",
+      "fetched_at": "2026-12-27T14:20:04.094315+00:00",
       "centre_code": "3611",
       "school_name": "Longreach School of Distance Education",
       "year": 2025,
@@ -1292,11 +1286,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 600 Longreach 4730",
         "phone": "(07) 4658 4222",
@@ -1717,7 +1708,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             76.9,
@@ -1899,5 +1890,37 @@
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 7.0,
+      "latest": 6.8
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 66.7% in 2023 to 81.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 100% in 2023 to 88.9% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

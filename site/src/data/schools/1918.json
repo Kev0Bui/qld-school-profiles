@@ -5,10 +5,10 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.glendenss.eq.edu.au",
+  "website": "https://glendenss.eq.edu.au",
   "phone": "(07) 4964 2333",
   "address_line1": "",
   "address_line2": "Gillham Terrace",
@@ -19,15 +19,15 @@
   "latitude": -21.353964,
   "longitude": 148.115806,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "glenden-state-school",
   "reports": [
     {
       "source_url": "https://glendenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1f780749b8e58bb60aa3beb7792c85fc2ee7f0b7ec389e5eb141eac4bbae870b",
-      "fetched_at": "2026-11-25T05:58:45.438956+00:00",
+      "fetched_at": "2026-12-27T13:59:35.991538+00:00",
       "centre_code": "1918",
       "school_name": "Glenden State School",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.5,
             70.6,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             63.6,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://glendenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0f31a7f1557abd90bb159d45b93a716f58bea468b31090fdf0ad0ea751561460",
-      "fetched_at": "2026-11-25T05:58:47.823792+00:00",
+      "fetched_at": "2026-12-27T13:59:38.256975+00:00",
       "centre_code": "1918",
       "school_name": "Glenden State School",
       "year": 2024,
@@ -829,10 +829,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 18 12', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 51 Glenden 4743",
         "phone": "(07) 4964 2333",
@@ -1036,6 +1034,14 @@
             16,
             10,
             13
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            18,
+            12,
+            null
           ]
         },
         {
@@ -1304,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -1607,7 +1613,7 @@
     {
       "source_url": "https://glendenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ab5a033bd80d3f80675e45e92f030b188f9427c8e4f4202a6cc26e2dbd8f09d6",
-      "fetched_at": "2026-11-25T05:58:49.040232+00:00",
+      "fetched_at": "2026-12-27T13:59:39.412922+00:00",
       "centre_code": "1918",
       "school_name": "Glenden State School",
       "year": 2025,
@@ -1616,10 +1622,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 12', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 51 Glenden 4743",
         "phone": "(07) 4964 2333",
@@ -1823,6 +1827,14 @@
             10,
             13,
             13
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            12,
+            null,
+            null
           ]
         },
         {
@@ -2091,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -2382,5 +2394,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 7.0,
+      "latest": 4.2
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 83% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 92.9% in 2023 to 50% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d fell from 85.7% in 2023 to 57.1% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 51%, from 70 students in 2023 to 34 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 10 students in 2023 to 13 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

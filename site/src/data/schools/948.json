@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.vincentss.eq.edu.au",
+  "website": "https://vincentss.eq.edu.au",
   "phone": "(07) 4728 0444",
   "address_line1": "",
   "address_line2": "280 Palmerston Street",
@@ -19,15 +19,15 @@
   "latitude": -19.286559,
   "longitude": 146.764202,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "vincent-state-school",
   "reports": [
     {
       "source_url": "https://vincentss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1be99aea637031af529df823bde1ca25598c053b5b10ac0f25992685dad14840",
-      "fetched_at": "2026-11-25T07:09:40.461592+00:00",
+      "fetched_at": "2026-12-27T15:08:11.375383+00:00",
       "centre_code": "948",
       "school_name": "Vincent State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.9,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://vincentss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a6a70e4e5a882abd3561c9163db39a691e7ecd89dc3d459065baee0aeaab724b",
-      "fetched_at": "2026-11-25T07:09:42.525693+00:00",
+      "fetched_at": "2026-12-27T15:08:13.860422+00:00",
       "centre_code": "948",
       "school_name": "Vincent State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://vincentss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "85e1880b77ebf3bf024b94c64e1c0855ad83bdf6cfb9dcf81ef6f6920e08b945",
-      "fetched_at": "2026-11-25T07:09:43.233774+00:00",
+      "fetched_at": "2026-12-27T15:08:14.686861+00:00",
       "centre_code": "948",
       "school_name": "Vincent State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 6.4,
+      "latest": 7.2
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 74% in 2023 to 69% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 5 attendance fell from 79% in 2024 to 61% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child is making good progress at this school\u201d rose from 60% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (81% to 44%) and rose among parents (80% to 100%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 24 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

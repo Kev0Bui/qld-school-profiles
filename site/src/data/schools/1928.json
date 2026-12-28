@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.crestmeadss.eq.edu.au",
+  "website": "https://crestmeadss.eq.edu.au",
   "phone": "(07) 3826 0222",
   "address_line1": "",
   "address_line2": "27-61 Augusta Street",
@@ -19,15 +19,15 @@
   "latitude": -27.688755,
   "longitude": 153.090452,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "crestmead-state-school",
   "reports": [
     {
       "source_url": "https://crestmeadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "106262556198c9fb1221193aba75caa7a238a06828796e1eef6c62bc83f204dc",
-      "fetched_at": "2026-11-25T05:45:13.160983+00:00",
+      "fetched_at": "2026-12-27T13:47:08.037974+00:00",
       "centre_code": "1928",
       "school_name": "Crestmead State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             78.6,
             82.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://crestmeadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "96881e20382fbe3bf53ff81077a94c92704d0365e40671a8d6ce55925fa7d7d7",
-      "fetched_at": "2026-11-25T05:45:15.128286+00:00",
+      "fetched_at": "2026-12-27T13:47:09.998863+00:00",
       "centre_code": "1928",
       "school_name": "Crestmead State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             76.1,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://crestmeadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "58c98491c75f47e88a1fefb002fabfabf62e83e61aeba85d611703c2afdaf87d",
-      "fetched_at": "2026-11-25T05:45:16.024224+00:00",
+      "fetched_at": "2026-12-27T13:47:10.834435+00:00",
       "centre_code": "1928",
       "school_name": "Crestmead State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             62.8,
@@ -1944,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 13.6
+    },
+    "items": [
+      {
+        "text": "Year 6 attendance fell from 86% in 2024 to 82% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (15.9% to 62.2%) and fell among students (58.3% to 51.9%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 36.5% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 26 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -14,14 +14,102 @@
   "address_line2": "100 McKean Street",
   "address_line3": "Caboolture",
   "postcode": "4510",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.079017,
   "longitude": 152.962787,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-columban-s-college-caboolture",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1140,
+      1161,
+      1154,
+      1175,
+      1206
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          214,
+          217,
+          221,
+          211,
+          224
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          202,
+          211,
+          215,
+          223,
+          214
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          201,
+          200,
+          195,
+          206,
+          220
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          185,
+          209,
+          175,
+          189,
+          216
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          171,
+          168,
+          192,
+          168,
+          170
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          167,
+          156,
+          156,
+          178,
+          162
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

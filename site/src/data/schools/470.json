@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.homebushss.eq.edu.au",
+  "website": "https://homebushss.eq.edu.au",
   "phone": "(07) 4959 7286",
   "address_line1": "",
   "address_line2": "1181 Homebush Road",
@@ -19,15 +19,15 @@
   "latitude": -21.27585,
   "longitude": 149.050378,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "homebush-state-school",
   "reports": [
     {
       "source_url": "https://homebushss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "840184bc8915d0e26f73ef1bae7d97b78768828c595e8463dfa1b46dc073450d",
-      "fetched_at": "2026-11-25T06:07:15.840522+00:00",
+      "fetched_at": "2026-12-27T14:07:55.985239+00:00",
       "centre_code": "470",
       "school_name": "Homebush State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://homebushss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0f9997acf1f02f5ac3fd121c8f46a75b0914a980ed142f2f7e5a325bf7616285",
-      "fetched_at": "2026-11-25T06:07:18.116694+00:00",
+      "fetched_at": "2026-12-27T14:07:58.101607+00:00",
       "centre_code": "470",
       "school_name": "Homebush State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://homebushss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e9b07683f59156603109292949511d84a91cd82069941cee52cf87b1a6b0d597",
-      "fetched_at": "2026-11-25T06:07:19.007818+00:00",
+      "fetched_at": "2026-12-27T14:07:58.953573+00:00",
       "centre_code": "470",
       "school_name": "Homebush State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1944,5 +1944,64 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 91% in 2023 to 94% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 50% in 2023 to 90% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers motivate me to learn\u201d rose from 71.4% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 85%, from 20 students in 2023 to 37 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 8 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -5,13 +5,13 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.gumluss.eq.edu.au",
-  "phone": "(07) 4784 8126",
+  "website": "https://gumluss.eq.edu.au",
+  "phone": "(07) 4784 8333",
   "address_line1": "",
-  "address_line2": "De Salis Street",
+  "address_line2": "8 Lands Road",
   "address_line3": "Gumlu",
   "postcode": "4805",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -19.879427,
   "longitude": 147.685879,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gumlu-state-school",
   "reports": [
     {
       "source_url": "https://gumluss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8fd63cac7853c178df67c3a9a80006e4ab12879cc23691cd737e473095d09255",
-      "fetched_at": "2026-11-25T06:02:42.321596+00:00",
+      "fetched_at": "2026-12-27T14:03:34.630801+00:00",
       "centre_code": "1391",
       "school_name": "Gumlu State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 2', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "De Salis Street Gumlu via Bowen 4805",
         "phone": "(07) 4784 8126",
@@ -166,6 +164,14 @@
             2,
             10
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            2,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://gumluss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8339d860ff41cdd1a4abff04a8000756c95e06868e6835b5ddbe13b28e63d073",
-      "fetched_at": "2026-11-25T06:02:44.385246+00:00",
+      "fetched_at": "2026-12-27T14:03:36.822844+00:00",
       "centre_code": "1391",
       "school_name": "Gumlu State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 2', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "8 Lands Road Gumlu 4805",
         "phone": "(07) 4784 8126",
@@ -802,6 +806,14 @@
             2,
             10,
             5
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            2,
+            null,
+            null
           ]
         }
       ],
@@ -945,7 +957,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1192,7 +1204,7 @@
     {
       "source_url": "https://gumluss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "adf488db0dae131b72e68df0f0d052767ef2202cbf30b60179f588514084df17",
-      "fetched_at": "2026-11-25T06:02:45.110352+00:00",
+      "fetched_at": "2026-12-27T14:03:37.504845+00:00",
       "centre_code": "1391",
       "school_name": "Gumlu State School",
       "year": 2025,
@@ -1335,7 +1347,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1570,5 +1582,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 10 students in 2023 to 4 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 10 students in 2023 to 4 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

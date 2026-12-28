@@ -1,20 +1,17 @@
 {
   "source_url": "https://qchschool.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "3f17dfd40dd004785b49c69ec9a61d10b65bd8b6047eb130a7c39b4a48ffe674",
-  "fetched_at": "2026-11-25T06:48:56.018299+00:00",
+  "fetched_at": "2026-12-27T14:46:06.379519+00:00",
   "centre_code": "3102",
   "school_name": "Queensland Children's Hospital School",
   "year": 2023,
-  "census_years": [],
-  "parse_status": "partial",
-  "parse_issues": [
-    "census_years: no year triple near Table 1",
-    "enrolments: census_years not detected; can't align columns",
-    "sda: no data rows parsed",
-    "workforce: census_years not detected; can't align columns",
-    "overall_attendance: data row not found",
-    "attendance_by_year: census_years not detected"
+  "census_years": [
+    2021,
+    2022,
+    2023
   ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 3474 South Brisbane 4101",
     "phone": "(07) 3004 7888",
@@ -85,8 +82,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         null,
@@ -278,7 +275,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         94.9,
@@ -387,7 +384,44 @@
     }
   ],
   "sda": [],
-  "workforce": [],
+  "workforce": [
+    {
+      "measure": "Headcount",
+      "teaching": [
+        53,
+        54,
+        60
+      ],
+      "non_teaching": [
+        30,
+        30,
+        31
+      ],
+      "indigenous": [
+        "<5",
+        "<5",
+        "<5"
+      ]
+    },
+    {
+      "measure": "FTE",
+      "teaching": [
+        45,
+        46,
+        51
+      ],
+      "non_teaching": [
+        19,
+        20,
+        21
+      ],
+      "indigenous": [
+        "<5",
+        "<5",
+        "<5"
+      ]
+    }
+  ],
   "overall_attendance": [],
   "attendance_by_year_level": []
 }

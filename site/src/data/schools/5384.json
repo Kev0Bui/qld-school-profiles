@@ -19,9 +19,107 @@
   "latitude": -26.63001,
   "longitude": 152.96012,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-primary-school-nambour",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      360,
+      362,
+      344,
+      335,
+      322
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          53,
+          55,
+          49,
+          37,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          49,
+          55,
+          51,
+          55,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          54,
+          51,
+          45,
+          51,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          56,
+          51,
+          54,
+          48,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          48,
+          51,
+          48,
+          50,
+          46
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          51,
+          48,
+          49,
+          47,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          49,
+          51,
+          48,
+          47,
+          45
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

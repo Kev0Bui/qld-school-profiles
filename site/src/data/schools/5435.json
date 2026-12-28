@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.spgrrok.catholic.edu.au",
-  "phone": "(07) 4933 2139",
+  "phone": "(07) 4994 8235",
   "address_line1": "",
   "address_line2": "Breakspear Street",
   "address_line3": "Gracemere",
@@ -19,9 +19,107 @@
   "latitude": -23.449616,
   "longitude": 150.464764,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-paul-s-catholic-primary-school-gracemere",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      307,
+      311,
+      318,
+      320,
+      335
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          40,
+          47,
+          48,
+          48,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          49,
+          42,
+          44,
+          46,
+          47
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          43,
+          52,
+          46,
+          47,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          47,
+          41,
+          48,
+          48,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          40,
+          47,
+          42,
+          47,
+          47
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          40,
+          42,
+          46,
+          40,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          48,
+          40,
+          44,
+          44,
+          45
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.geebungss.eq.edu.au",
+  "website": "https://geebungss.eq.edu.au",
   "phone": "(07) 3623 8777",
   "address_line1": "",
   "address_line2": "250 Newman Road",
   "address_line3": "Geebung",
   "postcode": "4034",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.375188,
   "longitude": 153.046642,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "geebung-state-school",
   "reports": [
     {
       "source_url": "https://geebungss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "df5e743239924125cd8718a50a2fb4a4818f97724c3d535e56aee3c8ca683e76",
-      "fetched_at": "2026-11-25T05:57:05.753126+00:00",
+      "fetched_at": "2026-12-27T13:58:05.557350+00:00",
       "centre_code": "1257",
       "school_name": "Geebung State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.9,
             90.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.2,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://geebungss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8806e75f7f06669d5a350185963910befb238cc0a42a7c1868d070da2c0cd1f9",
-      "fetched_at": "2026-11-25T05:57:07.993193+00:00",
+      "fetched_at": "2026-12-27T13:58:07.848801+00:00",
       "centre_code": "1257",
       "school_name": "Geebung State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://geebungss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "be75f9a4a80a889dbe50b400455803ff6884b73c0a5da47cc286a35f6018d1d1",
-      "fetched_at": "2026-11-25T05:57:08.848522+00:00",
+      "fetched_at": "2026-12-27T13:58:08.744330+00:00",
       "centre_code": "1257",
       "school_name": "Geebung State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.4,
@@ -1944,5 +1944,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.8,
+      "latest": 14.2
+    },
+    "items": [
+      {
+        "text": "Year 6 attendance fell from 91% in 2024 to 88% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (33.3% to 85.1%) and parents (49.1% to 58.2%) and fell among students (70.5% to 50%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d rose from 63.6% in 2023 to 93.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 27 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.fernbrookess.eq.edu.au",
+  "website": "https://fernbrookess.eq.edu.au",
   "phone": "(07) 3819 7444",
   "address_line1": "",
   "address_line2": "8 Regents Drive",
   "address_line3": "Redbank Plains",
   "postcode": "4301",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.6619,
   "longitude": 152.8453,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "fernbrooke-state-school",
   "reports": [
     {
       "source_url": "https://fernbrookess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "a5c91e47f48fb49d1fe22445e7a79435572337f9b8a93ffa9a53d6c86cf62e13",
-      "fetched_at": "2026-11-25T05:53:33.252526+00:00",
+      "fetched_at": "2026-12-27T13:54:42.007296+00:00",
       "centre_code": "9969",
       "school_name": "Fernbrooke State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.6,
             89.8,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://fernbrookess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e6338ce1b6ae175befb0fb6107a7f7812e9861b171f8e6270f33230661c6d8d0",
-      "fetched_at": "2026-11-25T05:53:35.445827+00:00",
+      "fetched_at": "2026-12-27T13:54:44.090030+00:00",
       "centre_code": "9969",
       "school_name": "Fernbrooke State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             68.4,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://fernbrookess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d9b170c3e4b777df0e6f613296a315483659d331a087c1c164d20d73f0309af2",
-      "fetched_at": "2026-11-25T05:53:36.321546+00:00",
+      "fetched_at": "2026-12-27T13:54:44.940462+00:00",
       "centre_code": "9969",
       "school_name": "Fernbrooke State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.5,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.4,
+      "latest": 16.1
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among parents (85.9% to 72.6%) and students (64% to 51.2%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 82.5% in 2023 to 69.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

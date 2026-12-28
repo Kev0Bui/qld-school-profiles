@@ -1,0 +1,126 @@
+{
+  "centre_code": "B006",
+  "name": "My Independent School (Beerwah)",
+  "sector": "independent",
+  "sector_raw": "Independent",
+  "centre_type": "Non-State School",
+  "status": "Open",
+  "low_year": "Year 7",
+  "high_year": "Year 12",
+  "school_phase": "secondary",
+  "website": "https://www.mis.qld.edu.au",
+  "phone": "(07) 5494 2352",
+  "address_line1": "",
+  "address_line2": "28 Simpson Street",
+  "address_line3": "Beerwah",
+  "postcode": "4519",
+  "region": "North Coast",
+  "local_government_area": "Sunshine Coast (R)",
+  "latitude": -26.855435,
+  "longitude": 152.95762,
+  "remoteness": "Inner Regional Australia",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
+  "extras": {},
+  "slug": "my-independent-school-beerwah",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 48%, from 52 students in 2024 to 77 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      25,
+      42,
+      52,
+      68,
+      77
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          9,
+          12,
+          9,
+          15,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          "<5",
+          13,
+          17,
+          15,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          9,
+          6,
+          17,
+          16,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          5,
+          11,
+          9,
+          15,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          0,
+          0,
+          0,
+          7,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          8
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
+}

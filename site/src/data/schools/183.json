@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.petriess.eq.edu.au",
+  "website": "https://petriess.eq.edu.au",
   "phone": "(07) 3285 0333",
   "address_line1": "",
   "address_line2": "42 Dayboro Road",
   "address_line3": "Petrie",
   "postcode": "4502",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.267544,
   "longitude": 152.972216,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "petrie-state-school",
   "reports": [
     {
       "source_url": "https://petriess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "72db643cb1f8a3858eebbe33e6be24714f8cdb4b069d94a020dd611bf1d7ba1c",
-      "fetched_at": "2026-11-25T06:45:36.179729+00:00",
+      "fetched_at": "2026-12-27T14:43:07.995351+00:00",
       "centre_code": "183",
       "school_name": "Petrie State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.5,
             82.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://petriess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f49f49b55987257c4df04508b4b1d8cd12e77231cacbfd6767af524797cd53ed",
-      "fetched_at": "2026-11-25T06:45:38.398433+00:00",
+      "fetched_at": "2026-12-27T14:43:10.106977+00:00",
       "centre_code": "183",
       "school_name": "Petrie State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://petriess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "9e695d1536736e3d71d738ef637d83d75614b155c2b32b37a55ab02e58175a9a",
-      "fetched_at": "2026-11-25T06:45:39.116468+00:00",
+      "fetched_at": "2026-12-27T14:43:10.819604+00:00",
       "centre_code": "183",
       "school_name": "Petrie State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.1,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.9,
+      "latest": 13.2
+    },
+    "items": [
+      {
+        "text": "Prep Year attendance fell from 90% in 2024 to 87% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school looks for ways to improve\u201d rose from 74.4% in 2023 to 89.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 50% in 2023 to 64.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 556 students in 2023 to 490 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

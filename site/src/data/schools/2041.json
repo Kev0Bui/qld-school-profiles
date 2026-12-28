@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.northrockhamptonshs.eq.edu.au",
+  "website": "https://northrockhamptonshs.eq.edu.au",
   "phone": "(07) 4924 7888",
   "address_line1": "",
   "address_line2": "Berserker Street",
@@ -19,15 +19,15 @@
   "latitude": -23.352105,
   "longitude": 150.531699,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "north-rockhampton-state-high-school",
   "reports": [
     {
       "source_url": "https://northrockhamptonshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "77b8cb83eaf6e14ac582b7da04963f7df48b136d89aca883b8ecf30b63c35433",
-      "fetched_at": "2026-11-25T06:41:08.529884+00:00",
+      "fetched_at": "2026-12-27T14:39:06.186188+00:00",
       "centre_code": "2041",
       "school_name": "North Rockhampton State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             64.6,
             75.8,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.2,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://northrockhamptonshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7fe823ceedc83e3b8daf3d13a95d13481459005053801265501922f7cb58099b",
-      "fetched_at": "2026-11-25T06:41:10.843560+00:00",
+      "fetched_at": "2026-12-27T14:39:08.531974+00:00",
       "centre_code": "2041",
       "school_name": "North Rockhampton State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.2,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://northrockhamptonshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "23fff50c76969ce2ac351b8f86c1f4847e5b73962a3e7fd3a0a4223d07a75da0",
-      "fetched_at": "2026-11-25T06:41:12.020741+00:00",
+      "fetched_at": "2026-12-27T14:39:09.727090+00:00",
       "centre_code": "2041",
       "school_name": "North Rockhampton State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.0,
@@ -1905,5 +1905,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 12.2
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 79% in 2023 to 77% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (19.2% to 45.3%), parents (54.4% to 71.3%) and students (29.4% to 42.9%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d rose from 38.5% in 2023 to 58.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 24 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

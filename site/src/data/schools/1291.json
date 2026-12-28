@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mialloss.eq.edu.au",
-  "phone": "(07) 4098 8130",
+  "website": "https://mialloss.eq.edu.au",
+  "phone": "(07) 4213 2555",
   "address_line1": "",
-  "address_line2": "Miallo Bamboo Creek Road",
+  "address_line2": "138 Miallo Bamboo Creek Road",
   "address_line3": "Miallo",
   "postcode": "4873",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -16.388888,
   "longitude": 145.376152,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "miallo-state-school",
   "reports": [
     {
       "source_url": "https://mialloss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c21098e993f9a9d9e32282adbea48676ba9d36da92f07d3bcb4bdd3d71cc2c08",
-      "fetched_at": "2026-11-25T06:27:10.001640+00:00",
+      "fetched_at": "2026-12-27T14:26:28.542433+00:00",
       "centre_code": "1291",
       "school_name": "Miallo State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://mialloss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7c7be96a7e06a24ec8f22b335cbb33b2e430f189da2dbff0f012f6e7e759d915",
-      "fetched_at": "2026-11-25T06:27:12.083212+00:00",
+      "fetched_at": "2026-12-27T14:26:30.565526+00:00",
       "centre_code": "1291",
       "school_name": "Miallo State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://mialloss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1ea764d5a6459cdde96ff437ee4cd7f779e1e8087b5457821e0bcf6241b6c96c",
-      "fetched_at": "2026-11-25T06:27:12.966592+00:00",
+      "fetched_at": "2026-12-27T14:26:31.446621+00:00",
       "centre_code": "1291",
       "school_name": "Miallo State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 12.6
+    },
+    "items": [
+      {
+        "text": "Year 5 attendance fell from 92% in 2024 to 89% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d rose among students (83.3% to 97.6%) and staff (94.7% to 100%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 84.4% in 2023 to 97.6% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 17%, from 150 students in 2023 to 176 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 28 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

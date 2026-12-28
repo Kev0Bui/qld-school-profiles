@@ -5,29 +5,29 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.bribieislandss.eq.edu.au",
+  "website": "https://bribieislandss.eq.edu.au",
   "phone": "(07) 3400 2333",
   "address_line1": "",
   "address_line2": "31-63 First Avenue",
   "address_line3": "Bongaree",
   "postcode": "4507",
   "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.083259,
   "longitude": 153.161896,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bribie-island-state-school",
   "reports": [
     {
       "source_url": "https://bribieislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1c9576bcbb671002c342e293973f0e00e57766168fccdf85650bc9e0f5fca262",
-      "fetched_at": "2026-11-25T05:29:16.655193+00:00",
+      "fetched_at": "2026-12-27T13:32:09.354969+00:00",
       "centre_code": "540",
       "school_name": "Bribie Island State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.9,
             92.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://bribieislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "21562db014c10e80c48367d4a5792324373f4bb717eef87da0685d7343c3541c",
-      "fetched_at": "2026-11-25T05:29:18.802312+00:00",
+      "fetched_at": "2026-12-27T13:32:11.487586+00:00",
       "centre_code": "540",
       "school_name": "Bribie Island State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://bribieislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "7d6e8c34e631bd382c72058d72bae8361e99a00399cfb9d524eb3fd2cb607c70",
-      "fetched_at": "2026-11-25T05:29:19.638227+00:00",
+      "fetched_at": "2026-12-27T13:32:12.326455+00:00",
       "centre_code": "540",
       "school_name": "Bribie Island State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.4,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.2,
+      "latest": 13.1
+    },
+    "items": [
+      {
+        "text": "Year 1 attendance fell from 86% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d fell from 93.8% in 2023 to 73.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 97% in 2023 to 80.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 26 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

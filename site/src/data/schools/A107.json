@@ -6,8 +6,8 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 7",
-  "school_phase": "primary",
+  "high_year": "Year 12",
+  "school_phase": "p-12",
   "website": "https://www.stjosephscoomera.qld.edu.au",
   "phone": "(07) 5670 5500",
   "address_line1": "",
@@ -19,9 +19,167 @@
   "latitude": -27.83292,
   "longitude": 153.33416,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-college-coomera",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      923,
+      1121,
+      1325,
+      1316,
+      1365
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          109,
+          106,
+          106,
+          99,
+          102
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          117,
+          112,
+          115,
+          104,
+          96
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          89,
+          115,
+          111,
+          109,
+          114
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          60,
+          96,
+          112,
+          103,
+          104
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          59,
+          85,
+          113,
+          100,
+          108
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          59,
+          58,
+          85,
+          106,
+          105
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          59,
+          58,
+          74,
+          85,
+          109
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          125,
+          125,
+          141,
+          139,
+          129
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          83,
+          129,
+          135,
+          125,
+          140
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          77,
+          86,
+          126,
+          117,
+          112
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          86,
+          79,
+          79,
+          100,
+          100
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          0,
+          72,
+          69,
+          72,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          0,
+          0,
+          59,
+          57,
+          63
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

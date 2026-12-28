@@ -9,7 +9,7 @@
   "high_year": "Year 12",
   "school_phase": "p-12",
   "website": "https://www.ccc.qld.edu.au",
-  "phone": "(07) 5482 1222",
+  "phone": "(07) 5481 1000",
   "address_line1": "",
   "address_line2": "1 College Road",
   "address_line3": "Gympie",
@@ -19,9 +19,178 @@
   "latitude": -26.198173,
   "longitude": 152.642124,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cooloola-christian-college-gympie",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 24%, from 471 students in 2024 to 585 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      471,
+      482,
+      471,
+      537,
+      585
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          49,
+          42,
+          20,
+          36,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          30,
+          42,
+          42,
+          26,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          27,
+          28,
+          41,
+          45,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          35,
+          26,
+          29,
+          50,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          31,
+          41,
+          24,
+          39,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          26,
+          34,
+          44,
+          34,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          34,
+          36,
+          40,
+          48,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          46,
+          52,
+          57,
+          66,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          49,
+          47,
+          45,
+          58,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          40,
+          38,
+          40,
+          44,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          38,
+          34,
+          38,
+          34,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          44,
+          28,
+          24,
+          34,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          22,
+          34,
+          27,
+          23,
+          30
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

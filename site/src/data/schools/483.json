@@ -8,10 +8,10 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.camerondownsss.eq.edu.au",
+  "website": "https://camerondownsss.eq.edu.au",
   "phone": "(07) 4741 7250",
   "address_line1": "Cameron Downs Station",
-  "address_line2": "Hughenden-Muttaburra Road",
+  "address_line2": "267 Cameron Downs School Road",
   "address_line3": "Tangorin",
   "postcode": "4821",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -21.374579,
   "longitude": 144.278845,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cameron-downs-state-school",
   "reports": [
     {
       "source_url": "https://camerondownsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "264855844c514b1859ee9894dfe2a9572ed964c19ddaeba9fb60894865f55fb5",
-      "fetched_at": "2026-11-25T05:35:38.784967+00:00",
+      "fetched_at": "2026-12-27T13:38:08.944005+00:00",
       "centre_code": "483",
       "school_name": "Cameron Downs State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://camerondownsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c0c84982e9a02dd58c9d5545bcb5f3cb89e9926957f22bc47112d0724ddeb181",
-      "fetched_at": "2026-11-25T05:35:40.927808+00:00",
+      "fetched_at": "2026-12-27T13:38:11.082534+00:00",
       "centre_code": "483",
       "school_name": "Cameron Downs State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://camerondownsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "28c8b73a9b843ec76dc219d75faf151fbc458c0502e06e6c4b2efbcfd7694dee",
-      "fetched_at": "2026-11-25T05:35:41.628482+00:00",
+      "fetched_at": "2026-12-27T13:38:11.784929+00:00",
       "centre_code": "483",
       "school_name": "Cameron Downs State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1920,5 +1920,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 85.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 85.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell from 10 students in 2023 to 9 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

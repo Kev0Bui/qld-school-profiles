@@ -8,26 +8,26 @@
   "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.tamboss.eq.edu.au",
+  "website": "https://tamboss.eq.edu.au",
   "phone": "(07) 4621 7333",
   "address_line1": "A Block",
   "address_line2": "20 Mitchell Street",
   "address_line3": "Tambo",
   "postcode": "4478",
-  "region": "Darling Downs South West",
+  "region": "Central Queensland",
   "local_government_area": "Blackall Tambo (R)",
   "latitude": -24.884526,
   "longitude": 146.253757,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tambo-state-school",
   "reports": [
     {
       "source_url": "https://tamboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "cfd41b0bb4da6b34bf94c13945aa9d96943e10a73401b6634715dbc6938dc7ab",
-      "fetched_at": "2026-11-25T07:01:13.324802+00:00",
+      "fetched_at": "2026-12-27T14:59:38.563569+00:00",
       "centre_code": "150",
       "school_name": "Tambo State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.3,
             95.0,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://tamboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d9b4984d027ca2e2a1bb177e6eb1b7c18680cbb14ac5be8346b6a4c30d69bd90",
-      "fetched_at": "2026-11-25T07:01:15.296910+00:00",
+      "fetched_at": "2026-12-27T14:59:41.026140+00:00",
       "centre_code": "150",
       "school_name": "Tambo State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://tamboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cdd0a70c8aeb496e947a12476b70e8f17d0e6e070cae13c870ff64f3ddec9080",
-      "fetched_at": "2026-11-25T07:01:16.142835+00:00",
+      "fetched_at": "2026-12-27T14:59:42.081152+00:00",
       "centre_code": "150",
       "school_name": "Tambo State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -2244,5 +2244,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 6.6,
+      "latest": 6.2
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 88% in 2023 to 82% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school looks for ways to improve\u201d fell among parents (100% to 30.8%) and staff (88.2% to 64.3%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school treat students fairly\u201d fell from 88.9% in 2023 to 28.6% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 15%, from 73 students in 2023 to 62 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 17 students in 2023 to 11 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

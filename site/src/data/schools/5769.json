@@ -11,17 +11,126 @@
   "website": "https://www.stpaulslps.qld.edu.au",
   "phone": "(07) 5495 5899",
   "address_line1": "",
-  "address_line2": "55 Smith Road",
+  "address_line2": "55 Smiths Road",
   "address_line3": "Caboolture",
   "postcode": "4510",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.072074,
   "longitude": 152.932833,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-paul-s-lutheran-primary-school-caboolture",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 22%, from 325 students in 2024 to 395 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      338,
+      330,
+      325,
+      323,
+      395
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          49,
+          50,
+          56,
+          44,
+          77
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          47,
+          49,
+          49,
+          55,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          45,
+          45,
+          48,
+          49,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          43,
+          42,
+          45,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          45,
+          47,
+          42,
+          43,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          53,
+          37,
+          52,
+          42,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          51,
+          59,
+          36,
+          45,
+          50
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

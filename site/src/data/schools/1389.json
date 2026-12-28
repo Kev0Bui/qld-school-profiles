@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.maryvaless.eq.edu.au",
+  "website": "https://maryvaless.eq.edu.au",
   "phone": "(07) 4666 1190",
   "address_line1": "",
   "address_line2": "81 Taylor Street",
@@ -19,15 +19,15 @@
   "latitude": -28.067458,
   "longitude": 152.242009,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "maryvale-state-school",
   "reports": [
     {
       "source_url": "https://maryvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2049d6cefe8d23529a80115c45ec42bf5eb1db247f21ee184b01429e8d01290e",
-      "fetched_at": "2026-11-25T06:25:57.181914+00:00",
+      "fetched_at": "2026-12-27T14:25:22.970252+00:00",
       "centre_code": "1389",
       "school_name": "Maryvale State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://maryvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7a8c53eed9cd412159fcfcab792069cced7f8fd483e9027d7085fe4f859339cd",
-      "fetched_at": "2026-11-25T06:25:59.205207+00:00",
+      "fetched_at": "2026-12-27T14:25:24.935765+00:00",
       "centre_code": "1389",
       "school_name": "Maryvale State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://maryvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d8e192caf23ebedff28cffe3f57bbb7599acfc8894810434bea919121ffac74c",
-      "fetched_at": "2026-11-25T06:26:00.088106+00:00",
+      "fetched_at": "2026-12-27T14:25:25.759236+00:00",
       "centre_code": "1389",
       "school_name": "Maryvale State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1811,5 +1811,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d rose from 60% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d rose from 75% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 12 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

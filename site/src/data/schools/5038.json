@@ -1,27 +1,127 @@
 {
   "centre_code": "5038",
-  "name": "Queen of Apostles Primary School (Thuruna St, Stafford)",
+  "name": "Queen of Apostles Primary School (Thuruna St - Stafford)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Year 3",
   "high_year": "Year 6",
-  "school_phase": "combined",
+  "school_phase": "primary",
   "website": "https://www.qofa.qld.edu.au",
   "phone": "(07) 3352 9200",
   "address_line1": "",
   "address_line2": "10 Thuruna Street",
   "address_line3": "Stafford",
   "postcode": "4053",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.4044,
   "longitude": 153.008083,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "queen-of-apostles-primary-school-thuruna-st-stafford",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      354,
+      313,
+      302,
+      291,
+      304
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          39,
+          52,
+          45,
+          41,
+          70
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          51,
+          39,
+          48,
+          45,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          63,
+          50,
+          37,
+          44,
+          46
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          54,
+          51,
+          52,
+          38,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          54,
+          54,
+          52,
+          53,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          39,
+          30,
+          38,
+          30,
+          35
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          54,
+          37,
+          30,
+          40,
+          31
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Stafford Heights"
+    ],
+    "distance_education": false
+  }
 }

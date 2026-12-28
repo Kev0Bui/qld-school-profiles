@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.rossvilless.eq.edu.au",
+  "website": "https://rossvilless.eq.edu.au",
   "phone": "(07) 4060 3988",
   "address_line1": "",
-  "address_line2": "Angus Gully Road",
+  "address_line2": "47-55 Angus Gully Road",
   "address_line3": "Rossville",
   "postcode": "4895",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -15.76322,
   "longitude": 145.268357,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "rossville-state-school",
   "reports": [
     {
       "source_url": "https://rossvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ce9ff924f959143f0ebe09e22ed555fc68c00ff8a264f61e2870a370447671b2",
-      "fetched_at": "2026-11-25T06:54:01.556451+00:00",
+      "fetched_at": "2026-12-27T14:51:30.558428+00:00",
       "centre_code": "1977",
       "school_name": "Rossville State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 10', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 15 Rossville Via Cooktown 4895",
         "phone": "(07) 4060 3988",
@@ -166,6 +164,14 @@
             12,
             12
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            10,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.0,
             85.7,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://rossvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8add20a40c08b8900b560df4dbcbff8e620efda7d93cf1545eac4b07532c6b19",
-      "fetched_at": "2026-11-25T06:54:03.624847+00:00",
+      "fetched_at": "2026-12-27T14:51:32.532706+00:00",
       "centre_code": "1977",
       "school_name": "Rossville State School",
       "year": 2024,
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://rossvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5815e67bc630e09d8d877fedd2cb7144659e2d2b645c7c834e220ad346314fc2",
-      "fetched_at": "2026-11-25T06:54:04.494883+00:00",
+      "fetched_at": "2026-12-27T14:51:33.406641+00:00",
       "centre_code": "1977",
       "school_name": "Rossville State School",
       "year": 2025,
@@ -1578,7 +1584,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1813,5 +1819,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 82% in 2023 to 84% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 100% in 2023 to 60% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school expect my child to do their best\u201d fell from 100% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 21%, from 24 students in 2023 to 29 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

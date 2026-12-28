@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.yorkeysknobss.eq.edu.au",
+  "website": "https://yorkeysknobss.eq.edu.au",
   "phone": "(07) 4080 0333",
   "address_line1": "",
-  "address_line2": "Clinton Street",
+  "address_line2": "26-38 Clinton Street",
   "address_line3": "Yorkeys Knob",
   "postcode": "4878",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -16.814268,
   "longitude": 145.722722,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "yorkeys-knob-state-school",
   "reports": [
     {
       "source_url": "https://yorkeysknobss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c50ddd8ab91879eea7b45e08a356209456a83a9cb0e0a7a497f07e3462fada1d",
-      "fetched_at": "2026-11-25T07:19:24.646057+00:00",
+      "fetched_at": "2026-12-27T15:18:21.294005+00:00",
       "centre_code": "757",
       "school_name": "Yorkeys Knob State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.2,
             93.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://yorkeysknobss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e20a4b0124dfea2726c56617cc45cb3a33b802b14a501bdb3e0d4409225a4c37",
-      "fetched_at": "2026-11-25T07:19:26.907535+00:00",
+      "fetched_at": "2026-12-27T15:18:24.308417+00:00",
       "centre_code": "757",
       "school_name": "Yorkeys Knob State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://yorkeysknobss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6bde80cba00b1ae89b5a62c6fdca98a71d8780cd62f42d5d579c8f9712ab448b",
-      "fetched_at": "2026-11-25T07:19:27.804746+00:00",
+      "fetched_at": "2026-12-27T15:18:25.542685+00:00",
       "centre_code": "757",
       "school_name": "Yorkeys Knob State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1944,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.9,
+      "latest": 14.9
+    },
+    "items": [
+      {
+        "text": "Year 2 attendance fell from 93% in 2024 to 88% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 91.3% in 2023 to 72% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (91.3% to 74.1%) and rose among parents (88.9% to 97.1%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 21 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

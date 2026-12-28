@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.fernygrovess.eq.edu.au",
+  "website": "https://fernygrovess.eq.edu.au",
   "phone": "(07) 3550 5333",
   "address_line1": "",
   "address_line2": "Finvoy Street",
   "address_line3": "Ferny Grove",
   "postcode": "4055",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.40276,
   "longitude": 152.929123,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ferny-grove-state-school",
   "reports": [
     {
       "source_url": "https://fernygrovess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "28fe43c70a290f28ffc4e15b5e163d596970e225f3a93aa704d657f4fc3c44dd",
-      "fetched_at": "2026-11-25T05:53:49.977150+00:00",
+      "fetched_at": "2026-12-27T13:55:00.717040+00:00",
       "centre_code": "227",
       "school_name": "Ferny Grove State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.4,
             90.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://fernygrovess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ce9d17171296875735f6aa01f1f4a1bd618be2a241a6f2264ef7a7bb7e9cfac8",
-      "fetched_at": "2026-11-25T05:53:52.287004+00:00",
+      "fetched_at": "2026-12-27T13:55:02.897913+00:00",
       "centre_code": "227",
       "school_name": "Ferny Grove State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.1,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://fernygrovess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8b92a80e5b432f674d1d02d882bf4819323d01ba977e4897add0bd0ed49e9a9e",
-      "fetched_at": "2026-11-25T05:53:53.233771+00:00",
+      "fetched_at": "2026-12-27T13:55:03.727216+00:00",
       "centre_code": "227",
       "school_name": "Ferny Grove State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.1,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.4,
+      "latest": 14.3
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 91% in 2023 to 93% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 74.5% in 2023 to 90% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 80.9% in 2023 to 93.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 762 students in 2023 to 671 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

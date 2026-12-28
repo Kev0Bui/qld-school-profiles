@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.eaglebysouthss.eq.edu.au",
+  "website": "https://eaglebysouthss.eq.edu.au",
   "phone": "(07) 3802 9222",
   "address_line1": "",
   "address_line2": "Cnr Fryar & River Hills Roads",
@@ -19,15 +19,15 @@
   "latitude": -27.703689,
   "longitude": 153.213033,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "eagleby-south-state-school",
   "reports": [
     {
       "source_url": "https://eaglebysouthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1ae98b1f1adb8ea1cb2e2ec663451e58d6eacf39ca333282c2590ce42fd33396",
-      "fetched_at": "2026-11-25T05:50:09.310565+00:00",
+      "fetched_at": "2026-12-27T13:51:36.421085+00:00",
       "centre_code": "1876",
       "school_name": "Eagleby South State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.9,
             93.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://eaglebysouthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "6da959c83db419f3ef10af74eb17b121c2cb9c933ac58c28dd13875ae4a4ca5e",
-      "fetched_at": "2026-11-25T05:50:11.269750+00:00",
+      "fetched_at": "2026-12-27T13:51:38.402124+00:00",
       "centre_code": "1876",
       "school_name": "Eagleby South State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://eaglebysouthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "7a543b417d6778a70a5073a5a7f44fc0eeb2f84b73293c226b065f2f49c66249",
-      "fetched_at": "2026-11-25T05:50:12.120259+00:00",
+      "fetched_at": "2026-12-27T13:51:39.272812+00:00",
       "centre_code": "1876",
       "school_name": "Eagleby South State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.6,
@@ -1944,5 +1944,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.9,
+      "latest": 11.0
+    },
+    "items": [
+      {
+        "text": "Prep Year attendance fell from 87% in 2024 to 82% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school looks for ways to improve\u201d fell among parents (90.9% to 73.2%) and rose among staff (70.5% to 78.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 85.1% in 2023 to 73.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

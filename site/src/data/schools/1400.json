@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mcdonnellcreekss.eq.edu.au",
+  "website": "https://mcdonnellcreekss.eq.edu.au",
   "phone": "(07) 4067 5389",
   "address_line1": "",
   "address_line2": "69273 Bruce Highway",
@@ -19,15 +19,15 @@
   "latitude": -17.196629,
   "longitude": 145.897307,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mcdonnell-creek-state-school",
   "reports": [
     {
       "source_url": "https://mcdonnellcreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c1215c43493b119ab9159ce7f2d1e7a4d95c493057298377a668b5dc3d661cc3",
-      "fetched_at": "2026-11-25T06:26:08.457199+00:00",
+      "fetched_at": "2026-12-27T14:25:33.871830+00:00",
       "centre_code": "1400",
       "school_name": "McDonnell Creek State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://mcdonnellcreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4cc52eb3631dd986290aca77ccc41c4ecf3ba0f545d750613330f790084a6677",
-      "fetched_at": "2026-11-25T06:26:10.614810+00:00",
+      "fetched_at": "2026-12-27T14:25:36.025162+00:00",
       "centre_code": "1400",
       "school_name": "McDonnell Creek State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://mcdonnellcreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a025e83b3ba64ac2483de3f6b2f5dd3aee5fed075a76f229113f5dbdc637d517",
-      "fetched_at": "2026-11-25T06:26:11.478374+00:00",
+      "fetched_at": "2026-12-27T14:25:36.864629+00:00",
       "centre_code": "1400",
       "school_name": "McDonnell Creek State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1920,5 +1920,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 50% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school treat students fairly\u201d fell from 80% in 2023 to 33.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 46%, from 26 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 22 students in 2023 to 10 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

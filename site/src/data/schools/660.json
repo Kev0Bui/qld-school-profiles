@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mtgravatteastss.eq.edu.au",
+  "website": "https://mtgravatteastss.eq.edu.au",
   "phone": "(07) 3323 7111",
   "address_line1": "",
-  "address_line2": "Newnham Road",
+  "address_line2": "54 Newnham Road",
   "address_line3": "Mount Gravatt East",
   "postcode": "4122",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.533752,
   "longitude": 153.094318,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mount-gravatt-east-state-school",
   "reports": [
     {
       "source_url": "https://mtgravatteastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d1896022976add1ffb009249b01f37b7c8a3c36e214a261d6e40315081cd5864",
-      "fetched_at": "2026-11-25T06:32:51.247267+00:00",
+      "fetched_at": "2026-12-27T14:31:35.307122+00:00",
       "centre_code": "660",
       "school_name": "Mount Gravatt East State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.0,
             93.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://mtgravatteastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "fba02aa795f77337a9d3b248605e6e0096b9b6deb322458f694437e21faec582",
-      "fetched_at": "2026-11-25T06:32:53.414680+00:00",
+      "fetched_at": "2026-12-27T14:31:37.264895+00:00",
       "centre_code": "660",
       "school_name": "Mount Gravatt East State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://mtgravatteastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2b0781ae1be12d797748cdc9652254a92c6e23c2191b5dab2ff100bbe3d200d9",
-      "fetched_at": "2026-11-25T06:32:54.307041+00:00",
+      "fetched_at": "2026-12-27T14:31:38.115122+00:00",
       "centre_code": "660",
       "school_name": "Mount Gravatt East State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.0,
@@ -1944,5 +1944,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.0,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Year 5 attendance fell from 91% in 2024 to 84% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 87.1% in 2023 to 68% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 96.8% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 15%, from 293 students in 2023 to 250 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 24 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

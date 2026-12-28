@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.freshwaterss.eq.edu.au",
+  "website": "https://freshwaterss.eq.edu.au",
   "phone": "(07) 4058 9222",
   "address_line1": "",
   "address_line2": "10 Corkill Street",
@@ -19,15 +19,15 @@
   "latitude": -16.88027,
   "longitude": 145.714112,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "freshwater-state-school",
   "reports": [
     {
       "source_url": "https://freshwaterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "90d5ee312703fdeb9bb8d6ad739ad20f248fbbba650e9816689a5f0960115a66",
-      "fetched_at": "2026-11-25T05:56:21.770752+00:00",
+      "fetched_at": "2026-12-27T13:57:24.950428+00:00",
       "centre_code": "1812",
       "school_name": "Freshwater State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.4,
             89.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://freshwaterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d0882e699a12528badee3c371d671a7c43c7f372b735886ea5f76ab172a42e2e",
-      "fetched_at": "2026-11-25T05:56:23.834804+00:00",
+      "fetched_at": "2026-12-27T13:57:26.903952+00:00",
       "centre_code": "1812",
       "school_name": "Freshwater State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://freshwaterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "65226cb1e0b2ca79b0323c6255f87ea282dbad42ddfa7035c669e2a087655268",
-      "fetched_at": "2026-11-25T05:56:24.702314+00:00",
+      "fetched_at": "2026-12-27T13:57:27.745689+00:00",
       "centre_code": "1812",
       "school_name": "Freshwater State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.5,
+      "latest": 15.1
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 84.2% in 2023 to 48.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 86% in 2023 to 59.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 24 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.kalamiass.eq.edu.au",
+  "website": "https://kalamiass.eq.edu.au",
   "phone": "(07) 4783 2191",
-  "address_line1": "Kalamia Estate",
-  "address_line2": "Lilliesmere Road",
+  "address_line1": "",
+  "address_line2": "39 Lilliesmere Road",
   "address_line3": "Brandon",
   "postcode": "4808",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -19.518579,
   "longitude": 147.417643,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kalamia-state-school",
   "reports": [
     {
       "source_url": "https://kalamiass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "cc47ecd10fbb2eb7709ccd1d3b880d130b120438a40c0bc46e404cf50407e0d7",
-      "fetched_at": "2026-11-25T06:12:58.328632+00:00",
+      "fetched_at": "2026-12-27T14:13:12.564792+00:00",
       "centre_code": "1494",
       "school_name": "Kalamia State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://kalamiass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7f07789de55267c9c10167a98ae0cb44acfe2ac483f209d5795acb88b991d274",
-      "fetched_at": "2026-11-25T06:13:00.563887+00:00",
+      "fetched_at": "2026-12-27T14:13:14.569907+00:00",
       "centre_code": "1494",
       "school_name": "Kalamia State School",
       "year": 2024,
@@ -832,7 +832,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1079,7 +1079,7 @@
     {
       "source_url": "https://kalamiass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "46edc1f70681a21be68567759ad19ed7e0eaa60bead60bfe41ca870524c2a3d9",
-      "fetched_at": "2026-11-25T06:13:01.458896+00:00",
+      "fetched_at": "2026-12-27T14:13:15.395026+00:00",
       "centre_code": "1494",
       "school_name": "Kalamia State School",
       "year": 2025,
@@ -1358,7 +1358,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1593,5 +1593,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell 42%, from 26 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 23 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

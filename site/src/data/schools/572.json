@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.avondaless.eq.edu.au",
-  "phone": "(07) 4156 1202",
+  "website": "https://avondaless.eq.edu.au",
+  "phone": "(07) 4132 4333",
   "address_line1": "",
   "address_line2": "371 Avondale Road",
   "address_line3": "Avondale",
@@ -19,15 +19,15 @@
   "latitude": -24.735813,
   "longitude": 152.160664,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "avondale-state-school",
   "reports": [
     {
       "source_url": "https://avondaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "fa08d67c5ce1006bc0929db23d8245eb555f42956af048a84aa9f5e6ffdebbbf",
-      "fetched_at": "2026-11-25T05:19:03.514719+00:00",
+      "fetched_at": "2026-12-27T13:22:33.736788+00:00",
       "centre_code": "572",
       "school_name": "Avondale State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://avondaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "881852444e7fafea16e12a1c6acb38bf8b614e368db0c97643d00fb25bc4e6e3",
-      "fetched_at": "2026-11-25T05:19:05.640747+00:00",
+      "fetched_at": "2026-12-27T13:22:35.838602+00:00",
       "centre_code": "572",
       "school_name": "Avondale State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://avondaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "580955b766b4f58a17ff351b53382e3fd5fce5dfcad077c5b291770e1ceb1aac",
-      "fetched_at": "2026-11-25T05:19:06.481562+00:00",
+      "fetched_at": "2026-12-27T13:22:36.739754+00:00",
       "centre_code": "572",
       "school_name": "Avondale State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1811,5 +1811,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cMy child feels safe at this school\u201d rose from 75% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d rose from 75% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell from 9 students in 2023 to 8 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

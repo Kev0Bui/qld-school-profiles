@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mtwhitestoness.eq.edu.au",
-  "phone": "(07) 5462 6717",
+  "website": "https://mtwhitestoness.eq.edu.au",
+  "phone": "(07) 5468 6222",
   "address_line1": "",
   "address_line2": "1313 Gatton-Clifton Road",
   "address_line3": "Mount Whitestone",
@@ -19,15 +19,15 @@
   "latitude": -27.665096,
   "longitude": 152.160194,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mount-whitestone-state-school",
   "reports": [
     {
       "source_url": "https://mtwhitestoness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9929804a539741fa7408a79d16f33c11f23a8b308fb3f2c9d7f1608b5941ca75",
-      "fetched_at": "2026-11-25T06:35:05.865215+00:00",
+      "fetched_at": "2026-12-27T14:33:36.801502+00:00",
       "centre_code": "495",
       "school_name": "Mount Whitestone State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://mtwhitestoness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "36a49c7aa90085a21d331f79edfab0a0fefc4c81ec0115b04d8d3f16d3ef3520",
-      "fetched_at": "2026-11-25T06:35:08.094898+00:00",
+      "fetched_at": "2026-12-27T14:33:38.904846+00:00",
       "centre_code": "495",
       "school_name": "Mount Whitestone State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://mtwhitestoness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8fcd7a22437c934c607110242f65b2bf74eabf93135ff74f21d8e142039956a2",
-      "fetched_at": "2026-11-25T06:35:08.963096+00:00",
+      "fetched_at": "2026-12-27T14:33:39.738804+00:00",
       "centre_code": "495",
       "school_name": "Mount Whitestone State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1920,5 +1920,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis is a good school\u201d rose from 75% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school works with me to support my child's learning\u201d rose from 75% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 7 students in 2023 to 9 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

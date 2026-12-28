@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.stsav.qld.edu.au",
+  "website": "https://www.ssctwb.catholic.edu.au",
   "phone": "(07) 4637 1600",
   "address_line1": "",
   "address_line2": "Neil Street",
@@ -19,9 +19,97 @@
   "latitude": -27.572123,
   "longitude": 151.95355,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-saviour-s-college-toowoomba",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      221,
+      264,
+      285,
+      293,
+      309
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          45,
+          59,
+          55,
+          64,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          52,
+          57,
+          49,
+          56,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          40,
+          51,
+          51,
+          49,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          38,
+          44,
+          46,
+          42,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          21,
+          36,
+          48,
+          40,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          25,
+          17,
+          36,
+          42,
+          39
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

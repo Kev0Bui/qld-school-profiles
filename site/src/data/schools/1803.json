@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.morningsidess.eq.edu.au",
+  "website": "https://morningsidess.eq.edu.au",
   "phone": "(07) 3908 2333",
   "address_line1": "",
   "address_line2": "67 Pashen Street",
   "address_line3": "Morningside",
   "postcode": "4170",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.46422,
   "longitude": 153.066999,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "morningside-state-school",
   "reports": [
     {
       "source_url": "https://morningsidess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "37e8249cbf85a8d358f08636ca75ee420ddca7424cc09d4bea226ebe53275b58",
-      "fetched_at": "2026-11-25T06:31:46.070624+00:00",
+      "fetched_at": "2026-12-27T14:30:37.804012+00:00",
       "centre_code": "1803",
       "school_name": "Morningside State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.7,
             94.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.2,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://morningsidess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b75bbf3db66f94c7b073988c5aa2a0803698fc1632a63bbc370201579cb49087",
-      "fetched_at": "2026-11-25T06:31:48.137044+00:00",
+      "fetched_at": "2026-12-27T14:30:39.718675+00:00",
       "centre_code": "1803",
       "school_name": "Morningside State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://morningsidess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "edcd32324e67e79707eed0b0efbb3827a23191210f0e403f5a774e74569b4039",
-      "fetched_at": "2026-11-25T06:31:49.020420+00:00",
+      "fetched_at": "2026-12-27T14:30:40.555174+00:00",
       "centre_code": "1803",
       "school_name": "Morningside State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.2,
+      "latest": 14.2
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (93.2% to 78.8%) and rose among students (66.7% to 72.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 80.9% in 2023 to 69% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

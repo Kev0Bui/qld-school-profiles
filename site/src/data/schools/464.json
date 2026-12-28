@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mtsylviass.eq.edu.au",
+  "website": "https://mtsylviass.eq.edu.au",
   "phone": "(07) 5462 6245",
   "address_line1": "",
   "address_line2": "6 Left Hand Branch Road",
@@ -19,15 +19,15 @@
   "latitude": -27.723021,
   "longitude": 152.224001,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mount-sylvia-state-school",
   "reports": [
     {
       "source_url": "https://mtsylviass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e3d25c70382001ea3e77f7af42f42644b912526743535cda23be46d4c94f6e76",
-      "fetched_at": "2026-11-25T06:34:42.960823+00:00",
+      "fetched_at": "2026-12-27T14:33:15.733741+00:00",
       "centre_code": "464",
       "school_name": "Mount Sylvia State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             50.0,
             50.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://mtsylviass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "6c4d6abf96c87a245db7d402b92157d68d925ed3608d61b893bf2ad398bc591b",
-      "fetched_at": "2026-11-25T06:34:45.024295+00:00",
+      "fetched_at": "2026-12-27T14:33:17.695164+00:00",
       "centre_code": "464",
       "school_name": "Mount Sylvia State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://mtsylviass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "af991e1723ceb552f3ea4a9c30975be5b31f28dd0d41146785296394a38703d4",
-      "fetched_at": "2026-11-25T06:34:45.805957+00:00",
+      "fetched_at": "2026-12-27T14:33:18.453386+00:00",
       "centre_code": "464",
       "school_name": "Mount Sylvia State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1920,5 +1920,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 100% in 2023 to 85.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 17 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

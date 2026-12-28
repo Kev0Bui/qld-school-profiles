@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stthereses.qld.edu.au",
-  "phone": "(07) 4055 4514",
+  "phone": "(07) 4081 3400",
   "address_line1": "",
   "address_line2": "135 Robert Road",
   "address_line3": "Bentley Park",
@@ -19,9 +19,107 @@
   "latitude": -17.006452,
   "longitude": 145.731297,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-therese-s-school-bentley-park",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      598,
+      596,
+      569,
+      536,
+      519
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          89,
+          81,
+          76,
+          70,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          91,
+          92,
+          81,
+          66,
+          67
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          96,
+          88,
+          85,
+          82,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          100,
+          95,
+          80,
+          81,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          79,
+          94,
+          89,
+          76,
+          77
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          72,
+          75,
+          85,
+          78,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          71,
+          71,
+          73,
+          83,
+          74
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

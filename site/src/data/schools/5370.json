@@ -14,14 +14,102 @@
   "address_line2": "10 Old Ipswich Road",
   "address_line3": "Riverview",
   "postcode": "4303",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.599377,
   "longitude": 152.837982,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-peter-claver-college-riverview",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1114,
+      1133,
+      1122,
+      1110,
+      1106
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          207,
+          204,
+          199,
+          212,
+          205
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          185,
+          203,
+          202,
+          195,
+          207
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          215,
+          178,
+          185,
+          190,
+          189
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          181,
+          198,
+          168,
+          177,
+          191
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          181,
+          177,
+          192,
+          158,
+          162
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          145,
+          173,
+          176,
+          178,
+          152
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -6,7 +6,7 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 6",
+  "high_year": "Year 5",
   "school_phase": "primary",
   "website": "https://www.spcthegap.qld.edu.au",
   "phone": "(07) 3300 1202",
@@ -14,14 +14,123 @@
   "address_line2": "41 Chaprowe Road",
   "address_line3": "The Gap",
   "postcode": "4061",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.439088,
   "longitude": 152.945814,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-peter-chanel-primary-school-the-gap",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 37%, from 180 students in 2024 to 114 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      251,
+      208,
+      180,
+      130,
+      114
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          26,
+          25,
+          25,
+          20,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          35,
+          22,
+          25,
+          26,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          35,
+          31,
+          20,
+          25,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          30,
+          32,
+          32,
+          18,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          48,
+          29,
+          33,
+          31,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          41,
+          32,
+          11,
+          0,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          36,
+          37,
+          34,
+          10,
+          0
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

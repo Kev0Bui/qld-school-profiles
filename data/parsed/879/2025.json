@@ -1,20 +1,17 @@
 {
   "source_url": "https://uboboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
   "sha256": "68ad7704cc0ab9ae78cb5362e474188784d41d569e1e77583b170d463252113f",
-  "fetched_at": "2026-11-25T07:08:01.751194+00:00",
+  "fetched_at": "2026-12-27T15:06:28.289232+00:00",
   "centre_code": "879",
   "school_name": "Ubobo State School",
   "year": 2025,
-  "census_years": [],
-  "parse_status": "failed",
-  "parse_issues": [
-    "census_years: no year triple near Table 1",
-    "enrolments: census_years not detected; can't align columns",
-    "sda: no data rows parsed",
-    "workforce: census_years not detected; can't align columns",
-    "overall_attendance: data row not found",
-    "attendance_by_year: census_years not detected"
+  "census_years": [
+    2023,
+    2024,
+    2025
   ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Cedarvale Road Ubobo 4680",
     "phone": "(07) 4974 1120",
@@ -33,7 +30,44 @@
   "student_survey": [],
   "staff_survey": [],
   "sda": [],
-  "workforce": [],
+  "workforce": [
+    {
+      "measure": "Headcount",
+      "teaching": [
+        null,
+        null,
+        null
+      ],
+      "non_teaching": [
+        null,
+        null,
+        null
+      ],
+      "indigenous": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "measure": "FTE",
+      "teaching": [
+        null,
+        null,
+        null
+      ],
+      "non_teaching": [
+        null,
+        null,
+        null
+      ],
+      "indigenous": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
   "overall_attendance": [],
   "attendance_by_year_level": []
 }

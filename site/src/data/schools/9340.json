@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.highfieldsssc.eq.edu.au",
+  "website": "https://highfieldsssc.eq.edu.au",
   "phone": "(07) 4614 7222",
   "address_line1": "",
   "address_line2": "10 O'Brien Road",
@@ -19,15 +19,15 @@
   "latitude": -27.446667,
   "longitude": 151.951111,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "highfields-state-secondary-college",
   "reports": [
     {
       "source_url": "https://highfieldsssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3f331835d81efc127ba17459c9e29149a020d6ca18c01985dd33618bcbc4f4a6",
-      "fetched_at": "2026-11-25T06:06:26.354890+00:00",
+      "fetched_at": "2026-12-27T14:07:08.061258+00:00",
       "centre_code": "9340",
       "school_name": "Highfields State Secondary College",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.3,
             79.5,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.1,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://highfieldsssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5cbd8e4e416a8ba8d16a72a9f286b5ce6acdc3154f1fb03ff3a341f25a479930",
-      "fetched_at": "2026-11-25T06:06:28.724753+00:00",
+      "fetched_at": "2026-12-27T14:07:10.407980+00:00",
       "centre_code": "9340",
       "school_name": "Highfields State Secondary College",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.4,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://highfieldsssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f5af80af12d4df726a8b655e84a5f8983b659f14bfa7e1a1078f8e7285bef460",
-      "fetched_at": "2026-11-25T06:06:29.931208+00:00",
+      "fetched_at": "2026-12-27T14:07:11.602302+00:00",
       "centre_code": "9340",
       "school_name": "Highfields State Secondary College",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.8,
@@ -1905,5 +1905,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.1,
+      "latest": 12.2
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among parents (67.7% to 83.2%) and students (33.6% to 44.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 64.2% in 2023 to 77.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 14 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

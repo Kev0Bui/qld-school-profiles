@@ -2,7 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { index, phaseLabel, sectorLabel } from "../data/schools";
 
-// Derive filter options from the subset.
+// Derive filter options from the schools listed.
 const regions = Array.from(
   new Set(index.map((s) => s.region).filter(Boolean)),
 ).sort() as string[];
@@ -19,7 +19,10 @@ const indexPayload = JSON.stringify(index);
   <section class="card" style="margin-top: 1.5rem;">
     <h1 style="margin-bottom: 0.5rem;">Find a Queensland school</h1>
     <p style="margin: 0;">
-      {index.length} Queensland schools from the state's open data portal.
+      Look up {Intl.NumberFormat("en-AU").format(index.length)} state, Catholic
+      and independent schools. Each page has the school's details and, where
+      available, its own figures over several years, from openly licensed
+      Queensland Government data.
       <br />
       <strong>No ICSEA. No NAPLAN. No rankings.</strong>
     </p>
@@ -60,7 +63,7 @@ const indexPayload = JSON.stringify(index);
     <h2 style="margin-top: 0;">Map</h2>
     <p class="explainer">
       Showing <span id="map-count">{index.length}</span> schools matching
-      your filters. Tiles by
+      your filters. Tiles by{" "}
       <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>{" "}
       contributors.
     </p>

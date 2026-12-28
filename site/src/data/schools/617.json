@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.woorabindass.eq.edu.au",
+  "website": "https://woorabindass.eq.edu.au",
   "phone": "(07) 4913 2222",
   "address_line1": "",
   "address_line2": "Carbine Street",
@@ -19,15 +19,15 @@
   "latitude": -24.136539,
   "longitude": 149.456117,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "woorabinda-state-school",
   "reports": [
     {
       "source_url": "https://woorabindass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "424d97bed124ff2555c397dc5ed39c33923770be8e1a035d4f8eb1e3421ce7f7",
-      "fetched_at": "2026-11-25T07:16:51.464995+00:00",
+      "fetched_at": "2026-12-27T15:15:39.089915+00:00",
       "centre_code": "617",
       "school_name": "Woorabinda State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.0,
             null,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://woorabindass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9575b1f0e331c680cc9ebcb293758aa66227be678a6f94f4f5981f930450abde",
-      "fetched_at": "2026-11-25T07:16:53.583959+00:00",
+      "fetched_at": "2026-12-27T15:15:41.124625+00:00",
       "centre_code": "617",
       "school_name": "Woorabinda State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://woorabindass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cbbfe02df946804592ddfe64e6437019435751ec28b2e2acac43df0c246cf74b",
-      "fetched_at": "2026-11-25T07:16:54.325176+00:00",
+      "fetched_at": "2026-12-27T15:15:42.113621+00:00",
       "centre_code": "617",
       "school_name": "Woorabinda State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 19', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Carbine Street Woorabinda 4713",
         "phone": "(07) 4913 2222",
@@ -1451,6 +1449,14 @@
             18,
             19,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            22,
+            19,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -1938,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.4,
+      "latest": 10.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 73% in 2023 to 69% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 4 attendance fell from 79% in 2024 to 62% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (85% to 61.1%) and students (73.3% to 59.3%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 75.9% in 2023 to 96.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

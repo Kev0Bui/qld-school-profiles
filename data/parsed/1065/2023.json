@@ -1,7 +1,7 @@
 {
   "source_url": "https://wondaiss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "d47b82b69df74e3fc8b7982d7e0bedf0e0a57e32900e0f498d3330f418dfc587",
-  "fetched_at": "2026-11-25T07:15:11.616859+00:00",
+  "fetched_at": "2026-12-27T15:13:55.701406+00:00",
   "centre_code": "1065",
   "school_name": "Wondai State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 7 – Year 10 10', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 44 Wondai 4606",
     "phone": "(07) 4169 2333",
@@ -187,6 +185,14 @@
         21,
         23
       ]
+    },
+    {
+      "phase_range": "Year 7 – Year 10",
+      "values": [
+        10,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -245,8 +251,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         81.3,
         88.9,
@@ -438,7 +444,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

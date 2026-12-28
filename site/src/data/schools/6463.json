@@ -5,10 +5,10 @@
   "sector_raw": "State High School",
   "centre_type": "State High School",
   "status": "Open",
-  "low_year": "Early Childhood",
+  "low_year": "Prep Year",
   "high_year": "Year 12",
-  "school_phase": "p-12",
-  "website": "https://www.innisfailsc.eq.edu.au",
+  "school_phase": "secondary",
+  "website": "https://innisfailsc.eq.edu.au",
   "phone": "(07) 4078 0222",
   "address_line1": "",
   "address_line2": "45 Flying Fish Point Road",
@@ -19,15 +19,15 @@
   "latitude": -17.515998,
   "longitude": 146.036966,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "innisfail-state-college",
   "reports": [
     {
       "source_url": "https://innisfailsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1d22513a37324eb3753424f8c7ce8242695cc6b11beae8463643763fed31aeff",
-      "fetched_at": "2026-11-25T06:08:41.536269+00:00",
+      "fetched_at": "2026-12-27T14:09:16.588272+00:00",
       "centre_code": "6463",
       "school_name": "Innisfail State College",
       "year": 2023,
@@ -308,8 +308,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.9,
             83.1,
@@ -501,7 +501,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.8,
@@ -804,7 +804,7 @@
     {
       "source_url": "https://innisfailsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f63a769a4a9cea9233f051e303af90f28b233498bcfc319db83d9bd4e4cc485a",
-      "fetched_at": "2026-11-25T06:08:43.841478+00:00",
+      "fetched_at": "2026-12-27T14:09:18.847155+00:00",
       "centre_code": "6463",
       "school_name": "Innisfail State College",
       "year": 2024,
@@ -1278,7 +1278,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.8,
@@ -1581,7 +1581,7 @@
     {
       "source_url": "https://innisfailsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0ebe036d3619d897734aaba5f03a18cd0b44fe6f596678fea1e47bdc5bca037f",
-      "fetched_at": "2026-11-25T06:08:45.038991+00:00",
+      "fetched_at": "2026-12-27T14:09:19.985381+00:00",
       "centre_code": "6463",
       "school_name": "Innisfail State College",
       "year": 2025,
@@ -2055,7 +2055,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -2346,5 +2346,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.5,
+      "latest": 10.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (73.1% to 85.6%), parents (65% to 75.2%) and students (50.7% to 57.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 66.3% in 2023 to 75.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 18 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

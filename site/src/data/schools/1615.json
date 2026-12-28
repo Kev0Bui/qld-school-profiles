@@ -5,11 +5,11 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.talwoodss.eq.edu.au",
-  "phone": "(07) 4677 1136",
+  "website": "https://talwoodss.eq.edu.au",
+  "phone": "(07) 4677 1333",
   "address_line1": "",
   "address_line2": "17 Recreation Street",
   "address_line3": "North Talwood",
@@ -19,15 +19,15 @@
   "latitude": -28.486682,
   "longitude": 149.470396,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "talwood-state-school",
   "reports": [
     {
       "source_url": "https://talwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "830057bc7c0850ee69ea9e04848de65269655ac45f817ac9f926b82119af5061",
-      "fetched_at": "2026-11-25T07:01:07.674330+00:00",
+      "fetched_at": "2026-12-27T14:59:32.006760+00:00",
       "centre_code": "1615",
       "school_name": "Talwood State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://talwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "96a792be422770f7c55d8fc7613f8b9333279a52b01a11b3d38aace11885a413",
-      "fetched_at": "2026-11-25T07:01:09.822224+00:00",
+      "fetched_at": "2026-12-27T14:59:34.828694+00:00",
       "centre_code": "1615",
       "school_name": "Talwood State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://talwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1d90ab66da9459b28d697fd4370547628c8c59de1ef65a0dbcfe9eb4cbf7c5e3",
-      "fetched_at": "2026-11-25T07:01:10.746130+00:00",
+      "fetched_at": "2026-12-27T14:59:35.981775+00:00",
       "centre_code": "1615",
       "school_name": "Talwood State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1920,5 +1920,64 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 84% in 2023 to 89% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 40% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 60% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 34%, from 29 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 12 students in 2023 to 10 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -14,14 +14,102 @@
   "address_line2": "Cnr Troughton Road and Turton Street",
   "address_line3": "Sunnybank",
   "postcode": "4109",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.573752,
   "longitude": 153.048958,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-thomas-more-college-sunnybank",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1144,
+      1129,
+      1147,
+      1165,
+      1171
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          202,
+          196,
+          204,
+          222,
+          208
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          209,
+          206,
+          194,
+          198,
+          216
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          187,
+          205,
+          206,
+          186,
+          198
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          198,
+          180,
+          193,
+          202,
+          183
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          174,
+          180,
+          176,
+          184,
+          191
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          174,
+          162,
+          174,
+          173,
+          175
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

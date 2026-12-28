@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.kingstonsc.eq.edu.au",
+  "website": "https://kingstonsc.eq.edu.au",
   "phone": "(07) 3826 1333",
   "address_line1": "",
   "address_line2": "62-84 Bega Road",
@@ -19,15 +19,15 @@
   "latitude": -27.664135,
   "longitude": 153.112162,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kingston-state-college",
   "reports": [
     {
       "source_url": "https://kingstonsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2bc71c1208ad12a3400d424edc87c6fdf4ad1304f42796de45617d37acba1d43",
-      "fetched_at": "2026-11-25T06:16:33.573327+00:00",
+      "fetched_at": "2026-12-27T14:16:25.878509+00:00",
       "centre_code": "2139",
       "school_name": "Kingston State College",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.7,
             79.1,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.4,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://kingstonsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f3168819a2a6cd6370e2db8a03f4f0e4e3210b9b1b7f2351b0680b78ff926800",
-      "fetched_at": "2026-11-25T06:16:35.908056+00:00",
+      "fetched_at": "2026-12-27T14:16:28.160146+00:00",
       "centre_code": "2139",
       "school_name": "Kingston State College",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.2,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://kingstonsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4ae7256c1ce789801454300304b4a66bf0b823b37f7f2b053b90207980d828d2",
-      "fetched_at": "2026-11-25T06:16:37.158898+00:00",
+      "fetched_at": "2026-12-27T14:16:29.279201+00:00",
       "centre_code": "2139",
       "school_name": "Kingston State College",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.3,
@@ -1905,5 +1905,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.9,
+      "latest": 10.9
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 78% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 11 attendance fell from 86% in 2024 to 81% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 75.7% in 2023 to 58.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school motivate my child to learn\u201d rose from 74.4% in 2023 to 84.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 13 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

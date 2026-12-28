@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.caroleparkss.eq.edu.au",
+  "website": "https://caroleparkss.eq.edu.au",
   "phone": "(07) 3718 5333",
   "address_line1": "",
   "address_line2": "260 Waterford Road",
   "address_line3": "Wacol",
   "postcode": "4076",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.60804,
   "longitude": 152.933619,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "carole-park-state-school",
   "reports": [
     {
       "source_url": "https://caroleparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "aaa691e05c4f67adcebb8fa9186d5d7a2dc5cb1f7c7972bbc852e04bb266a814",
-      "fetched_at": "2026-11-25T05:37:18.785001+00:00",
+      "fetched_at": "2026-12-27T13:39:45.548172+00:00",
       "centre_code": "1044",
       "school_name": "Carole Park State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.2,
             95.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://caroleparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ea6330bc070b2f6f6b3d46c62c730fa8c7a006aebbb626ba9f045b665079f818",
-      "fetched_at": "2026-11-25T05:37:20.994101+00:00",
+      "fetched_at": "2026-12-27T13:39:47.676786+00:00",
       "centre_code": "1044",
       "school_name": "Carole Park State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://caroleparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "3a3c67d96e64274344e7f00cb4b1cb66d134713974fbce079e5fd60985648310",
-      "fetched_at": "2026-11-25T05:37:21.880155+00:00",
+      "fetched_at": "2026-12-27T13:39:48.622076+00:00",
       "centre_code": "1044",
       "school_name": "Carole Park State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 13.1,
+      "latest": 12.3
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 90% in 2024 to 75% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 94.1% in 2023 to 70% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 100% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 21 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

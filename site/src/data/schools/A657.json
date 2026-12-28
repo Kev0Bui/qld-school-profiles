@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.springmountainss.eq.edu.au",
+  "website": "https://springmountainss.eq.edu.au",
   "phone": "(07) 3381 6111",
   "address_line1": "",
   "address_line2": "56 Dublin Avenue",
   "address_line3": "Spring Mountain",
   "postcode": "4300",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.686513,
   "longitude": 152.890131,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "spring-mountain-state-school",
   "reports": [
     {
       "source_url": "https://springmountainss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "79d1860a771122b6809436cb386b98d0cb5ec605ab1437f7df7ffca7b9ef1839",
-      "fetched_at": "2026-11-25T06:57:19.927221+00:00",
+      "fetched_at": "2026-12-27T14:55:16.019800+00:00",
       "centre_code": "A657",
       "school_name": "Spring Mountain State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             97.9,
             97.4,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://springmountainss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5885d774386190324ba9be2549d9ed10f31ae3c3bb962c5bb17cf42220871a50",
-      "fetched_at": "2026-11-25T06:57:22.004179+00:00",
+      "fetched_at": "2026-12-27T14:55:17.955784+00:00",
       "centre_code": "A657",
       "school_name": "Spring Mountain State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.1,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://springmountainss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a88791c885a1416aa6b2f6c921ad1889e49e8f9fb09bfeccb4881c1d1853b510",
-      "fetched_at": "2026-11-25T06:57:22.750591+00:00",
+      "fetched_at": "2026-12-27T14:55:18.914469+00:00",
       "centre_code": "A657",
       "school_name": "Spring Mountain State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.4,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 14.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 92% in 2023 to 94% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 81.6% in 2023 to 93.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 77.4% in 2023 to 88.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 53%, from 578 students in 2023 to 886 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

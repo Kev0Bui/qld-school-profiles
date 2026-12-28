@@ -14,14 +14,113 @@
   "address_line2": "Armstrong Street",
   "address_line3": "Petrie",
   "postcode": "4502",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.265677,
   "longitude": 152.977951,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mt-maria-college-petrie-petrie",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 10%, from 440 students in 2024 to 396 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      526,
+      495,
+      440,
+      413,
+      396
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          101,
+          96,
+          82,
+          66,
+          65
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          96,
+          97,
+          83,
+          86,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          98,
+          83,
+          71,
+          79,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          95,
+          90,
+          76,
+          65,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          69,
+          75,
+          70,
+          63,
+          58
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          67,
+          54,
+          58,
+          54,
+          56
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.ridgelandsss.eq.edu.au",
+  "website": "https://ridgelandsss.eq.edu.au",
   "phone": "(07) 4934 5518",
   "address_line1": "",
   "address_line2": "43 Dalma-Ridgelands Road",
@@ -19,15 +19,15 @@
   "latitude": -23.249781,
   "longitude": 150.279911,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ridgelands-state-school",
   "reports": [
     {
       "source_url": "https://ridgelandsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "019181d0cfe55288f6c8cc99efde54d860f86f916bf318e2be7f644daf12ea3b",
-      "fetched_at": "2026-11-25T06:51:36.707219+00:00",
+      "fetched_at": "2026-12-27T14:49:09.178037+00:00",
       "centre_code": "1489",
       "school_name": "Ridgelands State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://ridgelandsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5e1a671661705fcb92d5f7fd560fb5888db38f3266d05617ca01d9ae7e151f76",
-      "fetched_at": "2026-11-25T06:51:38.843759+00:00",
+      "fetched_at": "2026-12-27T14:49:11.296716+00:00",
       "centre_code": "1489",
       "school_name": "Ridgelands State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://ridgelandsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "540d890de6d3b94debab025e4e3ccda748dc7731b60ed3177a79216b55780733",
-      "fetched_at": "2026-11-25T06:51:39.707606+00:00",
+      "fetched_at": "2026-12-27T14:49:12.161795+00:00",
       "centre_code": "1489",
       "school_name": "Ridgelands State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1920,5 +1920,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d fell from 100% in 2023 to 60% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers expect me to do my best\u201d fell from 100% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 38%, from 32 students in 2023 to 44 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 17 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

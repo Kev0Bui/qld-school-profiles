@@ -11,7 +11,7 @@
   "website": "https://www.whitsunday.qld.edu.au",
   "phone": "(07) 4948 5100",
   "address_line1": "",
-  "address_line2": "26 Paluma Road",
+  "address_line2": "20-26 Paluma Road",
   "address_line3": "Cannonvale",
   "postcode": "4802",
   "region": "North Queensland",
@@ -19,9 +19,178 @@
   "latitude": -20.288992,
   "longitude": 148.67478,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "whitsunday-christian-college-cannonvale",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 25%, from 367 students in 2024 to 459 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      302,
+      336,
+      367,
+      420,
+      459
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          34,
+          33,
+          18,
+          36,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          28,
+          31,
+          32,
+          23,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          32,
+          30,
+          35,
+          38,
+          28
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          28,
+          34,
+          31,
+          36,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          27,
+          38,
+          34,
+          34,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          22,
+          30,
+          42,
+          40,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          23,
+          23,
+          34,
+          43,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          27,
+          24,
+          40,
+          49,
+          47
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          17,
+          25,
+          29,
+          42,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          16,
+          24,
+          22,
+          26,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          25,
+          16,
+          23,
+          25,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          12,
+          17,
+          11,
+          23,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          11,
+          11,
+          16,
+          5,
+          15
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

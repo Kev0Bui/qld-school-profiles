@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.highlandreservess.eq.edu.au",
+  "website": "https://highlandreservess.eq.edu.au",
   "phone": "(07) 5588 3333",
   "address_line1": "",
-  "address_line2": "570 Reserve Road",
+  "address_line2": "558-576 Reserve Road",
   "address_line3": "Upper Coomera",
   "postcode": "4209",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.892907,
   "longitude": 153.282923,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "highland-reserve-state-school",
   "reports": [
     {
       "source_url": "https://highlandreservess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ab57805fe33a98c0c0567933a27264556fdfc2f854b0b8ba959f6a53e8110a2a",
-      "fetched_at": "2026-11-25T06:06:32.414561+00:00",
+      "fetched_at": "2026-12-27T14:07:13.876051+00:00",
       "centre_code": "6135",
       "school_name": "Highland Reserve State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.2,
             92.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://highlandreservess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "44d6d32746e1fd61276fa45c81fbb0ec330df1520a1324f6f00f2c8ddba5e5dd",
-      "fetched_at": "2026-11-25T06:06:34.487904+00:00",
+      "fetched_at": "2026-12-27T14:07:15.974051+00:00",
       "centre_code": "6135",
       "school_name": "Highland Reserve State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://highlandreservess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "14b1bc00b994a3e8836b5ad78052989f2b6dde0f72c4b7e43bebbb7bb7e2c742",
-      "fetched_at": "2026-11-25T06:06:35.344483+00:00",
+      "fetched_at": "2026-12-27T14:07:16.817521+00:00",
       "centre_code": "6135",
       "school_name": "Highland Reserve State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -1944,5 +1944,45 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (81.5% to 53.7%), parents (81.1% to 73.9%) and students (67.6% to 61%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 92.5% in 2023 to 73.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

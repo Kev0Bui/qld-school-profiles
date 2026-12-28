@@ -1,7 +1,7 @@
 {
   "source_url": "https://lundavrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "f2a76357943cadaa5ad1998d26dff7b1a2ff91bdff31e52c73802f3f74567399",
-  "fetched_at": "2026-11-25T06:21:20.296215+00:00",
+  "fetched_at": "2026-12-27T14:20:45.305800+00:00",
   "centre_code": "418",
   "school_name": "Lundavra State School",
   "year": 2023,
@@ -10,12 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "sda: no data rows parsed",
-    "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 92%', got 1",
-    "overall_attendance: data row not found"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Lienassie Road MS 492 Goondiwindi 4390",
     "phone": "(07) 4676 4139",
@@ -112,7 +108,11 @@
       ]
     }
   ],
-  "overall_attendance": [],
+  "overall_attendance": [
+    92.0,
+    null,
+    null
+  ],
   "attendance_by_year_level": [
     {
       "year_level": "Prep Year",

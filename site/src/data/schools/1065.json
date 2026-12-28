@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 9",
   "school_phase": "combined",
-  "website": "https://www.wondaiss.eq.edu.au",
+  "website": "https://wondaiss.eq.edu.au",
   "phone": "(07) 4169 2333",
   "address_line1": "",
-  "address_line2": "32 Kent Street",
+  "address_line2": "26 Kent Street",
   "address_line3": "Wondai",
   "postcode": "4606",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -26.320722,
   "longitude": 151.882125,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wondai-state-school",
   "reports": [
     {
       "source_url": "https://wondaiss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d47b82b69df74e3fc8b7982d7e0bedf0e0a57e32900e0f498d3330f418dfc587",
-      "fetched_at": "2026-11-25T07:15:11.616859+00:00",
+      "fetched_at": "2026-12-27T15:13:55.701406+00:00",
       "centre_code": "1065",
       "school_name": "Wondai State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 10', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 44 Wondai 4606",
         "phone": "(07) 4169 2333",
@@ -213,6 +211,14 @@
             21,
             23
           ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            10,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -271,8 +277,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.3,
             88.9,
@@ -464,7 +470,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -751,7 +757,7 @@
     {
       "source_url": "https://wondaiss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a3e7188f3697e2317e15ab78b6ee4b56c483b3a68aa7f2561aaa7faf323a00ae",
-      "fetched_at": "2026-11-25T07:15:13.733796+00:00",
+      "fetched_at": "2026-12-27T15:13:58.651839+00:00",
       "centre_code": "1065",
       "school_name": "Wondai State School",
       "year": 2024,
@@ -1186,7 +1192,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1473,7 +1479,7 @@
     {
       "source_url": "https://wondaiss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f57d4c2714c3f8e40e0c2131f1e7f256db008a862d6296bb1517e985b10164bd",
-      "fetched_at": "2026-11-25T07:15:14.639052+00:00",
+      "fetched_at": "2026-12-27T15:13:59.560265+00:00",
       "centre_code": "1065",
       "school_name": "Wondai State School",
       "year": 2025,
@@ -1482,10 +1488,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 10', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 44 Wondai 4606",
         "phone": "(07) 4169 2333",
@@ -1658,6 +1662,14 @@
             23,
             21,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            null,
+            null,
+            10
           ]
         }
       ],
@@ -1910,7 +1922,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -2185,5 +2197,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 9.4,
+      "latest": 9.4
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 85% in 2023 to 89% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 100% in 2023 to 77.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 100% in 2023 to 77.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 23 students in 2023 to 18 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

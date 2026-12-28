@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.ironsidess.eq.edu.au",
+  "website": "https://ironsidess.eq.edu.au",
   "phone": "(07) 3258 3111",
   "address_line1": "",
   "address_line2": "2 Hawken Drive",
   "address_line3": "St Lucia",
   "postcode": "4067",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.500916,
   "longitude": 152.995977,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ironside-state-school",
   "reports": [
     {
       "source_url": "https://ironsidess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f413e384fc60855bb6fe2b8ae346633051f3bc9f704b16e83d8f748012752c0d",
-      "fetched_at": "2026-11-25T06:10:34.865359+00:00",
+      "fetched_at": "2026-12-27T14:11:06.645082+00:00",
       "centre_code": "108",
       "school_name": "Ironside State School",
       "year": 2024,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://ironsidess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ab937685cdfba1c12bbaf7ca228551bab977e2225f3c2e2418576aa2e23c70db",
-      "fetched_at": "2026-11-25T06:10:35.572866+00:00",
+      "fetched_at": "2026-12-27T14:11:07.338099+00:00",
       "centre_code": "108",
       "school_name": "Ironside State School",
       "year": 2025,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.7,
@@ -1301,5 +1301,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.7,
+      "latest": 16.2
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d fell from 91.8% in 2023 to 71.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d fell from 94.6% in 2023 to 83.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

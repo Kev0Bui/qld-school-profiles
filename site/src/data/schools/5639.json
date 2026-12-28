@@ -1,6 +1,6 @@
 {
   "centre_code": "5639",
-  "name": "Townsville Flexible Learning Centre (West End, Townsville)",
+  "name": "Townsville Flexible School (West End, Townsville)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.youthplus.edu.au",
+  "website": "https://townsville.flexi.edu.au",
   "phone": "(07) 4724 9600",
   "address_line1": "",
   "address_line2": "26 Ingham Road",
@@ -19,9 +19,111 @@
   "latitude": -19.268834,
   "longitude": 146.803293,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "townsville-flexible-learning-centre-west-end-townsville",
-  "reports": []
+  "slug": "townsville-flexible-school-west-end-townsville",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 26%, from 165 students in 2024 to 208 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      144,
+      163,
+      165,
+      207,
+      208
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          6,
+          16,
+          11,
+          18,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          19,
+          24,
+          24,
+          31,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          40,
+          27,
+          40,
+          38,
+          33
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          44,
+          54,
+          50,
+          61,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          18,
+          22,
+          22,
+          41,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          17,
+          20,
+          18,
+          18,
+          26
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Ayr",
+      "Bowen"
+    ],
+    "distance_education": false
+  }
 }

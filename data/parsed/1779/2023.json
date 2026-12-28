@@ -1,7 +1,7 @@
 {
   "source_url": "https://dundulass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "8b431fa47d0ac5b3d73b13fe93003143b7154d98aa38db76c81ab1db0b4f141c",
-  "fetched_at": "2026-11-25T05:49:17.946435+00:00",
+  "fetched_at": "2026-12-27T13:50:48.960677+00:00",
   "centre_code": "1779",
   "school_name": "Dundula State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 24 26', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "MSI 1236 Mackay 4740",
     "phone": "(07) 4952 8333",
@@ -140,6 +138,14 @@
         22,
         27
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
+        24,
+        26
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         91.7,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.meridansc.eq.edu.au",
+  "website": "https://meridansc.eq.edu.au",
   "phone": "(07) 5490 2666",
   "address_line1": "",
   "address_line2": "214 Parklands Boulevard",
@@ -19,15 +19,15 @@
   "latitude": -26.773775,
   "longitude": 153.102885,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "meridan-state-college",
   "reports": [
     {
       "source_url": "https://meridansc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2d32f76235b8bb020a66afda6399cd4e19ffd1bc179340555a60e854d09c2f09",
-      "fetched_at": "2026-11-25T06:26:38.899143+00:00",
+      "fetched_at": "2026-12-27T14:26:00.761240+00:00",
       "centre_code": "1733",
       "school_name": "Meridan State College",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.8,
             82.8,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.8,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://meridansc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5c3f38c56937b1dc8a465c4470d371856a57c54cb0e0693249dd7a3cba6def59",
-      "fetched_at": "2026-11-25T06:26:41.264087+00:00",
+      "fetched_at": "2026-12-27T14:26:03.033681+00:00",
       "centre_code": "1733",
       "school_name": "Meridan State College",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.9,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://meridansc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6cc7cf56bc85fdc1bbd5f1ebd9221dd50842130bc3478e8f403cccf4bc5bd5f3",
-      "fetched_at": "2026-11-25T06:26:42.475402+00:00",
+      "fetched_at": "2026-12-27T14:26:04.226759+00:00",
       "centre_code": "1733",
       "school_name": "Meridan State College",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.0,
@@ -2394,5 +2394,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.0,
+      "latest": 12.6
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 42.4% in 2023 to 67.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school looks for ways to improve\u201d rose among students (64.9% to 86.4%), parents (79.2% to 89.9%) and staff (86.8% to 95%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 25 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

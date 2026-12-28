@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.blackwatershs.eq.edu.au",
+  "website": "https://blackwatershs.eq.edu.au",
   "phone": "(07) 4986 9555",
   "address_line1": "",
   "address_line2": "Elm Street",
@@ -19,15 +19,15 @@
   "latitude": -23.57248,
   "longitude": 148.88274,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "blackwater-state-high-school",
   "reports": [
     {
       "source_url": "https://blackwatershs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b47b0feab90a1c207718870d184569cfe5070a9e827da0bc313949a2029eaa19",
-      "fetched_at": "2026-11-25T05:25:57.739661+00:00",
+      "fetched_at": "2026-12-27T13:29:09.902960+00:00",
       "centre_code": "2134",
       "school_name": "Blackwater State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             71.9,
             73.9,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://blackwatershs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a13e6afd9e28821a386be9551362c732cf0304ad842188dc6a9fd9c13cc13333",
-      "fetched_at": "2026-11-25T05:26:00.095111+00:00",
+      "fetched_at": "2026-12-27T13:29:12.141343+00:00",
       "centre_code": "2134",
       "school_name": "Blackwater State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://blackwatershs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8508ffc3b67363b1b0f7c5e489789b17d17ec5cd083a04b5cfa50cf4d0736398",
-      "fetched_at": "2026-11-25T05:26:01.309508+00:00",
+      "fetched_at": "2026-12-27T13:29:13.248605+00:00",
       "centre_code": "2134",
       "school_name": "Blackwater State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.0,
@@ -1905,5 +1905,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.3,
+      "latest": 9.7
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 82% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 11 attendance fell from 79% in 2024 to 76% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (54.1% to 87.9%) and parents (41.2% to 59.3%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 73% in 2023 to 90.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 14%, from 384 students in 2023 to 330 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

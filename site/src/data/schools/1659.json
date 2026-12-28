@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.jambinss.eq.edu.au",
+  "website": "https://jambinss.eq.edu.au",
   "phone": "(07) 4996 5272",
   "address_line1": "",
   "address_line2": "Threeways Road",
@@ -19,15 +19,15 @@
   "latitude": -24.173892,
   "longitude": 150.375125,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "jambin-state-school",
   "reports": [
     {
       "source_url": "https://jambinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8b5fa74c44e2ca0ea076d55eb260ad8a6736577b8eff67e9dff6ef669a896350",
-      "fetched_at": "2026-11-25T06:11:07.862525+00:00",
+      "fetched_at": "2026-12-27T14:11:36.699038+00:00",
       "centre_code": "1659",
       "school_name": "Jambin State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 13 5', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 22 Jambin 4702",
         "phone": "(07) 4996 5272",
@@ -166,6 +164,14 @@
             10,
             10
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            13,
+            null,
+            5
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.9,
             94.4,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://jambinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3bcf80ac46ad7325038cde2b925294c5b8bcbbd3f5ca62d56e09d6fb9f46650c",
-      "fetched_at": "2026-11-25T06:11:10.017172+00:00",
+      "fetched_at": "2026-12-27T14:11:38.877627+00:00",
       "centre_code": "1659",
       "school_name": "Jambin State School",
       "year": 2024,
@@ -673,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 5 17', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 22 Jambin 4702",
         "phone": "(07) 4996 5272",
@@ -802,6 +806,14 @@
             10,
             10,
             11
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            5,
+            17
           ]
         }
       ],
@@ -1054,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1301,7 +1313,7 @@
     {
       "source_url": "https://jambinss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "bc2bd28d5252c962383735333bc724c0f208e381b19eb517e04a7c651bd12c63",
-      "fetched_at": "2026-11-25T06:11:10.887765+00:00",
+      "fetched_at": "2026-12-27T14:11:39.729833+00:00",
       "centre_code": "1659",
       "school_name": "Jambin State School",
       "year": 2025,
@@ -1697,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1932,5 +1944,68 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 93% in 2023 to 91% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d rose among students (20% to 100%) and fell among parents (91.7% to 85.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 40% in 2023 to 85.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 27%, from 26 students in 2023 to 33 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 5 students in 2023 to 11 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

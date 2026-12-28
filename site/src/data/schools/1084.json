@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.cooyarss.eq.edu.au",
+  "website": "https://cooyarss.eq.edu.au",
   "phone": "(07) 4692 6129",
   "address_line1": "",
   "address_line2": "1 Gracey Street",
@@ -19,15 +19,15 @@
   "latitude": -26.985205,
   "longitude": 151.832813,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cooyar-state-school",
   "reports": [
     {
       "source_url": "https://cooyarss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5799bb49ae00bdfd67d3fb8d12aa60def8f654b01ee533e59c2e1af37c8d11b2",
-      "fetched_at": "2026-11-25T05:44:02.510465+00:00",
+      "fetched_at": "2026-12-27T13:45:59.973376+00:00",
       "centre_code": "1084",
       "school_name": "Cooyar State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 17', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "1 Gracey Street Cooyar 4402",
         "phone": "(07) 4692 6129",
@@ -166,6 +164,14 @@
             16,
             15
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            17,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://cooyarss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "94a55e77ac8ab2debb462ba2c392b9b957db697d81aea54fddf35efe1587b785",
-      "fetched_at": "2026-11-25T05:44:04.731767+00:00",
+      "fetched_at": "2026-12-27T13:46:02.007754+00:00",
       "centre_code": "1084",
       "school_name": "Cooyar State School",
       "year": 2024,
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://cooyarss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "00c3b129ce7ad883a66583faf6529a75dc308d6380f1d599e7772bf46e5aeea8",
-      "fetched_at": "2026-11-25T05:44:05.466101+00:00",
+      "fetched_at": "2026-12-27T13:46:02.759363+00:00",
       "centre_code": "1084",
       "school_name": "Cooyar State School",
       "year": 2025,
@@ -1687,7 +1693,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1922,5 +1928,64 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 92% in 2023 to 94% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 100% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child is making good progress at this school\u201d fell from 100% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 16%, from 32 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 15 students in 2023 to 13 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

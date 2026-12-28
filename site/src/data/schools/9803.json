@@ -1,6 +1,6 @@
 {
   "centre_code": "9803",
-  "name": "Rockhampton Flexible Learning Centre (Rockhampton)",
+  "name": "Rockhampton Flexible School (Rockhampton)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -8,8 +8,8 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.youthplus.edu.au",
-  "phone": "(07) 3447 1002",
+  "website": "https://www.ereafsn.edu.au/rockhampton-flc/",
+  "phone": "(07) 4994 9900",
   "address_line1": "",
   "address_line2": "210 Upper Dawson Road",
   "address_line3": "Rockhampton",
@@ -19,9 +19,108 @@
   "latitude": -23.401298,
   "longitude": 150.500725,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "rockhampton-flexible-learning-centre-rockhampton",
-  "reports": []
+  "slug": "rockhampton-flexible-school-rockhampton",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 21%, from 78 students in 2024 to 94 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      76,
+      64,
+      78,
+      82,
+      94
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          "<5",
+          "<5",
+          9,
+          5,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          8,
+          6,
+          12,
+          11,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          19,
+          14,
+          11,
+          13,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          15,
+          18,
+          18,
+          23,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          16,
+          14,
+          15,
+          16,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          16,
+          10,
+          13,
+          14,
+          15
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

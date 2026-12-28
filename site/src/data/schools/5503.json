@@ -9,19 +9,128 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.bis.qld.edu.au",
-  "phone": "(07) 3378 5466",
+  "phone": "0465 265 569",
   "address_line1": "",
   "address_line2": "2447 Moggill Road",
   "address_line3": "Pullenvale",
   "postcode": "4069",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.524134,
   "longitude": 152.918721,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brisbane-independent-school-pullenvale",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 16%, from 61 students in 2024 to 51 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      71,
+      61,
+      61,
+      53,
+      51
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          7,
+          12,
+          11,
+          9,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          12,
+          11,
+          10,
+          11,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          13,
+          5,
+          10,
+          9,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          16,
+          10,
+          6,
+          9,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          5,
+          12,
+          10,
+          "<5",
+          9
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          7,
+          6,
+          8,
+          7,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          11,
+          5,
+          6,
+          "<5",
+          8
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

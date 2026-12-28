@@ -5,10 +5,10 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.prostonss.eq.edu.au",
+  "website": "https://prostonss.eq.edu.au",
   "phone": "(07) 4169 4333",
   "address_line1": "",
   "address_line2": "94 Rodney Street",
@@ -19,15 +19,15 @@
   "latitude": -26.167726,
   "longitude": 151.600176,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "proston-state-school",
   "reports": [
     {
       "source_url": "https://prostonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "17914ca6b98595987cbc468f85756ef7723e380195964f7497d7b70a547d6dd2",
-      "fetched_at": "2026-11-25T06:48:12.845020+00:00",
+      "fetched_at": "2026-12-27T14:45:29.413844+00:00",
       "centre_code": "1155",
       "school_name": "Proston State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.2,
             84.6,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -778,7 +778,7 @@
     {
       "source_url": "https://prostonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4a4fe3b1ba1f0a332ddecdad0e594c2f4bef4a1f982951e822d941768d952e64",
-      "fetched_at": "2026-11-25T06:48:15.082350+00:00",
+      "fetched_at": "2026-12-27T14:45:31.546371+00:00",
       "centre_code": "1155",
       "school_name": "Proston State School",
       "year": 2024,
@@ -1234,7 +1234,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1521,7 +1521,7 @@
     {
       "source_url": "https://prostonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "94a5495b24e90adb3dcfcec1b2d8cf3e70714092e0fecfa34b016fb7e983590d",
-      "fetched_at": "2026-11-25T06:48:15.982263+00:00",
+      "fetched_at": "2026-12-27T14:45:32.401568+00:00",
       "centre_code": "1155",
       "school_name": "Proston State School",
       "year": 2025,
@@ -1977,7 +1977,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -2252,5 +2252,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 9.2,
+      "latest": 9.9
+    },
+    "items": [
+      {
+        "text": "Year 6 attendance fell from 87% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (77.8% to 27.3%), students (72.2% to 53.8%) and parents (71.4% to 53.8%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 88.2% in 2023 to 45.5% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 20 students in 2023 to 11 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

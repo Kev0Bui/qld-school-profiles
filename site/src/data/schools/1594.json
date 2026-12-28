@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.quilpiesc.eq.edu.au",
+  "website": "https://quilpiesc.eq.edu.au",
   "phone": "(07) 4656 0333",
   "address_line1": "",
   "address_line2": "Cnr Chulungra & Boonkai Streets",
@@ -19,15 +19,15 @@
   "latitude": -26.614937,
   "longitude": 144.271484,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "quilpie-state-college",
   "reports": [
     {
       "source_url": "https://quilpiesc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3e646ff58a96397e0044d368c1f91a28dddf857c16fd6f5cccb79551eee56b15",
-      "fetched_at": "2026-11-25T06:49:09.040131+00:00",
+      "fetched_at": "2026-12-27T14:46:18.469735+00:00",
       "centre_code": "1594",
       "school_name": "Quilpie State College",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 10 10', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 106 Quilpie 4480",
         "phone": "(07) 4656 0333",
@@ -226,6 +224,14 @@
             15,
             10
           ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            null,
+            10,
+            10
+          ]
         }
       ],
       "parent_survey": [
@@ -284,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.5,
             100.0,
@@ -477,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -764,7 +770,7 @@
     {
       "source_url": "https://quilpiesc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "707fc8244e6e0b907a362dc2ad6a59063aa323c4304420f0fd25c27df89f8284",
-      "fetched_at": "2026-11-25T06:49:11.273147+00:00",
+      "fetched_at": "2026-12-27T14:46:20.541561+00:00",
       "centre_code": "1594",
       "school_name": "Quilpie State College",
       "year": 2024,
@@ -1220,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -1507,7 +1513,7 @@
     {
       "source_url": "https://quilpiesc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d7b193034ef3829f859b8f6d5d725550da85506e30c30e29427b5cfb37bd0453",
-      "fetched_at": "2026-11-25T06:49:12.164703+00:00",
+      "fetched_at": "2026-12-27T14:46:21.382642+00:00",
       "centre_code": "1594",
       "school_name": "Quilpie State College",
       "year": 2025,
@@ -1963,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             50.0,
@@ -2238,5 +2244,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 5.3,
+      "latest": 4.1
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 85% in 2023 to 89% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 20% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 40% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 15%, from 53 students in 2023 to 45 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 9 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

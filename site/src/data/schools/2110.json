@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.uranganshs.eq.edu.au",
+  "website": "https://uranganshs.eq.edu.au",
   "phone": "(07) 4197 0111",
   "address_line1": "",
   "address_line2": "Robert Street",
@@ -19,15 +19,15 @@
   "latitude": -25.29664,
   "longitude": 152.876031,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "urangan-state-high-school",
   "reports": [
     {
       "source_url": "https://uranganshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "da1482597310109650e610a757740373024a832f2eaaa315542cbe348f8d83e1",
-      "fetched_at": "2026-11-25T07:08:42.475049+00:00",
+      "fetched_at": "2026-12-27T15:07:06.687778+00:00",
       "centre_code": "2110",
       "school_name": "Urangan State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.2,
             86.5,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             70.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://uranganshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "60e693de33ece561ba8b07dd57f05f02dfcb2eddb7cbf1d5682b7528677f8214",
-      "fetched_at": "2026-11-25T07:08:44.875258+00:00",
+      "fetched_at": "2026-12-27T15:07:11.268091+00:00",
       "centre_code": "2110",
       "school_name": "Urangan State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.8,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://uranganshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b978480501afc21ec7118a780e26f77e9ccfff243254c2b8f8402ceae5d3f124",
-      "fetched_at": "2026-11-25T07:08:46.071580+00:00",
+      "fetched_at": "2026-12-27T15:07:13.026369+00:00",
       "centre_code": "2110",
       "school_name": "Urangan State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.5,
@@ -1905,5 +1905,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.1,
+      "latest": 11.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 83% in 2023 to 81% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (65% to 34.5%) and parents (77.3% to 66.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 68.9% in 2023 to 45.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 11%, from 1,522 students in 2023 to 1,360 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.capellass.eq.edu.au",
+  "website": "https://capellass.eq.edu.au",
   "phone": "(07) 4988 7111",
   "address_line1": "",
   "address_line2": "41 Huntley Street",
@@ -19,15 +19,15 @@
   "latitude": -23.082625,
   "longitude": 148.024701,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "capella-state-school",
   "reports": [
     {
       "source_url": "https://capellass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f3b163ca9e3b3fc5661e36a3f2a204004c07a6661f896f8e39f98449dfe1e8fb",
-      "fetched_at": "2026-11-25T05:36:40.523634+00:00",
+      "fetched_at": "2026-12-27T13:39:07.790410+00:00",
       "centre_code": "410",
       "school_name": "Capella State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.0,
             84.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://capellass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "699c9c27bdf41e4d682d6da2595371a5c21abf1f257621252f1ae60616243a72",
-      "fetched_at": "2026-11-25T05:36:42.660870+00:00",
+      "fetched_at": "2026-12-27T13:39:09.914616+00:00",
       "centre_code": "410",
       "school_name": "Capella State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://capellass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "90987dc8425f714fbd73b3cbcf2c31f40a4d093998a2d3671d1f71578a2a95fa",
-      "fetched_at": "2026-11-25T05:36:43.500056+00:00",
+      "fetched_at": "2026-12-27T13:39:10.754651+00:00",
       "centre_code": "410",
       "school_name": "Capella State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 14.3,
+      "latest": 12.7
+    },
+    "items": [
+      {
+        "text": "Year 1 attendance fell from 88% in 2024 to 84% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 100% in 2023 to 71.4% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school looks for ways to improve\u201d fell among staff (100% to 81.3%) and students (94.4% to 85.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 25 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

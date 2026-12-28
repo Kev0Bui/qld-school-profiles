@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.normanparkss.eq.edu.au",
+  "website": "https://normanparkss.eq.edu.au",
   "phone": "(07) 3900 5888",
   "address_line1": "",
   "address_line2": "68-88 Agnew Street",
   "address_line3": "Norman Park",
   "postcode": "4170",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.4745,
   "longitude": 153.062355,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "norman-park-state-school",
   "reports": [
     {
       "source_url": "https://normanparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c07d8d4238d42922fe9e713b8b6e2d7f48e85f3a56a6c4452be838c5c75c736d",
-      "fetched_at": "2026-11-25T06:40:32.135876+00:00",
+      "fetched_at": "2026-12-27T14:38:34.210457+00:00",
       "centre_code": "926",
       "school_name": "Norman Park State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.7,
             91.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://normanparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "85a92230118bbc5f530cbc969b0143bb24cff701e27546c4cb7344c2ac33692d",
-      "fetched_at": "2026-11-25T06:40:34.367872+00:00",
+      "fetched_at": "2026-12-27T14:38:36.373765+00:00",
       "centre_code": "926",
       "school_name": "Norman Park State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://normanparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "88bc7848b6e2c03a5296933c75d4022f5e572d99382ceca3f417dbe659c60a6b",
-      "fetched_at": "2026-11-25T06:40:35.274418+00:00",
+      "fetched_at": "2026-12-27T14:38:37.233274+00:00",
       "centre_code": "926",
       "school_name": "Norman Park State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.4,
+      "latest": 15.2
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 70.2% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d rose from 88.9% in 2023 to 100% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 416 students in 2023 to 366 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

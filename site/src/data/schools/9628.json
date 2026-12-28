@@ -1,11 +1,11 @@
 {
   "centre_code": "9628",
-  "name": "Alta-1 College (Caboolture)",
+  "name": "Aviva College (Caboolture)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
   "status": "Open",
-  "low_year": "Year 11",
+  "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
   "website": "https://www.alta-1.qld.edu.au",
@@ -14,14 +14,116 @@
   "address_line2": "94 Parish Road",
   "address_line3": "Caboolture",
   "postcode": "4510",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.071032,
   "longitude": 152.941507,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "alta-1-college-caboolture",
-  "reports": []
+  "slug": "aviva-college-caboolture",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 120%, from 59 students in 2024 to 130 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      58,
+      59,
+      59,
+      108,
+      130
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          0,
+          0,
+          0,
+          "<5",
+          7
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          0,
+          0,
+          0,
+          8,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          0,
+          0,
+          0,
+          15,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          58,
+          56,
+          57,
+          57,
+          77
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          0,
+          "<5",
+          "<5",
+          24,
+          0
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Caboolture",
+      "Morayfield"
+    ],
+    "distance_education": false
+  }
 }

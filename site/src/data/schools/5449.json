@@ -14,14 +14,172 @@
   "address_line2": "34 Strathpine Road",
   "address_line3": "Bald Hills",
   "postcode": "4036",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.316465,
   "longitude": 153.004247,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-paul-s-school-bald-hills",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1133,
+      1152,
+      1145,
+      1174,
+      1201
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          43,
+          48,
+          63,
+          58,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          47,
+          44,
+          48,
+          62,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          50,
+          51,
+          43,
+          50,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          68,
+          52,
+          56,
+          49,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          59,
+          74,
+          55,
+          56,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          72,
+          75,
+          76,
+          71,
+          71
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          59,
+          78,
+          80,
+          77,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          134,
+          131,
+          123,
+          146,
+          147
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          114,
+          137,
+          123,
+          116,
+          141
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          117,
+          114,
+          127,
+          126,
+          112
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          112,
+          123,
+          123,
+          128,
+          126
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          118,
+          110,
+          119,
+          122,
+          119
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          140,
+          115,
+          109,
+          113,
+          117
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

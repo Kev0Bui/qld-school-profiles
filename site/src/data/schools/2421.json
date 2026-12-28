@@ -14,14 +14,146 @@
   "address_line2": "190 Ingleston Road",
   "address_line3": "Wakerley",
   "postcode": "4154",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.485275,
   "longitude": 153.141793,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "oneschool-global-qld-wakerley",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      287,
+      291,
+      288,
+      284,
+      291
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 3",
+        "values": [
+          33,
+          22,
+          33,
+          32,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          27,
+          38,
+          22,
+          34,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          25,
+          28,
+          38,
+          23,
+          34
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          21,
+          24,
+          27,
+          39,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          15,
+          22,
+          27,
+          28,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          32,
+          15,
+          22,
+          26,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          31,
+          33,
+          16,
+          22,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          38,
+          31,
+          33,
+          16,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          39,
+          39,
+          31,
+          34,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          26,
+          39,
+          39,
+          30,
+          33
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Nambour",
+      "St Helens, via Maryborough",
+      "Toowoomba"
+    ],
+    "distance_education": false
+  }
 }

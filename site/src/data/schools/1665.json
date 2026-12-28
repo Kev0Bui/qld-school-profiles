@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.ereflc.org.au",
+  "website": "https://www.ereafsn.edu.au",
   "phone": "(07) 3808 6800",
   "address_line1": "",
   "address_line2": "108 Mudgee Street",
@@ -19,9 +19,97 @@
   "latitude": -27.667991,
   "longitude": 153.110377,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "the-centre-education-programme-kingston",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      114,
+      118,
+      119,
+      124,
+      122
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          "<5",
+          7,
+          9,
+          7,
+          5
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          18,
+          9,
+          12,
+          18,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          21,
+          21,
+          20,
+          18,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          21,
+          30,
+          21,
+          25,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          29,
+          20,
+          34,
+          22,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          24,
+          31,
+          23,
+          34,
+          21
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

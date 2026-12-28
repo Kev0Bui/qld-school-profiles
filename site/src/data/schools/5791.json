@@ -14,14 +14,152 @@
   "address_line2": "Mactier Street",
   "address_line3": "Fig Tree Pocket",
   "postcode": "4069",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.532449,
   "longitude": 152.961248,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brisbane-montessori-school-fig-tree-pocket",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      194,
+      240,
+      214,
+      208,
+      197
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          29,
+          45,
+          26,
+          23,
+          34
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          31,
+          31,
+          30,
+          26,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          25,
+          37,
+          29,
+          28,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          25,
+          26,
+          25,
+          30,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          27,
+          25,
+          20,
+          21,
+          28
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          19,
+          24,
+          23,
+          15,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          24,
+          22,
+          24,
+          20,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          "<5",
+          13,
+          12,
+          12,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          8,
+          8,
+          12,
+          12,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          "<5",
+          8,
+          8,
+          14,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          "<5",
+          "<5",
+          5,
+          7,
+          7
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

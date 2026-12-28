@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.kingsthorpess.eq.edu.au",
+  "website": "https://kingsthorpess.eq.edu.au",
   "phone": "(07) 4699 2333",
   "address_line1": "",
-  "address_line2": "Goombungee Road",
+  "address_line2": "50 Goombungee Road",
   "address_line3": "Kingsthorpe",
   "postcode": "4400",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.47193,
   "longitude": 151.814523,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kingsthorpe-state-school",
   "reports": [
     {
       "source_url": "https://kingsthorpess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "755df3752306c07414b6496015327870d88658d4439ec02a6829e50f1c6a712e",
-      "fetched_at": "2026-11-25T06:16:27.979213+00:00",
+      "fetched_at": "2026-12-27T14:16:20.394252+00:00",
       "centre_code": "1274",
       "school_name": "Kingsthorpe State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.1,
             88.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://kingsthorpess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bf480f78fff41ea371a5a93d3033aed324f7980b4a58b559bde4691277106409",
-      "fetched_at": "2026-11-25T06:16:30.199888+00:00",
+      "fetched_at": "2026-12-27T14:16:22.568792+00:00",
       "centre_code": "1274",
       "school_name": "Kingsthorpe State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://kingsthorpess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "356cef71c7e6e65f2a7e8d36360162ed0bf68c67703c344476d441a5fc4603b6",
-      "fetched_at": "2026-11-25T06:16:31.114610+00:00",
+      "fetched_at": "2026-12-27T14:16:23.425100+00:00",
       "centre_code": "1274",
       "school_name": "Kingsthorpe State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             76.9,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.3,
+      "latest": 14.3
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 66.7% in 2023 to 91.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 76.9% in 2023 to 91.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 20 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

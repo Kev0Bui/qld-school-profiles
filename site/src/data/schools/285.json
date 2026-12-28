@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.walloonss.eq.edu.au",
+  "website": "https://walloonss.eq.edu.au",
   "phone": "(07) 5461 8333",
   "address_line1": "",
-  "address_line2": "Karrabin-Rosewood Road",
+  "address_line2": "528 Karrabin-Rosewood Road",
   "address_line3": "Walloon",
   "postcode": "4306",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.605673,
   "longitude": 152.663169,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "walloon-state-school",
   "reports": [
     {
       "source_url": "https://walloonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d902feabef7599f95b7046fb6b6a2ffaebd0401edb541f72d04a4cab01ec00e8",
-      "fetched_at": "2026-11-25T07:10:18.979437+00:00",
+      "fetched_at": "2026-12-27T15:08:52.137088+00:00",
       "centre_code": "285",
       "school_name": "Walloon State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.3,
             91.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://walloonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "42459c9633b9861a4b7c2ac80588df8d8881c75330fe1c3b0ba0e254e061693c",
-      "fetched_at": "2026-11-25T07:10:20.996318+00:00",
+      "fetched_at": "2026-12-27T15:08:54.648375+00:00",
       "centre_code": "285",
       "school_name": "Walloon State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://walloonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5283ee1a5b3c3332c7da0b763367b4de943d657dc5edcbe738f700ee91a58346",
-      "fetched_at": "2026-11-25T07:10:21.918736+00:00",
+      "fetched_at": "2026-12-27T15:08:55.481234+00:00",
       "centre_code": "285",
       "school_name": "Walloon State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.1,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 12.9
+    },
+    "items": [
+      {
+        "text": "Prep Year attendance fell from 90% in 2024 to 87% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child is making good progress at this school\u201d rose from 88.1% in 2023 to 97.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 90.5% in 2023 to 84.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

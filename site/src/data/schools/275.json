@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.zillmeress.eq.edu.au",
+  "website": "https://zillmeress.eq.edu.au",
   "phone": "(07) 3863 8333",
   "address_line1": "",
-  "address_line2": "Murphy Road",
+  "address_line2": "70 Murphy Road",
   "address_line3": "Zillmere",
   "postcode": "4034",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.364673,
   "longitude": 153.037355,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "zillmere-state-school",
   "reports": [
     {
       "source_url": "https://zillmeress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c0bc32e20e78e5289a930e68db90ca0d7435cee0ab1bbf00ffb31c2d37cc094e",
-      "fetched_at": "2026-11-25T07:19:46.858757+00:00",
+      "fetched_at": "2026-12-27T15:18:43.514755+00:00",
       "centre_code": "275",
       "school_name": "Zillmere State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.1,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://zillmeress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "cdb576d945b9fe4f5932aada83e8656ce2b5168c2dba584c1346a2b35e9c3751",
-      "fetched_at": "2026-11-25T07:19:49.088672+00:00",
+      "fetched_at": "2026-12-27T15:18:45.675593+00:00",
       "centre_code": "275",
       "school_name": "Zillmere State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://zillmeress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6a8fa69ec47933bbc60495a40034174a7723ea1a017aa7f205595148338b6cd0",
-      "fetched_at": "2026-11-25T07:19:49.986035+00:00",
+      "fetched_at": "2026-12-27T15:18:46.552362+00:00",
       "centre_code": "275",
       "school_name": "Zillmere State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 16.1,
+      "latest": 12.4
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cMy child feels safe at this school\u201d rose from 77.8% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 100% in 2023 to 86.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 113 students in 2023 to 99 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

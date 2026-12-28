@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.ropeleyss.eq.edu.au",
+  "website": "https://ropeleyss.eq.edu.au",
   "phone": "(07) 5462 7126",
   "address_line1": "",
-  "address_line2": "4 Hoger Road",
+  "address_line2": "2 Hogers Road",
   "address_line3": "Ropeley",
   "postcode": "4343",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.657925,
   "longitude": 152.258756,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ropeley-state-school",
   "reports": [
     {
       "source_url": "https://ropeleyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d5c9e715afc1420fccb48f93e23fa1cc2c95babfbcb5ceb3b0632b37956eca0c",
-      "fetched_at": "2026-11-25T06:53:29.509956+00:00",
+      "fetched_at": "2026-12-27T14:50:58.527696+00:00",
       "centre_code": "613",
       "school_name": "Ropeley State School",
       "year": 2023,
@@ -36,14 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 2', got 1",
-        "class_sizes: no data rows parsed",
-        "sda: no data rows parsed",
-        "overall_attendance: expected 3 numbers in 'Overall attendance rate for students at this school 74%', got 1",
-        "overall_attendance: data row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "4 Hoger Road Ropeley 4343",
         "phone": "(07) 5462 7126",
@@ -97,7 +91,16 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            2,
+            null,
+            null
+          ]
+        }
+      ],
       "parent_survey": [],
       "student_survey": [],
       "staff_survey": [],
@@ -140,7 +143,11 @@
           ]
         }
       ],
-      "overall_attendance": [],
+      "overall_attendance": [
+        74.0,
+        null,
+        null
+      ],
       "attendance_by_year_level": [
         {
           "year_level": "Prep Year",
@@ -203,20 +210,17 @@
     {
       "source_url": "https://ropeleyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a1de362dbb8ff0c43efcbfd0dce5edd9b827d3020294fd418e5e92fe02ccee06",
-      "fetched_at": "2026-11-25T06:53:31.513101+00:00",
+      "fetched_at": "2026-12-27T14:51:00.476729+00:00",
       "centre_code": "613",
       "school_name": "Ropeley State School",
       "year": 2024,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2022,
+        2023,
+        2024
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "4 Hoger Road Ropeley 4343",
         "phone": "(07) 5462 7126",
@@ -235,27 +239,61 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            "<5",
+            "<5",
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            "<5",
+            "<5",
+            null
+          ],
+          "non_teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     },
     {
       "source_url": "https://ropeleyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0d682b0980ddefd0c3c1fd38e0f3792e7c11353ef8877d77a1f527fd28b5ad7b",
-      "fetched_at": "2026-11-25T06:53:33.089323+00:00",
+      "fetched_at": "2026-12-27T14:51:01.314449+00:00",
       "centre_code": "613",
       "school_name": "Ropeley State School",
       "year": 2025,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2023,
+        2024,
+        2025
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "2 Hogers Road Ropeley 4343",
         "phone": "(07) 5462 7126",
@@ -274,9 +312,54 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            "<5",
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": null,
+    "to_year": null,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "There aren't enough figures in the school's 2025 annual report to compare across years."
+  }
 }

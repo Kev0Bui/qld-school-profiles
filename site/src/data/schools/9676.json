@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.burpengaryssc.eq.edu.au",
+  "website": "https://burpengaryssc.eq.edu.au",
   "phone": "(07) 3481 6333",
   "address_line1": "",
-  "address_line2": "196 Pitt Road",
+  "address_line2": "192 Pitt Road",
   "address_line3": "Burpengary",
   "postcode": "4505",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.170609,
   "longitude": 152.977393,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "burpengary-state-secondary-college",
   "reports": [
     {
       "source_url": "https://burpengaryssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e661b04f9d7829e1069aecc3b5565ce213befdf5c4c4efdffa4160da5f66fa41",
-      "fetched_at": "2026-11-25T05:33:25.228679+00:00",
+      "fetched_at": "2026-12-27T13:36:02.465570+00:00",
       "centre_code": "9676",
       "school_name": "Burpengary State Secondary College",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.4,
             79.6,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.2,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://burpengaryssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4797d5c13d3c6baf4fd0d007de34a8dc35f617e67a3b690e2e56c41c4f67c7c8",
-      "fetched_at": "2026-11-25T05:33:27.575476+00:00",
+      "fetched_at": "2026-12-27T13:36:04.692880+00:00",
       "centre_code": "9676",
       "school_name": "Burpengary State Secondary College",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://burpengaryssc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6439a009d5a72cec90ca8eea35fe078ffa1a440ad9be2414bb3200350b9ed6b1",
-      "fetched_at": "2026-11-25T05:33:28.803625+00:00",
+      "fetched_at": "2026-12-27T13:36:05.833267+00:00",
       "centre_code": "9676",
       "school_name": "Burpengary State Secondary College",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.3,
@@ -1905,5 +1905,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.8,
+      "latest": 12.7
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 86.7% in 2023 to 67.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d fell from 85.4% in 2023 to 69.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

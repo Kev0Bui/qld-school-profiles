@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.longreachshs.eq.edu.au",
+  "website": "https://longreachshs.eq.edu.au",
   "phone": "(07) 4652 8333",
   "address_line1": "",
   "address_line2": "34  Jabiru Street",
@@ -19,15 +19,15 @@
   "latitude": -23.438258,
   "longitude": 144.261982,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "longreach-state-high-school",
   "reports": [
     {
       "source_url": "https://longreachshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ee4845c19f75fcacacd37db608a1c85c6bddc0c406d0a7715c7590f97731d36c",
-      "fetched_at": "2026-11-25T06:20:39.369052+00:00",
+      "fetched_at": "2026-12-27T14:20:06.463364+00:00",
       "centre_code": "2112",
       "school_name": "Longreach State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.3,
             89.5,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://longreachshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8b341372741a95e78275b3f60f15455aaee79fcc7de028c17f25513dfe2db45e",
-      "fetched_at": "2026-11-25T06:20:41.742726+00:00",
+      "fetched_at": "2026-12-27T14:20:08.743523+00:00",
       "centre_code": "2112",
       "school_name": "Longreach State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             64.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://longreachshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "9b2b4c0bfde742bd2f4dba7c0b359de73617450c3c01b0cceb79c759dee86097",
-      "fetched_at": "2026-11-25T06:20:42.965476+00:00",
+      "fetched_at": "2026-12-27T14:20:09.904308+00:00",
       "centre_code": "2112",
       "school_name": "Longreach State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1905,5 +1905,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.7,
+      "latest": 9.0
+    },
+    "items": [
+      {
+        "text": "Year 9 attendance fell from 88% in 2024 to 79% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis is a good school\u201d fell from 83.3% in 2023 to 65.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 64.4% in 2023 to 46.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 23%, from 292 students in 2023 to 224 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

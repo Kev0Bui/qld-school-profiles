@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.brayparkss.eq.edu.au",
+  "website": "https://brayparkss.eq.edu.au",
   "phone": "(07) 3480 7333",
   "address_line1": "",
-  "address_line2": "Hopetoun Street",
+  "address_line2": "5-25 Hopetoun Street",
   "address_line3": "Bray Park",
   "postcode": "4500",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.293504,
   "longitude": 152.975298,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bray-park-state-school",
   "reports": [
     {
       "source_url": "https://brayparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e00e454449b01e1489e9e28780dcfa540b59e19279f9ed824e986e8a9795246d",
-      "fetched_at": "2026-11-25T05:28:59.702592+00:00",
+      "fetched_at": "2026-12-27T13:31:53.612202+00:00",
       "centre_code": "339",
       "school_name": "Bray Park State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.0,
             90.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://brayparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "cc9a535d1ab0700810cc2ed4e7d28154ac03621f0a9cc60bac98df59e29f3b59",
-      "fetched_at": "2026-11-25T05:29:01.838037+00:00",
+      "fetched_at": "2026-12-27T13:31:55.682491+00:00",
       "centre_code": "339",
       "school_name": "Bray Park State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.1,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://brayparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f81e9e69e11f276327c1d5eadff0741fdd25e71176488d0359bb247c7495888e",
-      "fetched_at": "2026-11-25T05:29:02.692524+00:00",
+      "fetched_at": "2026-12-27T13:31:56.496114+00:00",
       "centre_code": "339",
       "school_name": "Bray Park State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.2,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.6,
+      "latest": 13.3
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 89.8% in 2023 to 49.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 88.9% in 2023 to 51% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 21 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

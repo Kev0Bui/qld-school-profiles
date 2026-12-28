@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.warrillviewss.eq.edu.au",
+  "website": "https://warrillviewss.eq.edu.au",
   "phone": "(07) 5464 6552",
   "address_line1": "",
-  "address_line2": "Cunningham Highway",
+  "address_line2": "7-19 Ipswich Street",
   "address_line3": "Warrill View",
   "postcode": "4307",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.822997,
   "longitude": 152.616082,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "warrill-view-state-school",
   "reports": [
     {
       "source_url": "https://warrillviewss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1bfdb9d4583b18783b46da3c6c6a4cfa26c46130b63b2228c8b7a7a13b1f67b8",
-      "fetched_at": "2026-11-25T07:10:58.684964+00:00",
+      "fetched_at": "2026-12-27T15:09:32.958911+00:00",
       "centre_code": "1230",
       "school_name": "Warrill View State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             75.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://warrillviewss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7056be5c14c9a5ee19d487377974927c5752b6cfe6d1f1b421a005e4e4738541",
-      "fetched_at": "2026-11-25T07:11:00.730501+00:00",
+      "fetched_at": "2026-12-27T15:09:34.979428+00:00",
       "centre_code": "1230",
       "school_name": "Warrill View State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://warrillviewss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b07afb84c65351606d586b85c0679e4cd3f5ae2c69635d58098c980634ab7620",
-      "fetched_at": "2026-11-25T07:11:01.621241+00:00",
+      "fetched_at": "2026-12-27T15:09:35.837707+00:00",
       "centre_code": "1230",
       "school_name": "Warrill View State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1920,5 +1920,58 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 100% in 2023 to 50% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among parents (100% to 57.1%) and staff (100% to 75%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose from 11 students in 2023 to 26 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 12 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.parklakess.eq.edu.au",
+  "website": "https://parklakess.eq.edu.au",
   "phone": "(07) 5519 5200",
   "address_line1": "",
   "address_line2": "1 Shoalhaven Avenue",
@@ -19,15 +19,15 @@
   "latitude": -27.93682,
   "longitude": 153.30285,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "park-lake-state-school",
   "reports": [
     {
       "source_url": "https://parklakess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e6829f72886ad5fa4a5f3c8d55de3d76da69bfa2ca733d747804a4861f8c6603",
-      "fetched_at": "2026-11-25T06:44:21.203658+00:00",
+      "fetched_at": "2026-12-27T14:41:59.551259+00:00",
       "centre_code": "5700",
       "school_name": "Park Lake State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.1,
             95.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://parklakess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3e970d519188a36f57ed8d70da2e4b0056cbe83c32b2275a00fd0ec6cf2b2d2a",
-      "fetched_at": "2026-11-25T06:44:23.379117+00:00",
+      "fetched_at": "2026-12-27T14:42:01.662811+00:00",
       "centre_code": "5700",
       "school_name": "Park Lake State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://parklakess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "37e362c4b635fe61aff57e6b566c51af908f49a5a1d2818597d85217c8390963",
-      "fetched_at": "2026-11-25T06:44:24.257819+00:00",
+      "fetched_at": "2026-12-27T14:42:02.504571+00:00",
       "centre_code": "5700",
       "school_name": "Park Lake State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 15.3
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (67.6% to 90.3%) and students (83.7% to 93.1%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 77% in 2023 to 90.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

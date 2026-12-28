@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.killarness.eq.edu.au",
+  "website": "https://killarness.eq.edu.au",
   "phone": "(07) 4664 6333",
   "address_line1": "",
-  "address_line2": "Acacia Street",
+  "address_line2": "7 Acacia Street",
   "address_line3": "Killarney",
   "postcode": "4373",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -28.341322,
   "longitude": 152.297866,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "killarney-p-10-state-school",
   "reports": [
     {
       "source_url": "https://killarness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "7aa43de5812fcf04c09ef72b291f1dcd1a12fa013b0e14ed1b4b15fe5e6543d6",
-      "fetched_at": "2026-11-25T06:15:46.865535+00:00",
+      "fetched_at": "2026-12-27T14:15:43.766453+00:00",
       "centre_code": "163",
       "school_name": "Killarney P-10 State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.8,
             90.9,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://killarness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "854561146e798bf5eecca5907f47f36775239abb5b979128a7dd76492a85fb88",
-      "fetched_at": "2026-11-25T06:15:48.927226+00:00",
+      "fetched_at": "2026-12-27T14:15:45.730827+00:00",
       "centre_code": "163",
       "school_name": "Killarney P-10 State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.3,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://killarness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f839953414bbd7e24b629c810efd620023958fc7d14e312fa835705416875738",
-      "fetched_at": "2026-11-25T06:15:49.807956+00:00",
+      "fetched_at": "2026-12-27T14:15:46.580127+00:00",
       "centre_code": "163",
       "school_name": "Killarney P-10 State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -2244,5 +2244,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.0,
+      "latest": 10.2
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 89% in 2023 to 87% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d rose from 51.7% in 2023 to 74.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d rose among students (65.5% to 86.1%) and fell among staff (100% to 88.5%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 10%, from 120 students in 2023 to 132 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 18 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

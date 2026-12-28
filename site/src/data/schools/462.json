@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.talacollss.eq.edu.au",
+  "website": "https://talacollss.eq.edu.au",
   "phone": "(07) 5438 3777",
   "address_line1": "",
   "address_line2": "Talara Street",
@@ -19,15 +19,15 @@
   "latitude": -26.772477,
   "longitude": 153.117912,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "talara-primary-college",
   "reports": [
     {
       "source_url": "https://talacollss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0bd73ef1ce5dddcd33cffb869d8dcea803deed91773313f5fc99cd065a8c878b",
-      "fetched_at": "2026-11-25T07:00:57.794425+00:00",
+      "fetched_at": "2026-12-27T14:59:20.850198+00:00",
       "centre_code": "462",
       "school_name": "Talara Primary College",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.1,
             96.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://talacollss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1161d45a697c91406773829c7f5f3f07ea7b8992555a15e6a6752175e295a8b3",
-      "fetched_at": "2026-11-25T07:00:59.956398+00:00",
+      "fetched_at": "2026-12-27T14:59:22.939346+00:00",
       "centre_code": "462",
       "school_name": "Talara Primary College",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://talacollss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6f2c9f25b2ddcfb5ab8eda28de8d690c59dd0146d1210aa69d79fe8b7081e847",
-      "fetched_at": "2026-11-25T07:01:00.709423+00:00",
+      "fetched_at": "2026-12-27T14:59:23.644067+00:00",
       "centre_code": "462",
       "school_name": "Talara Primary College",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.9,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.3,
+      "latest": 15.0
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 97.2% in 2023 to 90.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 95.7% in 2023 to 90.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

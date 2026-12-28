@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.grandchesterss.eq.edu.au",
+  "website": "https://grandchesterss.eq.edu.au",
   "phone": "(07) 5466 9222",
   "address_line1": "",
-  "address_line2": "School Road",
+  "address_line2": "35 School Road",
   "address_line3": "Grandchester",
   "postcode": "4340",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.665537,
   "longitude": 152.465345,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "grandchester-state-school",
   "reports": [
     {
       "source_url": "https://grandchesterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5d1904ad89e87d732161d99310e91590ed8941609dcff84e9132f9514555e10c",
-      "fetched_at": "2026-11-25T06:01:29.555580+00:00",
+      "fetched_at": "2026-12-27T14:02:23.020754+00:00",
       "centre_code": "145",
       "school_name": "Grandchester State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.8,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://grandchesterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "640b3d3b562ed28e6a75a16237bb61825fcd75f705eef465b0d7f30449772cba",
-      "fetched_at": "2026-11-25T06:01:31.604439+00:00",
+      "fetched_at": "2026-12-27T14:02:25.008764+00:00",
       "centre_code": "145",
       "school_name": "Grandchester State School",
       "year": 2024,
@@ -671,10 +671,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 23', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 366 Rosewood 4340",
         "phone": "(07) 5466 9222",
@@ -800,6 +798,14 @@
             21,
             18,
             12
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            23
           ]
         }
       ],
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://grandchesterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ac348f6af0b234816650ac72fa1e030cb7bc54a8a676cf616167f1c33e7b7f1d",
-      "fetched_at": "2026-11-25T06:01:32.489235+00:00",
+      "fetched_at": "2026-12-27T14:02:25.862126+00:00",
       "centre_code": "145",
       "school_name": "Grandchester State School",
       "year": 2025,
@@ -1308,10 +1314,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 23', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 366 Rosewood 4340",
         "phone": "(07) 5466 9222",
@@ -1437,6 +1441,14 @@
             18,
             12,
             20
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            23,
+            null
           ]
         }
       ],
@@ -1689,7 +1701,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1924,5 +1936,64 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 93% in 2023 to 91% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d fell from 100% in 2023 to 66.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 100% in 2023 to 66.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 19%, from 53 students in 2023 to 43 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 18 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

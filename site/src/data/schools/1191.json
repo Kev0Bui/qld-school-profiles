@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.boyneislandss.eq.edu.au",
+  "website": "https://boyneislandss.eq.edu.au",
   "phone": "(07) 4979 9333",
   "address_line1": "",
   "address_line2": "151 Malpas Street",
@@ -19,15 +19,15 @@
   "latitude": -23.950159,
   "longitude": 151.356403,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "boyne-island-state-school",
   "reports": [
     {
       "source_url": "https://boyneislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6b2e88f0acb7227cba33111679e33cdb3dc4bcf1e7cf984d7fade396a294fada",
-      "fetched_at": "2026-11-25T05:28:13.019761+00:00",
+      "fetched_at": "2026-12-27T13:31:10.141426+00:00",
       "centre_code": "1191",
       "school_name": "Boyne Island State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.4,
             93.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://boyneislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7158d6dd1f0dbd84755adeda340d0d2e53e8d5f3d3380337fa2338b33cf2b53a",
-      "fetched_at": "2026-11-25T05:28:15.131025+00:00",
+      "fetched_at": "2026-12-27T13:31:12.314390+00:00",
       "centre_code": "1191",
       "school_name": "Boyne Island State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.4,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://boyneislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "60eaf7820aae9e7335f3b8f56fed8fa971096118eefd09773d4a2c9467f57b02",
-      "fetched_at": "2026-11-25T05:28:15.983173+00:00",
+      "fetched_at": "2026-12-27T13:31:13.180618+00:00",
       "centre_code": "1191",
       "school_name": "Boyne Island State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             76.9,
@@ -1944,5 +1944,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.9,
+      "latest": 15.3
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 89% in 2023 to 91% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (81.4% to 91.2%) and parents (83.8% to 92.1%) and fell among students (92.3% to 85.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 79.1% in 2023 to 69.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 20 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

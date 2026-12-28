@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.woreeshs.eq.edu.au",
+  "website": "https://woreeshs.eq.edu.au",
   "phone": "(07) 4081 5222",
   "address_line1": "",
-  "address_line2": "Rigg Street",
+  "address_line2": "42-80 Windarra Street",
   "address_line3": "Woree",
   "postcode": "4868",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -16.960249,
   "longitude": 145.741894,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "woree-state-high-school",
   "reports": [
     {
       "source_url": "https://woreeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "4da6ddd83caed2cce3c7faf2a6d1a1f8ae0fdb0f55b3b8984ad633d765b0f05f",
-      "fetched_at": "2026-11-25T07:17:02.783210+00:00",
+      "fetched_at": "2026-12-27T15:15:49.910156+00:00",
       "centre_code": "2162",
       "school_name": "Woree State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.0,
             88.4,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://woreeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4e0eda84c528085a99ef092e9a6af667e2724f598402de310e9d86c50e01de08",
-      "fetched_at": "2026-11-25T07:17:05.192924+00:00",
+      "fetched_at": "2026-12-27T15:15:54.585791+00:00",
       "centre_code": "2162",
       "school_name": "Woree State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             76.3,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://woreeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f471e237aa2410c907eeee2369e39f40b8764f3905965098888e9b602a602711",
-      "fetched_at": "2026-11-25T07:17:06.436539+00:00",
+      "fetched_at": "2026-12-27T15:15:55.751705+00:00",
       "centre_code": "2162",
       "school_name": "Woree State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.9,
@@ -1905,5 +1905,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.3,
+      "latest": 12.0
+    },
+    "items": [
+      {
+        "text": "Year 11 attendance fell from 83% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 52.5% in 2023 to 75.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d rose among students (54.3% to 74.4%) and fell among parents (83.7% to 72.1%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 13 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.parkhurstss.eq.edu.au",
+  "website": "https://parkhurstss.eq.edu.au",
   "phone": "(07) 4924 6555",
   "address_line1": "",
   "address_line2": "11 Mason Avenue",
@@ -19,15 +19,15 @@
   "latitude": -23.295814,
   "longitude": 150.513766,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "parkhurst-state-school",
   "reports": [
     {
       "source_url": "https://parkhurstss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e0e62d00afbad41a7e0827d4b11ed64f7e679835cb786e9d08b873c080ba9d93",
-      "fetched_at": "2026-11-25T06:44:44.662295+00:00",
+      "fetched_at": "2026-12-27T14:42:21.189127+00:00",
       "centre_code": "922",
       "school_name": "Parkhurst State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.6,
             90.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://parkhurstss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e7ffc15e0ec9e75867f728890eb6ed10da91074f1e448b48e59e562207fddd9e",
-      "fetched_at": "2026-11-25T06:44:46.943136+00:00",
+      "fetched_at": "2026-12-27T14:42:23.307256+00:00",
       "centre_code": "922",
       "school_name": "Parkhurst State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://parkhurstss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "235e2f04de5c65158acf344db4fd87f5908bcb3ef492a1eb6c0b4e9f6e1b90c4",
-      "fetched_at": "2026-11-25T06:44:47.837297+00:00",
+      "fetched_at": "2026-12-27T14:42:24.165429+00:00",
       "centre_code": "922",
       "school_name": "Parkhurst State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.6,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.1,
+      "latest": 14.0
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 59.6% in 2023 to 82.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 68.9% in 2023 to 85.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

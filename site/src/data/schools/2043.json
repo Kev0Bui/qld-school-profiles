@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.balmoralshs.eq.edu.au",
+  "website": "https://balmoralshs.eq.edu.au",
   "phone": "(07) 3823 8588",
   "address_line1": "",
   "address_line2": "Cnr Thynne & Lytton Roads",
   "address_line3": "Balmoral",
   "postcode": "4171",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.45601,
   "longitude": 153.072786,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "balmoral-state-high-school",
   "reports": [
     {
       "source_url": "https://balmoralshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b0c624fe06c2e46bf874ea8851fd5cd8ec6e55c6339fbdb3922cd6f412bca60e",
-      "fetched_at": "2026-11-25T05:19:54.096572+00:00",
+      "fetched_at": "2026-12-27T13:23:23.534183+00:00",
       "centre_code": "2043",
       "school_name": "Balmoral State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.7,
             92.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://balmoralshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "23f2529e6b102e54be75b2b9132a9c373eb4317adfaf61e1ef00e0378c8c92fc",
-      "fetched_at": "2026-11-25T05:19:56.382314+00:00",
+      "fetched_at": "2026-12-27T13:23:25.845340+00:00",
       "centre_code": "2043",
       "school_name": "Balmoral State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.4,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://balmoralshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "09a48cc41311a974014ded5e82dee5c42b107d87b500da1b480995d2d43985d5",
-      "fetched_at": "2026-11-25T05:19:57.568864+00:00",
+      "fetched_at": "2026-12-27T13:23:26.998641+00:00",
       "centre_code": "2043",
       "school_name": "Balmoral State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.4,
@@ -1905,5 +1905,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.6,
+      "latest": 12.3
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 83.8% in 2023 to 54.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (78.4% to 50.5%) and students (58.3% to 50%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

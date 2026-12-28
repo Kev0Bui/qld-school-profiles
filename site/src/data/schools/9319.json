@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.bellmeress.eq.edu.au",
+  "website": "https://bellmeress.eq.edu.au",
   "phone": "(07) 5498 0666",
   "address_line1": "",
   "address_line2": "176 Dobson Lane",
   "address_line3": "Bellmere",
   "postcode": "4510",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.093611,
   "longitude": 152.915833,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bellmere-state-school",
   "reports": [
     {
       "source_url": "https://bellmeress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "198dbff8a8e637cdf48f55ccc01a9628c991b0ee92b06b0869c0d62436866034",
-      "fetched_at": "2026-11-25T05:23:50.261272+00:00",
+      "fetched_at": "2026-12-27T13:27:14.741148+00:00",
       "centre_code": "9319",
       "school_name": "Bellmere State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.9,
             93.8,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://bellmeress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7afa1c12f8fc267ed268448349422c20c36daddb218a28a518707a074d049eba",
-      "fetched_at": "2026-11-25T05:23:52.388588+00:00",
+      "fetched_at": "2026-12-27T13:27:16.843466+00:00",
       "centre_code": "9319",
       "school_name": "Bellmere State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://bellmeress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "534f6b38a6dccb884c5f3cce5068e4e5bf3609e3336eb5067061f7213245c941",
-      "fetched_at": "2026-11-25T05:23:53.239369+00:00",
+      "fetched_at": "2026-12-27T13:27:17.654769+00:00",
       "centre_code": "9319",
       "school_name": "Bellmere State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.1,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.2,
+      "latest": 13.4
+    },
+    "items": [
+      {
+        "text": "Year 6 attendance fell from 86% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 78.1% in 2023 to 89.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 81.3% in 2023 to 89.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 25 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

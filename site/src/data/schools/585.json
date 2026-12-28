@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.indooroopillyss.eq.edu.au",
+  "website": "https://indooroopillyss.eq.edu.au",
   "phone": "(07) 3327 2333",
   "address_line1": "",
   "address_line2": "Cnr Moggill Road & Russell Terrace",
   "address_line3": "Indooroopilly",
   "postcode": "4068",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.500369,
   "longitude": 152.965494,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "indooroopilly-state-school",
   "reports": [
     {
       "source_url": "https://indooroopillyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "67bfaf9aeffdcee706a1db48ce3a53f4d5f2310e5172262bd8b5e58360569385",
-      "fetched_at": "2026-11-25T06:08:02.071853+00:00",
+      "fetched_at": "2026-12-27T14:08:40.159076+00:00",
       "centre_code": "585",
       "school_name": "Indooroopilly State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.6,
             92.8,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://indooroopillyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8b9f6b0fbf137f70deabea5fd3a4d5d3546e138f68097887a7113ab81b727506",
-      "fetched_at": "2026-11-25T06:08:04.242648+00:00",
+      "fetched_at": "2026-12-27T14:08:42.326753+00:00",
       "centre_code": "585",
       "school_name": "Indooroopilly State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://indooroopillyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "7817437c96644391de4b718017bcceb04d260829d6b578a8739b8776561ed338",
-      "fetched_at": "2026-11-25T06:08:05.115859+00:00",
+      "fetched_at": "2026-12-27T14:08:43.160866+00:00",
       "centre_code": "585",
       "school_name": "Indooroopilly State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.9,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.1,
+      "latest": 16.1
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 95% in 2023 to 93% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 60.9% in 2023 to 83.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 63.6% in 2023 to 79.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

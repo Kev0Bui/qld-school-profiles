@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.alexandrahillsshs.eq.edu.au",
+  "website": "https://alexandrahillsshs.eq.edu.au",
   "phone": "(07) 3820 1444",
   "address_line1": "",
-  "address_line2": "Windemere Road",
+  "address_line2": "3-21 Windemere Road",
   "address_line3": "Alexandra Hills",
   "postcode": "4161",
-  "region": "South East",
+  "region": "Metropolitan South",
   "local_government_area": "Redland (C)",
   "latitude": -27.523768,
   "longitude": 153.215428,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "alexandra-hills-state-high-school",
   "reports": [
     {
       "source_url": "https://alexandrahillsshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "75d00f769442991a06ebd37312f066d5dc737dd296be12455a9723fbc2137798",
-      "fetched_at": "2026-11-25T05:15:42.174482+00:00",
+      "fetched_at": "2026-12-27T13:19:16.114707+00:00",
       "centre_code": "2175",
       "school_name": "Alexandra Hills State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.5,
             80.1,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.9,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://alexandrahillsshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4f6b9ab8d569375d2ea2c66f4c95d1c14d63c3c5ca4d32e8e0a98bbc7242bb99",
-      "fetched_at": "2026-11-25T05:15:44.583767+00:00",
+      "fetched_at": "2026-12-27T13:19:18.413739+00:00",
       "centre_code": "2175",
       "school_name": "Alexandra Hills State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://alexandrahillsshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "966679b2968353c9c3cbc5cfce1ed8b6c4d1f7ba8bf4dbd2c8c7fbeff8fe0d87",
-      "fetched_at": "2026-11-25T05:15:45.801814+00:00",
+      "fetched_at": "2026-12-27T13:19:19.592885+00:00",
       "centre_code": "2175",
       "school_name": "Alexandra Hills State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             76.8,
@@ -1905,5 +1905,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.3,
+      "latest": 12.9
+    },
+    "items": [
+      {
+        "text": "Year 10 attendance fell from 83% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (25.4% to 74.2%), students (29.4% to 44.6%) and parents (61.1% to 69%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 31.9% in 2023 to 79.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 15 students in 2023 to 17 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

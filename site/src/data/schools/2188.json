@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.tullawongshs.eq.edu.au",
+  "website": "https://tullawongshs.eq.edu.au",
   "phone": "(07) 5428 5222",
   "address_line1": "",
-  "address_line2": "Del Rosso Road",
+  "address_line2": "22-70 Del Rosso Road",
   "address_line3": "Caboolture",
   "postcode": "4510",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.070593,
   "longitude": 152.92895,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tullawong-state-high-school",
   "reports": [
     {
       "source_url": "https://tullawongshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c4b52d5187ff2b7cfd6527710d7fca7c84ebc0aff1b6602395f391a180a7db5f",
-      "fetched_at": "2026-11-25T07:07:27.655758+00:00",
+      "fetched_at": "2026-12-27T15:05:54.932649+00:00",
       "centre_code": "2188",
       "school_name": "Tullawong State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.7,
             68.9,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://tullawongshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ef08256007cec6397dc6d5cc8bb9e0d03b0f53b3be1d307c1afae08925a185b8",
-      "fetched_at": "2026-11-25T07:07:30.025249+00:00",
+      "fetched_at": "2026-12-27T15:05:57.260439+00:00",
       "centre_code": "2188",
       "school_name": "Tullawong State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.5,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://tullawongshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c80b97ec11f37a4c1a4a4e57399305273c16d342cb55f1771548e9204f09d3df",
-      "fetched_at": "2026-11-25T07:07:31.245300+00:00",
+      "fetched_at": "2026-12-27T15:05:58.911345+00:00",
       "centre_code": "2188",
       "school_name": "Tullawong State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1905,5 +1905,45 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.4,
+      "latest": 11.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (29.7% to 74.7%), parents (56.4% to 68.9%) and students (33.3% to 44.2%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 72.4% in 2023 to 57% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

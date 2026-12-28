@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.northernpeninsulasc.eq.edu.au",
+  "website": "https://northernpeninsulasc.eq.edu.au",
   "phone": "(07) 4090 4333",
   "address_line1": "",
   "address_line2": "Sagaukaz Street",
@@ -19,15 +19,15 @@
   "latitude": -10.895205,
   "longitude": 142.385802,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "northern-peninsula-area-state-college",
   "reports": [
     {
       "source_url": "https://northernpeninsulasc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ddf1a00ffe76d3422da6018ac09c8992710f7744947cf2e185a69e3e89b1f7f0",
-      "fetched_at": "2026-11-25T06:41:26.550128+00:00",
+      "fetched_at": "2026-12-27T14:39:22.795293+00:00",
       "centre_code": "1243",
       "school_name": "Northern Peninsula Area State College",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             76.7,
             100.0,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.3,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://northernpeninsulasc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d88a569fe5390deba7984169299aa7a9cb6342938de5c4b0fca7f0a022165029",
-      "fetched_at": "2026-11-25T06:41:28.911127+00:00",
+      "fetched_at": "2026-12-27T14:39:25.094575+00:00",
       "centre_code": "1243",
       "school_name": "Northern Peninsula Area State College",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.4,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://northernpeninsulasc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6df4642bdd23dd7236cb2f84e94fe9a9cbed2aaa6ae774e16313407982e239c4",
-      "fetched_at": "2026-11-25T06:41:30.122752+00:00",
+      "fetched_at": "2026-12-27T14:39:26.291328+00:00",
       "centre_code": "1243",
       "school_name": "Northern Peninsula Area State College",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.8,
@@ -2394,5 +2394,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.9,
+      "latest": 10.1
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 61% in 2023 to 58% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 10 attendance fell from 52% in 2024 to 37% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 93.8% in 2023 to 66.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d fell from 88.1% in 2023 to 62.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 20 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

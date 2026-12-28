@@ -14,14 +14,112 @@
   "address_line2": "56 Hunter Street",
   "address_line3": "Brassall",
   "postcode": "4305",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.595845,
   "longitude": 152.745812,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ipswich-adventist-school-brassall",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      91,
+      97,
+      110,
+      113,
+      105
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          12,
+          16,
+          20,
+          17,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          22,
+          14,
+          16,
+          19,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          13,
+          21,
+          12,
+          17,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          11,
+          12,
+          24,
+          14,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          15,
+          13,
+          12,
+          23,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          7,
+          14,
+          12,
+          10,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          11,
+          7,
+          14,
+          13,
+          9
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

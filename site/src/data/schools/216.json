@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.tinanass.eq.edu.au",
+  "website": "https://tinanass.eq.edu.au",
   "phone": "(07) 4120 8000",
   "address_line1": "",
   "address_line2": "239 Gympie Road",
@@ -19,15 +19,15 @@
   "latitude": -25.558647,
   "longitude": 152.667593,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tinana-state-school",
   "reports": [
     {
       "source_url": "https://tinanass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f680e37e4e9e12bd3b37ec1be6bb90ada1f83774d8891baeb40a2957bf5e5ef4",
-      "fetched_at": "2026-11-25T07:04:42.088200+00:00",
+      "fetched_at": "2026-12-27T15:03:06.634153+00:00",
       "centre_code": "216",
       "school_name": "Tinana State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.0,
             92.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.1,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://tinanass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e5d806a394e8d497cc54c441be58824078ac653ebc6b9f6f563ce3f19274e25a",
-      "fetched_at": "2026-11-25T07:04:44.340712+00:00",
+      "fetched_at": "2026-12-27T15:03:09.373438+00:00",
       "centre_code": "216",
       "school_name": "Tinana State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://tinanass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e68103183f0ce9cbf0e380c346a8aca547cd0a006c7ac2a7bfe0e892f70e9fda",
-      "fetched_at": "2026-11-25T07:04:45.073923+00:00",
+      "fetched_at": "2026-12-27T15:03:10.348798+00:00",
       "centre_code": "216",
       "school_name": "Tinana State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.5,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.2,
+      "latest": 12.3
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 98% in 2023 to 82.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 91.3% in 2023 to 77.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

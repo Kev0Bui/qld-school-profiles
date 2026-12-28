@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.lockyerdistrictshs.eq.edu.au",
+  "website": "https://lockyerdistrictshs.eq.edu.au",
   "phone": "(07) 5466 2333",
   "address_line1": "",
   "address_line2": "100 William Street",
@@ -19,15 +19,15 @@
   "latitude": -27.566932,
   "longitude": 152.276977,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "lockyer-district-state-high-school",
   "reports": [
     {
       "source_url": "https://lockyerdistrictshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f7b436734b1fff94fbc5a26fd4ba93b4c53c983e49713b8378633e490387d3bc",
-      "fetched_at": "2026-11-25T06:19:56.821510+00:00",
+      "fetched_at": "2026-12-27T14:19:28.023063+00:00",
       "centre_code": "2062",
       "school_name": "Lockyer District State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.5,
             81.6,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.0,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://lockyerdistrictshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "35664d0cc5888da3dabf7ae22dea2cc2d66a973784f88d2c8156b04ea50b8c45",
-      "fetched_at": "2026-11-25T06:19:59.322718+00:00",
+      "fetched_at": "2026-12-27T14:19:30.306581+00:00",
       "centre_code": "2062",
       "school_name": "Lockyer District State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://lockyerdistrictshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d3395744c27c20a448350fb83987345685ab9fb92184b44c9027be86983a2a36",
-      "fetched_at": "2026-11-25T06:20:00.584431+00:00",
+      "fetched_at": "2026-12-27T14:19:31.470264+00:00",
       "centre_code": "2062",
       "school_name": "Lockyer District State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1905,5 +1905,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.1,
+      "latest": 11.9
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 84% in 2023 to 86% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers motivate me to learn\u201d rose from 53.4% in 2023 to 94.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 23.3% in 2023 to 63.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 rose from 20 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

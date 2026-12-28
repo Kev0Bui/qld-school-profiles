@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.southportspecs.eq.edu.au",
+  "website": "https://southportspecs.eq.edu.au",
   "phone": "(07) 5552 0333",
   "address_line1": "",
   "address_line2": "Cnr Kumbari Avenue & Smith Street",
@@ -19,15 +19,15 @@
   "latitude": -27.960789,
   "longitude": 153.395185,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "southport-special-school",
   "reports": [
     {
       "source_url": "https://southportspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6573edf343b3d008fc2fc70d22b9a866f56de9fa5b01353bcd68d6b83019a9a9",
-      "fetched_at": "2026-11-25T06:56:54.955611+00:00",
+      "fetched_at": "2026-12-27T14:54:45.739741+00:00",
       "centre_code": "3026",
       "school_name": "Southport Special School",
       "year": 2023,
@@ -291,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.3,
             93.5,
@@ -375,7 +375,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -678,7 +678,7 @@
     {
       "source_url": "https://southportspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "890077451a6b6c484b1ff58bbb714ca2db349db9b3ad8ee7de6a0cbed98b6954",
-      "fetched_at": "2026-11-25T06:56:57.407655+00:00",
+      "fetched_at": "2026-12-27T14:54:49.989363+00:00",
       "centre_code": "3026",
       "school_name": "Southport Special School",
       "year": 2024,
@@ -1026,7 +1026,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.6,
@@ -1329,7 +1329,7 @@
     {
       "source_url": "https://southportspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cd06c60f4daef65e8b157c7713503e3940e9bd544aab85ba384600a0561f851e",
-      "fetched_at": "2026-11-25T06:56:58.608241+00:00",
+      "fetched_at": "2026-12-27T14:54:51.294104+00:00",
       "centre_code": "3026",
       "school_name": "Southport Special School",
       "year": 2025,
@@ -1677,7 +1677,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.4,
@@ -1968,5 +1968,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 3.8,
+      "latest": 3.8
+    },
+    "items": [
+      {
+        "text": "Prep Year attendance fell from 87% in 2024 to 82% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d rose from 82.2% in 2023 to 91.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 66% in 2023 to 57.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

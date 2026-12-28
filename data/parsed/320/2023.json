@@ -1,7 +1,7 @@
 {
   "source_url": "https://marburgss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "7c72ac549dfff18ba7b3afff17b4e3b5340fddf669aa977a1d7febf64cc1182c",
-  "fetched_at": "2026-11-25T06:24:16.346565+00:00",
+  "fetched_at": "2026-12-27T14:23:38.538055+00:00",
   "centre_code": "320",
   "school_name": "Marburg State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 22', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 42 Marburg 4346",
     "phone": "(07) 5464 4218",
@@ -140,6 +138,14 @@
         23,
         21
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        22,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

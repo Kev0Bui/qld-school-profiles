@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.grandavenuess.eq.edu.au",
+  "website": "https://grandavenuess.eq.edu.au",
   "phone": "(07) 3372 0555",
   "address_line1": "",
-  "address_line2": "Cnr Centennial Way & Grand Avenue",
+  "address_line2": "16 Centennial Way",
   "address_line3": "Forest Lake",
   "postcode": "4078",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.626041,
   "longitude": 152.958183,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "grand-avenue-state-school",
   "reports": [
     {
       "source_url": "https://grandavenuess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5ebe7a4c691ec6ace12c06c4af6bc66575b802a448bc6efc6508ac5a01bf06be",
-      "fetched_at": "2026-11-25T06:01:24.200298+00:00",
+      "fetched_at": "2026-12-27T14:02:16.911204+00:00",
       "centre_code": "1674",
       "school_name": "Grand Avenue State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.9,
             86.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://grandavenuess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "df7e112170e632124084fcfa03142914e17e4dd95168d49e3862c858cf47e9ec",
-      "fetched_at": "2026-11-25T06:01:26.445530+00:00",
+      "fetched_at": "2026-12-27T14:02:19.145432+00:00",
       "centre_code": "1674",
       "school_name": "Grand Avenue State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.1,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://grandavenuess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2523d3ff97a1e92a467954d18f3cc0451a22bb7606d12638c28d0110c80ef03e",
-      "fetched_at": "2026-11-25T06:01:27.293152+00:00",
+      "fetched_at": "2026-12-27T14:02:20.009338+00:00",
       "centre_code": "1674",
       "school_name": "Grand Avenue State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.0,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.4,
+      "latest": 13.6
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d rose from 78.5% in 2023 to 87.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school works with me to support my child's learning\u201d rose from 82.8% in 2023 to 90.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 1,048 students in 2023 to 923 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 23 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

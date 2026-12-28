@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.whitfieldss.eq.edu.au",
+  "website": "https://whitfieldss.eq.edu.au",
   "phone": "(07) 4034 7333",
   "address_line1": "",
   "address_line2": "42-74 McManus Street",
@@ -19,15 +19,15 @@
   "latitude": -16.911859,
   "longitude": 145.728888,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "whitfield-state-school",
   "reports": [
     {
       "source_url": "https://whitfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d48dd3c34c8ddf0a848628afdf81b17d9779cd02ca2a7903583d29065a9a5460",
-      "fetched_at": "2026-11-25T07:13:27.017201+00:00",
+      "fetched_at": "2026-12-27T15:12:05.038723+00:00",
       "centre_code": "1980",
       "school_name": "Whitfield State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.3,
             91.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://whitfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f93af2207b83f70ae87cae95e2dc75157d65bd424dcc3e8231a7bd5e1698b815",
-      "fetched_at": "2026-11-25T07:13:29.205096+00:00",
+      "fetched_at": "2026-12-27T15:12:09.234573+00:00",
       "centre_code": "1980",
       "school_name": "Whitfield State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://whitfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a0b58fb5f8a3a4f86453a4a362e5c26d095df588499d783dc45550cc893495ff",
-      "fetched_at": "2026-11-25T07:13:30.080608+00:00",
+      "fetched_at": "2026-12-27T15:12:10.420135+00:00",
       "centre_code": "1980",
       "school_name": "Whitfield State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.6,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.1,
+      "latest": 15.1
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 89.6% in 2023 to 66.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 83.3% in 2023 to 61.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 21 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

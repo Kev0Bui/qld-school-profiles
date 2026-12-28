@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.boynewoodss.eq.edu.au",
+  "website": "https://boynewoodss.eq.edu.au",
   "phone": "(07) 4165 6192",
   "address_line1": "",
-  "address_line2": "1138 Durong Road",
+  "address_line2": "24 Bourke Road",
   "address_line3": "Boynewood",
   "postcode": "4626",
-  "region": "Central Queensland",
+  "region": "North Coast",
   "local_government_area": "North Burnett (R)",
   "latitude": -25.654999,
   "longitude": 151.254846,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "boynewood-state-school",
   "reports": [
     {
       "source_url": "https://boynewoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2d723bb59352226b26a1960062ba9f4fd3f5da20c540f74ca6dd61bbccab4ad4",
-      "fetched_at": "2026-11-25T05:28:18.933859+00:00",
+      "fetched_at": "2026-12-27T13:31:15.410518+00:00",
       "centre_code": "1465",
       "school_name": "Boynewood State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             66.7,
             100.0,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://boynewoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "37d6feaf8f9a7b1d2c51eb5234efebe98d003616304036585021c97c34008979",
-      "fetched_at": "2026-11-25T05:28:20.911072+00:00",
+      "fetched_at": "2026-12-27T13:31:17.362917+00:00",
       "centre_code": "1465",
       "school_name": "Boynewood State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://boynewoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b2a26320412b4570f20212a4c48129c4e0cc4e21416426a4120e229cc4cbe081",
-      "fetched_at": "2026-11-25T05:28:21.771118+00:00",
+      "fetched_at": "2026-12-27T13:31:18.186740+00:00",
       "centre_code": "1465",
       "school_name": "Boynewood State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1811,5 +1811,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d rose from 80% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child is making good progress at this school\u201d fell from 100% in 2023 to 83.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 60%, from 20 students in 2023 to 32 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 19 students in 2023 to 17 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

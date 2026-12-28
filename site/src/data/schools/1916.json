@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.shailerparkss.eq.edu.au",
+  "website": "https://shailerparkss.eq.edu.au",
   "phone": "(07) 3440 8333",
   "address_line1": "",
-  "address_line2": "Bulwarna Street",
+  "address_line2": "9-19 Bulwarna Street",
   "address_line3": "Shailer Park",
   "postcode": "4128",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.660299,
   "longitude": 153.187135,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "shailer-park-state-school",
   "reports": [
     {
       "source_url": "https://shailerparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c7e1c76002f8439cf3f07bd5671e2c820fef8095ab19d2dc2b8b5346cc27879d",
-      "fetched_at": "2026-11-25T06:55:57.721970+00:00",
+      "fetched_at": "2026-12-27T14:53:42.177101+00:00",
       "centre_code": "1916",
       "school_name": "Shailer Park State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.0,
             90.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://shailerparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "488c975bc154aa852a4495becffccf0548ad86c29aabbabb6a048adee001c0f7",
-      "fetched_at": "2026-11-25T06:55:59.764604+00:00",
+      "fetched_at": "2026-12-27T14:53:44.898456+00:00",
       "centre_code": "1916",
       "school_name": "Shailer Park State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://shailerparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "dc8c20b24ee2ec1f1655a985a1a6b5a907ae95817a8bb5364d781b27c58818ff",
-      "fetched_at": "2026-11-25T06:56:00.655634+00:00",
+      "fetched_at": "2026-12-27T14:53:46.078660+00:00",
       "centre_code": "1916",
       "school_name": "Shailer Park State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.3,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.4,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 61.9% in 2023 to 89.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 76.8% in 2023 to 90.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 538 students in 2023 to 473 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 24 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

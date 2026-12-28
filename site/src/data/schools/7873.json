@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.macknorthbeachesshs.eq.edu.au",
+  "website": "https://macknorthbeachesshs.eq.edu.au",
   "phone": "(07) 4842 1333",
   "address_line1": "",
   "address_line2": "30 Rosewood Drive",
@@ -19,15 +19,15 @@
   "latitude": -21.067097,
   "longitude": 149.16162,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mackay-northern-beaches-state-high-school",
   "reports": [
     {
       "source_url": "https://macknorthbeachesshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "30d323cf4afdb236cee8d536bdc4594a4f63964215b9bb6907938cceda0e3cd9",
-      "fetched_at": "2026-11-25T06:22:24.355783+00:00",
+      "fetched_at": "2026-12-27T14:21:44.324017+00:00",
       "centre_code": "7873",
       "school_name": "Mackay Northern Beaches State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.6,
             84.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://macknorthbeachesshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "737da55aed3cee6504684b16d48926adf38d618d837cb7d924b7cd5ab6346f77",
-      "fetched_at": "2026-11-25T06:22:26.726091+00:00",
+      "fetched_at": "2026-12-27T14:21:46.656559+00:00",
       "centre_code": "7873",
       "school_name": "Mackay Northern Beaches State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://macknorthbeachesshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6cc9fda41738cf16b308e2d77fe80a904c7f9a8a159812de67bc675e4690d3fc",
-      "fetched_at": "2026-11-25T06:22:27.920927+00:00",
+      "fetched_at": "2026-12-27T14:21:47.867770+00:00",
       "centre_code": "7873",
       "school_name": "Mackay Northern Beaches State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.2,
@@ -1905,5 +1905,45 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.2,
+      "latest": 12.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (21% to 54.7%) and parents (56.1% to 62.3%) and fell among students (45.3% to 32.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 35.9% in 2023 to 62.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

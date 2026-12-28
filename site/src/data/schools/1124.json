@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.builyanss.eq.edu.au",
+  "website": "https://builyanss.eq.edu.au",
   "phone": "(07) 4974 1181",
   "address_line1": "",
   "address_line2": "Gladstone Road",
@@ -19,15 +19,15 @@
   "latitude": -24.52931,
   "longitude": 151.385482,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "builyan-state-school",
   "reports": [
     {
       "source_url": "https://builyanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3e31e7dfacddb39992f100c8d6b4dbc9dd9aff9c8d2cc97c962abd0996158b68",
-      "fetched_at": "2026-11-25T05:31:04.457483+00:00",
+      "fetched_at": "2026-12-27T13:33:48.918200+00:00",
       "centre_code": "1124",
       "school_name": "Builyan State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://builyanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8969afbe34075fd3f4f6326f5a5cf62be2441b118f6d7b6f26cc6fdec7fd836b",
-      "fetched_at": "2026-11-25T05:31:06.626580+00:00",
+      "fetched_at": "2026-12-27T13:33:51.025445+00:00",
       "centre_code": "1124",
       "school_name": "Builyan State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://builyanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ebd77b8be39e71e89314a44f894f7c5f117526d6a8032fd10a718401b73a9425",
-      "fetched_at": "2026-11-25T05:31:07.494396+00:00",
+      "fetched_at": "2026-12-27T13:33:51.849390+00:00",
       "centre_code": "1124",
       "school_name": "Builyan State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1811,5 +1811,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cI can talk to my child\u2019s teachers about my concerns\u201d fell from 100% in 2023 to 33.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child likes being at this school\u201d fell from 100% in 2023 to 66.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

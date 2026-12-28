@@ -8,26 +8,26 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.yerongass.eq.edu.au",
+  "website": "https://yerongass.eq.edu.au",
   "phone": "(07) 3426 0333",
   "address_line1": "",
   "address_line2": "122 Park Road",
   "address_line3": "Yeronga",
   "postcode": "4104",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.518947,
   "longitude": 153.019707,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "yeronga-state-school",
   "reports": [
     {
       "source_url": "https://yerongass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "efb2ab33780331ee0239db1c6e5aa40bd26f94fb0ece1b12ec25520090629c92",
-      "fetched_at": "2026-11-25T07:19:18.920709+00:00",
+      "fetched_at": "2026-12-27T15:18:15.311896+00:00",
       "centre_code": "8",
       "school_name": "Yeronga State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.9,
             87.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://yerongass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d0bba4525a8b3c57d351150606a29d2b82ec1292fdbafef98dc0f009e286020b",
-      "fetched_at": "2026-11-25T07:19:21.199094+00:00",
+      "fetched_at": "2026-12-27T15:18:17.461242+00:00",
       "centre_code": "8",
       "school_name": "Yeronga State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.5,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://yerongass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "68dbf247f18d45e2db1d4da15536a09a2d44d86bd6f23069b3c41b18fddbc7e8",
-      "fetched_at": "2026-11-25T07:19:22.113208+00:00",
+      "fetched_at": "2026-12-27T15:18:18.626328+00:00",
       "centre_code": "8",
       "school_name": "Yeronga State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.7,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.3,
+      "latest": 12.5
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 42.4% in 2023 to 75.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 56.9% in 2023 to 86.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

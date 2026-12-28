@@ -6,9 +6,9 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 11",
-  "school_phase": "combined",
-  "website": null,
+  "high_year": "Year 12",
+  "school_phase": "p-12",
+  "website": "https://www.bayside.qld.edu.au",
   "phone": "(07) 4124 4417",
   "address_line1": "",
   "address_line2": "171 Pantlins Lane",
@@ -19,9 +19,178 @@
   "latitude": -25.298656,
   "longitude": 152.815309,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bayside-christian-college-hervey-bay-urraween",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 28%, from 510 students in 2024 to 654 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      440,
+      425,
+      510,
+      610,
+      654
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          34,
+          27,
+          41,
+          35,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          45,
+          26,
+          36,
+          47,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          43,
+          41,
+          33,
+          49,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          34,
+          42,
+          47,
+          41,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          38,
+          37,
+          46,
+          58,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          36,
+          40,
+          47,
+          53,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          43,
+          38,
+          56,
+          59,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          43,
+          41,
+          55,
+          60,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          34,
+          35,
+          54,
+          59,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          46,
+          41,
+          29,
+          60,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          16,
+          31,
+          38,
+          37,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          16,
+          13,
+          20,
+          32,
+          35
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          12,
+          13,
+          8,
+          20,
+          26
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

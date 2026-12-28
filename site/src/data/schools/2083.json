@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.beaudesertshs.eq.edu.au",
+  "website": "https://beaudesertshs.eq.edu.au",
   "phone": "(07) 5542 9111",
   "address_line1": "",
   "address_line2": "271-297 Brisbane Street",
@@ -19,15 +19,15 @@
   "latitude": -27.970749,
   "longitude": 152.997001,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "beaudesert-state-high-school",
   "reports": [
     {
       "source_url": "https://beaudesertshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "94a0ff24f5466c0f3cba16e4e6b9f1f304e4fe5d49cf3ef118fe76def2fb22e8",
-      "fetched_at": "2026-11-25T05:22:21.160975+00:00",
+      "fetched_at": "2026-12-27T13:25:45.973962+00:00",
       "centre_code": "2083",
       "school_name": "Beaudesert State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.8,
             83.2,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.1,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://beaudesertshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c408bbb121538a18ba96725a43ef4ce91af1d156986cb1f153423e442eb7f90c",
-      "fetched_at": "2026-11-25T05:22:23.440471+00:00",
+      "fetched_at": "2026-12-27T13:25:48.179995+00:00",
       "centre_code": "2083",
       "school_name": "Beaudesert State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.0,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://beaudesertshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ce6abf9ae7107b1c8e91a26ff68147b643d95fc66cb3a01bc1b3e9bf76b7efef",
-      "fetched_at": "2026-11-25T05:22:24.599287+00:00",
+      "fetched_at": "2026-12-27T13:25:49.333748+00:00",
       "centre_code": "2083",
       "school_name": "Beaudesert State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.7,
@@ -1905,5 +1905,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 13.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 80% in 2023 to 83% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among parents (53.1% to 71.4%) and fell among staff (57.3% to 50%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school looks for ways to improve\u201d rose among parents (71.8% to 87.2%) and fell among staff (96.3% to 85.2%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

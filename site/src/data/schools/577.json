@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.tincanbayss.eq.edu.au",
+  "website": "https://tincanbayss.eq.edu.au",
   "phone": "(07) 5488 1222",
   "address_line1": "",
   "address_line2": "2 Schnapper Creek Road",
@@ -19,15 +19,15 @@
   "latitude": -25.925433,
   "longitude": 152.995063,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tin-can-bay-state-school",
   "reports": [
     {
       "source_url": "https://tincanbayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3dae3ddf88d8e66faf92e58f0871479b5fc8a6e10e328933995a7ee06149161c",
-      "fetched_at": "2026-11-25T07:04:35.895768+00:00",
+      "fetched_at": "2026-12-27T15:03:01.199612+00:00",
       "centre_code": "577",
       "school_name": "Tin Can Bay State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             69.4,
             89.4,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://tincanbayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3986222b880e7ac870821d40303d5f5020158d59a68cd50320c231fd56550fa5",
-      "fetched_at": "2026-11-25T07:04:37.927162+00:00",
+      "fetched_at": "2026-12-27T15:03:03.168234+00:00",
       "centre_code": "577",
       "school_name": "Tin Can Bay State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://tincanbayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "9978077e12b1354df47ef62db938b41661875aec7afe6935d7f17495fa858718",
-      "fetched_at": "2026-11-25T07:04:38.811309+00:00",
+      "fetched_at": "2026-12-27T15:03:04.052998+00:00",
       "centre_code": "577",
       "school_name": "Tin Can Bay State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.0,
@@ -2244,5 +2244,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.5,
+      "latest": 12.1
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 83% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 7 attendance fell from 86% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 90.9% in 2023 to 73.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 90.7% in 2023 to 75.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

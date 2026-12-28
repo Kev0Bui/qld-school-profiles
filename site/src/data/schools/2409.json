@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.kelvingrovesc.eq.edu.au",
+  "website": "https://kelvingrovesc.eq.edu.au",
   "phone": "(07) 3552 7333",
   "address_line1": "",
   "address_line2": "L'Estrange Terrace",
   "address_line3": "Kelvin Grove",
   "postcode": "4059",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.449719,
   "longitude": 153.011869,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kelvin-grove-state-college",
   "reports": [
     {
       "source_url": "https://kelvingrovesc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2454beddf1f8bf6b70ee2a6a6a77cf86bc06db6f0a6ba296e069005571b7c09c",
-      "fetched_at": "2026-11-25T06:14:21.711646+00:00",
+      "fetched_at": "2026-12-27T14:14:27.022078+00:00",
       "centre_code": "2409",
       "school_name": "Kelvin Grove State College",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.0,
             89.0,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.8,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://kelvingrovesc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "630ccbdcf907c412890be752ee9dfb41875d78a68dd486a0031ac12c02d754cb",
-      "fetched_at": "2026-11-25T06:14:23.991448+00:00",
+      "fetched_at": "2026-12-27T14:14:29.294997+00:00",
       "centre_code": "2409",
       "school_name": "Kelvin Grove State College",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.1,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://kelvingrovesc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "453946b5ab263d610a82e1306a126996bfe952ca431c2599afb82197cf8eefa9",
-      "fetched_at": "2026-11-25T06:14:25.131082+00:00",
+      "fetched_at": "2026-12-27T14:14:30.560059+00:00",
       "centre_code": "2409",
       "school_name": "Kelvin Grove State College",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.3,
@@ -2394,5 +2394,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.9,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 75.7% in 2023 to 62.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 82.4% in 2023 to 71.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 24 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

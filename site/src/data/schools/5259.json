@@ -19,9 +19,107 @@
   "latitude": -18.582242,
   "longitude": 146.287677,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-peter-s-catholic-school-halifax",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      34,
+      26,
+      23,
+      19,
+      21
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          5,
+          "<5",
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          "<5",
+          "<5",
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          "<5",
+          "<5",
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          "<5",
+          "<5",
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          8,
+          "<5",
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          "<5",
+          7,
+          5,
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          8,
+          6,
+          6,
+          "<5",
+          "<5"
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

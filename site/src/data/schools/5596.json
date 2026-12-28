@@ -14,14 +14,102 @@
   "address_line2": "20 Ziegenfusz Road",
   "address_line3": "Thornlands",
   "postcode": "4164",
-  "region": "South East",
+  "region": "Metropolitan South",
   "local_government_area": "Redland (C)",
   "latitude": -27.565332,
   "longitude": 153.267054,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "carmel-college-thornlands",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1229,
+      1165,
+      1208,
+      1218,
+      1241
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          210,
+          207,
+          226,
+          213,
+          212
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          208,
+          207,
+          210,
+          232,
+          209
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          208,
+          206,
+          210,
+          207,
+          232
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          198,
+          180,
+          201,
+          206,
+          206
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          195,
+          188,
+          180,
+          187,
+          196
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          210,
+          177,
+          181,
+          173,
+          186
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

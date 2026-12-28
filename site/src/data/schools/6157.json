@@ -6,22 +6,191 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 10",
-  "school_phase": "combined",
+  "high_year": "Year 12",
+  "school_phase": "p-12",
   "website": "https://www.wisdomcollege.qld.edu.au",
   "phone": "(07) 3711 9821",
   "address_line1": "",
   "address_line2": "97 Formby Street",
   "address_line3": "Calamvale",
   "postcode": "4116",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.621625,
   "longitude": 153.03601,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wisdom-college-calamvale",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 20%, from 421 students in 2024 to 505 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      370,
+      397,
+      421,
+      461,
+      505
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          39,
+          42,
+          56,
+          41,
+          46
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          30,
+          40,
+          44,
+          55,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          45,
+          34,
+          37,
+          41,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          32,
+          40,
+          40,
+          38,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          38,
+          28,
+          40,
+          43,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          39,
+          36,
+          30,
+          35,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          31,
+          37,
+          32,
+          32,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          25,
+          36,
+          35,
+          40,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          23,
+          25,
+          27,
+          36,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          31,
+          24,
+          25,
+          27,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          15,
+          32,
+          23,
+          25,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          14,
+          11,
+          21,
+          28,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          8,
+          12,
+          11,
+          20,
+          26
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

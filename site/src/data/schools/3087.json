@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.cliffordparkspecs.eq.edu.au",
+  "website": "https://cliffordparkspecs.eq.edu.au",
   "phone": "(07) 4614 5333",
   "address_line1": "",
-  "address_line2": "Rob Street",
+  "address_line2": "19 Rob Street",
   "address_line3": "Newtown",
   "postcode": "4350",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.563891,
   "longitude": 151.92501,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "clifford-park-special-school",
   "reports": [
     {
       "source_url": "https://cliffordparkspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "eed4cfeac5503f44e2df4b0af0c136e99d4d3e79543a0ca9806f43c1a3973c8e",
-      "fetched_at": "2026-11-25T05:40:37.520821+00:00",
+      "fetched_at": "2026-12-27T13:42:49.210892+00:00",
       "centre_code": "3087",
       "school_name": "Clifford Park Special School",
       "year": 2023,
@@ -200,8 +200,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -284,7 +284,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -531,7 +531,7 @@
     {
       "source_url": "https://cliffordparkspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b9402dcffc47c0f6dd14ab241d994eb6085ba150bdd06b4feb22ae4e8af7a006",
-      "fetched_at": "2026-11-25T05:40:39.880042+00:00",
+      "fetched_at": "2026-12-27T13:42:51.509101+00:00",
       "centre_code": "3087",
       "school_name": "Clifford Park Special School",
       "year": 2024,
@@ -788,7 +788,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.0,
@@ -1035,7 +1035,7 @@
     {
       "source_url": "https://cliffordparkspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cb97bfc3f186c067aedb07abbc9baf7bbf1f49bfefcc83d7c243d8ab323c69ce",
-      "fetched_at": "2026-11-25T05:40:41.083523+00:00",
+      "fetched_at": "2026-12-27T13:42:52.656032+00:00",
       "centre_code": "3087",
       "school_name": "Clifford Park Special School",
       "year": 2025,
@@ -1292,7 +1292,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1527,5 +1527,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 4.4,
+      "latest": 4.4
+    },
+    "items": [
+      {
+        "text": "Year 9 attendance fell from 86% in 2024 to 82% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 87.8% in 2023 to 71.4% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 89.7% in 2023 to 74% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.kipparingss.eq.edu.au",
+  "website": "https://kipparingss.eq.edu.au",
   "phone": "(07) 3897 5333",
   "address_line1": "",
-  "address_line2": "400 Elizabeth Avenue",
+  "address_line2": "370-390 Elizabeth Avenue",
   "address_line3": "Kippa-Ring",
   "postcode": "4021",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.230427,
   "longitude": 153.086468,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kippa-ring-state-school",
   "reports": [
     {
       "source_url": "https://kipparingss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e0c8db8e4b80da19b19989e1be705e4d3679749a30b7f1c0453954ed667ad8ba",
-      "fetched_at": "2026-11-25T06:16:51.168538+00:00",
+      "fetched_at": "2026-12-27T14:16:41.806225+00:00",
       "centre_code": "616",
       "school_name": "Kippa-Ring State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.3,
             89.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://kipparingss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e7379ace8ca71068920f7cbb2c4defff3c9a7b5896e0bf38b12454b7186568d3",
-      "fetched_at": "2026-11-25T06:16:53.216609+00:00",
+      "fetched_at": "2026-12-27T14:16:43.835994+00:00",
       "centre_code": "616",
       "school_name": "Kippa-Ring State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://kipparingss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a23c043b38f87ae87f6275c120e947a7813b96e5250844a79676bdd4372557a8",
-      "fetched_at": "2026-11-25T06:16:53.982948+00:00",
+      "fetched_at": "2026-12-27T14:16:44.585671+00:00",
       "centre_code": "616",
       "school_name": "Kippa-Ring State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.3,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.5,
+      "latest": 11.6
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 86% in 2023 to 84% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 2 attendance fell from 86% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 78.6% in 2023 to 33.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 75% in 2023 to 33.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

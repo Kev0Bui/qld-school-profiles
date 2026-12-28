@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.ayrss.eq.edu.au",
+  "website": "https://ayrss.eq.edu.au",
   "phone": "(07) 4790 3333",
   "address_line1": "",
   "address_line2": "141 Graham Street",
@@ -19,15 +19,15 @@
   "latitude": -19.579099,
   "longitude": 147.400553,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ayr-state-school",
   "reports": [
     {
       "source_url": "https://ayrss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b685482e17c9ccf89dc8e1ed116d0f42af5c9d6f306f023a8b3cb53215d82af6",
-      "fetched_at": "2026-11-25T05:19:15.005633+00:00",
+      "fetched_at": "2026-12-27T13:22:45.015924+00:00",
       "centre_code": "451",
       "school_name": "Ayr State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://ayrss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "219aac310f565faeae2574cc61e8064704f3b0e94390e72f5af04de689f3e8b5",
-      "fetched_at": "2026-11-25T05:19:17.218441+00:00",
+      "fetched_at": "2026-12-27T13:22:47.170043+00:00",
       "centre_code": "451",
       "school_name": "Ayr State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://ayrss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ce18ae8defa4dd9faf2c6f5a149da00b0ea821c5786d3acf1574a24a6d31ec4a",
-      "fetched_at": "2026-11-25T05:19:18.080565+00:00",
+      "fetched_at": "2026-12-27T13:22:48.025715+00:00",
       "centre_code": "451",
       "school_name": "Ayr State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1944,5 +1944,75 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 12.2,
+      "latest": 9.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 85% in 2023 to 78% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (95% to 62.5%) and rose among staff (78.6% to 87.5%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d rose among staff (69.2% to 88.2%) and fell among students (94.7% to 86.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 14%, from 73 students in 2023 to 63 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 23 students in 2023 to 18 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

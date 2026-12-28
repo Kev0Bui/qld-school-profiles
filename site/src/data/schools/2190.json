@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.mountaincreekshs.eq.edu.au",
+  "website": "https://mountaincreekshs.eq.edu.au",
   "phone": "(07) 5457 8333",
   "address_line1": "",
-  "address_line2": "Lady Musgrave Drive",
+  "address_line2": "100 Lady Musgrave Drive",
   "address_line3": "Mountain Creek",
   "postcode": "4557",
   "region": "North Coast",
@@ -19,15 +19,15 @@
   "latitude": -26.688102,
   "longitude": 153.102947,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mountain-creek-state-high-school",
   "reports": [
     {
       "source_url": "https://mountaincreekshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "15b97efdee07b40ef8e5b1c3f85da5f557c44ec2005ec72f044fb0051687eba2",
-      "fetched_at": "2026-11-25T06:35:11.335729+00:00",
+      "fetched_at": "2026-12-27T14:33:42.046681+00:00",
       "centre_code": "2190",
       "school_name": "Mountain Creek State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.9,
             85.1,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.1,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://mountaincreekshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "39ecefa2c7670b09877a099d05d1ccc45a1c0263dd9cd694af39b59b39a3e1c8",
-      "fetched_at": "2026-11-25T06:35:13.615324+00:00",
+      "fetched_at": "2026-12-27T14:33:44.299123+00:00",
       "centre_code": "2190",
       "school_name": "Mountain Creek State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://mountaincreekshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b1a3fee3ace4ac479610e2e773a37617bf0785237a00ea44c36e68342664fbe0",
-      "fetched_at": "2026-11-25T06:35:14.800924+00:00",
+      "fetched_at": "2026-12-27T14:33:45.454893+00:00",
       "centre_code": "2190",
       "school_name": "Mountain Creek State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.8,
@@ -1905,5 +1905,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.4,
+      "latest": 13.3
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 46.2% in 2023 to 62.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d rose from 50.2% in 2023 to 64.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.goovigenss.eq.edu.au",
+  "website": "https://goovigenss.eq.edu.au",
   "phone": "(07) 4996 5191",
   "address_line1": "",
   "address_line2": "Rannes Road",
@@ -19,15 +19,15 @@
   "latitude": -24.143232,
   "longitude": 150.286434,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "goovigen-state-school",
   "reports": [
     {
       "source_url": "https://goovigenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "a1b9d1a99f80b31be9d1b6cbab512381849847276c75effa1d243e251d6bdb49",
-      "fetched_at": "2026-11-25T06:00:51.778951+00:00",
+      "fetched_at": "2026-12-27T14:01:43.667552+00:00",
       "centre_code": "1839",
       "school_name": "Goovigen State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             66.7,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://goovigenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "53342903e348823e0a1edfab0cc373c60197f2f89506adef5126e97365437ade",
-      "fetched_at": "2026-11-25T06:00:53.817039+00:00",
+      "fetched_at": "2026-12-27T14:01:45.780103+00:00",
       "centre_code": "1839",
       "school_name": "Goovigen State School",
       "year": 2024,
@@ -832,7 +832,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1079,7 +1079,7 @@
     {
       "source_url": "https://goovigenss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "bc22e519aae476144f393079adfd189db200641604df8eddcb4c779786b5d078",
-      "fetched_at": "2026-11-25T06:00:54.513963+00:00",
+      "fetched_at": "2026-12-27T14:01:46.482713+00:00",
       "centre_code": "1839",
       "school_name": "Goovigen State School",
       "year": 2025,
@@ -1358,7 +1358,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1593,5 +1593,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cTeachers at this school treat students fairly\u201d fell from 100% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 100% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell from 13 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 13 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

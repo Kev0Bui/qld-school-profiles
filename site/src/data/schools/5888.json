@@ -1,6 +1,6 @@
 {
   "centre_code": "5888",
-  "name": "Mackay Christian College (Quarry St, North Mackay)",
+  "name": "Mackay Christian College (Quarry St - North Mackay)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -8,8 +8,8 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.mccmky.qld.edu.au",
-  "phone": "(07) 4942 3377",
+  "website": "https://mccmky.qld.edu.au",
+  "phone": "(07) 4963 1100",
   "address_line1": "",
   "address_line2": "9 Quarry Street",
   "address_line3": "North Mackay",
@@ -19,9 +19,169 @@
   "latitude": -21.115089,
   "longitude": 149.182439,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mackay-christian-college-quarry-st-north-mackay",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      830,
+      842,
+      878,
+      891,
+      870
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          70,
+          68,
+          67,
+          77,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          56,
+          67,
+          70,
+          63,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          59,
+          56,
+          70,
+          69,
+          63
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          59,
+          61,
+          57,
+          73,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          60,
+          57,
+          72,
+          56,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          68,
+          66,
+          67,
+          79,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          65,
+          72,
+          69,
+          71,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          71,
+          78,
+          84,
+          87,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          77,
+          75,
+          74,
+          81,
+          75
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          67,
+          72,
+          69,
+          65,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          69,
+          66,
+          74,
+          71,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          55,
+          60,
+          54,
+          56,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          54,
+          44,
+          51,
+          43,
+          53
+        ]
+      }
+    ],
+    "other_campuses": [
+      "North Mackay"
+    ],
+    "distance_education": false
+  }
 }

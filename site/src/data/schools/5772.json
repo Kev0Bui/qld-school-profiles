@@ -19,9 +19,178 @@
   "latitude": -16.878273,
   "longitude": 145.689758,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "peace-lutheran-college-kamerunga",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 22%, from 585 students in 2024 to 459 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      623,
+      626,
+      585,
+      523,
+      459
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          33,
+          30,
+          40,
+          28,
+          30
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          37,
+          36,
+          30,
+          35,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          40,
+          38,
+          36,
+          34,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          39,
+          40,
+          40,
+          32,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          34,
+          40,
+          34,
+          41,
+          29
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          48,
+          44,
+          34,
+          29,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          52,
+          49,
+          41,
+          37,
+          31
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          59,
+          63,
+          48,
+          39,
+          33
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          48,
+          56,
+          65,
+          46,
+          40
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          72,
+          43,
+          54,
+          53,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          63,
+          72,
+          40,
+          51,
+          46
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          57,
+          62,
+          63,
+          38,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          41,
+          53,
+          60,
+          60,
+          34
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

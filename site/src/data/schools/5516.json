@@ -1,6 +1,6 @@
 {
   "centre_code": "5516",
-  "name": "Toowoomba Grammar School (East Toowoomba)",
+  "name": "Toowoomba Grammar School (Margaret St - East Toowoomba)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -19,9 +19,167 @@
   "latitude": -27.563197,
   "longitude": 151.969194,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "toowoomba-grammar-school-east-toowoomba",
-  "reports": []
+  "slug": "toowoomba-grammar-school-margaret-st-east-toowoomba",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1199,
+      1195,
+      1138,
+      1130,
+      1088
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          27,
+          23,
+          20,
+          33,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          31,
+          28,
+          22,
+          19,
+          33
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          25,
+          35,
+          30,
+          28,
+          24
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          44,
+          25,
+          38,
+          31,
+          33
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          36,
+          49,
+          27,
+          38,
+          34
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          60,
+          50,
+          58,
+          36,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          72,
+          62,
+          62,
+          57,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          129,
+          148,
+          121,
+          127,
+          139
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          154,
+          131,
+          148,
+          118,
+          121
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          150,
+          167,
+          148,
+          157,
+          118
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          146,
+          161,
+          152,
+          164,
+          157
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          175,
+          151,
+          169,
+          156,
+          163
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          150,
+          165,
+          143,
+          166,
+          156
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

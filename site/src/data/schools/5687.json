@@ -19,9 +19,69 @@
   "latitude": -19.3221,
   "longitude": 146.764229,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tec-nq-douglas",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      293,
+      311,
+      332,
+      349,
+      344
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 10",
+        "values": [
+          80,
+          93,
+          96,
+          96,
+          94
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          122,
+          125,
+          135,
+          145,
+          138
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          91,
+          93,
+          101,
+          108,
+          112
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Rosslea"
+    ],
+    "distance_education": false
+  }
 }

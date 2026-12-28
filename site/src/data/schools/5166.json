@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.clifton.catholic.edu.au",
-  "phone": "(07) 4697 3366",
+  "phone": "(07) 4612 4000",
   "address_line1": "",
   "address_line2": "16 Meara Place",
   "address_line3": "Clifton",
@@ -19,9 +19,118 @@
   "latitude": -27.928707,
   "longitude": 151.90427,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-francis-de-sales-school-clifton",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 52%, from 40 students in 2024 to 61 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      46,
+      47,
+      40,
+      45,
+      61
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          "<5",
+          "<5",
+          "<5",
+          6,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          5,
+          "<5",
+          "<5",
+          6,
+          8
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          8,
+          5,
+          "<5",
+          5,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          7,
+          10,
+          5,
+          5,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          9,
+          6,
+          9,
+          8,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          8,
+          11,
+          6,
+          9,
+          8
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          6,
+          8,
+          10,
+          6,
+          9
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

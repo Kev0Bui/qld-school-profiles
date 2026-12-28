@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.stlawrencess.eq.edu.au",
+  "website": "https://stlawrencess.eq.edu.au",
   "phone": "(07) 4956 9134",
   "address_line1": "",
   "address_line2": "Macartney Street",
@@ -19,15 +19,15 @@
   "latitude": -22.344932,
   "longitude": 149.529711,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-lawrence-state-school",
   "reports": [
     {
       "source_url": "https://stlawrencess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2b41ec272e5145fdaff1a549907631820b544ea9830ed868d9925b62cdf860c1",
-      "fetched_at": "2026-11-25T06:58:36.259453+00:00",
+      "fetched_at": "2026-12-27T14:56:44.130483+00:00",
       "centre_code": "103",
       "school_name": "St Lawrence State School",
       "year": 2023,
@@ -279,7 +279,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -526,7 +526,7 @@
     {
       "source_url": "https://stlawrencess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "dab63f54befae2fdbb9730351df1ab577d589c1fe27f97a805de946fc58943bd",
-      "fetched_at": "2026-11-25T06:58:38.328857+00:00",
+      "fetched_at": "2026-12-27T14:56:46.892190+00:00",
       "centre_code": "103",
       "school_name": "St Lawrence State School",
       "year": 2024,
@@ -778,7 +778,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1025,7 +1025,7 @@
     {
       "source_url": "https://stlawrencess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "04ec9f86f2ea9f623aecfa3ed3cec71e9ba4e74867ddac3a1a6e0c7d192abb70",
-      "fetched_at": "2026-11-25T06:58:39.218976+00:00",
+      "fetched_at": "2026-12-27T14:56:47.997669+00:00",
       "centre_code": "103",
       "school_name": "St Lawrence State School",
       "year": 2025,
@@ -1413,7 +1413,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1648,5 +1648,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 100% in 2023 to 50% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 100% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell from 11 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 12 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

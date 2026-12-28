@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.gympieeastss.eq.edu.au",
+  "website": "https://gympieeastss.eq.edu.au",
   "phone": "(07) 5487 7111",
   "address_line1": "",
   "address_line2": "219 Cedar Pocket Road",
@@ -19,15 +19,15 @@
   "latitude": -26.179851,
   "longitude": 152.73272,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gympie-east-state-school",
   "reports": [
     {
       "source_url": "https://gympieeastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5bfc39ddf594df3acb22793847d4748a2b61de3dfbf2ccd7ea7176effdc12590",
-      "fetched_at": "2026-11-25T06:03:03.885160+00:00",
+      "fetched_at": "2026-12-27T14:03:55.789019+00:00",
       "centre_code": "482",
       "school_name": "Gympie East State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.6,
             97.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://gympieeastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "87a52aa45bb5dd07f08d99ab1ae9f79f0c8af190f18d1036e12a932024a314c6",
-      "fetched_at": "2026-11-25T06:03:05.934611+00:00",
+      "fetched_at": "2026-12-27T14:03:57.800973+00:00",
       "centre_code": "482",
       "school_name": "Gympie East State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://gympieeastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "552661cf72ac42d076737a6aea2e0bee1a780c1704d062a3a43c1a26aad59518",
-      "fetched_at": "2026-11-25T06:03:06.806904+00:00",
+      "fetched_at": "2026-12-27T14:03:58.670819+00:00",
       "centre_code": "482",
       "school_name": "Gympie East State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1944,5 +1944,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 14.4,
+      "latest": 12.9
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 89% in 2023 to 91% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 3 attendance fell from 93% in 2024 to 89% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (69.6% to 100%) and students (64% to 73.1%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 92.2% in 2023 to 72.5% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 202 students in 2023 to 181 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

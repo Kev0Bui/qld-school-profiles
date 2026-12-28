@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.pimpamassc.eq.edu.au",
+  "website": "https://pimpamassc.eq.edu.au",
   "phone": "(07) 5540 9333",
   "address_line1": "",
-  "address_line2": "Dixon Drive",
+  "address_line2": "142 Dixon Drive",
   "address_line3": "Pimpama",
   "postcode": "4209",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.834462,
   "longitude": 153.318457,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "pimpama-state-secondary-college",
   "reports": [
     {
       "source_url": "https://pimpamassc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e39a0f8b2a16693c7e56276709bc169073afa584d7e3541adf6cc2318da8ec5b",
-      "fetched_at": "2026-11-25T06:46:22.217906+00:00",
+      "fetched_at": "2026-12-27T14:43:51.045166+00:00",
       "centre_code": "8044",
       "school_name": "Pimpama State Secondary College",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.8,
             91.2,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.8,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://pimpamassc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2801a12bbcb944f6b8d75bf36a4cd2a76f926976d8f7a3888f5f1efa9f830242",
-      "fetched_at": "2026-11-25T06:46:24.581290+00:00",
+      "fetched_at": "2026-12-27T14:43:53.360531+00:00",
       "centre_code": "8044",
       "school_name": "Pimpama State Secondary College",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://pimpamassc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e9ced35192ace248e27f9c2ef13f56c8cb21956210973d048eeb0d24997bbba2",
-      "fetched_at": "2026-11-25T06:46:25.800153+00:00",
+      "fetched_at": "2026-12-27T14:43:54.553564+00:00",
       "centre_code": "8044",
       "school_name": "Pimpama State Secondary College",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.5,
@@ -1905,5 +1905,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.7,
+      "latest": 12.0
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 72.5% in 2023 to 83.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 67.9% in 2023 to 57.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 17%, from 1,479 students in 2023 to 1,227 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

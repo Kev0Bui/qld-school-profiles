@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.glenmoreshs.eq.edu.au",
+  "website": "https://glenmoreshs.eq.edu.au",
   "phone": "(07) 4923 0333",
   "address_line1": "",
-  "address_line2": "Cnr Bruce Highway & Farm Street",
+  "address_line2": "261-299 Farm Street",
   "address_line3": "Kawana",
   "postcode": "4701",
   "region": "Central Queensland",
@@ -19,15 +19,15 @@
   "latitude": -23.336348,
   "longitude": 150.51673,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "glenmore-state-high-school",
   "reports": [
     {
       "source_url": "https://glenmoreshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "be3b53540bf3234be9dc3c23f6fe8c9dfd624cbae989f9368bdc73664ddd7fde",
-      "fetched_at": "2026-11-25T05:59:02.724821+00:00",
+      "fetched_at": "2026-12-27T13:59:52.119439+00:00",
       "centre_code": "2028",
       "school_name": "Glenmore State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.6,
             74.7,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://glenmoreshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "86ef3b16de6783bd948833c521fb24d3ebf6eb34d8f7a801a543c59b51fa6776",
-      "fetched_at": "2026-11-25T05:59:05.086803+00:00",
+      "fetched_at": "2026-12-27T13:59:54.381715+00:00",
       "centre_code": "2028",
       "school_name": "Glenmore State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.9,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://glenmoreshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "903b6c297f67b845a180958b870c541bbacc4cd0b524af176a7ff886900fb80a",
-      "fetched_at": "2026-11-25T05:59:06.361330+00:00",
+      "fetched_at": "2026-12-27T13:59:55.546533+00:00",
       "centre_code": "2028",
       "school_name": "Glenmore State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.5,
@@ -1905,5 +1905,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.2,
+      "latest": 12.7
+    },
+    "items": [
+      {
+        "text": "Year 11 attendance fell from 78% in 2024 to 74% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 71.4% in 2023 to 47.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (77.3% to 57.9%) and parents (74% to 69%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

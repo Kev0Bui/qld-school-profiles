@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.herbertonss.eq.edu.au",
+  "website": "https://herbertonss.eq.edu.au",
   "phone": "(07) 4096 1333",
   "address_line1": "",
-  "address_line2": "Elwyn Phillips Memorial Drive",
+  "address_line2": "23 Elwyn Phillips Memorial Drive",
   "address_line3": "Moomin",
   "postcode": "4887",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -17.372335,
   "longitude": 145.379085,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "herberton-state-school",
   "reports": [
     {
       "source_url": "https://herbertonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "4f98eaaa96270dbc31a32e51a4c19c0550868436f97ef8ad9553bfc8ef95ed13",
-      "fetched_at": "2026-11-25T06:05:50.858560+00:00",
+      "fetched_at": "2026-12-27T14:06:34.906173+00:00",
       "centre_code": "254",
       "school_name": "Herberton State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.7,
             96.0,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://herbertonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b6bb97aa5d77881d2485d74ad55ef1c5de014839c3dde8d063063379eb05dbc4",
-      "fetched_at": "2026-11-25T06:05:53.072758+00:00",
+      "fetched_at": "2026-12-27T14:06:36.939951+00:00",
       "centre_code": "254",
       "school_name": "Herberton State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://herbertonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e547506e6929f764924a85cbf3d126f84aedb400dfb655c513c3878002e3f996",
-      "fetched_at": "2026-11-25T06:05:53.950687+00:00",
+      "fetched_at": "2026-12-27T14:06:37.757657+00:00",
       "centre_code": "254",
       "school_name": "Herberton State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2252,5 +2252,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 12.3,
+      "latest": 9.6
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 86% in 2024 to 81% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (100% to 77.8%) and rose among parents (92.6% to 100%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d fell from 88.2% in 2023 to 71.4% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 24 students in 2023 to 18 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

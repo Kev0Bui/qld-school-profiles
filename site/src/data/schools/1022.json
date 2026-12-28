@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.daintreess.eq.edu.au",
-  "phone": "(07) 4098 6135",
+  "website": "https://daintreess.eq.edu.au",
+  "phone": "(07) 4098 6444",
   "address_line1": "",
-  "address_line2": "Osborne Street",
+  "address_line2": "2-4 Power Street",
   "address_line3": "Daintree",
   "postcode": "4873",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -16.249366,
   "longitude": 145.320257,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "daintree-state-school",
   "reports": [
     {
       "source_url": "https://daintreess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9a850d8e0773a65022822c8525ce680720be934e116c06045235a2750d514ee8",
-      "fetched_at": "2026-11-25T05:46:22.321203+00:00",
+      "fetched_at": "2026-12-27T13:48:09.490341+00:00",
       "centre_code": "1022",
       "school_name": "Daintree State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             null,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://daintreess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "66e88ac730d390cecbfed0f0897764aab0ce4112899c3343f1cec9e73f6e2e4e",
-      "fetched_at": "2026-11-25T05:46:24.548029+00:00",
+      "fetched_at": "2026-12-27T13:48:11.558531+00:00",
       "centre_code": "1022",
       "school_name": "Daintree State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://daintreess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "91538297fde7a13d485abb904a5257d0cc2aee6dcfc94905a3f6e1b203b6aa34",
-      "fetched_at": "2026-11-25T05:46:25.423454+00:00",
+      "fetched_at": "2026-12-27T13:48:12.392923+00:00",
       "centre_code": "1022",
       "school_name": "Daintree State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1920,5 +1920,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d fell from 100% in 2023 to 85.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 20%, from 15 students in 2023 to 12 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

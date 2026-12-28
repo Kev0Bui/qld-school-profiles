@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.airvilless.eq.edu.au",
+  "website": "https://airvilless.eq.edu.au",
   "phone": "(07) 4790 7333",
   "address_line1": "",
-  "address_line2": "Old Clare Road",
+  "address_line2": "920 Old Clare Road",
   "address_line3": "Airville",
   "postcode": "4807",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -19.65519,
   "longitude": 147.347629,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "airville-state-school",
   "reports": [
     {
       "source_url": "https://airvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "70ebeeb53287987a819f00d6d3903dbf5fd32742b653ec4b0efcca2a5138b7fa",
-      "fetched_at": "2026-11-25T05:14:58.423931+00:00",
+      "fetched_at": "2026-12-27T13:18:28.907787+00:00",
       "centre_code": "598",
       "school_name": "Airville State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             null,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://airvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "902965920a9267eb161982f60e2f3c5f0d342d8dca6936f294fd268ceeeef90f",
-      "fetched_at": "2026-11-25T05:15:00.523996+00:00",
+      "fetched_at": "2026-12-27T13:18:31.013273+00:00",
       "centre_code": "598",
       "school_name": "Airville State School",
       "year": 2024,
@@ -562,10 +562,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 1', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 54 Ayr 4807",
         "phone": "(07) 4790 7333",
@@ -691,6 +689,14 @@
             7,
             14,
             3
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            1
           ]
         }
       ],
@@ -943,7 +949,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1190,7 +1196,7 @@
     {
       "source_url": "https://airvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "634eca06e274cf196a90272b7530e36b638fbde7f1e4012a3b3d43305b06515f",
-      "fetched_at": "2026-11-25T05:15:01.268615+00:00",
+      "fetched_at": "2026-12-27T13:18:31.744091+00:00",
       "centre_code": "598",
       "school_name": "Airville State School",
       "year": 2025,
@@ -1199,10 +1205,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 1', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "MS 54 Ayr 4807",
         "phone": "(07) 4790 7333",
@@ -1328,6 +1332,14 @@
             14,
             3,
             17
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            1,
+            null
           ]
         }
       ],
@@ -1580,7 +1592,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1815,5 +1827,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment rose from 10 students in 2023 to 17 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 14 students in 2023 to 17 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

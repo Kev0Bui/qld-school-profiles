@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.eumundiss.eq.edu.au",
+  "website": "https://eumundiss.eq.edu.au",
   "phone": "(07) 5472 6333",
   "address_line1": "",
   "address_line2": "22 Caplick Way",
@@ -19,15 +19,15 @@
   "latitude": -26.473072,
   "longitude": 152.952188,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "eumundi-state-school",
   "reports": [
     {
       "source_url": "https://eumundiss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8ccb5a4721daefbdb47b8b301d72d4f60c44ba2daf974b0730024539a7931be8",
-      "fetched_at": "2026-11-25T05:52:42.932458+00:00",
+      "fetched_at": "2026-12-27T13:53:55.586753+00:00",
       "centre_code": "698",
       "school_name": "Eumundi State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.0,
             94.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.1,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://eumundiss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0328eb88c970c409834799c6e493d400bb61473cc337a2f2a13281c1aabe41da",
-      "fetched_at": "2026-11-25T05:52:44.948775+00:00",
+      "fetched_at": "2026-12-27T13:53:57.543045+00:00",
       "centre_code": "698",
       "school_name": "Eumundi State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://eumundiss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "63c5d3238acee2fdf04fa1a06f1439116c51918f1807f6b8df5df765c73d8049",
-      "fetched_at": "2026-11-25T05:52:45.657172+00:00",
+      "fetched_at": "2026-12-27T13:53:58.224351+00:00",
       "centre_code": "698",
       "school_name": "Eumundi State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.5,
+      "latest": 14.7
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 98.1% in 2023 to 79.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 92.3% in 2023 to 75% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 652 students in 2023 to 572 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

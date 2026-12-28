@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.ipsweastss.eq.edu.au",
+  "website": "https://ipsweastss.eq.edu.au",
   "phone": "(07) 3432 6333",
   "address_line1": "",
-  "address_line2": "Jacaranda Street",
+  "address_line2": "18 Jacaranda Street",
   "address_line3": "East Ipswich",
   "postcode": "4305",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.606886,
   "longitude": 152.776929,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ipswich-east-state-school",
   "reports": [
     {
       "source_url": "https://ipsweastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "750dd92b6f4a71062b1b273ecd1bf27b25a2e628238e8279841d6cc80d0860a9",
-      "fetched_at": "2026-11-25T06:09:56.763597+00:00",
+      "fetched_at": "2026-12-27T14:10:30.711700+00:00",
       "centre_code": "575",
       "school_name": "Ipswich East State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.4,
             84.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://ipsweastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bc7b1ac16995af0e9308b76705eebac206883de874645107ad12d051033583b8",
-      "fetched_at": "2026-11-25T06:09:58.736400+00:00",
+      "fetched_at": "2026-12-27T14:10:32.780736+00:00",
       "centre_code": "575",
       "school_name": "Ipswich East State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://ipsweastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "52caebd5407e6ce457a94dbef2d620cb9fb7facff4fb87bfdda40dd5920aac6d",
-      "fetched_at": "2026-11-25T06:09:59.589165+00:00",
+      "fetched_at": "2026-12-27T14:10:33.580601+00:00",
       "centre_code": "575",
       "school_name": "Ipswich East State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.8,
@@ -1944,5 +1944,59 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 9.3,
+      "latest": 12.7
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (61.3% to 27.7%), parents (76.5% to 55.2%) and staff (62.8% to 56.1%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (71.9% to 40%) and parents (91.4% to 82.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 19 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

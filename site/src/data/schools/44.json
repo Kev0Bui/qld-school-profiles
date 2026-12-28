@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.gladstonecentralss.eq.edu.au",
+  "website": "https://gladstonecentralss.eq.edu.au",
   "phone": "(07) 4979 7222",
   "address_line1": "",
   "address_line2": "74 Auckland Street",
@@ -19,15 +19,15 @@
   "latitude": -23.841864,
   "longitude": 151.257639,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gladstone-central-state-school",
   "reports": [
     {
       "source_url": "https://gladstonecentralss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ebca577e3848642067c43026b1c0725eaff8a49f5fa1888cb769d55deabc7051",
-      "fetched_at": "2026-11-25T05:57:58.489957+00:00",
+      "fetched_at": "2026-12-27T13:58:52.323264+00:00",
       "centre_code": "44",
       "school_name": "Gladstone Central State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.7,
             95.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.2,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://gladstonecentralss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c240bb6d56402b327e95c6d0d13ffe81777a02438b6f3ee3d42fa5170f41f9b0",
-      "fetched_at": "2026-11-25T05:58:00.694865+00:00",
+      "fetched_at": "2026-12-27T13:58:54.440256+00:00",
       "centre_code": "44",
       "school_name": "Gladstone Central State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://gladstonecentralss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "785059f70b56574eeb0b911438a2fa241bbfebe7e37cdfd749e421446297f829",
-      "fetched_at": "2026-11-25T05:58:01.546102+00:00",
+      "fetched_at": "2026-12-27T13:58:55.281522+00:00",
       "centre_code": "44",
       "school_name": "Gladstone Central State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.0,
+      "latest": 15.2
+    },
+    "items": [
+      {
+        "text": "Year 1 attendance fell from 90% in 2024 to 87% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 57.1% in 2023 to 88.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d rose from 71.4% in 2023 to 92.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 26 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

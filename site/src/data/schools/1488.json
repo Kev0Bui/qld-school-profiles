@@ -5,29 +5,29 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.russellislandss.eq.edu.au",
+  "website": "https://russellislandss.eq.edu.au",
   "phone": "(07) 3400 9333",
   "address_line1": "",
   "address_line2": "38-64 High Street",
   "address_line3": "Russell Island",
   "postcode": "4184",
-  "region": "South East",
+  "region": "Metropolitan South",
   "local_government_area": "Redland (C)",
   "latitude": -27.651519,
   "longitude": 153.38132,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "russell-island-state-school",
   "reports": [
     {
       "source_url": "https://russellislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0060799cae3dfb175361d7f0b6bd889c2058554b0d55629c0db8faf77eee6472",
-      "fetched_at": "2026-11-25T06:54:24.852862+00:00",
+      "fetched_at": "2026-12-27T14:51:54.954757+00:00",
       "centre_code": "1488",
       "school_name": "Russell Island State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.5,
             79.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://russellislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "19f20061e73efba75e77129991873212bc8b8114c1c00d5890c199fa13fc8aed",
-      "fetched_at": "2026-11-25T06:54:26.950214+00:00",
+      "fetched_at": "2026-12-27T14:51:57.683999+00:00",
       "centre_code": "1488",
       "school_name": "Russell Island State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://russellislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "bf1c5e72d279c17d4c5a0b3b458faddf1a0751c836be1acf568861ae3a68bc45",
-      "fetched_at": "2026-11-25T06:54:27.854490+00:00",
+      "fetched_at": "2026-12-27T14:51:58.524217+00:00",
       "centre_code": "1488",
       "school_name": "Russell Island State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 12.5,
+      "latest": 12.6
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 80% in 2023 to 83% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 1 attendance fell from 87% in 2024 to 79% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child likes being at this school\u201d fell from 93.8% in 2023 to 80.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 93.1% in 2023 to 80.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 23 students in 2023 to 26 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

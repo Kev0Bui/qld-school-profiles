@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.quinalowss.eq.edu.au",
+  "website": "https://quinalowss.eq.edu.au",
   "phone": "(07) 4692 9333",
   "address_line1": "",
-  "address_line2": "Progress Street",
+  "address_line2": "7 Progress Street",
   "address_line3": "Quinalow",
   "postcode": "4403",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.107658,
   "longitude": 151.622205,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "quinalow-prep-10-state-school",
   "reports": [
     {
       "source_url": "https://quinalowss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "47e0d2c7ab09dbb176b3e7d1252e3ed7689feabf47e4749ab6e22782efc5ca58",
-      "fetched_at": "2026-11-25T06:49:14.637282+00:00",
+      "fetched_at": "2026-12-27T14:46:23.605843+00:00",
       "centre_code": "958",
       "school_name": "Quinalow Prep-10 State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.5,
             90.9,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://quinalowss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "cbc4acc5f340d372c04cc377376d5a97425bbff2d72e61905d7a26333f4a95f2",
-      "fetched_at": "2026-11-25T06:49:16.871110+00:00",
+      "fetched_at": "2026-12-27T14:46:25.708345+00:00",
       "centre_code": "958",
       "school_name": "Quinalow Prep-10 State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://quinalowss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f3fc17a9b308bde137379bbcb2ccbf1f16a5cc528ed3c9da38f0103f5ee9972f",
-      "fetched_at": "2026-11-25T06:49:17.758685+00:00",
+      "fetched_at": "2026-12-27T14:46:26.532306+00:00",
       "centre_code": "958",
       "school_name": "Quinalow Prep-10 State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2244,5 +2244,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 6.0,
+      "latest": 7.6
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 91% in 2023 to 89% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d rose from 82.4% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d rose from 73.7% in 2023 to 91.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 38%, from 66 students in 2023 to 91 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 8 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

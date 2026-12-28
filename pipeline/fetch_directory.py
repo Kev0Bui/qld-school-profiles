@@ -10,6 +10,10 @@ Design notes:
   read tabular resources through the datastore API instead. Provenance still
   records the underlying CSV resource URL so viewers can download it manually.
 
+- The main directory file is years old, so schools come from the Queensland Schools
+  Directory instead. See ``schools_directory.py``. The main file is only used if that
+  website can't be read and there is no earlier run to fall back on.
+
 Outputs:
 - data/directory.json     — one record per school, normalised field names
 - data/sources.json       — provenance for every CKAN resource used
@@ -29,10 +33,35 @@ from typing import Any
 
 from pipeline.config import CKAN_BASE, DATA_DIR, DIRECTORY_DATASETS
 from pipeline.http_client import PoliteClient
+from pipeline.schools_directory import fetch_schools, is_queensland_school
 
 log = logging.getLogger("pipeline.fetch_directory")
 
 DATASTORE_PAGE_SIZE = 1000
+
+# The Schools Directory leaves "www." off every address. State school sites work without
+# it, but 163 of the 541 non-state ones didn't when checked on 28 December 2026. These
+# five were the only ones that worked without it and not with it.
+NO_WWW = {
+    "chanelcollege.qld.edu.au",
+    "cmcmrok.catholic.edu.au",
+    "kingsley.qld.edu.au",
+    "mccmky.qld.edu.au",
+    "townsville.flexi.edu.au",
+}
+
+PRIMARY_DATASET = "state-and-non-state-school-details"
+# Listed on the portal as a link inside PRIMARY_DATASET, so it has no dataset id.
+# State and non-state schools are separate downloads, so each has its own read date.
+SCHOOLS_DIRECTORY = {
+    "state": "queensland-schools-directory",
+    "non-state": "queensland-schools-directory-non-state",
+}
+SCHOOLS_DIRECTORY_URL = "https://schoolsdirectory.eq.edu.au"
+
+# More schools than this leaving the Schools Directory at once means a bad download,
+# not closures.
+MAX_CLOSURES = 20
 
 
 @dataclass(slots=True)
@@ -106,12 +135,14 @@ def _float_or_none(v: Any) -> float | None:
         return None
 
 
-def _normalise_website(raw: str) -> str | None:
+def _normalise_website(raw: str, *, add_www: bool = False) -> str | None:
     s = _str(raw).lower()
     if not s:
         return None
     if s.startswith(("http://", "https://")):
         return s
+    if add_www and not s.startswith("www.") and s.split("/")[0] not in NO_WWW:
+        s = f"www.{s}"
     return f"https://{s}"
 
 
@@ -153,11 +184,18 @@ def _year_rank(year: str) -> int | None:
     return None
 
 
-def _classify_phase(low: str, high: str, centre_type: str) -> str:
-    """primary | secondary | p-12 | special | combined."""
+def _classify_phase(low: str, high: str, centre_type: str, school_type: str = "") -> str:
+    """primary | secondary | p-12 | special | combined.
+
+    ``school_type`` is the Department's own label, where the source has one. It beats
+    the year levels, which mislead for a school still opening one year at a time, or a
+    high school that hosts an early childhood program.
+    """
     ct = centre_type.lower()
-    if "special" in ct or "specific purpose" in ct:
+    if "special" in ct or "specific purpose" in ct or school_type == "Special school":
         return "special"
+    if school_type in ("Primary school", "Secondary school"):
+        return school_type.removesuffix(" school").lower()
     lo = _year_rank(low)
     hi = _year_rank(high)
     if lo is None or hi is None:
@@ -244,7 +282,7 @@ def normalise_record(
     resource_id: str,
 ) -> DirectoryRecord | None:
     """Map one CKAN row to the site's directory schema. Returns None for blank rows."""
-    centre_code = _str(row.get("Centre Code"))
+    centre_code = _str(row.get("Centre Code")).lstrip("0")
     name = _str(row.get("Centre Name"))
     if not centre_code or not name:
         return None
@@ -253,18 +291,19 @@ def normalise_record(
     non_state_sector = _str(row.get("Non-State Sector"))
     low = _str(row.get("Official Low Year Level"))
     high = _str(row.get("Official High Year Level"))
+    sector = _classify_sector(centre_type, non_state_sector)
 
     return DirectoryRecord(
         centre_code=centre_code,
         name=unicodedata.normalize("NFC", name),
-        sector=_classify_sector(centre_type, non_state_sector),
+        sector=sector,
         sector_raw=non_state_sector or centre_type,
         centre_type=centre_type,
         status=status,
         low_year=low,
         high_year=high,
-        school_phase=_classify_phase(low, high, centre_type),
-        website=_normalise_website(_str(row.get("Internet Site"))),
+        school_phase=_classify_phase(low, high, centre_type, _str(row.get("School Type"))),
+        website=_normalise_website(_str(row.get("Internet Site")), add_www=sector != "state"),
         phone=_str(row.get("Phone Number")) or None,
         address_line1=_str(row.get("Actual Address Line 1")),
         address_line2=_str(row.get("Actual Address Line 2")),
@@ -280,14 +319,80 @@ def normalise_record(
     )
 
 
+def refresh_schools(
+    client: PoliteClient,
+    package: dict[str, Any],
+    directory: list[dict[str, Any]],
+    previous: list[dict[str, Any]],
+    group: str,
+) -> tuple[list[dict[str, Any]], ResourceRef | None]:
+    """Replace one group's schools ("state" or "non-state") with the Department's current ones.
+
+    Returns the new directory and its source. If the Schools Directory can't be read,
+    the group's schools stay as the last run left them and the source is None.
+    """
+
+    def in_group(school: dict[str, Any]) -> bool:
+        return (school["sector"] == "state") == (group == "state")
+
+    dataset_id = SCHOOLS_DIRECTORY[group]
+    earlier = {s["centre_code"]: s for s in (previous or directory) if in_group(s)}
+    current: dict[str, dict[str, Any]] = {}
+    ref = None
+    try:
+        link = next(
+            r for r in package["resources"] if r["url"].startswith(SCHOOLS_DIRECTORY_URL)
+        )
+        for row in fetch_schools(client, link["url"], group):
+            record = normalise_record(row, dataset_id, link["id"])
+            if record and is_queensland_school(row):
+                current[record.centre_code] = asdict(record)
+        gone = earlier.keys() - current.keys()
+        # Schools from the years-old main file are expected to be missing.
+        dropped = [c for c in gone if earlier[c]["source_dataset"] == dataset_id]
+        if not current or len(dropped) > MAX_CLOSURES:
+            raise RuntimeError(f"{len(gone)} {group} schools missing from the download")
+    except Exception as exc:  # noqa: BLE001 — keep the rest of the refresh going
+        log.warning("couldn't refresh %s schools (%r); keeping %d", group, exc, len(earlier))
+        current = earlier
+    else:
+        for code in sorted(gone):
+            log.warning("no longer listed, removing: %s %s", code, earlier[code]["name"])
+        new = len(current.keys() - earlier)
+        log.info("refreshed %d %s schools (%d new)", len(current), group, new)
+        ref = ResourceRef(
+            dataset_id=dataset_id,
+            dataset_title="Queensland Schools Directory",
+            resource_id=link["id"],
+            resource_name=link.get("name") or "",
+            url=link["url"],
+            format="CSV",
+            last_modified=None,  # the website is live and carries no date
+            created=None,
+            license_id=package.get("license_id"),
+            license_title=package.get("license_title"),
+            license_url=package.get("license_url"),
+            access_method="centre profile download",
+            row_count=len(current),
+            fetched_at=datetime.now(timezone.utc).isoformat(),
+        )
+
+    # Keep the main file's order, so a refresh only shows real changes.
+    refreshed = [current.pop(s["centre_code"], None) if in_group(s) else s for s in directory]
+    return [s for s in refreshed if s] + [current[code] for code in sorted(current)], ref
+
+
 def discover_and_download(
     client: PoliteClient,
-) -> tuple[dict[str, ResourceRef], dict[str, list[dict[str, Any]]]]:
+) -> tuple[
+    dict[str, ResourceRef], dict[str, list[dict[str, Any]]], dict[str, dict[str, Any]]
+]:
     picks: dict[str, ResourceRef] = {}
     raw: dict[str, list[dict[str, Any]]] = {}
+    packages: dict[str, dict[str, Any]] = {}
     for dataset_id in DIRECTORY_DATASETS:
         log.info("package_show: %s", dataset_id)
-        pkg = fetch_package(client, dataset_id)
+        pkg = packages[dataset_id] = fetch_package(client, dataset_id)
         latest = _pick_resource(pkg)
         if latest is None:
             log.warning("no tabular resource for dataset %s — skipping", dataset_id)
@@ -325,7 +430,7 @@ def discover_and_download(
         raw[dataset_id] = records
         picks[dataset_id] = ref
         log.info("    %d rows via datastore API", len(records))
-    return picks, raw
+    return picks, raw, packages
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -336,8 +441,30 @@ def main(argv: list[str] | None = None) -> int:
     out_dir = Path(argv[0]) if argv else DATA_DIR
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    previous: list[dict[str, Any]] = []
+    previous_sources: dict[str, Any] = {}
+    if (out_dir / "directory.json").exists():
+        previous = json.loads((out_dir / "directory.json").read_text())
+    if (out_dir / "sources.json").exists():
+        previous_sources = json.loads((out_dir / "sources.json").read_text())["datasets"]
+
+    # Normalise the main dataset into directory.json, then bring its schools up to date.
+    # The non-state XLSX is kept as raw only.
+    directory: list[dict[str, Any]] = []
     with PoliteClient() as client:
-        picks, raw = discover_and_download(client)
+        picks, raw, packages = discover_and_download(client)
+        for row in raw.get(PRIMARY_DATASET, []):
+            rec = normalise_record(row, PRIMARY_DATASET, picks[PRIMARY_DATASET].resource_id)
+            if rec is not None:
+                directory.append(asdict(rec))
+        if not directory:
+            raise RuntimeError(f"no records read from {PRIMARY_DATASET}; nothing written")
+        log.info("normalised %d directory records from %s", len(directory), PRIMARY_DATASET)
+        refs: dict[str, ResourceRef | None] = {}
+        for group, dataset_id in SCHOOLS_DIRECTORY.items():
+            directory, refs[dataset_id] = refresh_schools(
+                client, packages[PRIMARY_DATASET], directory, previous, group
+            )
 
     raw_dir = out_dir / "raw_directory"
     raw_dir.mkdir(parents=True, exist_ok=True)
@@ -345,26 +472,19 @@ def main(argv: list[str] | None = None) -> int:
         (raw_dir / f"{dataset_id}.json").write_text(json.dumps(records, indent=2))
         log.info("wrote %s", raw_dir / f"{dataset_id}.json")
 
-    # Normalise the main state-and-non-state-school-details into directory.json.
-    # (The other two datasets are kept as raw — geographic KMLs and non-state XLSX
-    # need separate handling in later milestones.)
-    primary_id = "state-and-non-state-school-details"
-    directory: list[dict[str, Any]] = []
-    if primary_id in raw and primary_id in picks:
-        resource_id = picks[primary_id].resource_id
-        for row in raw[primary_id]:
-            rec = normalise_record(row, primary_id, resource_id)
-            if rec is None:
-                continue
-            directory.append(asdict(rec))
-        log.info("normalised %d directory records from %s", len(directory), primary_id)
-
     (out_dir / "directory.json").write_text(json.dumps(directory, indent=2))
     log.info("wrote %s", out_dir / "directory.json")
 
+    datasets = {ds: asdict(ref) for ds, ref in picks.items()}
+    for dataset_id, ref in refs.items():
+        if ref:
+            datasets[dataset_id] = asdict(ref)
+        elif dataset_id in previous_sources:
+            # Schools kept from an earlier run still need their source credited.
+            datasets[dataset_id] = previous_sources[dataset_id]
     sources = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
-        "datasets": {ds: asdict(ref) for ds, ref in picks.items()},
+        "datasets": datasets,
     }
     (out_dir / "sources.json").write_text(json.dumps(sources, indent=2))
     log.info("wrote %s", out_dir / "sources.json")

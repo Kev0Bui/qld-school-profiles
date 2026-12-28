@@ -1,19 +1,18 @@
 {
   "source_url": "https://lundavrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "11c9c8becbdb5923863c679f9d508a59464472a0c02dd58df5b13df8dd59ba8f",
-  "fetched_at": "2026-11-25T06:21:22.349792+00:00",
+  "fetched_at": "2026-12-27T14:20:47.259791+00:00",
   "centre_code": "418",
   "school_name": "Lundavra State School",
   "year": 2024,
-  "census_years": [],
+  "census_years": [
+    2022,
+    2023,
+    2024
+  ],
   "parse_status": "failed",
   "parse_issues": [
-    "census_years: no year triple near Table 1",
-    "enrolments: census_years not detected; can't align columns",
-    "sda: no data rows parsed",
-    "workforce: census_years not detected; can't align columns",
-    "overall_attendance: data row not found",
-    "attendance_by_year: census_years not detected"
+    "workforce: Table 7 year-header row not found on any page"
   ],
   "contact": {
     "postal_address": "Lienassie Road MS 492 Goondiwindi 4390",

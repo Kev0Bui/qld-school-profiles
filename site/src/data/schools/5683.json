@@ -14,14 +14,112 @@
   "address_line2": "22 St Benedict's Close",
   "address_line3": "Mango Hill",
   "postcode": "4509",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.23246,
   "longitude": 153.033987,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-benedict-s-primary-school-mango-hill",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      755,
+      755,
+      762,
+      755,
+      756
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          99,
+          98,
+          101,
+          98,
+          99
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          101,
+          101,
+          102,
+          102,
+          105
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          102,
+          105,
+          102,
+          105,
+          108
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          112,
+          109,
+          107,
+          107,
+          106
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          113,
+          110,
+          116,
+          113,
+          107
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          113,
+          112,
+          115,
+          115,
+          115
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          115,
+          120,
+          119,
+          115,
+          116
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

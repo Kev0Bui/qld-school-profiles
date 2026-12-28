@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stmichael.qld.edu.au",
-  "phone": "(07) 4056 1614",
+  "phone": "(07) 4258 4100",
   "address_line1": "",
   "address_line2": "58 Mill Street",
   "address_line3": "Gordonvale",
@@ -19,9 +19,118 @@
   "latitude": -17.095512,
   "longitude": 145.787332,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-michael-s-school-gordonvale",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 11%, from 261 students in 2024 to 290 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      268,
+      261,
+      261,
+      279,
+      290
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          30,
+          41,
+          42,
+          34,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          36,
+          31,
+          42,
+          41,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          44,
+          35,
+          33,
+          47,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          36,
+          40,
+          34,
+          38,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          40,
+          35,
+          40,
+          39,
+          36
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          46,
+          39,
+          36,
+          39,
+          39
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          36,
+          40,
+          34,
+          41,
+          38
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

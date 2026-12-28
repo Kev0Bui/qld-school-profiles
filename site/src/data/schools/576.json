@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.richmondss.eq.edu.au",
+  "website": "https://richmondss.eq.edu.au",
   "phone": "(07) 4768 6333",
   "address_line1": "",
   "address_line2": "88 Crawford Street",
@@ -19,15 +19,15 @@
   "latitude": -20.734145,
   "longitude": 143.143081,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "richmond-state-school",
   "reports": [
     {
       "source_url": "https://richmondss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c0e7b29bbab020593c62fd9a23712b3cc6c4b095cb92cc0b0d41b9d26821bcf2",
-      "fetched_at": "2026-11-25T06:51:31.407427+00:00",
+      "fetched_at": "2026-12-27T14:49:04.406005+00:00",
       "centre_code": "576",
       "school_name": "Richmond State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.2,
             100.0,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://richmondss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1eb5ffb40f8c555f877338854f897e35604fa0f950d91fd272fe2f1a2ac97c6f",
-      "fetched_at": "2026-11-25T06:51:33.479346+00:00",
+      "fetched_at": "2026-12-27T14:49:06.338022+00:00",
       "centre_code": "576",
       "school_name": "Richmond State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://richmondss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "fa613b8e99913a63882a24e3bcd7fe3875180ca19da8caccfc0e26ccad09548e",
-      "fetched_at": "2026-11-25T06:51:34.222301+00:00",
+      "fetched_at": "2026-12-27T14:49:07.037167+00:00",
       "centre_code": "576",
       "school_name": "Richmond State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2244,5 +2244,75 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 8.1,
+      "latest": 9.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 91% in 2023 to 88% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 2 attendance fell from 92% in 2024 to 84% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (89.5% to 58.3%) and parents (87.5% to 65.6%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among parents (87.5% to 56.3%) and staff (85.7% to 73.3%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 20 students in 2023 to 26 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

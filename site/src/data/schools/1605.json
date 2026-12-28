@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.baralabass.eq.edu.au",
+  "website": "https://baralabass.eq.edu.au",
   "phone": "(07) 4998 2333",
   "address_line1": "",
   "address_line2": "1 Power Street",
@@ -19,15 +19,15 @@
   "latitude": -24.181073,
   "longitude": 149.809756,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "baralaba-state-school",
   "reports": [
     {
       "source_url": "https://baralabass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8e948e64b58ef23e4fc951ba673324d9d07eb6e5e2713f457f0aef960bdb8940",
-      "fetched_at": "2026-11-25T05:20:10.191156+00:00",
+      "fetched_at": "2026-12-27T13:23:40.388919+00:00",
       "centre_code": "1605",
       "school_name": "Baralaba State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://baralabass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b8338a260fd1bc980f2a685dabdbdb2745b43904baa667c048ef88cce7bc6f42",
-      "fetched_at": "2026-11-25T05:20:12.312899+00:00",
+      "fetched_at": "2026-12-27T13:23:42.466481+00:00",
       "centre_code": "1605",
       "school_name": "Baralaba State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://baralabass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "df6c739207d5adec7b2e025b1da53fa8ed4ff88b0b8257b63f6af1f0589d9b94",
-      "fetched_at": "2026-11-25T05:20:13.148845+00:00",
+      "fetched_at": "2026-12-27T13:23:43.288916+00:00",
       "centre_code": "1605",
       "school_name": "Baralaba State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -2244,5 +2244,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 11.9,
+      "latest": 10.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 75% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d rose from 61.5% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (93.8% to 55.6%) and rose among parents (69.2% to 92.9%) and staff (57.1% to 63.6%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 18 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.mackaynorthshs.eq.edu.au",
+  "website": "https://mackaynorthshs.eq.edu.au",
   "phone": "(07) 4963 1666",
   "address_line1": "",
   "address_line2": "Valley Street",
@@ -19,15 +19,15 @@
   "latitude": -21.115653,
   "longitude": 149.173895,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mackay-north-state-high-school",
   "reports": [
     {
       "source_url": "https://mackaynorthshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "16e8ad9b5d9c0be9b037ff0607e92aa38327d18f515f3040d39cb756ce5ee1ba",
-      "fetched_at": "2026-11-25T06:22:11.990388+00:00",
+      "fetched_at": "2026-12-27T14:21:33.242849+00:00",
       "centre_code": "2096",
       "school_name": "Mackay North State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.6,
             89.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.0,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://mackaynorthshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "64b6089b7344b8816c656a641d6a22f321f83d4ef66dfe8196233fe04f9f2347",
-      "fetched_at": "2026-11-25T06:22:14.385283+00:00",
+      "fetched_at": "2026-12-27T14:21:35.547371+00:00",
       "centre_code": "2096",
       "school_name": "Mackay North State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.8,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://mackaynorthshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4a4828a5dcc4e639a358f0d9f25126a534e8fa71d6007a2feecf24f5e9664dfc",
-      "fetched_at": "2026-11-25T06:22:15.569407+00:00",
+      "fetched_at": "2026-12-27T14:21:36.723448+00:00",
       "centre_code": "2096",
       "school_name": "Mackay North State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1905,5 +1905,63 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.1,
+      "latest": 12.7
+    },
+    "items": [
+      {
+        "text": "Year 12 attendance fell from 90% in 2024 to 86% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (63.8% to 83.9%), parents (70.4% to 83.5%) and students (54.1% to 60%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d rose among students (61.1% to 78.1%) and parents (84.3% to 89.7%) and fell among staff (81.1% to 72.9%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

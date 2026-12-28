@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.burpengaryss.eq.edu.au",
+  "website": "https://burpengaryss.eq.edu.au",
   "phone": "(07) 3491 0333",
   "address_line1": "",
   "address_line2": "35 Station Road",
   "address_line3": "Burpengary",
   "postcode": "4505",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.157727,
   "longitude": 152.959036,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "burpengary-state-school",
   "reports": [
     {
       "source_url": "https://burpengaryss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "a59d340ec6662873b4be2e8a0e1f38488e8c3cdecebdb68e14ce3e7ecb80e874",
-      "fetched_at": "2026-11-25T05:33:19.713387+00:00",
+      "fetched_at": "2026-12-27T13:35:57.205119+00:00",
       "centre_code": "601",
       "school_name": "Burpengary State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.6,
             91.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://burpengaryss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "6c0f17bcd9471ce75b1a36969d305e8aa3acc6fc1e44443f01bef597e7dd6223",
-      "fetched_at": "2026-11-25T05:33:21.685819+00:00",
+      "fetched_at": "2026-12-27T13:35:59.212110+00:00",
       "centre_code": "601",
       "school_name": "Burpengary State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://burpengaryss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a55a0d56d2b70532071703ae7a66aa1e8875bcf31ce22badbe8007f4718aaf02",
-      "fetched_at": "2026-11-25T05:33:22.526654+00:00",
+      "fetched_at": "2026-12-27T13:36:00.055224+00:00",
       "centre_code": "601",
       "school_name": "Burpengary State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.2,
@@ -1944,5 +1944,63 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.9,
+      "latest": 14.7
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 90% in 2023 to 88% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (86.1% to 39.7%), students (71.8% to 42.5%) and parents (85.4% to 73.5%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d fell among students (85.4% to 55.4%), staff (96.3% to 68.1%) and parents (94.3% to 87.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

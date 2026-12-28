@@ -19,9 +19,97 @@
   "latitude": -19.278002,
   "longitude": 146.799503,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-margaret-mary-s-college-hyde-park",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      683,
+      694,
+      701,
+      711,
+      735
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          112,
+          123,
+          138,
+          127,
+          141
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          128,
+          120,
+          115,
+          138,
+          117
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          102,
+          130,
+          126,
+          118,
+          127
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          124,
+          98,
+          123,
+          114,
+          114
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          110,
+          115,
+          91,
+          128,
+          108
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          107,
+          108,
+          108,
+          86,
+          128
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

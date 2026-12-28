@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.kilkivanss.eq.edu.au",
+  "website": "https://kilkivanss.eq.edu.au",
   "phone": "(07) 5487 3333",
   "address_line1": "",
   "address_line2": "6 Council Street",
@@ -19,15 +19,15 @@
   "latitude": -26.087733,
   "longitude": 152.241373,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kilkivan-state-school",
   "reports": [
     {
       "source_url": "https://kilkivanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "48e424bd6822ee271b368539430b7c6e8f7848b9a288c3ba861d38b669846c2e",
-      "fetched_at": "2026-11-25T06:15:41.470817+00:00",
+      "fetched_at": "2026-12-27T14:15:38.602597+00:00",
       "centre_code": "168",
       "school_name": "Kilkivan State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.8,
             88.9,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://kilkivanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "90af978a9cf9ff62ae6de66fb8460774de6743deb5cc13bb30b39bd3f7c57bc7",
-      "fetched_at": "2026-11-25T06:15:43.708138+00:00",
+      "fetched_at": "2026-12-27T14:15:40.744272+00:00",
       "centre_code": "168",
       "school_name": "Kilkivan State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://kilkivanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b6d45c450948c92e1c07d3066742886bacf0185fa57fcde0f6105c7cea4d2dfb",
-      "fetched_at": "2026-11-25T06:15:44.581160+00:00",
+      "fetched_at": "2026-12-27T14:15:41.587822+00:00",
       "centre_code": "168",
       "school_name": "Kilkivan State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -2244,5 +2244,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.1,
+      "latest": 7.8
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d rose from 36.4% in 2023 to 84.6% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 66.7% in 2023 to 88.5% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 16 students in 2023 to 12 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.vpshs.eq.edu.au",
+  "website": "https://vpshs.eq.edu.au",
   "phone": "(07) 3820 5888",
   "address_line1": "",
   "address_line2": "93-131 Benfer Road",
   "address_line3": "Victoria Point",
   "postcode": "4165",
-  "region": "South East",
+  "region": "Metropolitan South",
   "local_government_area": "Redland (C)",
   "latitude": -27.595587,
   "longitude": 153.287846,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "victoria-point-state-high-school",
   "reports": [
     {
       "source_url": "https://vpshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6a80a3eca052abd07490b19b178d4375af55ac24fbcddfb30e6ce735cd615d26",
-      "fetched_at": "2026-11-25T07:09:23.734821+00:00",
+      "fetched_at": "2026-12-27T15:07:53.460933+00:00",
       "centre_code": "234",
       "school_name": "Victoria Point State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.2,
             81.4,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://vpshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "02d23f925183458a11dd0e7618769cbc55443b58c25d10ff1eed65861d4576a9",
-      "fetched_at": "2026-11-25T07:09:26.122439+00:00",
+      "fetched_at": "2026-12-27T15:07:55.807610+00:00",
       "centre_code": "234",
       "school_name": "Victoria Point State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://vpshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1a3ead4cb8193cc32379fd50cbd1decad1ece671fa7da335c4f3c7b4f7fd3f24",
-      "fetched_at": "2026-11-25T07:09:27.335812+00:00",
+      "fetched_at": "2026-12-27T15:07:57.043201+00:00",
       "centre_code": "234",
       "school_name": "Victoria Point State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1905,5 +1905,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.2,
+      "latest": 12.4
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d rose among students (33.3% to 68.4%) and parents (75.2% to 80.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 54.3% in 2023 to 87.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.draytonss.eq.edu.au",
+  "website": "https://draytonss.eq.edu.au",
   "phone": "(07) 4637 7444",
   "address_line1": "",
-  "address_line2": "55 Brisbane Street",
+  "address_line2": "71-89 Brisbane Street",
   "address_line3": "Drayton",
   "postcode": "4350",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.60259,
   "longitude": 151.911785,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "drayton-state-school",
   "reports": [
     {
       "source_url": "https://draytonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2571483eaf12a2d2e57c55bda87dc3c4c7bc33ebaac311127c3db62dc8849414",
-      "fetched_at": "2026-11-25T05:48:55.871184+00:00",
+      "fetched_at": "2026-12-27T13:50:28.411421+00:00",
       "centre_code": "31",
       "school_name": "Drayton State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.3,
             92.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://draytonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "91210261c83fc92ebe9db7ff5ea4f6cfe1f72a44ff8d75ffbe71cfd2878a2e9a",
-      "fetched_at": "2026-11-25T05:48:58.081056+00:00",
+      "fetched_at": "2026-12-27T13:50:30.452418+00:00",
       "centre_code": "31",
       "school_name": "Drayton State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://draytonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "7d7481e1c281ceaf57ebf81960fe02a91ca45c92c5bed62539225a5e1b7e832f",
-      "fetched_at": "2026-11-25T05:48:58.811558+00:00",
+      "fetched_at": "2026-12-27T13:50:31.147521+00:00",
       "centre_code": "31",
       "school_name": "Drayton State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1944,5 +1944,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 12.5,
+      "latest": 15.1
+    },
+    "items": [
+      {
+        "text": "Year 3 attendance fell from 87% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 90% in 2023 to 56.5% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school looks for ways to improve\u201d fell among parents (96.6% to 72%) and staff (89.5% to 75%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 17%, from 200 students in 2023 to 166 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 22 students in 2023 to 26 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

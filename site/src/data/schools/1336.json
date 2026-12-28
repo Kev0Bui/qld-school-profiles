@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.redlynchsc.eq.edu.au",
+  "website": "https://redlynchsc.eq.edu.au",
   "phone": "(07) 4039 9222",
   "address_line1": "",
   "address_line2": "Jungara Road",
@@ -19,15 +19,15 @@
   "latitude": -16.909266,
   "longitude": 145.695815,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "redlynch-state-college",
   "reports": [
     {
       "source_url": "https://redlynchsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f863a4a089e690df2d99438388d1c33414cfe06358388f178bcdef9d9ed95e40",
-      "fetched_at": "2026-11-25T06:51:08.126450+00:00",
+      "fetched_at": "2026-12-27T14:48:40.457912+00:00",
       "centre_code": "1336",
       "school_name": "Redlynch State College",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.3,
             82.9,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.4,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://redlynchsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "926de4a588990facc0505933ab6fc638c1bc1c82403574f700834d9290f83f57",
-      "fetched_at": "2026-11-25T06:51:10.522193+00:00",
+      "fetched_at": "2026-12-27T14:48:42.792770+00:00",
       "centre_code": "1336",
       "school_name": "Redlynch State College",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.2,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://redlynchsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b388668f62544b3ccb050ee4c73c440cd9b88959564b534aa113460c5c9f7407",
-      "fetched_at": "2026-11-25T06:51:11.752088+00:00",
+      "fetched_at": "2026-12-27T14:48:43.984917+00:00",
       "centre_code": "1336",
       "school_name": "Redlynch State College",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.5,
@@ -2394,5 +2394,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.9,
+      "latest": 13.4
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 38.2% in 2023 to 59.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school is well maintained\u201d rose from 47.4% in 2023 to 62.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

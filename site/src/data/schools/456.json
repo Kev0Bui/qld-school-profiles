@@ -8,26 +8,26 @@
   "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.woodcrestsc.eq.edu.au",
+  "website": "https://woodcrestsc.eq.edu.au",
   "phone": "(07) 3280 2444",
   "address_line1": "",
   "address_line2": "38 Nev Smith Drive",
   "address_line3": "Springfield",
   "postcode": "4300",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.657283,
   "longitude": 152.918473,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "woodcrest-state-college",
   "reports": [
     {
       "source_url": "https://woodcrestsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b620e8717fe90be1d25a36bf0a4d1d9f3dbebe7dc0a4c87061926b0c03290c85",
-      "fetched_at": "2026-11-25T07:15:29.901889+00:00",
+      "fetched_at": "2026-12-27T15:14:12.834772+00:00",
       "centre_code": "456",
       "school_name": "Woodcrest State College",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.8,
             88.5,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             69.1,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://woodcrestsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1c1e2bdce0ad2e2111312411eb49c184323be55f69080ea8d0c33f29b87d3211",
-      "fetched_at": "2026-11-25T07:15:32.385900+00:00",
+      "fetched_at": "2026-12-27T15:14:17.292077+00:00",
       "centre_code": "456",
       "school_name": "Woodcrest State College",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.8,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://woodcrestsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0b991382ad9bb6d0fbf82a982f3435e5b1e2d46295c64d600beca798717b5a21",
-      "fetched_at": "2026-11-25T07:15:33.679211+00:00",
+      "fetched_at": "2026-12-27T15:14:18.902153+00:00",
       "centre_code": "456",
       "school_name": "Woodcrest State College",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.3,
@@ -2394,5 +2394,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.4,
+      "latest": 13.2
+    },
+    "items": [
+      {
+        "text": "Year 12 attendance fell from 86% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 68.2% in 2023 to 54.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers provide me with useful feedback about my schoolwork\u201d fell from 91% in 2023 to 79.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

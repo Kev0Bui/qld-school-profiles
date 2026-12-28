@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.jarvisfieldss.eq.edu.au",
+  "website": "https://jarvisfieldss.eq.edu.au",
   "phone": "(07) 4782 4254",
   "address_line1": "",
-  "address_line2": "Rita Island Road",
+  "address_line2": "18 Loram Road",
   "address_line3": "Jarvisfield",
   "postcode": "4807",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -19.600929,
   "longitude": 147.46062,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "jarvisfield-state-school",
   "reports": [
     {
       "source_url": "https://jarvisfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "dbecf6c277a6ef96a1e1c1873342fa2cf61dd50fbafe5866f88976631f583666",
-      "fetched_at": "2026-11-25T06:11:31.448768+00:00",
+      "fetched_at": "2026-12-27T14:11:58.094576+00:00",
       "centre_code": "798",
       "school_name": "Jarvisfield State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://jarvisfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "01994780f1972407013d1eed234f39347fa93a722f60b7e8b8ef35cc3ca2a162",
-      "fetched_at": "2026-11-25T06:11:33.504649+00:00",
+      "fetched_at": "2026-12-27T14:12:00.065657+00:00",
       "centre_code": "798",
       "school_name": "Jarvisfield State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://jarvisfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ff2cd5a8acd099461c0fa639daa225e78d6ce53325dc5fb6ef8b221dba90f9d4",
-      "fetched_at": "2026-11-25T06:11:34.226925+00:00",
+      "fetched_at": "2026-12-27T14:12:00.812111+00:00",
       "centre_code": "798",
       "school_name": "Jarvisfield State School",
       "year": 2025,
@@ -1467,7 +1467,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1702,5 +1702,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 88% in 2023 to 79% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 100% in 2023 to 88.9% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 44%, from 27 students in 2023 to 39 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 30 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

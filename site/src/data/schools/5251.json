@@ -19,9 +19,107 @@
   "latitude": -19.253335,
   "longitude": 146.81756,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-catholic-school-the-strand-north-ward",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      380,
+      385,
+      370,
+      355,
+      344
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          51,
+          50,
+          45,
+          49,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          56,
+          49,
+          49,
+          43,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          52,
+          55,
+          49,
+          48,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          72,
+          56,
+          56,
+          48,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          46,
+          69,
+          55,
+          54,
+          47
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          53,
+          50,
+          66,
+          50,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          50,
+          56,
+          50,
+          63,
+          50
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

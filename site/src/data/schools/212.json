@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.westendss.eq.edu.au",
+  "website": "https://westendss.eq.edu.au",
   "phone": "(07) 3010 8222",
   "address_line1": "",
   "address_line2": "24 Vulture Street",
   "address_line3": "West End",
   "postcode": "4101",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.480472,
   "longitude": 153.008308,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "west-end-state-school",
   "reports": [
     {
       "source_url": "https://westendss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c7a7c99afe3a08a05bc555112f057bb13b0c418cdd50a183f0d7a968b188e816",
-      "fetched_at": "2026-11-25T07:12:31.436896+00:00",
+      "fetched_at": "2026-12-27T15:11:04.538975+00:00",
       "centre_code": "212",
       "school_name": "West End State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.3,
             88.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://westendss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e27323de266f73662b46bd3e5444285f8a761aa5c8bc9923e08bd7590e754051",
-      "fetched_at": "2026-11-25T07:12:33.481840+00:00",
+      "fetched_at": "2026-12-27T15:11:07.139921+00:00",
       "centre_code": "212",
       "school_name": "West End State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.5,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://westendss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "354ad721b19f4a4bf6d12f615aa8a01eafdd9dabaac4c4ea73462e14d33ee831",
-      "fetched_at": "2026-11-25T07:12:34.356035+00:00",
+      "fetched_at": "2026-12-27T15:11:08.274668+00:00",
       "centre_code": "212",
       "school_name": "West End State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.4,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.3,
+      "latest": 16.4
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 90.5% in 2023 to 67.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 96.4% in 2023 to 81.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

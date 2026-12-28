@@ -19,9 +19,178 @@
   "latitude": -20.070551,
   "longitude": 146.256862,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "blackheath-and-thornburgh-college-charters-towers",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 27%, from 343 students in 2024 to 434 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      275,
+      296,
+      343,
+      405,
+      434
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          11,
+          13,
+          15,
+          23,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          8,
+          12,
+          12,
+          16,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          10,
+          10,
+          12,
+          14,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          8,
+          10,
+          10,
+          16,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          8,
+          9,
+          18,
+          18,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          13,
+          12,
+          14,
+          19,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          5,
+          15,
+          29,
+          22,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          38,
+          36,
+          55,
+          63,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          47,
+          36,
+          40,
+          62,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          41,
+          42,
+          36,
+          43,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          35,
+          39,
+          36,
+          44,
+          37
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          31,
+          32,
+          35,
+          36,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          20,
+          30,
+          31,
+          29,
+          31
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

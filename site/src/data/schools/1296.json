@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.wandoanss.eq.edu.au",
+  "website": "https://wandoanss.eq.edu.au",
   "phone": "(07) 4628 8888",
   "address_line1": "",
   "address_line2": "49 North Street",
@@ -19,15 +19,15 @@
   "latitude": -26.118782,
   "longitude": 149.961469,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wandoan-state-school-p-10",
   "reports": [
     {
       "source_url": "https://wandoanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "355e333b69d149b31810d113d833bc70ebacc4d508fe46128672af0183a85aa7",
-      "fetched_at": "2026-11-25T07:10:36.489310+00:00",
+      "fetched_at": "2026-12-27T15:09:10.998353+00:00",
       "centre_code": "1296",
       "school_name": "Wandoan State School P-10",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 8', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 103 Wandoan 4419",
         "phone": "(07) 4628 8888",
@@ -226,6 +224,14 @@
             13,
             14
           ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            8,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -284,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.5,
             85.7,
@@ -477,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             60.0,
@@ -764,7 +770,7 @@
     {
       "source_url": "https://wandoanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b86839bd78f16656cab8436cb0b3b1095435e1daa52537f917734c228a0de7e4",
-      "fetched_at": "2026-11-25T07:10:38.711504+00:00",
+      "fetched_at": "2026-12-27T15:09:13.130641+00:00",
       "centre_code": "1296",
       "school_name": "Wandoan State School P-10",
       "year": 2024,
@@ -1212,7 +1218,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -1499,7 +1505,7 @@
     {
       "source_url": "https://wandoanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a0519e0201a751da363fcd87ce32574ab8ed15068d52edabb7e5d1ec7e203f19",
-      "fetched_at": "2026-11-25T07:10:39.594783+00:00",
+      "fetched_at": "2026-12-27T15:09:13.977820+00:00",
       "centre_code": "1296",
       "school_name": "Wandoan State School P-10",
       "year": 2025,
@@ -1508,10 +1514,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 15', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 103 Wandoan 4419",
         "phone": "(07) 4628 8888",
@@ -1697,6 +1701,14 @@
             14,
             13,
             14
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            null,
+            null,
+            15
           ]
         }
       ],
@@ -1949,7 +1961,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -2224,5 +2236,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 8.2,
+      "latest": 9.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 89% in 2023 to 87% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 100% in 2023 to 77.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d fell from 100% in 2023 to 77.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 29%, from 98 students in 2023 to 126 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 18 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

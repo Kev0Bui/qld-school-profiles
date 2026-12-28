@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.kelsoss.eq.edu.au",
+  "website": "https://kelsoss.eq.edu.au",
   "phone": "(07) 4789 6222",
   "address_line1": "",
   "address_line2": "Yvette Street",
@@ -19,15 +19,15 @@
   "latitude": -19.388601,
   "longitude": 146.726402,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kelso-state-school",
   "reports": [
     {
       "source_url": "https://kelsoss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9fd92ed4308853050bc5d98559f2fabefcea6905fe0790bfb62acb5506bd3955",
-      "fetched_at": "2026-11-25T06:14:16.231456+00:00",
+      "fetched_at": "2026-12-27T14:14:21.763622+00:00",
       "centre_code": "1960",
       "school_name": "Kelso State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.8,
             97.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://kelsoss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "42b7c568d5e9919a0c487af2ebe12783732ec21f5ad87ee9c63288a87071f866",
-      "fetched_at": "2026-11-25T06:14:18.447870+00:00",
+      "fetched_at": "2026-12-27T14:14:23.844745+00:00",
       "centre_code": "1960",
       "school_name": "Kelso State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://kelsoss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "55b8cddf8d63a1336685f61da99de0f1c57dbe933a4053136833149571e4781c",
-      "fetched_at": "2026-11-25T06:14:19.334335+00:00",
+      "fetched_at": "2026-12-27T14:14:24.693588+00:00",
       "centre_code": "1960",
       "school_name": "Kelso State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.4,
@@ -1944,5 +1944,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.3,
+      "latest": 12.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 80% in 2023 to 76% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 6 attendance fell from 80% in 2024 to 70% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 64.7% in 2023 to 83.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 94.9% in 2023 to 76.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 23 students in 2023 to 30 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

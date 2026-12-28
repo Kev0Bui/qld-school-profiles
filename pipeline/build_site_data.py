@@ -3,7 +3,8 @@ and write a human-readable coverage report.
 
 Outputs:
 - ``data/site/schools/{centre_code}.json`` — one record per school, used by the
-  Astro site. For state schools this includes up to 3 years of parsed reports.
+  Astro site. For state schools this includes up to 3 years of parsed reports, and
+  for Catholic and independent schools up to 5 years of enrolments.
 - ``data/site/index.json`` — slim list for the home page (name, sector, phase,
   suburb, lat/lng, website).
 - ``data/coverage.md`` — per-year parse status breakdown and per-field fill rate.
@@ -23,12 +24,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from pipeline.config import DATA_DIR, REPO_ROOT
+from pipeline.insights import build_enrolment_insights, build_insights
 
 log = logging.getLogger("pipeline.build_site_data")
 
 PARSED_DIR = DATA_DIR / "parsed"
 SITE_DIR = DATA_DIR / "site"
 SITE_SCHOOLS_DIR = SITE_DIR / "schools"
+ENROLMENTS_PATH = DATA_DIR / "nonstate_enrolments.json"
 SITE_SRC_DATA = REPO_ROOT / "site" / "src" / "data"
 
 
@@ -55,6 +58,8 @@ def _load_parsed_for(centre_code: str) -> list[dict]:
 def build() -> dict:
     directory = json.loads((DATA_DIR / "directory.json").read_text())
     sources = json.loads((DATA_DIR / "sources.json").read_text())
+    enrolments = json.loads(ENROLMENTS_PATH.read_text())
+    sources["datasets"]["non-state-school-enrolments"] = enrolments["source"]
     SITE_SCHOOLS_DIR.mkdir(parents=True, exist_ok=True)
 
     # Drop any stale per-school JSONs for schools that have left the directory.
@@ -75,7 +80,14 @@ def build() -> dict:
             **school,
             "slug": slugify(school["name"]),
             "reports": reports,
+            "insights": (
+                build_insights(max(reports, key=lambda r: r["year"])) if reports else None
+            ),
         }
+        if school["sector"] != "state":
+            record["enrolments"] = enrolments["schools"].get(school["centre_code"])
+            if record["enrolments"]:
+                record["insights"] = build_enrolment_insights(record["enrolments"])
         out = SITE_SCHOOLS_DIR / f"{school['centre_code']}.json"
         out.write_text(json.dumps(record, indent=2))
         index.append(
@@ -96,6 +108,7 @@ def build() -> dict:
         )
 
     (SITE_DIR / "index.json").write_text(json.dumps(index, indent=2))
+    (SITE_DIR / "sources.json").write_text(json.dumps(sources, indent=2))
     log.info(
         "wrote %d school records to %s (indexed in index.json)",
         len(directory),
@@ -126,6 +139,7 @@ def _pct(n: int, d: int) -> str:
 _ISSUE_PATTERNS: tuple[tuple[str, str], ...] = (
     ("pdf open failed", "pdf_open_failed"),
     ("cached PDF missing", "pdf_cache_missing"),
+    ("layout:", "non_standard_layout"),
     ("census_years", "census_years_detection"),
     ("enrolments", "enrolments_table"),
     ("class size", "class_sizes_table"),
@@ -182,7 +196,7 @@ def sync_to_site_src() -> int:
         copied += 1
 
     shutil.copyfile(SITE_DIR / "index.json", SITE_SRC_DATA / "index.json")
-    shutil.copyfile(DATA_DIR / "sources.json", SITE_SRC_DATA / "sources.json")
+    shutil.copyfile(SITE_DIR / "sources.json", SITE_SRC_DATA / "sources.json")
 
     log.info("synced %d schools → %s", copied, target_dir)
     return copied
@@ -318,6 +332,8 @@ def build_coverage_md() -> Path:
     lines.append("")
     lines.append("- `class_sizes` — `\"Class size data is not available for this school.\"` (special schools, some P-12s).")
     lines.append("- `parent_survey` / `student_survey` / `staff_survey` — `\"Survey data is not available for this school.\"` (tiny schools, special schools).")
+    lines.append("- `enrolments`, `sda`, `overall_attendance`, `attendance_by_year_level` — the same sentence for each (schools with no students, or whose students are enrolled elsewhere).")
+    lines.append("- Any cell can be `null` where the report has no column for that year, because the school had no students then.")
     lines.append("- Any survey cell can be `null` where the PDF shows `DW` (data withheld — small cohort).")
     lines.append("- Enrolment / workforce / year-level attendance cells can be `null` where the PDF leaves the cell visually blank (small-school privacy / zero counts).")
     lines.append("- `workforce.indigenous` values can be the string `\"<5\"` when the Department suppresses counts under 5.")

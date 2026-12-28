@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.silkwoodss.eq.edu.au",
+  "website": "https://silkwoodss.eq.edu.au",
   "phone": "(07) 4065 1333",
   "address_line1": "",
-  "address_line2": "Japoon Road",
+  "address_line2": "318 Silkwood-Japoon Road",
   "address_line3": "Silkwood",
   "postcode": "4856",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -17.736444,
   "longitude": 146.000785,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "silkwood-state-school",
   "reports": [
     {
       "source_url": "https://silkwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1c3237d0112084d132f70d2da5a5cd01222a4e61af5c5fe660e9f33b9792aa90",
-      "fetched_at": "2026-11-25T06:56:26.401212+00:00",
+      "fetched_at": "2026-12-27T14:54:16.388648+00:00",
       "centre_code": "1528",
       "school_name": "Silkwood State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.0,
             null,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://silkwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bf832be7d269b9ba139155e58064878cc0a747a9cdcfc62bf26dc3e73a390ffc",
-      "fetched_at": "2026-11-25T06:56:28.647718+00:00",
+      "fetched_at": "2026-12-27T14:54:18.599559+00:00",
       "centre_code": "1528",
       "school_name": "Silkwood State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://silkwoodss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c48e35bca3a214425a14a0bb57be6691064164e9f5328e370eca02a2c4d69d71",
-      "fetched_at": "2026-11-25T06:56:29.402519+00:00",
+      "fetched_at": "2026-12-27T14:54:19.386617+00:00",
       "centre_code": "1528",
       "school_name": "Silkwood State School",
       "year": 2025,
@@ -1322,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 19 18', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 255 Silkwood 4856",
         "phone": "(07) 4065 1333",
@@ -1451,6 +1449,14 @@
             13,
             20,
             27
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            19,
+            18,
+            null
           ]
         }
       ],
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1938,5 +1944,58 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (72.7% to 100%) and fell among parents (100% to 80%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child is making good progress at this school\u201d rose from 83.3% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 48%, from 27 students in 2023 to 40 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 13 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

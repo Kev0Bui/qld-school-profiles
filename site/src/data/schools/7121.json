@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.woodlinksss.eq.edu.au",
+  "website": "https://woodlinksss.eq.edu.au",
   "phone": "(07) 3381 4666",
   "address_line1": "",
-  "address_line2": "WoodLinks Way",
+  "address_line2": "7 Woodlinks Way",
   "address_line3": "Collingwood Park",
   "postcode": "4301",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.630223,
   "longitude": 152.852767,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "woodlinks-state-school",
   "reports": [
     {
       "source_url": "https://woodlinksss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2f46b0c696d3e83e051d8542cd723dee3bc89f1a6002e1d700182e6f8f74fb1f",
-      "fetched_at": "2026-11-25T07:15:48.230742+00:00",
+      "fetched_at": "2026-12-27T15:14:33.749371+00:00",
       "centre_code": "7121",
       "school_name": "WoodLinks State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.3,
             92.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://woodlinksss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "51b04ad11d9a698dae5e8f0594513eabd974af1fbd3bfd62b46812fcd86aaabd",
-      "fetched_at": "2026-11-25T07:15:50.528828+00:00",
+      "fetched_at": "2026-12-27T15:14:35.882661+00:00",
       "centre_code": "7121",
       "school_name": "WoodLinks State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://woodlinksss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d7396417717696fe0eaf8d43e5aba95d19dce737ef2fa9a70ab3b17b260fee53",
-      "fetched_at": "2026-11-25T07:15:51.447264+00:00",
+      "fetched_at": "2026-12-27T15:14:36.768612+00:00",
       "centre_code": "7121",
       "school_name": "WoodLinks State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             68.9,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.3,
+      "latest": 14.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 87% in 2023 to 90% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 68.7% in 2023 to 95.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 74.2% in 2023 to 96.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

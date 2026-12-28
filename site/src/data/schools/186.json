@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.ashgrovess.eq.edu.au",
+  "website": "https://ashgrovess.eq.edu.au",
   "phone": "(07) 3858 4777",
   "address_line1": "",
   "address_line2": "31 Glory Street",
   "address_line3": "Ashgrove",
   "postcode": "4060",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.448125,
   "longitude": 152.976542,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ashgrove-state-school",
   "reports": [
     {
       "source_url": "https://ashgrovess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ba40bb32b12ecf865b0b6eada3cfda2cba9662a014a01313638f54a090435578",
-      "fetched_at": "2026-11-25T05:17:44.146992+00:00",
+      "fetched_at": "2026-12-27T13:21:16.491618+00:00",
       "centre_code": "186",
       "school_name": "Ashgrove State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.9,
             89.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://ashgrovess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c904f39e944af1d5920f0ec7650045687f2d8888f435e46375f3fae9bc831ff4",
-      "fetched_at": "2026-11-25T05:17:46.184029+00:00",
+      "fetched_at": "2026-12-27T13:21:18.449289+00:00",
       "centre_code": "186",
       "school_name": "Ashgrove State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://ashgrovess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8549798420f59e114a87d930e2809d94739321d50a5b079dda10c5c74106fe34",
-      "fetched_at": "2026-11-25T05:17:46.892923+00:00",
+      "fetched_at": "2026-12-27T13:21:19.156064+00:00",
       "centre_code": "186",
       "school_name": "Ashgrove State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.5,
@@ -1944,5 +1944,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.4,
+      "latest": 16.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (81.5% to 62.5%) and parents (82.1% to 76.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 59.9% in 2023 to 73.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 11%, from 706 students in 2023 to 625 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

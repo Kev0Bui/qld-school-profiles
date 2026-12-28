@@ -1,7 +1,7 @@
 {
   "source_url": "https://chillagoess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "ac2c46c703c1baf3e6f0b3af240fe3194d0a68676d7e33e2d0956437d1ff57d0",
-  "fetched_at": "2026-11-25T05:39:16.332993+00:00",
+  "fetched_at": "2026-12-27T13:41:38.795957+00:00",
   "centre_code": "866",
   "school_name": "Chillagoe State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 8', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 5 Chillagoe 4871",
     "phone": "(07) 4094 7103",
@@ -140,6 +138,14 @@
         11,
         11
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        8,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

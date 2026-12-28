@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.figtreepocketss.eq.edu.au",
+  "website": "https://figtreepocketss.eq.edu.au",
   "phone": "(07) 3327 2111",
   "address_line1": "",
-  "address_line2": "Cubberla Street",
+  "address_line2": "72 Cubberla Street",
   "address_line3": "Fig Tree Pocket",
   "postcode": "4069",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.526982,
   "longitude": 152.965677,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "fig-tree-pocket-state-school",
   "reports": [
     {
       "source_url": "https://figtreepocketss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3f14dd44b74521ebe43c09f4974484fdd1a932fe03445eb80a4599f3596a67a4",
-      "fetched_at": "2026-11-25T05:54:01.035682+00:00",
+      "fetched_at": "2026-12-27T13:55:11.049267+00:00",
       "centre_code": "36",
       "school_name": "Fig Tree Pocket State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.3,
             91.8,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://figtreepocketss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d74384a707f35db73f0cbc68b9a6db90b923a093b7795a4be78d14d91c19873d",
-      "fetched_at": "2026-11-25T05:54:03.115993+00:00",
+      "fetched_at": "2026-12-27T13:55:13.106168+00:00",
       "centre_code": "36",
       "school_name": "Fig Tree Pocket State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://figtreepocketss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "468214898d15fc78c6a45848136570b9ab1fef3ee108088f93dad1bdbae0ee76",
-      "fetched_at": "2026-11-25T05:54:03.845665+00:00",
+      "fetched_at": "2026-12-27T13:55:13.818720+00:00",
       "centre_code": "36",
       "school_name": "Fig Tree Pocket State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.7,
+      "latest": 14.8
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy school gives me opportunities to do interesting things\u201d rose from 68.8% in 2023 to 90.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 88.9% in 2023 to 75% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

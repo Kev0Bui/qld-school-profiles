@@ -5,10 +5,10 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.bellss.eq.edu.au",
+  "website": "https://bellss.eq.edu.au",
   "phone": "(07) 4679 2333",
   "address_line1": "",
   "address_line2": "90 Dennis Street",
@@ -19,15 +19,15 @@
   "latitude": -26.939739,
   "longitude": 151.452992,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bell-state-school",
   "reports": [
     {
       "source_url": "https://bellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "93781a08e63d9a7667e0425bb0a2aeb5961b248d829d206c7c281024b3dbc6b5",
-      "fetched_at": "2026-11-25T05:23:28.708536+00:00",
+      "fetched_at": "2026-12-27T13:26:53.106352+00:00",
       "centre_code": "781",
       "school_name": "Bell State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.0,
             94.4,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://bellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "24099ca7a10d21edcb0c3141d9eedd5752af87b05795b85b9da8975a0ac5a09d",
-      "fetched_at": "2026-11-25T05:23:30.673979+00:00",
+      "fetched_at": "2026-12-27T13:26:55.036734+00:00",
       "centre_code": "781",
       "school_name": "Bell State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://bellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "eae04471a55b03df7c625afddc57ded503494404e447191ec3b710250893d8b4",
-      "fetched_at": "2026-11-25T05:23:31.541621+00:00",
+      "fetched_at": "2026-12-27T13:26:55.872215+00:00",
       "centre_code": "781",
       "school_name": "Bell State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -2244,5 +2244,75 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 9.5,
+      "latest": 6.4
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 89% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (73.9% to 95.8%) and parents (75% to 86.7%) and fell among students (81% to 70.6%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school gives me opportunities to do interesting things\u201d fell from 90.9% in 2023 to 72.2% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 33%, from 104 students in 2023 to 70 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 18 students in 2023 to 13 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

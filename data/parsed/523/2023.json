@@ -1,7 +1,7 @@
 {
   "source_url": "https://forsaythss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "10a9e8e5d6636574678eee2fd2d06657f7916e3325aadd0c64bf32af5791e371",
-  "fetched_at": "2026-11-25T05:55:53.088707+00:00",
+  "fetched_at": "2026-12-27T13:56:58.026572+00:00",
   "centre_code": "523",
   "school_name": "Forsayth State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 1', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Third Street Forsayth 4871",
     "phone": "(07) 4062 5378",
@@ -140,6 +138,14 @@
         5,
         3
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        1,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         null,
         66.7,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

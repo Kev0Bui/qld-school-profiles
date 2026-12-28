@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.homehillshs.eq.edu.au",
+  "website": "https://homehillshs.eq.edu.au",
   "phone": "(07) 4790 5666",
   "address_line1": "",
-  "address_line2": "First Street",
+  "address_line2": "80-92 First Street",
   "address_line3": "Home Hill",
   "postcode": "4806",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -19.667788,
   "longitude": 147.423322,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "home-hill-state-high-school",
   "reports": [
     {
       "source_url": "https://homehillshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "95211cd8e4eb943b8fd66cf7845b81fa11c0157980b00783f78784453eb77391",
-      "fetched_at": "2026-11-25T06:07:04.509335+00:00",
+      "fetched_at": "2026-12-27T14:07:45.151089+00:00",
       "centre_code": "2094",
       "school_name": "Home Hill State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             77.3,
             90.2,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://homehillshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b5910426054d32b9582466e31f1ab6c13bcd87a357d92d993cbbe8c8311afba9",
-      "fetched_at": "2026-11-25T06:07:06.870081+00:00",
+      "fetched_at": "2026-12-27T14:07:47.414803+00:00",
       "centre_code": "2094",
       "school_name": "Home Hill State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://homehillshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a1ece9ae8d1952c97603d805c42a973fef697f1a2494c8b13351c6cf9b9b2ac6",
-      "fetched_at": "2026-11-25T06:07:08.097322+00:00",
+      "fetched_at": "2026-12-27T14:07:48.553285+00:00",
       "centre_code": "2094",
       "school_name": "Home Hill State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.4,
@@ -1905,5 +1905,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 9.2,
+      "latest": 9.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 84% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 11 attendance fell from 83% in 2024 to 76% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 86.1% in 2023 to 60.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (77.3% to 61.2%) and parents (83.3% to 77.8%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 15%, from 229 students in 2023 to 195 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

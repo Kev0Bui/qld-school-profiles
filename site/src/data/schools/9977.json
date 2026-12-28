@@ -6,12 +6,12 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Year 10",
-  "high_year": "Year 12",
+  "high_year": "Year 11",
   "school_phase": "secondary",
   "website": "https://www.atac.qld.edu.au",
   "phone": "(07) 5547 8598",
   "address_line1": "",
-  "address_line2": "Cnr Mt Lindesay Highway and Trace Road",
+  "address_line2": "4808-4822 Mount Lindesay Highway",
   "address_line3": "North Maclean",
   "postcode": "4280",
   "region": "South East",
@@ -19,9 +19,67 @@
   "latitude": -27.777759,
   "longitude": 153.012871,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "australian-technology-and-agricultural-college-north-maclean",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": null,
+    "to_year": null,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "There aren't enough enrolment figures to compare."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      8,
+      8,
+      10,
+      8,
+      "<5"
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 10",
+        "values": [
+          5,
+          "<5",
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          0,
+          "<5",
+          "<5",
+          5,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          "<5",
+          0,
+          "<5",
+          0,
+          0
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.malenyshs.eq.edu.au",
+  "website": "https://malenyshs.eq.edu.au",
   "phone": "(07) 5499 8111",
   "address_line1": "",
   "address_line2": "50 Bunya Street",
@@ -19,15 +19,15 @@
   "latitude": -26.765728,
   "longitude": 152.856977,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "maleny-state-high-school",
   "reports": [
     {
       "source_url": "https://malenyshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "db9764ac8158cd091d1964015fcb646305f5e4c7dbe47e342c037af98932e3ee",
-      "fetched_at": "2026-11-25T06:23:27.089446+00:00",
+      "fetched_at": "2026-12-27T14:22:43.846507+00:00",
       "centre_code": "2177",
       "school_name": "Maleny State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.8,
             78.4,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.8,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://malenyshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "14a6f7a7c500f3c75ce476c01851cd18677fe1b7ed34138e5d6b5fbca4001fbd",
-      "fetched_at": "2026-11-25T06:23:29.399251+00:00",
+      "fetched_at": "2026-12-27T14:22:46.146326+00:00",
       "centre_code": "2177",
       "school_name": "Maleny State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             74.4,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://malenyshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "85a3897ce5c3bf6b22ce381b927ad0fd6cc415ab446b4e72869e0aa12d24f887",
-      "fetched_at": "2026-11-25T06:23:30.562141+00:00",
+      "fetched_at": "2026-12-27T14:22:47.316518+00:00",
       "centre_code": "2177",
       "school_name": "Maleny State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.5,
@@ -1905,5 +1905,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.2,
+      "latest": 11.7
+    },
+    "items": [
+      {
+        "text": "Year 12 attendance fell from 89% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers motivate me to learn\u201d rose from 63.3% in 2023 to 75.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers provide me with useful feedback about my schoolwork\u201d rose from 71.7% in 2023 to 83.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 rose from 22 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

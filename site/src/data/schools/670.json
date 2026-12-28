@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.keppelsandsss.eq.edu.au",
+  "website": "https://keppelsandsss.eq.edu.au",
   "phone": "(07) 4934 4760",
   "address_line1": "",
   "address_line2": "1325 Keppel Sands Road",
@@ -18,16 +18,16 @@
   "local_government_area": "Livingstone (S)",
   "latitude": -23.3276,
   "longitude": 150.786362,
-  "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "remoteness": "Inner Regional Australia",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "keppel-sands-state-school",
   "reports": [
     {
       "source_url": "https://keppelsandsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "4bbff566e7ce8f0b924495f9966e50da26e150a040fc15b6e84bfb0edc0b641a",
-      "fetched_at": "2026-11-25T06:15:10.953363+00:00",
+      "fetched_at": "2026-12-27T14:15:11.447126+00:00",
       "centre_code": "670",
       "school_name": "Keppel Sands State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://keppelsandsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "84fd2859f6304c08d00a305d556cd8c24d7516ac051cb389495c8d2630b58e59",
-      "fetched_at": "2026-11-25T06:15:13.179291+00:00",
+      "fetched_at": "2026-12-27T14:15:13.515885+00:00",
       "centre_code": "670",
       "school_name": "Keppel Sands State School",
       "year": 2024,
@@ -671,10 +671,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 2045 Keppel Sands 4702",
         "phone": "(07) 4934 4760",
@@ -800,6 +798,14 @@
             12,
             17,
             2
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            3
           ]
         }
       ],
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://keppelsandsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f66054c2b1e30049277b7e4e4d7e7ec47ab52f55e443eb90b732a45f143399b9",
-      "fetched_at": "2026-11-25T06:15:14.061767+00:00",
+      "fetched_at": "2026-12-27T14:15:14.356659+00:00",
       "centre_code": "670",
       "school_name": "Keppel Sands State School",
       "year": 2025,
@@ -1308,10 +1314,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3 2', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 2045 Keppel Sands 4702",
         "phone": "(07) 4934 4760",
@@ -1437,6 +1441,14 @@
             17,
             2,
             3
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            3,
+            2
           ]
         }
       ],
@@ -1689,7 +1701,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1924,5 +1936,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 66.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 66.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 31%, from 16 students in 2023 to 11 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 17 students in 2023 to 3 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

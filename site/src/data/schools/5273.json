@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stclares.qld.edu.au",
-  "phone": "(07) 4068 1527",
+  "phone": "(07) 4065 9550",
   "address_line1": "",
   "address_line2": "13 Mars Street",
   "address_line3": "Tully",
@@ -19,9 +19,107 @@
   "latitude": -17.937162,
   "longitude": 145.920689,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-clare-s-school-tully",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      165,
+      167,
+      172,
+      165,
+      168
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          28,
+          26,
+          22,
+          25,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          22,
+          28,
+          23,
+          23,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          21,
+          24,
+          26,
+          24,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          25,
+          24,
+          22,
+          26,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          26,
+          22,
+          27,
+          19,
+          27
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          18,
+          26,
+          25,
+          25,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          25,
+          17,
+          27,
+          23,
+          27
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

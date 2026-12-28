@@ -19,9 +19,178 @@
   "latitude": -25.317102,
   "longitude": 152.852598,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "fraser-coast-anglican-college-wondunna",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 15%, from 932 students in 2024 to 1,073 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      745,
+      820,
+      932,
+      1005,
+      1073
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          54,
+          52,
+          76,
+          75,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          50,
+          51,
+          56,
+          83,
+          77
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          56,
+          55,
+          56,
+          56,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          58,
+          65,
+          58,
+          56,
+          61
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          53,
+          59,
+          79,
+          69,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          59,
+          57,
+          70,
+          84,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          59,
+          68,
+          68,
+          85,
+          85
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          76,
+          90,
+          101,
+          103,
+          113
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          67,
+          79,
+          87,
+          105,
+          104
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          62,
+          68,
+          85,
+          85,
+          107
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          62,
+          70,
+          66,
+          77,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          46,
+          63,
+          69,
+          64,
+          74
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          43,
+          43,
+          61,
+          63,
+          58
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

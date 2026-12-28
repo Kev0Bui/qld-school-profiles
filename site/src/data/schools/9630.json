@@ -9,19 +9,91 @@
   "high_year": "Year 12",
   "school_phase": "secondary",
   "website": "https://www.kairoscc.org.au",
-  "phone": "(07) 3204 0277",
+  "phone": "(07) 3050 1978",
   "address_line1": "",
   "address_line2": "100-166 Maine Terrace",
   "address_line3": "Deception Bay",
   "postcode": "4508",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.192334,
   "longitude": 153.02695,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kairos-community-college-deception-bay",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 35%, from 124 students in 2024 to 168 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      118,
+      120,
+      124,
+      123,
+      168
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 10",
+        "values": [
+          36,
+          33,
+          38,
+          39,
+          66
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          44,
+          48,
+          44,
+          54,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          38,
+          39,
+          42,
+          30,
+          47
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Caloundra",
+      "Nambour"
+    ],
+    "distance_education": false
+  }
 }

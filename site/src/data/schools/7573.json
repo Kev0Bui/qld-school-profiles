@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.brightwaterss.eq.edu.au",
+  "website": "https://brightwaterss.eq.edu.au",
   "phone": "(07) 5438 3111",
   "address_line1": "",
   "address_line2": "20 Dianella Drive",
@@ -19,15 +19,15 @@
   "latitude": -26.709163,
   "longitude": 153.111567,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brightwater-state-school",
   "reports": [
     {
       "source_url": "https://brightwaterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "fcce2c677d89eac8464fd79b5af915283337dcd2757d2215868cdee09bf025f1",
-      "fetched_at": "2026-11-25T05:29:32.811338+00:00",
+      "fetched_at": "2026-12-27T13:32:25.118967+00:00",
       "centre_code": "7573",
       "school_name": "Brightwater State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.3,
             94.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://brightwaterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2da2641e3ac3c44d9670a1dc337b9c5321980132a4ab06ffd1155bab96e6a932",
-      "fetched_at": "2026-11-25T05:29:34.732769+00:00",
+      "fetched_at": "2026-12-27T13:32:27.063453+00:00",
       "centre_code": "7573",
       "school_name": "Brightwater State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.4,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://brightwaterss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "20a70f9ab026ab10f9cfba9b0ac2e7e95ec7f32fe27afec17fdfaf297878d820",
-      "fetched_at": "2026-11-25T05:29:35.583685+00:00",
+      "fetched_at": "2026-12-27T13:32:27.882098+00:00",
       "centre_code": "7573",
       "school_name": "Brightwater State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.8,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.2,
+      "latest": 15.1
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy school is well maintained\u201d fell from 86.4% in 2023 to 76.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d rose from 81.4% in 2023 to 89.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 823 students in 2023 to 739 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 25 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

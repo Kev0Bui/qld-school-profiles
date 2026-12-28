@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.hamiltonislandss.eq.edu.au",
+  "website": "https://hamiltonislandss.eq.edu.au",
   "phone": "(07) 4946 9522",
   "address_line1": "",
-  "address_line2": "Hamilton Island",
+  "address_line2": "5 Great Northern Highway, Hamilton Island",
   "address_line3": "Whitsundays",
-  "postcode": "4803",
+  "postcode": "4802",
   "region": "North Queensland",
   "local_government_area": "Whitsunday (R)",
   "latitude": -20.345236,
   "longitude": 148.953014,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "hamilton-island-state-school",
   "reports": [
     {
       "source_url": "https://hamiltonislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "af0145c0a836e12ecee3082bf56b75d75b125e8e5024dda1753274a5e62c4826",
-      "fetched_at": "2026-11-25T06:03:54.952514+00:00",
+      "fetched_at": "2026-12-27T14:04:45.048229+00:00",
       "centre_code": "1962",
       "school_name": "Hamilton Island State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://hamiltonislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f4513a0d76224c6d34c0c92d745cb070ec630524fc7d13a45f5361f2b849b7fa",
-      "fetched_at": "2026-11-25T06:03:57.038977+00:00",
+      "fetched_at": "2026-12-27T14:04:47.050989+00:00",
       "centre_code": "1962",
       "school_name": "Hamilton Island State School",
       "year": 2024,
@@ -679,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 13 3', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 192 Hamilton Island 4802",
         "phone": "(07) 4946 9522",
@@ -808,6 +806,14 @@
             13,
             11,
             10
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            13,
+            3,
+            null
           ]
         }
       ],
@@ -1060,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1307,7 +1313,7 @@
     {
       "source_url": "https://hamiltonislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "47eaddd92306da20c9370e095099866b9705768dfb048935e097a17228fbd04d",
-      "fetched_at": "2026-11-25T06:03:57.755141+00:00",
+      "fetched_at": "2026-12-27T14:04:47.747106+00:00",
       "centre_code": "1962",
       "school_name": "Hamilton Island State School",
       "year": 2025,
@@ -1316,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 192 Hamilton Island 4802",
         "phone": "(07) 4946 9522",
@@ -1445,6 +1449,14 @@
             11,
             10,
             10
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            3,
+            null,
+            null
           ]
         }
       ],
@@ -1697,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1932,5 +1944,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 92% in 2023 to 88% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

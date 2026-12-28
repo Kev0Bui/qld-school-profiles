@@ -14,14 +14,123 @@
   "address_line2": "39 Benfer Road",
   "address_line3": "Victoria Point",
   "postcode": "4165",
-  "region": "South East",
+  "region": "Metropolitan South",
   "local_government_area": "Redland (C)",
   "latitude": -27.591787,
   "longitude": 153.294387,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-rita-s-primary-school-victoria-point",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 11%, from 443 students in 2024 to 396 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      493,
+      456,
+      443,
+      394,
+      396
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          76,
+          61,
+          65,
+          47,
+          70
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          69,
+          75,
+          61,
+          57,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          68,
+          64,
+          71,
+          58,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          74,
+          63,
+          58,
+          66,
+          58
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          69,
+          69,
+          61,
+          53,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          66,
+          62,
+          65,
+          50,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          71,
+          62,
+          62,
+          63,
+          45
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

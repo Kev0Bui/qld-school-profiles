@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.aviationhigh.eq.edu.au",
+  "website": "https://aviationhigh.eq.edu.au",
   "phone": "(07) 3637 0111",
   "address_line1": "",
-  "address_line2": "Widdop Street",
+  "address_line2": "67 Widdop Street",
   "address_line3": "Hendra",
   "postcode": "4011",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.414323,
   "longitude": 153.062996,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "aviation-high",
   "reports": [
     {
       "source_url": "https://aviationhigh.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b653b2c68d1bab640b539f5768ed17f9a0da9d9bb09d969b6a81a9d7ce5ffbb5",
-      "fetched_at": "2026-11-25T05:18:51.750689+00:00",
+      "fetched_at": "2026-12-27T13:22:21.368360+00:00",
       "centre_code": "2078",
       "school_name": "Aviation High",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.5,
             94.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.4,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://aviationhigh.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1ec39f99487598b5a275b74d6965309590cabcd495efff1b1c9e955959a40e9a",
-      "fetched_at": "2026-11-25T05:18:54.116120+00:00",
+      "fetched_at": "2026-12-27T13:22:23.635912+00:00",
       "centre_code": "2078",
       "school_name": "Aviation High",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.5,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://aviationhigh.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "fd9ebe038702b8965857877745089328014f6eac8caae029b12a8a91ac2278c8",
-      "fetched_at": "2026-11-25T05:18:55.340310+00:00",
+      "fetched_at": "2026-12-27T13:22:24.819012+00:00",
       "centre_code": "2078",
       "school_name": "Aviation High",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.8,
@@ -1905,5 +1905,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.9,
+      "latest": 11.8
+    },
+    "items": [
+      {
+        "text": "Year 10 attendance fell from 88% in 2024 to 85% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 67.5% in 2023 to 92.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school gives me opportunities to do interesting things\u201d fell from 100% in 2023 to 85.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

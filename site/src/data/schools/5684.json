@@ -14,20 +14,20 @@
   "address_line2": "78 Bywong Street",
   "address_line3": "Toowong",
   "postcode": "4066",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.486107,
   "longitude": 152.979012,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "queensland-academy-for-science-mathematics-and-technology",
   "reports": [
     {
       "source_url": "https://qasmt.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "05a6dbd4f6ce144fff931d925d417b548cd6672d80cf63bff345fc95fb19502f",
-      "fetched_at": "2026-11-25T06:48:49.523799+00:00",
+      "fetched_at": "2026-12-27T14:46:00.585824+00:00",
       "centre_code": "5684",
       "school_name": "Queensland Academy for Science Mathematics and Technology",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.0,
             92.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             69.8,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://qasmt.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e6b35423eafa624690646ede2c6e4590b032d577980fd531792545966009ad14",
-      "fetched_at": "2026-11-25T06:48:51.924905+00:00",
+      "fetched_at": "2026-12-27T14:46:02.853322+00:00",
       "centre_code": "5684",
       "school_name": "Queensland Academy for Science Mathematics and Technology",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.0,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://qasmt.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c3f5396274eb69bf815fe25e78b9ec4d7ed3f17f710be2c5da009028c838b42b",
-      "fetched_at": "2026-11-25T06:48:53.144715+00:00",
+      "fetched_at": "2026-12-27T14:46:04.043334+00:00",
       "centre_code": "5684",
       "school_name": "Queensland Academy for Science Mathematics and Technology",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.5,
@@ -1905,5 +1905,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.9,
+      "latest": 13.0
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy school looks for ways to improve\u201d fell from 75.5% in 2023 to 57.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 58.9% in 2023 to 41.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

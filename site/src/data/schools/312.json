@@ -8,8 +8,8 @@
   "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.aramacss.eq.edu.au",
-  "phone": "(07) 4651 3177",
+  "website": "https://aramacss.eq.edu.au",
+  "phone": "(07) 4652 9333",
   "address_line1": "",
   "address_line2": "69 Porter Street",
   "address_line3": "Aramac",
@@ -19,15 +19,15 @@
   "latitude": -22.974429,
   "longitude": 145.242684,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "aramac-state-school",
   "reports": [
     {
       "source_url": "https://aramacss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5401e1f1402f838732e253016a8311f67d66603dd0befd32629bb8c446aff53f",
-      "fetched_at": "2026-11-25T05:17:16.514367+00:00",
+      "fetched_at": "2026-12-27T13:20:49.230166+00:00",
       "centre_code": "312",
       "school_name": "Aramac State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://aramacss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b55f30f6d458e8ec29491e7ba519d0eaba81232cd928300a3932187f4ba21486",
-      "fetched_at": "2026-11-25T05:17:18.746065+00:00",
+      "fetched_at": "2026-12-27T13:20:51.326620+00:00",
       "centre_code": "312",
       "school_name": "Aramac State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://aramacss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "45d5cdbaf70aa7c0afae7af29336ed3afc5c5a63e3d357293b334979077d1668",
-      "fetched_at": "2026-11-25T05:17:19.622636+00:00",
+      "fetched_at": "2026-12-27T13:20:52.144535+00:00",
       "centre_code": "312",
       "school_name": "Aramac State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -2244,5 +2244,79 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 8.0,
+      "latest": 5.4
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 87% in 2023 to 79% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among parents (83.3% to 37.5%), students (78.6% to 71.4%) and staff (85.7% to 80%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (90.2% to 57.1%) and parents (83.3% to 75%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 23%, from 64 students in 2023 to 49 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 8 students in 2023 to 4 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

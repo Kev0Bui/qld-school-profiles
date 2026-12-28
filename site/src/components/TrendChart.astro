@@ -7,23 +7,40 @@
 
 export interface Props {
   id: string;
+  /** Section id, so other parts of the page can link here. */
+  anchor?: string;
   caption: string;
   years: number[];
-  /** Rows: label + 3 values aligned to `years`. */
-  series: { label: string; values: (number | null)[] }[];
+  /** Rows: label + values aligned to `years`. Text such as "<5" only shows in the table. */
+  series: { label: string; values: (number | string | null)[] }[];
   /** y-axis unit — e.g. "%" or "students". */
   unit?: string;
   /** Explainer shown above the chart. */
   explainer?: string;
   /** Formatter for cell display. */
   format?: "integer" | "percent";
+  /** Draw only the first N rows as lines; the table always shows every row. */
+  maxLines?: number;
+  /** Replaces the usual note when the table has more rows than the chart. */
+  moreRowsNote?: string;
 }
 
-const { id, caption, years, series, unit = "", explainer, format = "integer" } =
-  Astro.props;
+const {
+  id,
+  anchor,
+  caption,
+  years,
+  series,
+  unit = "",
+  explainer,
+  format = "integer",
+  maxLines = series.length,
+  moreRowsNote = `The chart shows the first ${maxLines} statements. The table lists all ${series.length}.`,
+} = Astro.props;
 
-function formatCell(value: number | null): string {
+function formatCell(value: number | string | null): string {
   if (value === null || value === undefined) return "—";
+  if (typeof value === "string") return value;
   if (format === "percent") return `${value.toFixed(1)}%`;
   return Intl.NumberFormat("en-AU").format(value);
 }
@@ -31,13 +48,16 @@ function formatCell(value: number | null): string {
 const hasAnyData = series.some((s) => s.values.some((v) => v !== null));
 const payload = {
   years,
-  series: series.map((s) => ({ label: s.label, values: s.values })),
+  series: series.slice(0, maxLines).map((s) => ({
+    label: s.label,
+    values: s.values.map((v) => (typeof v === "string" ? null : v)),
+  })),
   unit,
   format,
 };
 ---
 
-<section class="card">
+<section class="card" id={anchor}>
   <h3>{caption}</h3>
   {explainer && <p class="explainer">{explainer}</p>}
   {hasAnyData ? (
@@ -48,6 +68,9 @@ const payload = {
           aria-label={`${caption} — line chart; data also provided as a table below.`}
           role="img"></canvas>
       </div>
+      {series.length > maxLines && (
+        <p class="explainer">{moreRowsNote}</p>
+      )}
       <table class="data-table">
         <caption class="visually-hidden">{caption}</caption>
         <thead>

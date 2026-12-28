@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mourass.eq.edu.au",
+  "website": "https://mourass.eq.edu.au",
   "phone": "(07) 4997 5222",
   "address_line1": "",
   "address_line2": "Gillespie Street",
@@ -19,15 +19,15 @@
   "latitude": -24.571758,
   "longitude": 149.979257,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "moura-state-school",
   "reports": [
     {
       "source_url": "https://mourass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3ed6e8116fe458a094b44a0f804675649a95e5d1fabd27c92a44a6a7d622fa0a",
-      "fetched_at": "2026-11-25T06:35:28.444872+00:00",
+      "fetched_at": "2026-12-27T14:33:58.442663+00:00",
       "centre_code": "932",
       "school_name": "Moura State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.7,
             85.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://mourass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b62dbe59f46f7f25b498b06899d744d48d31909e92e3c778ff45a6d1047df444",
-      "fetched_at": "2026-11-25T06:35:30.794490+00:00",
+      "fetched_at": "2026-12-27T14:34:00.551234+00:00",
       "centre_code": "932",
       "school_name": "Moura State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://mourass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2808626d04a0b49a63b38c4aed774ed1405c12d015c47f06582259f63ef8fb7d",
-      "fetched_at": "2026-11-25T06:35:31.686375+00:00",
+      "fetched_at": "2026-12-27T14:34:01.474590+00:00",
       "centre_code": "932",
       "school_name": "Moura State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -1944,5 +1944,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 14.8
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d rose from 75.9% in 2023 to 92.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (69% to 82.1%) and fell among parents (67.4% to 57.1%) and students (76.7% to 66.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 22 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

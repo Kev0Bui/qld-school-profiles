@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.lowoodshs.eq.edu.au",
+  "website": "https://lowoodshs.eq.edu.au",
   "phone": "(07) 5427 8333",
   "address_line1": "",
   "address_line2": "Prospect Street",
   "address_line3": "Lowood",
   "postcode": "4311",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Somerset (R)",
   "latitude": -27.467169,
   "longitude": 152.582497,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "lowood-state-high-school",
   "reports": [
     {
       "source_url": "https://lowoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "40bab56e13d72e598714798abd7664ac0b6cf3f7a8ab8df8bb626b36778f7d4a",
-      "fetched_at": "2026-11-25T06:21:08.190534+00:00",
+      "fetched_at": "2026-12-27T14:20:33.477331+00:00",
       "centre_code": "2160",
       "school_name": "Lowood State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             70.0,
             77.8,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.5,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://lowoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "10bdaa1ff3c4672021bc979131530b3e9b89308616b180e9a6ce755c39415593",
-      "fetched_at": "2026-11-25T06:21:10.501148+00:00",
+      "fetched_at": "2026-12-27T14:20:35.810204+00:00",
       "centre_code": "2160",
       "school_name": "Lowood State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.5,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://lowoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c45acc72c85e3f8525978a6b7c4d9c7a2515abbad443a6f59ac69539df1dd72a",
-      "fetched_at": "2026-11-25T06:21:11.678462+00:00",
+      "fetched_at": "2026-12-27T14:20:36.983081+00:00",
       "centre_code": "2160",
       "school_name": "Lowood State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.8,
@@ -1905,5 +1905,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.0,
+      "latest": 11.1
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 80% in 2023 to 82% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 10 attendance fell from 79% in 2024 to 76% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at this school treat students fairly\u201d fell among parents (75% to 58.3%) and rose among students (53.7% to 61.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 81.8% in 2023 to 94.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 12 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

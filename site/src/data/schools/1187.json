@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.kaimkillenbunss.eq.edu.au",
+  "website": "https://kaimkillenbunss.eq.edu.au",
   "phone": "(07) 4663 4155",
   "address_line1": "",
-  "address_line2": "Messenger Street",
+  "address_line2": "2-14 Messenger Street",
   "address_line3": "Kaimkillenbun",
   "postcode": "4406",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.058298,
   "longitude": 151.432011,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kaimkillenbun-state-school",
   "reports": [
     {
       "source_url": "https://kaimkillenbunss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2b42e8fb8238ae7c7bbbf8e3f01c5e1fb0abfd5518cd9ca03a5e3bc68aad319e",
-      "fetched_at": "2026-11-25T06:12:45.590087+00:00",
+      "fetched_at": "2026-12-27T14:12:59.800136+00:00",
       "centre_code": "1187",
       "school_name": "Kaimkillenbun State School",
       "year": 2023,
@@ -279,7 +279,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -526,7 +526,7 @@
     {
       "source_url": "https://kaimkillenbunss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "60e0a90aba349ff7c255c12d497e9db31b682133f2362f0239a0eaad82156ad1",
-      "fetched_at": "2026-11-25T06:12:47.834153+00:00",
+      "fetched_at": "2026-12-27T14:13:04.345599+00:00",
       "centre_code": "1187",
       "school_name": "Kaimkillenbun State School",
       "year": 2024,
@@ -805,7 +805,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1052,7 +1052,7 @@
     {
       "source_url": "https://kaimkillenbunss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ab1932b978ef19ae3d9d88d982efe0b362429ed6dd75a8fad8b16e1b946b9732",
-      "fetched_at": "2026-11-25T06:12:48.702490+00:00",
+      "fetched_at": "2026-12-27T14:13:05.217679+00:00",
       "centre_code": "1187",
       "school_name": "Kaimkillenbun State School",
       "year": 2025,
@@ -1440,7 +1440,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1675,5 +1675,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 16 students in 2023 to 8 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

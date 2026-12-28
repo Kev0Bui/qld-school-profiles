@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.middleparkss.eq.edu.au",
+  "website": "https://middleparkss.eq.edu.au",
   "phone": "(07) 3712 9888",
   "address_line1": "",
-  "address_line2": "Cnr Sumners Road & Macfarlane Street",
+  "address_line2": "27 Macfarlane Street",
   "address_line3": "Middle Park",
   "postcode": "4074",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.559487,
   "longitude": 152.917175,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "middle-park-state-school",
   "reports": [
     {
       "source_url": "https://middleparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "7e06ceb1369b160f55f6a92ce9e4877590cc47ccc17c777b35951048643101ad",
-      "fetched_at": "2026-11-25T06:27:28.447889+00:00",
+      "fetched_at": "2026-12-27T14:26:45.604983+00:00",
       "centre_code": "1969",
       "school_name": "Middle Park State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.4,
             94.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://middleparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "08218f6c3bf4d5028b7100c7e51a226fb779b194c816810ed363d022a6e4f787",
-      "fetched_at": "2026-11-25T06:27:30.475712+00:00",
+      "fetched_at": "2026-12-27T14:26:47.550192+00:00",
       "centre_code": "1969",
       "school_name": "Middle Park State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://middleparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d4a3a8bd16de10016a59c725ffdb70b8ecc7a2dedf66a19426ba84debd2c804f",
-      "fetched_at": "2026-11-25T06:27:31.363665+00:00",
+      "fetched_at": "2026-12-27T14:26:48.418549+00:00",
       "centre_code": "1969",
       "school_name": "Middle Park State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.8,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.2,
+      "latest": 15.4
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (78.2% to 59.9%) and parents (94% to 84.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school looks for ways to improve\u201d fell from 93% in 2023 to 81.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

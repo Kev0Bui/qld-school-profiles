@@ -19,9 +19,167 @@
   "latitude": -27.982888,
   "longitude": 153.414542,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "the-southport-school-southport",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1621,
+      1603,
+      1632,
+      1618,
+      1633
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          68,
+          84,
+          74,
+          67,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          62,
+          64,
+          82,
+          67,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          88,
+          64,
+          69,
+          84,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          71,
+          93,
+          74,
+          69,
+          90
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          73,
+          73,
+          92,
+          80,
+          70
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          98,
+          76,
+          87,
+          100,
+          86
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          94,
+          103,
+          87,
+          87,
+          107
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          167,
+          156,
+          164,
+          156,
+          171
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          164,
+          169,
+          167,
+          167,
+          152
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          188,
+          173,
+          177,
+          175,
+          174
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          178,
+          187,
+          186,
+          182,
+          191
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          192,
+          176,
+          200,
+          192,
+          193
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          178,
+          185,
+          173,
+          192,
+          183
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

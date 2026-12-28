@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.sunburyss.eq.edu.au",
+  "website": "https://sunburyss.eq.edu.au",
   "phone": "(07) 4120 0777",
   "address_line1": "",
   "address_line2": "545 Alice Street",
@@ -19,15 +19,15 @@
   "latitude": -25.525157,
   "longitude": 152.6778,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "sunbury-state-school",
   "reports": [
     {
       "source_url": "https://sunburyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "fae1d237286ab1b80c469a7bc28c7d2feb7f200bdda4440bff64bcbd47d3a5ec",
-      "fetched_at": "2026-11-25T06:59:36.998699+00:00",
+      "fetched_at": "2026-12-27T14:57:51.384228+00:00",
       "centre_code": "622",
       "school_name": "Sunbury State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.7,
             81.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://sunburyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "601de05b6e1b468a62c7cc01533d908133f98eb291f82d344b4c514480771ccf",
-      "fetched_at": "2026-11-25T06:59:39.204402+00:00",
+      "fetched_at": "2026-12-27T14:57:53.522458+00:00",
       "centre_code": "622",
       "school_name": "Sunbury State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://sunburyss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ba337a77af876eaa4bb98ea35ef87621c403a5c6e04ca3a7f4dba97101893036",
-      "fetched_at": "2026-11-25T06:59:40.104393+00:00",
+      "fetched_at": "2026-12-27T14:57:54.386164+00:00",
       "centre_code": "622",
       "school_name": "Sunbury State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 13.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 86% in 2023 to 88% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 68.2% in 2023 to 50% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 63.6% in 2023 to 45.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

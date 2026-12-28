@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.magneticislandss.eq.edu.au",
+  "website": "https://magneticislandss.eq.edu.au",
   "phone": "(07) 4758 2333",
   "address_line1": "",
   "address_line2": "10-16 Mandalay Avenue",
@@ -19,15 +19,15 @@
   "latitude": -19.15713,
   "longitude": 146.851642,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "magnetic-island-state-school",
   "reports": [
     {
       "source_url": "https://magneticislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6fa9cfb7092a024c68cfd4b585d1b69382742cc262b075c15743c72d357a7ae8",
-      "fetched_at": "2026-11-25T06:23:04.453577+00:00",
+      "fetched_at": "2026-12-27T14:22:22.753346+00:00",
       "centre_code": "1219",
       "school_name": "Magnetic Island State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             97.0,
             95.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://magneticislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e79d10cd8e5884612189f5d6659aa85993295d4fadd4664362d01448157bfe0e",
-      "fetched_at": "2026-11-25T06:23:06.432497+00:00",
+      "fetched_at": "2026-12-27T14:22:24.705608+00:00",
       "centre_code": "1219",
       "school_name": "Magnetic Island State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://magneticislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4be8a600e2a94f30bd5a6509c4a8119fd784f9b461a381ae1fbf3c6e5658579f",
-      "fetched_at": "2026-11-25T06:23:07.278157+00:00",
+      "fetched_at": "2026-12-27T14:22:25.585276+00:00",
       "centre_code": "1219",
       "school_name": "Magnetic Island State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 12.8,
+      "latest": 14.6
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 80.5% in 2023 to 97.6% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child is making good progress at this school\u201d rose from 85.4% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

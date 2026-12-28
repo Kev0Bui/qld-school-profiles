@@ -1,19 +1,18 @@
 {
   "source_url": "https://winfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "9867731f38cda3a1e65f62822b5061b745fdde89b61d7992d82bec66ed58927b",
-  "fetched_at": "2026-11-25T07:14:43.898988+00:00",
+  "fetched_at": "2026-12-27T15:13:28.831433+00:00",
   "centre_code": "603",
   "school_name": "Winfield State School",
   "year": 2024,
-  "census_years": [],
+  "census_years": [
+    2022,
+    2023,
+    2024
+  ],
   "parse_status": "failed",
   "parse_issues": [
-    "census_years: no year triple near Table 1",
-    "enrolments: census_years not detected; can't align columns",
-    "sda: no data rows parsed",
-    "workforce: census_years not detected; can't align columns",
-    "overall_attendance: data row not found",
-    "attendance_by_year: census_years not detected"
+    "workforce: Table 7 year-header row not found on any page"
   ],
   "contact": {
     "postal_address": "1091 Winfield Road MS 1247 Winfield 4670",

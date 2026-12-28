@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.harrisfieldsss.eq.edu.au",
+  "website": "https://harrisfieldsss.eq.edu.au",
   "phone": "(07) 3387 1222",
   "address_line1": "",
   "address_line2": "10-38 Smith Road",
@@ -19,15 +19,15 @@
   "latitude": -27.629999,
   "longitude": 153.115619,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "harris-fields-state-school",
   "reports": [
     {
       "source_url": "https://harrisfieldsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "a21e946acbd9eda3841b8e115a5ae2de8d44a21975a092c856643b55a4485893",
-      "fetched_at": "2026-11-25T06:04:32.283500+00:00",
+      "fetched_at": "2026-12-27T14:05:21.804693+00:00",
       "centre_code": "359",
       "school_name": "Harris Fields State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.0,
             90.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://harrisfieldsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "64d6d2aade349a119399e3e1f7654b11c17e04f507f5b16acf1ac50d6b9e603a",
-      "fetched_at": "2026-11-25T06:04:34.541831+00:00",
+      "fetched_at": "2026-12-27T14:05:23.714207+00:00",
       "centre_code": "359",
       "school_name": "Harris Fields State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://harrisfieldsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "08ea818745953cc217d68357d47c9bff477ab69720e8949b603ae4ad1cb26895",
-      "fetched_at": "2026-11-25T06:04:35.440894+00:00",
+      "fetched_at": "2026-12-27T14:05:24.555079+00:00",
       "centre_code": "359",
       "school_name": "Harris Fields State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.0,
+      "latest": 15.0
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 51.6% in 2023 to 94.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 50% in 2023 to 89.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

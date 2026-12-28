@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.tclcspecs.eq.edu.au",
+  "website": "https://tclcspecs.eq.edu.au",
   "phone": "(07) 4759 4111",
   "address_line1": "",
   "address_line2": "78 Thompson Street",
@@ -19,15 +19,15 @@
   "latitude": -19.303797,
   "longitude": 146.776934,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "townsville-community-learning-centre-a-state-special-school",
   "reports": [
     {
       "source_url": "https://tclcspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ba1f08b9b0dec4791a1c5747291e8517627e61cc67e48313e52ec1872c223866",
-      "fetched_at": "2026-11-25T07:06:26.465658+00:00",
+      "fetched_at": "2026-12-27T15:04:53.842008+00:00",
       "centre_code": "2376",
       "school_name": "Townsville Community Learning Centre - A State Special School",
       "year": 2023,
@@ -291,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.2,
             92.3,
@@ -375,7 +375,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.9,
@@ -678,7 +678,7 @@
     {
       "source_url": "https://tclcspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "775844c8097083f39b2e7cd13c46a88894627558dbb098055d7540c7c2ecda42",
-      "fetched_at": "2026-11-25T07:06:28.796462+00:00",
+      "fetched_at": "2026-12-27T15:04:56.134611+00:00",
       "centre_code": "2376",
       "school_name": "Townsville Community Learning Centre - A State Special School",
       "year": 2024,
@@ -1026,7 +1026,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1329,7 +1329,7 @@
     {
       "source_url": "https://tclcspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e4759d44e0b90f9d9888bc962d20074819d648c060c27fd7dffb84abb216d31a",
-      "fetched_at": "2026-11-25T07:06:30.115860+00:00",
+      "fetched_at": "2026-12-27T15:04:57.673506+00:00",
       "centre_code": "2376",
       "school_name": "Townsville Community Learning Centre - A State Special School",
       "year": 2025,
@@ -1677,7 +1677,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.7,
@@ -1968,5 +1968,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 3.2,
+      "latest": 3.5
+    },
+    "items": [
+      {
+        "text": "Year 8 attendance fell from 89% in 2024 to 82% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (78.9% to 36.5%) and rose among parents (72.2% to 77.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 65% in 2023 to 31.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

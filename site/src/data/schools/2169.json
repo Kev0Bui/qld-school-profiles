@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.nerangshs.eq.edu.au",
+  "website": "https://nerangshs.eq.edu.au",
   "phone": "(07) 5503 7888",
   "address_line1": "",
   "address_line2": "1-35 Weedons Road",
@@ -19,15 +19,15 @@
   "latitude": -28.000554,
   "longitude": 153.327896,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "nerang-state-high-school",
   "reports": [
     {
       "source_url": "https://nerangshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "43564108b5f59c3cee568e7fca7bb5efb01f5356256abbb1613a23636a47208d",
-      "fetched_at": "2026-11-25T06:39:41.182403+00:00",
+      "fetched_at": "2026-12-27T14:37:47.361049+00:00",
       "centre_code": "2169",
       "school_name": "Nerang State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.8,
             91.1,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://nerangshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "126a1f3f72ff8c475452a5111b4c0667a24a5fa4735c38067c4a77db106a280b",
-      "fetched_at": "2026-11-25T06:39:43.460644+00:00",
+      "fetched_at": "2026-12-27T14:37:49.602924+00:00",
       "centre_code": "2169",
       "school_name": "Nerang State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://nerangshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f77d8ea50cbe762cd14f8e761a48a7443abfe3dc434458cf284b567cadbbccbf",
-      "fetched_at": "2026-11-25T06:39:44.629660+00:00",
+      "fetched_at": "2026-12-27T14:37:50.774105+00:00",
       "centre_code": "2169",
       "school_name": "Nerang State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.3,
@@ -1905,5 +1905,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.6,
+      "latest": 12.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 78% in 2023 to 81% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 85.7% in 2023 to 57.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d rose from 74.1% in 2023 to 89% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

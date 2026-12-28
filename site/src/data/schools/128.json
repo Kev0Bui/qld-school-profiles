@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.upmtgravss.eq.edu.au",
+  "website": "https://upmtgravss.eq.edu.au",
   "phone": "(07) 3421 3111",
   "address_line1": "",
   "address_line2": "1899 Logan Road",
   "address_line3": "Upper Mount Gravatt",
   "postcode": "4122",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.556476,
   "longitude": 153.079941,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "upper-mount-gravatt-state-school",
   "reports": [
     {
       "source_url": "https://upmtgravss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2e692aa3a942880adf841501c4e28f4081b09861631819691ce1cdc60e43797d",
-      "fetched_at": "2026-11-25T07:08:27.149138+00:00",
+      "fetched_at": "2026-12-27T15:06:52.806236+00:00",
       "centre_code": "128",
       "school_name": "Upper Mount Gravatt State School",
       "year": 2025,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             71.4,
@@ -658,5 +658,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Year 1 attendance fell from 93% in 2024 to 88% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 71.4% in 2023 to 92.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d rose from 72.7% in 2023 to 87.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

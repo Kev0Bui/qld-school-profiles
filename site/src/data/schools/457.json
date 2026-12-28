@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.pormpuraawss.eq.edu.au",
+  "website": "https://pormpuraawss.eq.edu.au",
   "phone": "(07) 4060 4777",
   "address_line1": "",
   "address_line2": "Pormpuraaw Street",
@@ -19,15 +19,15 @@
   "latitude": -14.898737,
   "longitude": 141.620978,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "pormpuraaw-state-school",
   "reports": [
     {
       "source_url": "https://pormpuraawss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "49e443e0d886060f573859bf19286591966151d1fba3264735022ae4ddadabfc",
-      "fetched_at": "2026-11-25T06:47:19.801255+00:00",
+      "fetched_at": "2026-12-27T14:44:42.183044+00:00",
       "centre_code": "457",
       "school_name": "Pormpuraaw State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://pormpuraawss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "71e1296600f3df5fc0423c8a2fffb516140601831f649ca7ede54a36ac654222",
-      "fetched_at": "2026-11-25T06:47:22.006942+00:00",
+      "fetched_at": "2026-12-27T14:44:44.294781+00:00",
       "centre_code": "457",
       "school_name": "Pormpuraaw State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://pormpuraawss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "429e13e976cd1b7fa24db2e3549ca5a6464f0aad42c7cdfb41c8d09aac7c266c",
-      "fetched_at": "2026-11-25T06:47:22.724234+00:00",
+      "fetched_at": "2026-12-27T14:44:45.019227+00:00",
       "centre_code": "457",
       "school_name": "Pormpuraaw State School",
       "year": 2025,
@@ -1600,7 +1600,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1843,5 +1843,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 8.9,
+      "latest": 7.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 73% in 2023 to 68% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 100% in 2023 to 16.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 100% in 2023 to 66.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 21%, from 80 students in 2023 to 63 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 19 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

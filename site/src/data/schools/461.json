@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.windorahss.eq.edu.au",
+  "website": "https://windorahss.eq.edu.au",
   "phone": "(07) 4656 3128",
   "address_line1": "",
   "address_line2": "8 Victoria Street",
@@ -19,15 +19,15 @@
   "latitude": -25.420281,
   "longitude": 142.654238,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "windorah-state-school",
   "reports": [
     {
       "source_url": "https://windorahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0aa62ff2cd9b89f5b91ba30fcdff87e3f13adb84b7831b5edb6ce247ecdd0212",
-      "fetched_at": "2026-11-25T07:14:28.369912+00:00",
+      "fetched_at": "2026-12-27T15:13:10.450162+00:00",
       "centre_code": "461",
       "school_name": "Windorah State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://windorahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ebb3efab784db7b90d5d041053d14d7639a4dc4540c891a494bc5c333f30dd85",
-      "fetched_at": "2026-11-25T07:14:30.662043+00:00",
+      "fetched_at": "2026-12-27T15:13:14.879564+00:00",
       "centre_code": "461",
       "school_name": "Windorah State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://windorahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "9966b8e2545603d14ed0fa4b6956e1734efa37b5f0e164107c51cf55b8666d2d",
-      "fetched_at": "2026-11-25T07:14:31.591785+00:00",
+      "fetched_at": "2026-12-27T15:13:16.117663+00:00",
       "centre_code": "461",
       "school_name": "Windorah State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1811,5 +1811,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 9 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 9 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

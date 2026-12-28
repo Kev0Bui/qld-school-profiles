@@ -14,14 +14,123 @@
   "address_line2": "42 Pine Mountain Road",
   "address_line3": "North Ipswich",
   "postcode": "4305",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.590915,
   "longitude": 152.757571,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-school-north-ipswich",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 10%, from 375 students in 2024 to 413 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      364,
+      380,
+      375,
+      392,
+      413
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          54,
+          55,
+          55,
+          68,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          53,
+          56,
+          56,
+          55,
+          71
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          54,
+          56,
+          53,
+          54,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          55,
+          59,
+          58,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          51,
+          51,
+          51,
+          60,
+          62
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          60,
+          50,
+          53,
+          44,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          44,
+          57,
+          48,
+          53,
+          44
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

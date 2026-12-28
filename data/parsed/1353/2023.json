@@ -1,7 +1,7 @@
 {
   "source_url": "https://eungellass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "a09e3261dd34cccb112c9779da82d80361daafa7c51078d859912617cf160177",
-  "fetched_at": "2026-11-25T05:52:48.716180+00:00",
+  "fetched_at": "2026-12-27T13:54:00.412868+00:00",
   "centre_code": "1353",
   "school_name": "Eungella State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 17 12', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "36 Eungella Dam Road Eungella 4757",
     "phone": "(07) 4958 4573",
@@ -140,6 +138,14 @@
         16,
         12
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        null,
+        17,
+        12
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         91.7,
         75.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

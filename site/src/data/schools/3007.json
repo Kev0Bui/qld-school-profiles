@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.gympiespecs.eq.edu.au",
+  "website": "https://gympiespecs.eq.edu.au",
   "phone": "(07) 5480 2333",
   "address_line1": "",
-  "address_line2": "52 Cootharaba Road",
+  "address_line2": "5 Batchelor Road",
   "address_line3": "Gympie",
   "postcode": "4570",
   "region": "North Coast",
   "local_government_area": "Gympie (R)",
-  "latitude": -26.187869,
-  "longitude": 152.680818,
+  "latitude": -26.187541,
+  "longitude": 152.681041,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gympie-special-school",
   "reports": [
     {
       "source_url": "https://gympiespecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d223fb8912a20996dd5632fa33d1bb1d68afe76c91eb20a093888f38e95edc21",
-      "fetched_at": "2026-11-25T06:03:15.123619+00:00",
+      "fetched_at": "2026-12-27T14:04:06.346403+00:00",
       "centre_code": "3007",
       "school_name": "Gympie Special School",
       "year": 2023,
@@ -291,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             88.9,
@@ -375,7 +375,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -678,7 +678,7 @@
     {
       "source_url": "https://gympiespecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3118f801ba72685821604697e0ed423dd25e4e6c717c92d30b9c01d3d33a7941",
-      "fetched_at": "2026-11-25T06:03:17.674830+00:00",
+      "fetched_at": "2026-12-27T14:04:08.638372+00:00",
       "centre_code": "3007",
       "school_name": "Gympie Special School",
       "year": 2024,
@@ -1026,7 +1026,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.5,
@@ -1329,7 +1329,7 @@
     {
       "source_url": "https://gympiespecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "61f5de1005f09552b1441a2359e2db35384ff8b1c18dbe31e10a0f1cc36b19d7",
-      "fetched_at": "2026-11-25T06:03:18.953233+00:00",
+      "fetched_at": "2026-12-27T14:04:09.788500+00:00",
       "centre_code": "3007",
       "school_name": "Gympie Special School",
       "year": 2025,
@@ -1677,7 +1677,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1968,5 +1968,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 3.8,
+      "latest": 3.7
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 100% in 2023 to 86.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school motivate my child to learn\u201d fell from 100% in 2023 to 86.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.chapelhillss.eq.edu.au",
+  "website": "https://chapelhillss.eq.edu.au",
   "phone": "(07) 3871 4888",
   "address_line1": "",
   "address_line2": "Ironbark Road",
   "address_line3": "Chapel Hill",
   "postcode": "4069",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.499336,
   "longitude": 152.944927,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "chapel-hill-state-school",
   "reports": [
     {
       "source_url": "https://chapelhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e6981f5f1e06fc2ae48510d08cd2112f5760cb86b662648a121c83b329c2da5d",
-      "fetched_at": "2026-11-25T05:38:04.982988+00:00",
+      "fetched_at": "2026-12-27T13:40:29.053567+00:00",
       "centre_code": "1872",
       "school_name": "Chapel Hill State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.8,
             84.4,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://chapelhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9e21c77d024ae79a12737731595400907229315473a419163d66fbe6b487d762",
-      "fetched_at": "2026-11-25T05:38:07.120158+00:00",
+      "fetched_at": "2026-12-27T13:40:31.148372+00:00",
       "centre_code": "1872",
       "school_name": "Chapel Hill State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://chapelhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "72a3a21af9745e993d42f644dde35b99d9cc70f32e18a2468e7cfeef25d42794",
-      "fetched_at": "2026-11-25T05:38:07.971468+00:00",
+      "fetched_at": "2026-12-27T13:40:31.989461+00:00",
       "centre_code": "1872",
       "school_name": "Chapel Hill State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.5,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.6,
+      "latest": 14.6
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (92.3% to 72.7%) and parents (96.6% to 91.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d rose from 57.7% in 2023 to 74.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

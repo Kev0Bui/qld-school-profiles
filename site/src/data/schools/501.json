@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mackaywestss.eq.edu.au",
+  "website": "https://mackaywestss.eq.edu.au",
   "phone": "(07) 4951 5111",
   "address_line1": "",
   "address_line2": "Pinder Street",
@@ -19,15 +19,15 @@
   "latitude": -21.15255,
   "longitude": 149.161335,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mackay-west-state-school",
   "reports": [
     {
       "source_url": "https://mackaywestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "a8b1bcde008506e105b8f10f01543eb0c7ee4773cf69cdca2caa9385d871f2f8",
-      "fetched_at": "2026-11-25T06:22:36.292654+00:00",
+      "fetched_at": "2026-12-27T14:21:55.899116+00:00",
       "centre_code": "501",
       "school_name": "Mackay West State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.9,
             97.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://mackaywestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9219afb06d3182f84804b4592b1fb09fc64aca2be67f68637076102af5f2ad5f",
-      "fetched_at": "2026-11-25T06:22:38.558462+00:00",
+      "fetched_at": "2026-12-27T14:21:58.011375+00:00",
       "centre_code": "501",
       "school_name": "Mackay West State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.4,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://mackaywestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5573f6c9bfcaa9fda6858dead46b45fe683d0eb3ffe85c0be7ed9a99aae0961c",
-      "fetched_at": "2026-11-25T06:22:39.424701+00:00",
+      "fetched_at": "2026-12-27T14:21:58.858371+00:00",
       "centre_code": "501",
       "school_name": "Mackay West State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.6,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 14.5
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 84% in 2023 to 69.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 88.7% in 2023 to 78.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 21%, from 633 students in 2023 to 766 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

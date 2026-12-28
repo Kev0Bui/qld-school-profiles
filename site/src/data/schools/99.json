@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.daisyhillss.eq.edu.au",
+  "website": "https://daisyhillss.eq.edu.au",
   "phone": "(07) 3386 5222",
   "address_line1": "",
   "address_line2": "20-50 Daisy Hill Road",
@@ -19,15 +19,15 @@
   "latitude": -27.643208,
   "longitude": 153.153424,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "daisy-hill-state-school",
   "reports": [
     {
       "source_url": "https://daisyhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "7c58eadefe582678c514d1162409d2ba90dd1d1e746891901785c354896e83d5",
-      "fetched_at": "2026-11-25T05:46:28.760425+00:00",
+      "fetched_at": "2026-12-27T13:48:14.640656+00:00",
       "centre_code": "99",
       "school_name": "Daisy Hill State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.2,
             85.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.7,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://daisyhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b1f999d5ff207aa291d4afb06f9933cc368303b115f0370c6ee381fc7c8f7fdf",
-      "fetched_at": "2026-11-25T05:46:30.979945+00:00",
+      "fetched_at": "2026-12-27T13:48:16.765880+00:00",
       "centre_code": "99",
       "school_name": "Daisy Hill State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://daisyhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "128d3c321a9c62ca37c01d1b140e17c7178e557524bfca7d347b3bfba7a1502d",
-      "fetched_at": "2026-11-25T05:46:31.869273+00:00",
+      "fetched_at": "2026-12-27T13:48:17.580435+00:00",
       "centre_code": "99",
       "school_name": "Daisy Hill State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.3,
@@ -1944,5 +1944,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.4,
+      "latest": 12.9
+    },
+    "items": [
+      {
+        "text": "Year 5 attendance fell from 89% in 2024 to 84% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school looks for ways to improve\u201d fell from 89.4% in 2023 to 65.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 63.8% in 2023 to 87% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 11%, from 260 students in 2023 to 232 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 27 students in 2023 to 21 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

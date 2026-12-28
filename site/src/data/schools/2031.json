@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.namboursc.eq.edu.au",
+  "website": "https://namboursc.eq.edu.au",
   "phone": "(07) 5450 4111",
   "address_line1": "",
   "address_line2": "1 Carroll Street",
@@ -19,15 +19,15 @@
   "latitude": -26.623206,
   "longitude": 152.962384,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "nambour-state-college",
   "reports": [
     {
       "source_url": "https://namboursc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "58dd30eb0ed9191ee95eda91c518f2f8fc9ff10ed14022ba01f683f566045c78",
-      "fetched_at": "2026-11-25T06:38:48.725266+00:00",
+      "fetched_at": "2026-12-27T14:37:00.345680+00:00",
       "centre_code": "2031",
       "school_name": "Nambour State College",
       "year": 2024,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.1,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://namboursc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "9fcc7168c95c681bd085e7c8e1beec7b02193bc3a45ca768a516d2f829380780",
-      "fetched_at": "2026-11-25T06:38:49.948354+00:00",
+      "fetched_at": "2026-12-27T14:37:01.516150+00:00",
       "centre_code": "2031",
       "school_name": "Nambour State College",
       "year": 2025,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.7,
@@ -1601,5 +1601,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.2,
+      "latest": 10.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 85% in 2023 to 83% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 8 attendance fell from 84% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school is well maintained\u201d fell from 88.2% in 2023 to 64.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 67.5% in 2023 to 47.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 29 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

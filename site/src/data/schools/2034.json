@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.indoorooshs.eq.edu.au",
+  "website": "https://indoorooshs.eq.edu.au",
   "phone": "(07) 3327 8333",
   "address_line1": "",
-  "address_line2": "Ward Street",
+  "address_line2": "111 Ward Street",
   "address_line3": "Indooroopilly",
   "postcode": "4068",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.500587,
   "longitude": 152.984077,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "indooroopilly-state-high-school",
   "reports": [
     {
       "source_url": "https://indoorooshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2e69a71e465388759c953745812142776493561439df829d9066b9764bbec28e",
-      "fetched_at": "2026-11-25T06:07:56.125468+00:00",
+      "fetched_at": "2026-12-27T14:08:34.361539+00:00",
       "centre_code": "2034",
       "school_name": "Indooroopilly State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.1,
             87.3,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.0,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://indoorooshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9abf08defb8aa9494d4c2a38da91346dea35dbf015ce2dee5e7797943732bd2d",
-      "fetched_at": "2026-11-25T06:07:58.499554+00:00",
+      "fetched_at": "2026-12-27T14:08:36.645503+00:00",
       "centre_code": "2034",
       "school_name": "Indooroopilly State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://indoorooshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "aedc7a746f01de48508e62766c6cac2f33af02408f2b988d62cd762c1cf5d7f5",
-      "fetched_at": "2026-11-25T06:07:59.694433+00:00",
+      "fetched_at": "2026-12-27T14:08:37.841989+00:00",
       "centre_code": "2034",
       "school_name": "Indooroopilly State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.1,
@@ -1905,5 +1905,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.0,
+      "latest": 13.3
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d rose among students (66.5% to 79.5%) and fell among staff (90.7% to 84.9%) and parents (94.8% to 89.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 75.1% in 2023 to 87.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 26 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.milmanss.eq.edu.au",
+  "website": "https://milmanss.eq.edu.au",
   "phone": "(07) 4934 3106",
   "address_line1": "",
   "address_line2": "335 Milman Road",
@@ -19,15 +19,15 @@
   "latitude": -23.106002,
   "longitude": 150.408623,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "milman-state-school",
   "reports": [
     {
       "source_url": "https://milmanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "abda76959fc48ccfaf1b35bc619556b0f23b6d0cd48caaf41fc684a169e0235b",
-      "fetched_at": "2026-11-25T06:28:23.240660+00:00",
+      "fetched_at": "2026-12-27T14:27:33.216616+00:00",
       "centre_code": "1120",
       "school_name": "Milman State School",
       "year": 2023,
@@ -295,7 +295,7 @@
     {
       "source_url": "https://milmanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a9a3d381331f900f83fee2f01831ba30676d0b9353ab594ede95e084f2a97d17",
-      "fetched_at": "2026-11-25T06:28:25.619520+00:00",
+      "fetched_at": "2026-12-27T14:27:35.420809+00:00",
       "centre_code": "1120",
       "school_name": "Milman State School",
       "year": 2024,
@@ -425,7 +425,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -672,7 +672,7 @@
     {
       "source_url": "https://milmanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "bd9c5d4146e634a89ad8cdac70597eb7acf8208c333cdb85ec83ef6246825f8c",
-      "fetched_at": "2026-11-25T06:28:26.342631+00:00",
+      "fetched_at": "2026-12-27T14:27:36.143353+00:00",
       "centre_code": "1120",
       "school_name": "Milman State School",
       "year": 2025,
@@ -802,7 +802,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1037,5 +1037,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 10 students in 2023 to 5 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

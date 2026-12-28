@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.glenmorganss.eq.edu.au",
+  "website": "https://glenmorganss.eq.edu.au",
   "phone": "(07) 4665 6757",
   "address_line1": "",
   "address_line2": "Clive Street",
@@ -19,15 +19,15 @@
   "latitude": -27.247455,
   "longitude": 149.675501,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "glenmorgan-state-school",
   "reports": [
     {
       "source_url": "https://glenmorganss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "4a116da7622b9ab2a4b7bbacb4817d1dd586e99a3bc2f9d383909faaefdd7124",
-      "fetched_at": "2026-11-25T05:59:15.066111+00:00",
+      "fetched_at": "2026-12-27T14:00:07.666614+00:00",
       "centre_code": "917",
       "school_name": "Glenmorgan State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             null,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://glenmorganss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9e09cef071ba907c2665a971d3c94548497368fb3871713b51dd3e572d9d93d6",
-      "fetched_at": "2026-11-25T05:59:17.308367+00:00",
+      "fetched_at": "2026-12-27T14:00:09.806218+00:00",
       "centre_code": "917",
       "school_name": "Glenmorgan State School",
       "year": 2024,
@@ -832,7 +832,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1079,7 +1079,7 @@
     {
       "source_url": "https://glenmorganss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8fa182dd49e9f8e16530c70ae098cc327fc8bdf5682002033ec24453bea3de37",
-      "fetched_at": "2026-11-25T05:59:18.026887+00:00",
+      "fetched_at": "2026-12-27T14:00:10.499897+00:00",
       "centre_code": "917",
       "school_name": "Glenmorgan State School",
       "year": 2025,
@@ -1358,7 +1358,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1593,5 +1593,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 100% in 2023 to 83.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d fell from 100% in 2023 to 85.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 9 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

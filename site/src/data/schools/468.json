@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.wilsontonshs.eq.edu.au",
+  "website": "https://wilsontonshs.eq.edu.au",
   "phone": "(07) 4639 0444",
   "address_line1": "",
   "address_line2": "275 North Street",
@@ -19,15 +19,15 @@
   "latitude": -27.537615,
   "longitude": 151.92436,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wilsonton-state-high-school",
   "reports": [
     {
       "source_url": "https://wilsontonshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "91c50fc3829a3b4317527dc7ef52dc7eea4aefa35ddbc68feb2a924b884d9d9e",
-      "fetched_at": "2026-11-25T07:13:50.837218+00:00",
+      "fetched_at": "2026-12-27T15:12:31.363309+00:00",
       "centre_code": "468",
       "school_name": "Wilsonton State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.7,
             86.7,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.1,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://wilsontonshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "87bd99584ec3dbb9da72a42b7d283e9958ef2b7ef0eb2cfa9fe9d59230315745",
-      "fetched_at": "2026-11-25T07:13:53.138032+00:00",
+      "fetched_at": "2026-12-27T15:12:33.615998+00:00",
       "centre_code": "468",
       "school_name": "Wilsonton State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.2,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://wilsontonshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c942f18ed2e9fb711841b075cd4e17d64acce65230cfd2d41acc02f2696e9730",
-      "fetched_at": "2026-11-25T07:13:54.286741+00:00",
+      "fetched_at": "2026-12-27T15:12:35.296304+00:00",
       "centre_code": "468",
       "school_name": "Wilsonton State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1905,5 +1905,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.1,
+      "latest": 11.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 84% in 2023 to 82% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 90.4% in 2023 to 65.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 38.7% in 2023 to 55.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

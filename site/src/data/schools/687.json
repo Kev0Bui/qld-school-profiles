@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.cliftonss.eq.edu.au",
+  "website": "https://cliftonss.eq.edu.au",
   "phone": "(07) 4697 4888",
   "address_line1": "",
-  "address_line2": "Tooth Street",
+  "address_line2": "1 Tooth Street",
   "address_line3": "Clifton",
   "postcode": "4361",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.931751,
   "longitude": 151.904241,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "clifton-state-school",
   "reports": [
     {
       "source_url": "https://cliftonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "48a43906e0d13ff4776dded99f8fc595f1885f7afb1cfab7e8e11f53a5a6b23d",
-      "fetched_at": "2026-11-25T05:40:51.205659+00:00",
+      "fetched_at": "2026-12-27T13:43:00.527820+00:00",
       "centre_code": "687",
       "school_name": "Clifton State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.7,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://cliftonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "070df53c993db7532d16e4dfcedf4f5713b00a778ad7ab2bfe2455ff4cf03d48",
-      "fetched_at": "2026-11-25T05:40:53.435919+00:00",
+      "fetched_at": "2026-12-27T13:43:02.721696+00:00",
       "centre_code": "687",
       "school_name": "Clifton State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://cliftonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "769612762fb78679005360bed4c9759a0c788f905b6ea1fe441f3f39a3a3786f",
-      "fetched_at": "2026-11-25T05:40:54.303312+00:00",
+      "fetched_at": "2026-12-27T13:43:03.550424+00:00",
       "centre_code": "687",
       "school_name": "Clifton State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.9,
+      "latest": 10.8
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 100% in 2023 to 83.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child feels safe at this school\u201d fell from 94.1% in 2023 to 78.6% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 23 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

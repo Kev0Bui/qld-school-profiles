@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.bowenvilless.eq.edu.au",
+  "website": "https://bowenvilless.eq.edu.au",
   "phone": "(07) 4663 7127",
   "address_line1": "",
   "address_line2": "Irvingdale Road",
@@ -19,15 +19,15 @@
   "latitude": -27.303739,
   "longitude": 151.493977,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bowenville-state-school",
   "reports": [
     {
       "source_url": "https://bowenvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "34b8bc281be67f67ba0a16453c21e2e6191cf4f6e3425c1feaa325513b9e2d61",
-      "fetched_at": "2026-11-25T05:28:06.591853+00:00",
+      "fetched_at": "2026-12-27T13:31:05.040951+00:00",
       "centre_code": "815",
       "school_name": "Bowenville State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://bowenvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8034c9f2b060888c5049dfc4830c9934b49607c91c66250aa0dc9baddc621fd5",
-      "fetched_at": "2026-11-25T05:28:08.817234+00:00",
+      "fetched_at": "2026-12-27T13:31:07.104646+00:00",
       "centre_code": "815",
       "school_name": "Bowenville State School",
       "year": 2024,
@@ -832,7 +832,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1079,7 +1079,7 @@
     {
       "source_url": "https://bowenvilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f469bbb2c6561ae81ec318b3370f6af959d1ee1b8e25b900a644d3abc30c5689",
-      "fetched_at": "2026-11-25T05:28:09.775866+00:00",
+      "fetched_at": "2026-12-27T13:31:07.947702+00:00",
       "centre_code": "815",
       "school_name": "Bowenville State School",
       "year": 2025,
@@ -1467,7 +1467,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1702,5 +1702,58 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis school works with me to support my child's learning\u201d fell from 100% in 2023 to 71.4% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (100% to 75%) and parents (100% to 85.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose from 13 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 12 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -14,14 +14,132 @@
   "address_line2": "Twigg Street",
   "address_line3": "Indooroopilly",
   "postcode": "4068",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.507571,
   "longitude": 152.966903,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ambrose-treacy-college-indooroopilly",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1342,
+      1344,
+      1343,
+      1292,
+      1238
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 4",
+        "values": [
+          105,
+          81,
+          73,
+          79,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          101,
+          108,
+          91,
+          90,
+          92
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          117,
+          108,
+          111,
+          106,
+          95
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          198,
+          187,
+          184,
+          188,
+          177
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          161,
+          196,
+          186,
+          177,
+          175
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          182,
+          166,
+          195,
+          168,
+          174
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          184,
+          176,
+          158,
+          163,
+          147
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          147,
+          179,
+          169,
+          156,
+          157
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          147,
+          143,
+          176,
+          165,
+          153
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

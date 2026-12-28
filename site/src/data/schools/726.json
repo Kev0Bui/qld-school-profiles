@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.eaglejunctionss.eq.edu.au",
+  "website": "https://eaglejunctionss.eq.edu.au",
   "phone": "(07) 3637 1111",
   "address_line1": "",
   "address_line2": "49 Roseby Avenue",
   "address_line3": "Clayfield",
   "postcode": "4011",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.417743,
   "longitude": 153.050454,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "eagle-junction-state-school",
   "reports": [
     {
       "source_url": "https://eaglejunctionss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "03b43c1a047d5b8c0e25c22c7c7fd061638344c35864fe267741759e841a6a62",
-      "fetched_at": "2026-11-25T05:50:03.209755+00:00",
+      "fetched_at": "2026-12-27T13:51:31.481510+00:00",
       "centre_code": "726",
       "school_name": "Eagle Junction State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.3,
             94.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://eaglejunctionss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2dc28cd4a2d2e1fdf22f707760ffbed8fc685308c4ac66d96e160a618a05bc8d",
-      "fetched_at": "2026-11-25T05:50:05.470416+00:00",
+      "fetched_at": "2026-12-27T13:51:33.585880+00:00",
       "centre_code": "726",
       "school_name": "Eagle Junction State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://eaglejunctionss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "23e57a8158e884b61f2290dc9476c63dfd4e5601acee5f5065e5d27de368d59d",
-      "fetched_at": "2026-11-25T05:50:06.187589+00:00",
+      "fetched_at": "2026-12-27T13:51:34.256997+00:00",
       "centre_code": "726",
       "school_name": "Eagle Junction State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.6,
+      "latest": 15.5
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 84.1% in 2023 to 66.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 87.3% in 2023 to 70.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 27 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

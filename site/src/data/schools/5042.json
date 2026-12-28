@@ -14,14 +14,112 @@
   "address_line2": "25 Cothill Road",
   "address_line3": "Booval",
   "postcode": "4304",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.617084,
   "longitude": 152.792921,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "sacred-heart-school-booval",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      573,
+      556,
+      544,
+      538,
+      551
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          82,
+          77,
+          77,
+          81,
+          89
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          82,
+          81,
+          81,
+          75,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          81,
+          78,
+          75,
+          78,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          82,
+          78,
+          73,
+          74,
+          82
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          80,
+          81,
+          77,
+          76,
+          74
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          87,
+          75,
+          85,
+          73,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          79,
+          86,
+          76,
+          81,
+          72
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

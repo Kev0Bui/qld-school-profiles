@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.chatsworthss.eq.edu.au",
+  "website": "https://chatsworthss.eq.edu.au",
   "phone": "(07) 5481 3777",
   "address_line1": "",
   "address_line2": "15 Rammutt Road",
@@ -19,15 +19,15 @@
   "latitude": -26.142811,
   "longitude": 152.615491,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "chatsworth-state-school",
   "reports": [
     {
       "source_url": "https://chatsworthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d99087ae47a785dd340fd0ed873d37ae69dcc6f3732983a072108b4f98fd5151",
-      "fetched_at": "2026-11-25T05:38:49.509437+00:00",
+      "fetched_at": "2026-12-27T13:41:13.217809+00:00",
       "centre_code": "915",
       "school_name": "Chatsworth State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.2,
             89.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://chatsworthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "39d4bc8244d09ffbfa1f751af6868f60cb514ed23cefaf91dafdf2fecde47152",
-      "fetched_at": "2026-11-25T05:38:51.727142+00:00",
+      "fetched_at": "2026-12-27T13:41:15.311833+00:00",
       "centre_code": "915",
       "school_name": "Chatsworth State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://chatsworthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2db1f62aa6c8317d284d85768a7063af97083d9c687db4b7cb1add8af02008bd",
-      "fetched_at": "2026-11-25T05:38:52.608578+00:00",
+      "fetched_at": "2026-12-27T13:41:16.161384+00:00",
       "centre_code": "915",
       "school_name": "Chatsworth State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -1944,5 +1944,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.4,
+      "latest": 14.2
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (53.3% to 13.8%) and parents (73.2% to 44.2%) and rose among students (59.2% to 73.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 70% in 2023 to 37.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 254 students in 2023 to 228 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

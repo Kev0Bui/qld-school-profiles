@@ -5,13 +5,13 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.wowanss.eq.edu.au",
+  "website": "https://wowanss.eq.edu.au",
   "phone": "(07) 4937 1133",
   "address_line1": "",
-  "address_line2": "Don Street",
+  "address_line2": "2B Don Street South",
   "address_line3": "Wowan",
   "postcode": "4702",
   "region": "Central Queensland",
@@ -19,15 +19,15 @@
   "latitude": -23.910494,
   "longitude": 150.193801,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wowan-state-school",
   "reports": [
     {
       "source_url": "https://wowanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f67102afca2610d655a17bb89a05c7a36b654e401153c4ff13061a685c1cb873",
-      "fetched_at": "2026-11-25T07:17:20.987967+00:00",
+      "fetched_at": "2026-12-27T15:16:11.613376+00:00",
       "centre_code": "919",
       "school_name": "Wowan State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 18 19', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Don Street Wowan 4702",
         "phone": "(07) 4937 1133",
@@ -166,6 +164,14 @@
             11,
             14
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            18,
+            19
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://wowanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5a5d79f054c206dadaf57d88d61f6414dbaa7e06deea6f4fb99481ecda0c7c7f",
-      "fetched_at": "2026-11-25T07:17:23.199637+00:00",
+      "fetched_at": "2026-12-27T15:16:14.402466+00:00",
       "centre_code": "919",
       "school_name": "Wowan State School",
       "year": 2024,
@@ -1060,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1307,7 +1313,7 @@
     {
       "source_url": "https://wowanss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ad6b006e6867e6786e403551d9c5a902d4f03602342b040c59dcf6a5f502ffbf",
-      "fetched_at": "2026-11-25T07:17:23.920553+00:00",
+      "fetched_at": "2026-12-27T15:16:15.130787+00:00",
       "centre_code": "919",
       "school_name": "Wowan State School",
       "year": 2025,
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1938,5 +1944,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d rose from 66.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child is making good progress at this school\u201d rose from 66.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 14 students in 2023 to 10 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

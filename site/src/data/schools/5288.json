@@ -1,6 +1,6 @@
 {
   "centre_code": "5288",
-  "name": "St Thomas' School  (Mareeba)",
+  "name": "St Thomas' School (Mareeba)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stthomasmareeba.qld.edu.au",
-  "phone": "(07) 4092 1570",
+  "phone": "(07) 4043 4100",
   "address_line1": "",
   "address_line2": "63 Constance Street",
   "address_line3": "Mareeba",
@@ -19,9 +19,107 @@
   "latitude": -16.995296,
   "longitude": 145.425463,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-thomas-school-mareeba",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      422,
+      438,
+      428,
+      434,
+      424
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          52,
+          49,
+          56,
+          83,
+          62
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          43,
+          56,
+          53,
+          55,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          74,
+          47,
+          58,
+          49,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          56,
+          83,
+          49,
+          54,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          54,
+          65,
+          83,
+          52,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          74,
+          59,
+          71,
+          77,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          69,
+          79,
+          58,
+          64,
+          76
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

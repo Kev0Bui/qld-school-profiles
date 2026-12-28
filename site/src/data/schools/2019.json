@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.bundabergnorthshs.eq.edu.au",
+  "website": "https://bundabergnorthshs.eq.edu.au",
   "phone": "(07) 4130 0222",
   "address_line1": "",
   "address_line2": "9 Marks Street",
@@ -19,15 +19,15 @@
   "latitude": -24.849464,
   "longitude": 152.339615,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bundaberg-north-state-high-school",
   "reports": [
     {
       "source_url": "https://bundabergnorthshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1c81081a86533a8658d604f5c60b831d4fe10bd82a322639872ae32b016268b7",
-      "fetched_at": "2026-11-25T05:31:32.892240+00:00",
+      "fetched_at": "2026-12-27T13:34:15.121253+00:00",
       "centre_code": "2019",
       "school_name": "Bundaberg North State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.0,
             85.1,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.1,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://bundabergnorthshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4e2c4ca5504615b38e9bf6a7edd723aa72e0bd10fb16692f143bef4a9ffe1e51",
-      "fetched_at": "2026-11-25T05:31:35.180221+00:00",
+      "fetched_at": "2026-12-27T13:34:17.375033+00:00",
       "centre_code": "2019",
       "school_name": "Bundaberg North State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://bundabergnorthshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a21cfff905cde9760ce5b1bda697f773e4b4fcfb8887e6ecc437ff157b7cf711",
-      "fetched_at": "2026-11-25T05:31:36.340655+00:00",
+      "fetched_at": "2026-12-27T13:34:18.519811+00:00",
       "centre_code": "2019",
       "school_name": "Bundaberg North State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.7,
@@ -1905,5 +1905,45 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.7,
+      "latest": 11.0
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (41.7% to 89.3%), parents (55.1% to 78.1%) and students (41.5% to 50%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d rose from 63.5% in 2023 to 100% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

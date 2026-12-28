@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.baldhillss.eq.edu.au",
+  "website": "https://baldhillss.eq.edu.au",
   "phone": "(07) 3869 5555",
   "address_line1": "",
   "address_line2": "2156 Gympie Road",
   "address_line3": "Bald Hills",
   "postcode": "4036",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.320095,
   "longitude": 153.006826,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bald-hills-state-school",
   "reports": [
     {
       "source_url": "https://baldhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "142884c3c9623265f6673e6000c6c04215733e89844cecfaf18786c08ef613f2",
-      "fetched_at": "2026-11-25T05:19:43.389005+00:00",
+      "fetched_at": "2026-12-27T13:23:12.113157+00:00",
       "centre_code": "4",
       "school_name": "Bald Hills State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.6,
             96.4,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.2,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://baldhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "10472298705ad087ed2fcb34d9870d81b9343fae05c27cb7ce9b59141b36efe3",
-      "fetched_at": "2026-11-25T05:19:45.404122+00:00",
+      "fetched_at": "2026-12-27T13:23:14.070251+00:00",
       "centre_code": "4",
       "school_name": "Bald Hills State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.4,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://baldhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "7c39465592c35a3e3a7b5d30e741b93145c4ef2ef83e0487d1209df1d9d21403",
-      "fetched_at": "2026-11-25T05:19:46.240183+00:00",
+      "fetched_at": "2026-12-27T13:23:14.900998+00:00",
       "centre_code": "4",
       "school_name": "Bald Hills State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.9,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.9,
+      "latest": 14.5
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 95.9% in 2023 to 35.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 92% in 2023 to 41.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 24 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

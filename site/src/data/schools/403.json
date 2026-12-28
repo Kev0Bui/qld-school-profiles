@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.valkyriess.eq.edu.au",
+  "website": "https://valkyriess.eq.edu.au",
   "phone": "(07) 4950 7126",
   "address_line1": "",
   "address_line2": "Fitzroy Developmental Road",
@@ -19,15 +19,15 @@
   "latitude": -22.059465,
   "longitude": 148.579468,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "valkyrie-state-school",
   "reports": [
     {
       "source_url": "https://valkyriess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8ffa6de1b47b2e59ab6b114ca512e997fe2e65e80b9bcf9ad526ed19b49e1b44",
-      "fetched_at": "2026-11-25T07:08:55.113190+00:00",
+      "fetched_at": "2026-12-27T15:07:22.148253+00:00",
       "centre_code": "403",
       "school_name": "Valkyrie State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 5', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Mail Service 328 Nebo 4742",
         "phone": "(07) 4950 7126",
@@ -166,6 +164,14 @@
             10,
             9
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            5,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.0,
             100.0,
@@ -308,7 +314,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -555,7 +561,7 @@
     {
       "source_url": "https://valkyriess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d3188fc3d6a6c15656ee3695cb34cd21e8e153cfc411ebabceb9f4bd750ad937",
-      "fetched_at": "2026-11-25T07:08:57.419492+00:00",
+      "fetched_at": "2026-12-27T15:07:25.022139+00:00",
       "centre_code": "403",
       "school_name": "Valkyrie State School",
       "year": 2024,
@@ -564,10 +570,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 5', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Mail Service 328 Nebo 4742",
         "phone": "(07) 4950 7126",
@@ -693,6 +697,14 @@
             10,
             9,
             13
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            5,
+            null,
+            null
           ]
         }
       ],
@@ -945,7 +957,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1192,7 +1204,7 @@
     {
       "source_url": "https://valkyriess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "3d247fa5922dc7d3e2846bb5c84570a442a5512d59e494a6e1c9b3f3c5a484b0",
-      "fetched_at": "2026-11-25T07:08:58.324973+00:00",
+      "fetched_at": "2026-12-27T15:07:26.238391+00:00",
       "centre_code": "403",
       "school_name": "Valkyrie State School",
       "year": 2025,
@@ -1580,7 +1592,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1815,5 +1827,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d fell from 100% in 2023 to 83.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 100% in 2023 to 83.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose from 9 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 9 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

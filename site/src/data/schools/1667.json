@@ -8,8 +8,8 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.durongsouthss.eq.edu.au",
-  "phone": "(07) 4168 0259",
+  "website": "https://durongsouthss.eq.edu.au",
+  "phone": "(07) 4168 0444",
   "address_line1": "",
   "address_line2": "10463 Mundubbera Durong Road",
   "address_line3": "Durong",
@@ -19,15 +19,15 @@
   "latitude": -26.392349,
   "longitude": 151.244079,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "durong-south-state-school",
   "reports": [
     {
       "source_url": "https://durongsouthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "7b5a95c47a4932b00f542a4fc34b4e86897950d9e99ac4c57ce3236ab8724f40",
-      "fetched_at": "2026-11-25T05:49:40.336395+00:00",
+      "fetched_at": "2026-12-27T13:51:09.889053+00:00",
       "centre_code": "1667",
       "school_name": "Durong South State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "10463 Mundubbera Durong Road Durong Via Kingaroy 4610",
         "phone": "(07) 4168 0259",
@@ -166,6 +164,14 @@
             12,
             12
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            3,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             87.5,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://durongsouthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f395785332b8c68777d7e299347f782733ebe7580781d0ad3ebf563d24187ff1",
-      "fetched_at": "2026-11-25T05:49:42.527574+00:00",
+      "fetched_at": "2026-12-27T13:51:11.993273+00:00",
       "centre_code": "1667",
       "school_name": "Durong South State School",
       "year": 2024,
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://durongsouthss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a51cc9c0b381dd420c48ba350f06a9dc10749b78a5c1c28ce3ec2a40670fa160",
-      "fetched_at": "2026-11-25T05:49:43.395735+00:00",
+      "fetched_at": "2026-12-27T13:51:12.826446+00:00",
       "centre_code": "1667",
       "school_name": "Durong South State School",
       "year": 2025,
@@ -1687,7 +1693,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1922,5 +1928,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 86% in 2023 to 82% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d fell from 100% in 2023 to 60% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school motivate my child to learn\u201d fell from 100% in 2023 to 60% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 12 students in 2023 to 8 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

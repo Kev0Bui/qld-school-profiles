@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.springwoodroadss.eq.edu.au",
+  "website": "https://springwoodroadss.eq.edu.au",
   "phone": "(07) 3457 8333",
   "address_line1": "",
   "address_line2": "94-120 Springwood Road",
@@ -19,15 +19,15 @@
   "latitude": -27.60816,
   "longitude": 153.12926,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "springwood-road-state-school",
   "reports": [
     {
       "source_url": "https://springwoodroadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "db4b81ff67ba9bc7fe5eeceef536c838ee58d8ca946187488825655fc22ec9be",
-      "fetched_at": "2026-11-25T06:58:02.374712+00:00",
+      "fetched_at": "2026-12-27T14:56:02.437403+00:00",
       "centre_code": "358",
       "school_name": "Springwood Road State School",
       "year": 2024,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.1,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://springwoodroadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0ed8a5e6d0680b8a3da9ec6adb0a77ef77a6608a7b95ce436245dc3ad7b2e975",
-      "fetched_at": "2026-11-25T06:58:03.273672+00:00",
+      "fetched_at": "2026-12-27T14:56:03.293354+00:00",
       "centre_code": "358",
       "school_name": "Springwood Road State School",
       "year": 2025,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.1,
@@ -1301,5 +1301,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.1,
+      "latest": 14.6
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 90% in 2024 to 86% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 97.4% in 2023 to 66.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 92.3% in 2023 to 64.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

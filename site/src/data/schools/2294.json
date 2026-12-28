@@ -8,26 +8,26 @@
   "low_year": "Year 5",
   "high_year": "Year 12",
   "school_phase": "combined",
-  "website": "https://www.byetc.eq.edu.au",
-  "phone": "(07) 3271 0771",
+  "website": "https://byetc.eq.edu.au",
+  "phone": "(07) 3021 0771",
   "address_line1": "",
   "address_line2": "99 Wolston Park Road",
   "address_line3": "Wacol",
   "postcode": "4076",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
-  "latitude": -27.592473,
-  "longitude": 152.914984,
+  "latitude": -27.591441,
+  "longitude": 152.915071,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brisbane-youth-education-and-training-centre",
   "reports": [
     {
       "source_url": "https://byetc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2f8608ede5611048055ccc31e38c294502b395449b09f0fac658f3b4573fd35d",
-      "fetched_at": "2026-11-25T05:30:02.048323+00:00",
+      "fetched_at": "2026-12-27T13:32:52.385576+00:00",
       "centre_code": "2294",
       "school_name": "Brisbane Youth Education and Training Centre",
       "year": 2023,
@@ -36,11 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 456 Archerfield 4108",
         "phone": "(07) 3021 0771",
@@ -273,7 +270,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.9,
@@ -467,7 +464,7 @@
     {
       "source_url": "https://byetc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "38bfca773e6ef50ef6a5d2bf895976c2b30f56eab2fc33a21d7016ae07231f03",
-      "fetched_at": "2026-11-25T05:30:04.357496+00:00",
+      "fetched_at": "2026-12-27T13:32:54.691155+00:00",
       "centre_code": "2294",
       "school_name": "Brisbane Youth Education and Training Centre",
       "year": 2024,
@@ -476,11 +473,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 456 Archerfield 4108",
         "phone": "(07) 3021 0771",
@@ -713,7 +707,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.5,
@@ -907,7 +901,7 @@
     {
       "source_url": "https://byetc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "bfe2aeab7efda9fbc62f66e9aadede364904b0b6e4c8dfa7e3d218b87ef7c6e8",
-      "fetched_at": "2026-11-25T05:30:05.524630+00:00",
+      "fetched_at": "2026-12-27T13:32:55.871563+00:00",
       "centre_code": "2294",
       "school_name": "Brisbane Youth Education and Training Centre",
       "year": 2025,
@@ -916,11 +910,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 456 Archerfield 4108",
         "phone": "(07) 3021 0771",
@@ -1153,7 +1144,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -1335,5 +1326,37 @@
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 2.7,
+      "latest": 2.1
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 75% in 2023 to 63.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d fell from 77.6% in 2023 to 68% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

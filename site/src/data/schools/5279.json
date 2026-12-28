@@ -1,6 +1,6 @@
 {
   "centre_code": "5279",
-  "name": "St Joseph's School (Cairns)",
+  "name": "St Joseph's School (Paramatta Park)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stjosephscairns.qld.edu.au",
-  "phone": "(07) 4051 4041",
+  "phone": "(07) 4038 5100",
   "address_line1": "",
   "address_line2": "13 Loeven Street",
   "address_line3": "Parramatta Park",
@@ -19,9 +19,118 @@
   "latitude": -16.926576,
   "longitude": 145.766546,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "st-joseph-s-school-cairns",
-  "reports": []
+  "slug": "st-joseph-s-school-paramatta-park",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 16%, from 377 students in 2024 to 317 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      371,
+      391,
+      377,
+      355,
+      317
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          53,
+          51,
+          50,
+          45,
+          45
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          50,
+          56,
+          46,
+          49,
+          43
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          55,
+          53,
+          56,
+          44,
+          41
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          59,
+          59,
+          49,
+          58,
+          46
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          51,
+          56,
+          56,
+          49,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          56,
+          58,
+          59,
+          55,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          47,
+          58,
+          61,
+          55,
+          48
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

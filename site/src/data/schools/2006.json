@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.charterstowersshs.eq.edu.au",
+  "website": "https://charterstowersshs.eq.edu.au",
   "phone": "(07) 4754 6555",
   "address_line1": "",
   "address_line2": "97-113 Towers Street",
-  "address_line3": "Charters Towers",
+  "address_line3": "Charters Towers City",
   "postcode": "4820",
   "region": "North Queensland",
   "local_government_area": "Charters Towers (R)",
   "latitude": -20.080196,
   "longitude": 146.258473,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "charters-towers-state-high-school",
   "reports": [
     {
       "source_url": "https://charterstowersshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0a0a8cda89a219f84b425dcfc49a803fdac04eada6ee5dc91fcc923c10caa694",
-      "fetched_at": "2026-11-25T05:38:38.311398+00:00",
+      "fetched_at": "2026-12-27T13:41:01.851173+00:00",
       "centre_code": "2006",
       "school_name": "Charters Towers State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             73.0,
             84.6,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.9,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://charterstowersshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "9b0071719c6a1a4c66fa9fb7ddc63f7e0d79da48253e45f1f64eb2c10433a19c",
-      "fetched_at": "2026-11-25T05:38:40.727479+00:00",
+      "fetched_at": "2026-12-27T13:41:04.097527+00:00",
       "centre_code": "2006",
       "school_name": "Charters Towers State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.9,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://charterstowersshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5b44f1e5acdb7311bd6447fb242d487580bbaabb61af5809172e69fd250d542b",
-      "fetched_at": "2026-11-25T05:38:41.956896+00:00",
+      "fetched_at": "2026-12-27T13:41:05.259840+00:00",
       "centre_code": "2006",
       "school_name": "Charters Towers State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.3,
@@ -1905,5 +1905,79 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.4,
+      "latest": 9.9
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 76% in 2023 to 78% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 7 attendance fell from 87% in 2024 to 77% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d rose among students (23.1% to 55.6%), staff (38.5% to 70.2%) and parents (50.9% to 56.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school looks for ways to improve\u201d rose among students (41.7% to 72.2%) and fell among staff (92.5% to 87%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 22%, from 406 students in 2023 to 317 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

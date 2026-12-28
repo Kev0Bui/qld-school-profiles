@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.boondallss.eq.edu.au",
+  "website": "https://boondallss.eq.edu.au",
   "phone": "(07) 3623 8333",
   "address_line1": "",
-  "address_line2": "Cnr Sandgate & Roscommon Roads",
+  "address_line2": "85 Roscommon Road",
   "address_line3": "Boondall",
   "postcode": "4034",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.348419,
   "longitude": 153.059312,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "boondall-state-school",
   "reports": [
     {
       "source_url": "https://boondallss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "85a435573505847c4cfb3e8e85cded38f6181ae91097be404d05b568b894da60",
-      "fetched_at": "2026-11-25T05:27:14.337347+00:00",
+      "fetched_at": "2026-12-27T13:30:17.757225+00:00",
       "centre_code": "1603",
       "school_name": "Boondall State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.3,
             92.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://boondallss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "00935b8e4731f0a4a270b86d37a9ac1032a96f833ca8e1188799a162f6e6f444",
-      "fetched_at": "2026-11-25T05:27:16.480164+00:00",
+      "fetched_at": "2026-12-27T13:30:19.823333+00:00",
       "centre_code": "1603",
       "school_name": "Boondall State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://boondallss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "784f457d742f504e782f0b1f9e6c3de71486dc4382b46006250fe066b768d547",
-      "fetched_at": "2026-11-25T05:27:17.168674+00:00",
+      "fetched_at": "2026-12-27T13:30:20.489636+00:00",
       "centre_code": "1603",
       "school_name": "Boondall State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.4,
@@ -1944,5 +1944,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.2,
+      "latest": 15.6
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 89% in 2023 to 92% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (35.6% to 98.3%) and students (67.7% to 79.9%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 54.5% in 2023 to 96.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

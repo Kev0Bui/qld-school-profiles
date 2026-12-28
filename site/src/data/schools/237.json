@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.deceptionbayss.eq.edu.au",
+  "website": "https://deceptionbayss.eq.edu.au",
   "phone": "(07) 3897 2444",
   "address_line1": "",
   "address_line2": "King Street",
   "address_line3": "Deception Bay",
   "postcode": "4508",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.190687,
   "longitude": 153.029448,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "deception-bay-state-school",
   "reports": [
     {
       "source_url": "https://deceptionbayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1fadbd61457ec4ef2b11c8691f6f642880ad154b33a9b34f9d1915549356dd9b",
-      "fetched_at": "2026-11-25T05:48:05.394491+00:00",
+      "fetched_at": "2026-12-27T13:49:40.520460+00:00",
       "centre_code": "237",
       "school_name": "Deception Bay State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.3,
             96.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://deceptionbayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ee3552d7fd65df689adf7d7ba8d9e9622dd365536af9bcc2409ae9f974c7ab51",
-      "fetched_at": "2026-11-25T05:48:07.621407+00:00",
+      "fetched_at": "2026-12-27T13:49:42.663607+00:00",
       "centre_code": "237",
       "school_name": "Deception Bay State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://deceptionbayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "63e934b35d09b2964bff98436c64d0398e99c1baf6a38c9efcc090e8fed0fbee",
-      "fetched_at": "2026-11-25T05:48:08.357133+00:00",
+      "fetched_at": "2026-12-27T13:49:43.421243+00:00",
       "centre_code": "237",
       "school_name": "Deception Bay State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1944,5 +1944,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.5,
+      "latest": 12.9
+    },
+    "items": [
+      {
+        "text": "Year 5 attendance fell from 83% in 2024 to 79% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 57.6% in 2023 to 32.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 87.9% in 2023 to 64.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 17%, from 253 students in 2023 to 297 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 21 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

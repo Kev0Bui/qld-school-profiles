@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.edenslandingss.eq.edu.au",
+  "website": "https://edenslandingss.eq.edu.au",
   "phone": "(07) 3826 0333",
   "address_line1": "",
-  "address_line2": "Jamie Nicolson Avenue",
+  "address_line2": "1 Jamie Nicolson Avenue",
   "address_line3": "Edens Landing",
   "postcode": "4207",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.705302,
   "longitude": 153.169865,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "edens-landing-state-school",
   "reports": [
     {
       "source_url": "https://edenslandingss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "eaad028c3236905fd9fbe8f4cc589e264d4e403ef81e10d82bf7723b92fc1424",
-      "fetched_at": "2026-11-25T05:50:44.695180+00:00",
+      "fetched_at": "2026-12-27T13:52:07.519032+00:00",
       "centre_code": "301",
       "school_name": "Edens Landing State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.2,
             90.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://edenslandingss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "68cb92f59678a28b0043e2e835d183febb76d843460d26876e9b56ce8c8dad24",
-      "fetched_at": "2026-11-25T05:50:46.716953+00:00",
+      "fetched_at": "2026-12-27T13:52:09.461090+00:00",
       "centre_code": "301",
       "school_name": "Edens Landing State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             68.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://edenslandingss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4deee5cda5bc1549515da8e63ccc8eb4fc35b5624b28bcef42a4e1f54207d9af",
-      "fetched_at": "2026-11-25T05:50:47.617830+00:00",
+      "fetched_at": "2026-12-27T13:52:10.306006+00:00",
       "centre_code": "301",
       "school_name": "Edens Landing State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.5,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.1,
+      "latest": 14.1
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 91.1% in 2023 to 40.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 100% in 2023 to 71.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 28 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

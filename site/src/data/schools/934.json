@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.dunkeldss.eq.edu.au",
+  "website": "https://dunkeldss.eq.edu.au",
   "phone": "(07) 4623 2703",
   "address_line1": "",
   "address_line2": "Mitchell-St George Road",
@@ -19,15 +19,15 @@
   "latitude": -26.957982,
   "longitude": 148.06037,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "dunkeld-state-school",
   "reports": [
     {
       "source_url": "https://dunkeldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8a897a432cbc23c439eec0fa223765cd44196f12a93cac0c4d58f646d5637f41",
-      "fetched_at": "2026-11-25T05:49:24.253462+00:00",
+      "fetched_at": "2026-12-27T13:50:54.230405+00:00",
       "centre_code": "934",
       "school_name": "Dunkeld State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             100.0,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://dunkeldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "98d8a22d1d2c0ecca71d0cc2063f10ea843517d1ed134d133bc94f11aae21b27",
-      "fetched_at": "2026-11-25T05:49:26.306330+00:00",
+      "fetched_at": "2026-12-27T13:50:56.203070+00:00",
       "centre_code": "934",
       "school_name": "Dunkeld State School",
       "year": 2024,
@@ -832,7 +832,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1079,7 +1079,7 @@
     {
       "source_url": "https://dunkeldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0b65f11834b5d59632bd234a604db4ed3a6416b02b4af73fae7e3f389167e0d4",
-      "fetched_at": "2026-11-25T05:49:27.203928+00:00",
+      "fetched_at": "2026-12-27T13:50:57.030685+00:00",
       "centre_code": "934",
       "school_name": "Dunkeld State School",
       "year": 2025,
@@ -1358,7 +1358,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1593,5 +1593,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d fell from 100% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell from 11 students in 2023 to 9 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 11 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

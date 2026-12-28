@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.pioneershs.eq.edu.au",
+  "website": "https://pioneershs.eq.edu.au",
   "phone": "(07) 4955 9222",
   "address_line1": "",
   "address_line2": "Bedford Road",
@@ -19,15 +19,15 @@
   "latitude": -21.095848,
   "longitude": 149.180635,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "pioneer-state-high-school",
   "reports": [
     {
       "source_url": "https://pioneershs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "771d6bb2323ea17438aa8f6592324eee0c369ef6a06e1f961a1362ca1ea331b7",
-      "fetched_at": "2026-11-25T06:46:52.911753+00:00",
+      "fetched_at": "2026-12-27T14:44:19.419496+00:00",
       "centre_code": "2168",
       "school_name": "Pioneer State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.6,
             87.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.1,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://pioneershs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "e47342d1a9e73c5d2d2e9d678e6322a83b24bc4e1b7e69cb6e1ae4347e886819",
-      "fetched_at": "2026-11-25T06:46:55.275570+00:00",
+      "fetched_at": "2026-12-27T14:44:21.656027+00:00",
       "centre_code": "2168",
       "school_name": "Pioneer State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://pioneershs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "14701a47f9fd8c74edf301c2e59cfadbeea2aaaa885c1d19a0f22643c7c3c92a",
-      "fetched_at": "2026-11-25T06:46:56.468132+00:00",
+      "fetched_at": "2026-12-27T14:44:22.804994+00:00",
       "centre_code": "2168",
       "school_name": "Pioneer State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -1905,5 +1905,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.6,
+      "latest": 11.8
+    },
+    "items": [
+      {
+        "text": "Year 8 attendance fell from 80% in 2024 to 76% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 55.1% in 2023 to 72.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d rose from 70.3% in 2023 to 86% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 617 students in 2023 to 554 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.coomeraspringsss.eq.edu.au",
+  "website": "https://coomeraspringsss.eq.edu.au",
   "phone": "(07) 5519 5300",
   "address_line1": "",
-  "address_line2": "Old Coach Road",
+  "address_line2": "255 Old Coach Road",
   "address_line3": "Upper Coomera",
   "postcode": "4209",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.847193,
   "longitude": 153.300581,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "coomera-springs-state-school",
   "reports": [
     {
       "source_url": "https://coomeraspringsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b3fce11875cdf5606af3f9aa97136cf9a582f1b5f7ab022f609d513627b9d051",
-      "fetched_at": "2026-11-25T05:43:12.485001+00:00",
+      "fetched_at": "2026-12-27T13:45:12.483745+00:00",
       "centre_code": "5730",
       "school_name": "Coomera Springs State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.8,
             88.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://coomeraspringsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "52cbcfbc51096066a084b396de2b8bc0aa033c1bcf009e4e5a3865fc100a2876",
-      "fetched_at": "2026-11-25T05:43:14.544769+00:00",
+      "fetched_at": "2026-12-27T13:45:14.366609+00:00",
       "centre_code": "5730",
       "school_name": "Coomera Springs State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://coomeraspringsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ec2e47afd72525f943f3cacfc9c6a81abd88efc0bf5d8b03f66f5ed24fd656a9",
-      "fetched_at": "2026-11-25T05:43:15.420957+00:00",
+      "fetched_at": "2026-12-27T13:45:15.179973+00:00",
       "centre_code": "5730",
       "school_name": "Coomera Springs State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -1944,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.2,
+      "latest": 14.0
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 84.7% in 2023 to 58.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school looks for ways to improve\u201d fell among parents (86.2% to 67.3%) and students (87.9% to 80.5%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 13%, from 759 students in 2023 to 658 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 26 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

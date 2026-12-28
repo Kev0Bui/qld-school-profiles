@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.jundahss.eq.edu.au",
+  "website": "https://jundahss.eq.edu.au",
   "phone": "(07) 4658 6121",
   "address_line1": "",
   "address_line2": "11 Garrick Street",
@@ -19,15 +19,15 @@
   "latitude": -24.830497,
   "longitude": 143.06199,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "jundah-state-school",
   "reports": [
     {
       "source_url": "https://jundahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e26a7c34531cfadf82fdd1da8647f192698236e260226ffb2fe142473cc228b1",
-      "fetched_at": "2026-11-25T06:12:39.794873+00:00",
+      "fetched_at": "2026-12-27T14:12:54.639906+00:00",
       "centre_code": "910",
       "school_name": "Jundah State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://jundahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "efead05b93def55b7d8f056c84c8fa977aa3edeec1f8372207b5a45e3f106626",
-      "fetched_at": "2026-11-25T06:12:41.984762+00:00",
+      "fetched_at": "2026-12-27T14:12:56.741305+00:00",
       "centre_code": "910",
       "school_name": "Jundah State School",
       "year": 2024,
@@ -671,10 +671,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 2', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 28 Jundah 4736",
         "phone": "(07) 4658 6121",
@@ -800,6 +798,14 @@
             10,
             12,
             3
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            2
           ]
         }
       ],
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://jundahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c683428118fe70c50df18bc1ab52f57f51ce05389c1147547efd52cbc12c7a7f",
-      "fetched_at": "2026-11-25T06:12:42.874365+00:00",
+      "fetched_at": "2026-12-27T14:12:57.591474+00:00",
       "centre_code": "910",
       "school_name": "Jundah State School",
       "year": 2025,
@@ -1308,10 +1314,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 2', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 28 Jundah 4736",
         "phone": "(07) 4658 6121",
@@ -1437,6 +1441,14 @@
             12,
             3,
             9
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            2,
+            null
           ]
         }
       ],
@@ -1689,7 +1701,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1924,5 +1936,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 12 students in 2023 to 9 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 12 students in 2023 to 9 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

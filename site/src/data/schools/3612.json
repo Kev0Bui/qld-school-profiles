@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.capricorniasde.eq.edu.au",
+  "website": "https://capricorniasde.eq.edu.au",
   "phone": "(07) 4987 9100",
   "address_line1": "",
   "address_line2": "Cnr Gray & Gladstone Streets",
@@ -19,15 +19,15 @@
   "latitude": -23.532392,
   "longitude": 148.152073,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "capricornia-emerald-campus-school-of-distance-education",
   "reports": [
     {
       "source_url": "https://capricorniasde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "76a5bbe2d7e4097f2c8ddac95f844fb13e1da39e432981135f1b31694c096526",
-      "fetched_at": "2026-11-25T05:36:45.912550+00:00",
+      "fetched_at": "2026-12-27T13:39:13.207353+00:00",
       "centre_code": "3612",
       "school_name": "Capricornia (Emerald Campus) School of Distance Education",
       "year": 2023,
@@ -36,11 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 1616 Emerald 4720",
         "phone": "(07) 4987 9100",
@@ -294,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.6,
             91.9,
@@ -487,7 +484,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.4,
@@ -681,7 +678,7 @@
     {
       "source_url": "https://capricorniasde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "fc392d3dc1951ec033a3a064e86c1fd888d9eb7e3cd10125282518e252c805f1",
-      "fetched_at": "2026-11-25T05:36:48.279293+00:00",
+      "fetched_at": "2026-12-27T13:39:15.398557+00:00",
       "centre_code": "3612",
       "school_name": "Capricornia (Emerald Campus) School of Distance Education",
       "year": 2024,
@@ -690,11 +687,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 1616 Emerald 4720",
         "phone": "(07) 4987 9100",
@@ -1141,7 +1135,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.6,
@@ -1335,7 +1329,7 @@
     {
       "source_url": "https://capricorniasde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "63a88499ca505bfa3fb6e554429ea67874e88dc8b5481a973551f068ee567901",
-      "fetched_at": "2026-11-25T05:36:49.452898+00:00",
+      "fetched_at": "2026-12-27T13:39:16.513793+00:00",
       "centre_code": "3612",
       "school_name": "Capricornia (Emerald Campus) School of Distance Education",
       "year": 2025,
@@ -1344,11 +1338,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 1616 Emerald 4720",
         "phone": "(07) 4987 9100",
@@ -1795,7 +1786,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1977,5 +1968,47 @@
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 39.1,
+      "latest": 50.6
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 85.4% in 2023 to 95% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 75% in 2023 to 84% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 35%, from 4,031 students in 2023 to 5,461 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.cooktownss.eq.edu.au",
+  "website": "https://cooktownss.eq.edu.au",
   "phone": "(07) 4082 0222",
   "address_line1": "",
   "address_line2": "Cnr May & Charles Streets",
@@ -19,15 +19,15 @@
   "latitude": -15.482007,
   "longitude": 145.250706,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cooktown-state-school",
   "reports": [
     {
       "source_url": "https://cooktownss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "fa440538b8403d59c00a074988788c33e53ba2915838bd93a9384a4848f3e656",
-      "fetched_at": "2026-11-25T05:42:20.026773+00:00",
+      "fetched_at": "2026-12-27T13:44:22.281751+00:00",
       "centre_code": "177",
       "school_name": "Cooktown State School",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.7,
             84.4,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.7,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://cooktownss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8742cc721bdaae36b901d9d36ebe932429ee1a1779bb69138912537f0a12911e",
-      "fetched_at": "2026-11-25T05:42:22.414480+00:00",
+      "fetched_at": "2026-12-27T13:44:24.556590+00:00",
       "centre_code": "177",
       "school_name": "Cooktown State School",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://cooktownss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "364b9eef0a0426bbf3814f51199379db184ecfd7fe5e8425fb927091c1e97893",
-      "fetched_at": "2026-11-25T05:42:23.613501+00:00",
+      "fetched_at": "2026-12-27T13:44:25.728798+00:00",
       "centre_code": "177",
       "school_name": "Cooktown State School",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2394,5 +2394,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.2,
+      "latest": 10.6
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 75% in 2023 to 72% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 1 attendance fell from 82% in 2024 to 70% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 90.3% in 2023 to 69.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 78.1% in 2023 to 57.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 13%, from 413 students in 2023 to 359 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

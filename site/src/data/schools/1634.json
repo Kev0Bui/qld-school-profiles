@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.yandaranss.eq.edu.au",
-  "phone": "(07) 4156 1108",
+  "website": "https://yandaranss.eq.edu.au",
+  "phone": "(07) 4132 4222",
   "address_line1": "",
   "address_line2": "School Lane",
   "address_line3": "Yandaran",
@@ -19,15 +19,15 @@
   "latitude": -24.724388,
   "longitude": 152.112159,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "yandaran-state-school",
   "reports": [
     {
       "source_url": "https://yandaranss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "481b0e160113c993e27d8e67f36d18684bbf619b44642594d4b89550ef72aea9",
-      "fetched_at": "2026-11-25T07:18:01.225489+00:00",
+      "fetched_at": "2026-12-27T15:16:52.179666+00:00",
       "centre_code": "1634",
       "school_name": "Yandaran State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             100.0,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://yandaranss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a49d35a51dbb051983e104f0fe09dddb5ce4c243d306e3531d62e5e316d17f22",
-      "fetched_at": "2026-11-25T07:18:03.412337+00:00",
+      "fetched_at": "2026-12-27T15:16:54.134603+00:00",
       "centre_code": "1634",
       "school_name": "Yandaran State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://yandaranss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "791657d989a77cb4e1f74c24000002515d0d47812467461ea75f3901e386f127",
-      "fetched_at": "2026-11-25T07:18:04.331696+00:00",
+      "fetched_at": "2026-12-27T15:16:55.108232+00:00",
       "centre_code": "1634",
       "school_name": "Yandaran State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1811,5 +1811,58 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (100% to 50%) and parents (80% to 71.4%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 100% in 2023 to 50% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose from 12 students in 2023 to 17 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 14 students in 2023 to 17 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

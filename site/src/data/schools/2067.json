@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.malandashs.eq.edu.au",
+  "website": "https://malandashs.eq.edu.au",
   "phone": "(07) 4096 7111",
   "address_line1": "",
   "address_line2": "Memorial Drive",
@@ -19,15 +19,15 @@
   "latitude": -17.359076,
   "longitude": 145.593435,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "malanda-state-high-school",
   "reports": [
     {
       "source_url": "https://malandashs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "aab629e30d9ac9305e5165ed55c66398d9a5130fae45da14564202ca561b1205",
-      "fetched_at": "2026-11-25T06:23:15.695034+00:00",
+      "fetched_at": "2026-12-27T14:22:33.024160+00:00",
       "centre_code": "2067",
       "school_name": "Malanda State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.3,
             88.1,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.8,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://malandashs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f31b6a1815f9d6fa3ef3f7ef51cf28646493975648b0161e84cc20a2ac1747e5",
-      "fetched_at": "2026-11-25T06:23:18.056158+00:00",
+      "fetched_at": "2026-12-27T14:22:35.290962+00:00",
       "centre_code": "2067",
       "school_name": "Malanda State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.8,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://malandashs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "61e4d3705bfa8e41b2d5dba43bbff1158f4f3ff0e6b03e8d5eb019009d62962d",
-      "fetched_at": "2026-11-25T06:23:19.258842+00:00",
+      "fetched_at": "2026-12-27T14:22:36.466717+00:00",
       "centre_code": "2067",
       "school_name": "Malanda State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.4,
@@ -1905,5 +1905,69 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.3,
+      "latest": 10.7
+    },
+    "items": [
+      {
+        "text": "Year 10 attendance fell from 86% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (80.8% to 42.2%) and parents (70.6% to 62.1%) and rose among students (54.9% to 60%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (86.5% to 63.5%) and students (77.3% to 72.2%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 12 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

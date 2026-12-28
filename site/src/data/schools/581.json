@@ -5,29 +5,29 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.eidsvoldss.eq.edu.au",
+  "website": "https://eidsvoldss.eq.edu.au",
   "phone": "(07) 4165 7333",
   "address_line1": "",
   "address_line2": "7 Hodgkinson Street",
   "address_line3": "Eidsvold",
   "postcode": "4627",
-  "region": "Central Queensland",
+  "region": "North Coast",
   "local_government_area": "North Burnett (R)",
   "latitude": -25.372305,
   "longitude": 151.121239,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "eidsvold-state-school",
   "reports": [
     {
       "source_url": "https://eidsvoldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2365c228ed7814536654a2d0379bc92f84e089fa70a1c51b1150454340beaf2d",
-      "fetched_at": "2026-11-25T05:50:56.446314+00:00",
+      "fetched_at": "2026-12-27T13:52:17.878225+00:00",
       "centre_code": "581",
       "school_name": "Eidsvold State School",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.3,
             87.5,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://eidsvoldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "09974aed96eee3c9a85957ab54654025dddbe91b840a02a1163d1aed3dc6408b",
-      "fetched_at": "2026-11-25T05:50:58.842047+00:00",
+      "fetched_at": "2026-12-27T13:52:20.112379+00:00",
       "centre_code": "581",
       "school_name": "Eidsvold State School",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://eidsvoldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "eed7c88660274775869a859a0c4e6d9df3e5b8ec8058755bb48baacf89f1f6ba",
-      "fetched_at": "2026-11-25T05:51:00.058330+00:00",
+      "fetched_at": "2026-12-27T13:52:21.307926+00:00",
       "centre_code": "581",
       "school_name": "Eidsvold State School",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2394,5 +2394,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.5,
+      "latest": 8.7
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 87% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (87.8% to 42.9%) and rose among parents (72.7% to 83.3%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d fell from 87.8% in 2023 to 50% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 116 students in 2023 to 104 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 13 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

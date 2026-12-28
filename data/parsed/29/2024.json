@@ -1,7 +1,7 @@
 {
   "source_url": "https://ramsayss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "f5b3d02056aa1673ec331d1eb9e3c87d220c8bfd15c51f354ea664a442a944bd",
-  "fetched_at": "2026-11-25T06:49:45.423271+00:00",
+  "fetched_at": "2026-12-27T14:46:51.673505+00:00",
   "centre_code": "29",
   "school_name": "Ramsay State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 17', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "173 Ramsay School Road Ramsay Cambooya 4358",
     "phone": "(07) 4630 9140",
@@ -139,6 +137,14 @@
         14,
         21,
         21
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        17,
+        null,
+        null
       ]
     }
   ],
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

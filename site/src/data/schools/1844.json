@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.wellhillss.eq.edu.au",
+  "website": "https://wellhillss.eq.edu.au",
   "phone": "(07) 3249 1333",
   "address_line1": "",
   "address_line2": "190 Toohey Road",
   "address_line3": "Tarragindi",
   "postcode": "4121",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.525228,
   "longitude": 153.046321,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wellers-hill-state-school",
   "reports": [
     {
       "source_url": "https://wellhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9710e0b2c2071b4aa1eee01175e1deab198f3ef210225fe4e6c4c8536817b911",
-      "fetched_at": "2026-11-25T07:12:14.179953+00:00",
+      "fetched_at": "2026-12-27T15:10:44.701555+00:00",
       "centre_code": "1844",
       "school_name": "Wellers Hill State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.6,
             89.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://wellhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2940e15d2a266abc844234e5ce010e34069fa625499f773d67c9078095e46bb3",
-      "fetched_at": "2026-11-25T07:12:16.208517+00:00",
+      "fetched_at": "2026-12-27T15:10:46.653776+00:00",
       "centre_code": "1844",
       "school_name": "Wellers Hill State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.5,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://wellhillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0f0878d8a739ce17d4c045a9f17bee8389086925ec4301b94f2657703a4fdbd0",
-      "fetched_at": "2026-11-25T07:12:17.060554+00:00",
+      "fetched_at": "2026-12-27T15:10:47.842527+00:00",
       "centre_code": "1844",
       "school_name": "Wellers Hill State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.7,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.3,
+      "latest": 14.4
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 82.3% in 2023 to 73.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 86.7% in 2023 to 78.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 24 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

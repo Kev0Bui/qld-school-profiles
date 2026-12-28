@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.glasshousemountainsss.eq.edu.au",
+  "website": "https://glasshousemountainsss.eq.edu.au",
   "phone": "(07) 5439 3222",
   "address_line1": "",
   "address_line2": "58 Coonowrin Road",
@@ -19,15 +19,15 @@
   "latitude": -26.905549,
   "longitude": 152.949457,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "glass-house-mountains-state-school",
   "reports": [
     {
       "source_url": "https://glasshousemountainsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2e1e7c2b34c0f3812260b63e359230ce175feaeedbc65ef4578d5698ab31d69a",
-      "fetched_at": "2026-11-25T05:58:28.280353+00:00",
+      "fetched_at": "2026-12-27T13:59:19.114115+00:00",
       "centre_code": "1242",
       "school_name": "Glass House Mountains State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.5,
             91.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://glasshousemountainsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a635faf958a6c1581cf9261f4f1a5b2bc96e9171c72ce95426d9ee9008406f87",
-      "fetched_at": "2026-11-25T05:58:30.507746+00:00",
+      "fetched_at": "2026-12-27T13:59:21.231711+00:00",
       "centre_code": "1242",
       "school_name": "Glass House Mountains State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://glasshousemountainsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0a68957fc2f380693d7112475a0b21d6e96506987ae1039fa661b2afacd39c3b",
-      "fetched_at": "2026-11-25T05:58:31.415445+00:00",
+      "fetched_at": "2026-12-27T13:59:22.081284+00:00",
       "centre_code": "1242",
       "school_name": "Glass House Mountains State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.3,
@@ -1944,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.2,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d rose among students (50.7% to 72.5%) and fell among parents (75.3% to 69.9%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 48.6% in 2023 to 68.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 426 students in 2023 to 376 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 21 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

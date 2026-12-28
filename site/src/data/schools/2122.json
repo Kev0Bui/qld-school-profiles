@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.emeraldshs.eq.edu.au",
+  "website": "https://emeraldshs.eq.edu.au",
   "phone": "(07) 4988 2222",
   "address_line1": "",
   "address_line2": "Old Airport Drive",
@@ -19,15 +19,15 @@
   "latitude": -23.513697,
   "longitude": 148.158251,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "emerald-state-high-school",
   "reports": [
     {
       "source_url": "https://emeraldshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9839318bdc36b45d5543dea600c49d0d23f34d618deb73a90658a56ab6d79394",
-      "fetched_at": "2026-11-25T05:51:47.754527+00:00",
+      "fetched_at": "2026-12-27T13:53:04.571283+00:00",
       "centre_code": "2122",
       "school_name": "Emerald State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.1,
             89.6,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://emeraldshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d2be039acb379dc7e076fdd78dd5b09282f8d2fbd7dad1958796248d65d53fba",
-      "fetched_at": "2026-11-25T05:51:50.091126+00:00",
+      "fetched_at": "2026-12-27T13:53:06.804303+00:00",
       "centre_code": "2122",
       "school_name": "Emerald State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://emeraldshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b809403057ab03e77dce8689fa38370f798d95d18bafcaf796ff68c4f3b0f6dc",
-      "fetched_at": "2026-11-25T05:51:51.297541+00:00",
+      "fetched_at": "2026-12-27T13:53:07.959849+00:00",
       "centre_code": "2122",
       "school_name": "Emerald State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.4,
@@ -1905,5 +1905,79 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.3,
+      "latest": 12.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 83% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 8 attendance fell from 83% in 2024 to 79% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (92.2% to 59.4%), parents (85.7% to 75%) and students (60.8% to 54.1%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school looks for ways to improve\u201d fell among students (81% to 63.6%) and staff (92.5% to 84.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 25 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

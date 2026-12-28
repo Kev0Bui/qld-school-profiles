@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.beenleighshs.eq.edu.au",
+  "website": "https://beenleighshs.eq.edu.au",
   "phone": "(07) 3442 3777",
   "address_line1": "",
-  "address_line2": "Alamein Street",
+  "address_line2": "40 Alamein Street",
   "address_line3": "Beenleigh",
   "postcode": "4207",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.715327,
   "longitude": 153.204418,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "beenleigh-state-high-school",
   "reports": [
     {
       "source_url": "https://beenleighshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b5b46c9e8e39dc5f3f513f63898c6fe7cd5c7587e65632c88b513f55d2bb1f50",
-      "fetched_at": "2026-11-25T05:22:48.875142+00:00",
+      "fetched_at": "2026-12-27T13:26:13.619248+00:00",
       "centre_code": "2084",
       "school_name": "Beenleigh State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.8,
             86.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://beenleighshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4e2b1c3e453324a976c6ed446496e131be13a6e32a935b2ce798c00bea565d03",
-      "fetched_at": "2026-11-25T05:22:51.202091+00:00",
+      "fetched_at": "2026-12-27T13:26:16.038410+00:00",
       "centre_code": "2084",
       "school_name": "Beenleigh State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://beenleighshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ae53aff3a37924d1e2f084625983c54e2aa005c660b7a7c490212e72affbc4b9",
-      "fetched_at": "2026-11-25T05:22:52.338433+00:00",
+      "fetched_at": "2026-12-27T13:26:17.193468+00:00",
       "centre_code": "2084",
       "school_name": "Beenleigh State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.8,
@@ -1905,5 +1905,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.4,
+      "latest": 16.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 79% in 2023 to 81% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among parents (78.2% to 92.1%) and fell among staff (79.6% to 72.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 59% in 2023 to 70.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 20%, from 1,907 students in 2023 to 2,282 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.binjourplateauss.eq.edu.au",
+  "website": "https://binjourplateauss.eq.edu.au",
   "phone": "(07) 4161 3158",
   "address_line1": "",
   "address_line2": "18401 Burnett Highway",
   "address_line3": "Binjour",
   "postcode": "4625",
-  "region": "Central Queensland",
+  "region": "North Coast",
   "local_government_area": "North Burnett (R)",
   "latitude": -25.515779,
   "longitude": 151.456646,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "binjour-plateau-state-school",
   "reports": [
     {
       "source_url": "https://binjourplateauss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1d399d40d898c853245e94c6899910d809810a3ce11a1620aba8e9d16516414c",
-      "fetched_at": "2026-11-25T05:25:16.588677+00:00",
+      "fetched_at": "2026-12-27T13:28:33.387364+00:00",
       "centre_code": "1397",
       "school_name": "Binjour Plateau State School",
       "year": 2023,
@@ -279,7 +279,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -526,7 +526,7 @@
     {
       "source_url": "https://binjourplateauss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "6d164c5fa0e8947c27aa62150e72bdc75bfcfb531690d1b584be8ee5f24323bf",
-      "fetched_at": "2026-11-25T05:25:18.700702+00:00",
+      "fetched_at": "2026-12-27T13:28:35.457465+00:00",
       "centre_code": "1397",
       "school_name": "Binjour Plateau State School",
       "year": 2024,
@@ -805,7 +805,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1052,7 +1052,7 @@
     {
       "source_url": "https://binjourplateauss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a850a744c40262be7c1f592326f3e89bcf74e103eb105295018df488c010ceb5",
-      "fetched_at": "2026-11-25T05:25:19.389321+00:00",
+      "fetched_at": "2026-12-27T13:28:36.140370+00:00",
       "centre_code": "1397",
       "school_name": "Binjour Plateau State School",
       "year": 2025,
@@ -1331,7 +1331,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1566,5 +1566,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 7 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 7 students in 2023 to 4 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

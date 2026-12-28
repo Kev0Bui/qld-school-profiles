@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.murphyscreekss.eq.edu.au",
+  "website": "https://murphyscreekss.eq.edu.au",
   "phone": "(07) 4630 5167",
   "address_line1": "",
   "address_line2": "49 Murphys Creek School Road",
@@ -19,15 +19,15 @@
   "latitude": -27.458894,
   "longitude": 152.051323,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "murphy-s-creek-state-school",
   "reports": [
     {
       "source_url": "https://murphyscreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5d279e6b1af9dd194420d9ce084363867adf08e0239a619367d5361038955d0f",
-      "fetched_at": "2026-11-25T06:37:40.375091+00:00",
+      "fetched_at": "2026-12-27T14:35:57.435561+00:00",
       "centre_code": "76",
       "school_name": "Murphy's Creek State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             null,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://murphyscreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "96791420af3fbecc3f5d2fd1813e5c8de798f4e79b85d0a79aeb74a5e19b2cfb",
-      "fetched_at": "2026-11-25T06:37:42.441958+00:00",
+      "fetched_at": "2026-12-27T14:35:59.389986+00:00",
       "centre_code": "76",
       "school_name": "Murphy's Creek State School",
       "year": 2024,
@@ -914,7 +914,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1161,7 +1161,7 @@
     {
       "source_url": "https://murphyscreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "73048e3d256ca846ed6d44b08957154b4288a5db2e5e1c551901af427e367565",
-      "fetched_at": "2026-11-25T06:37:43.343945+00:00",
+      "fetched_at": "2026-12-27T14:36:00.241850+00:00",
       "centre_code": "76",
       "school_name": "Murphy's Creek State School",
       "year": 2025,
@@ -1549,7 +1549,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1784,5 +1784,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 84% in 2023 to 79% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 40% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school looks for ways to improve\u201d rose from 60% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

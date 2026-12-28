@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.clermontshs.eq.edu.au",
+  "website": "https://clermontshs.eq.edu.au",
   "phone": "(07) 4983 4333",
   "address_line1": "",
   "address_line2": "1 Kitchener Street",
@@ -19,15 +19,15 @@
   "latitude": -22.827715,
   "longitude": 147.638931,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "clermont-state-high-school",
   "reports": [
     {
       "source_url": "https://clermontshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "82446d290a1ba151bb35ddca58b1fbe482b0efa7e04772dc84c1af1ec337807d",
-      "fetched_at": "2026-11-25T05:40:05.100680+00:00",
+      "fetched_at": "2026-12-27T13:42:21.744980+00:00",
       "centre_code": "2185",
       "school_name": "Clermont State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.2,
             100.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             63.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://clermontshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "14d6196381e378b43e685c320102b0a9519cdb29d7a09032e49b2e82ee007440",
-      "fetched_at": "2026-11-25T05:40:07.468342+00:00",
+      "fetched_at": "2026-12-27T13:42:23.996948+00:00",
       "centre_code": "2185",
       "school_name": "Clermont State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://clermontshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2f08b2b2a47d7b117671eb886adb4c790168cd306e01d339c5229ef016c038d4",
-      "fetched_at": "2026-11-25T05:40:08.686428+00:00",
+      "fetched_at": "2026-12-27T13:42:25.183180+00:00",
       "centre_code": "2185",
       "school_name": "Clermont State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1905,5 +1905,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 9.1,
+      "latest": 7.6
+    },
+    "items": [
+      {
+        "text": "Year 7 attendance fell from 90% in 2024 to 84% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school looks for ways to improve\u201d rose from 25% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 25% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 13%, from 191 students in 2023 to 167 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

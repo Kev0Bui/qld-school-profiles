@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.strathpinewestss.eq.edu.au",
+  "website": "https://strathpinewestss.eq.edu.au",
   "phone": "(07) 3480 6111",
   "address_line1": "",
-  "address_line2": "Garbala Drive",
+  "address_line2": "16-20 Garbala Drive",
   "address_line3": "Strathpine",
   "postcode": "4500",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.306039,
   "longitude": 152.969929,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "strathpine-west-state-school",
   "reports": [
     {
       "source_url": "https://strathpinewestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "61cf96fa671631dd6420ad89942ddb155710333997551681649051cf2913217f",
-      "fetched_at": "2026-11-25T06:59:25.035691+00:00",
+      "fetched_at": "2026-12-27T14:57:40.190497+00:00",
       "centre_code": "1910",
       "school_name": "Strathpine West State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.6,
             85.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://strathpinewestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1c92a3dfcbc7822925ee2b1ae2b566ce52268916019ccaea08cbb0ed1fce279d",
-      "fetched_at": "2026-11-25T06:59:27.188894+00:00",
+      "fetched_at": "2026-12-27T14:57:42.371914+00:00",
       "centre_code": "1910",
       "school_name": "Strathpine West State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.4,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://strathpinewestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8e81fe7ea5025438ff9db12537888aa2e2c17fe9943c49a559034918c0e8bf96",
-      "fetched_at": "2026-11-25T06:59:27.905424+00:00",
+      "fetched_at": "2026-12-27T14:57:43.103824+00:00",
       "centre_code": "1910",
       "school_name": "Strathpine West State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.6,
+      "latest": 13.1
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 90% in 2024 to 86% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d fell from 94.1% in 2023 to 81.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 94.7% in 2023 to 84.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 25 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

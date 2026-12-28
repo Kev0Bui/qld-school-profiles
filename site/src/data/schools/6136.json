@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.ormeauwoodsshs.eq.edu.au",
+  "website": "https://ormeauwoodsshs.eq.edu.au",
   "phone": "(07) 5540 9222",
   "address_line1": "",
-  "address_line2": "Goldmine Road",
+  "address_line2": "148 Goldmine Road",
   "address_line3": "Ormeau",
   "postcode": "4208",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.77032,
   "longitude": 153.26412,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ormeau-woods-state-high-school",
   "reports": [
     {
       "source_url": "https://ormeauwoodsshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "09dd6606b377ef8261d9cb580fcd4b249dd3aafc901e6c16f891df117d35fbee",
-      "fetched_at": "2026-11-25T06:42:59.287992+00:00",
+      "fetched_at": "2026-12-27T14:40:46.999992+00:00",
       "centre_code": "6136",
       "school_name": "Ormeau Woods State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.4,
             82.7,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             74.5,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://ormeauwoodsshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "964abff4209fc53da05159804d7664c14e1c16cc775e917311886a68454fa5f9",
-      "fetched_at": "2026-11-25T06:43:01.556928+00:00",
+      "fetched_at": "2026-12-27T14:40:49.254547+00:00",
       "centre_code": "6136",
       "school_name": "Ormeau Woods State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://ormeauwoodsshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ed6b6795ab1937b107721e6eb3668c1bf92cb7ee5205c7d926c5898a0d49933c",
-      "fetched_at": "2026-11-25T06:43:02.741295+00:00",
+      "fetched_at": "2026-12-27T14:40:50.441460+00:00",
       "centre_code": "6136",
       "school_name": "Ormeau Woods State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.7,
@@ -1905,5 +1905,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.6,
+      "latest": 12.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cMy school looks for ways to improve\u201d rose among students (64.3% to 80.6%) and parents (78.1% to 87.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers motivate me to learn\u201d rose from 68.9% in 2023 to 83.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

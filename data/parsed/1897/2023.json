@@ -1,7 +1,7 @@
 {
   "source_url": "https://forrestbeachss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "88acd0565c28b2c0f6c392a4fa89f5eee08cf665027ce1bccc4a874a221812d4",
-  "fetched_at": "2026-11-25T05:55:46.888143+00:00",
+  "fetched_at": "2026-12-27T13:56:52.037450+00:00",
   "centre_code": "1897",
   "school_name": "Forrest Beach State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 19 13', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "40 Pandanus Street Allingham 4850",
     "phone": "(07) 4798 1333",
@@ -140,6 +138,14 @@
         20,
         20
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        19,
+        13,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -198,8 +204,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         100.0,
         100.0,
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

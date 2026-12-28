@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.loganholmess.eq.edu.au",
+  "website": "https://loganholmess.eq.edu.au",
   "phone": "(07) 3801 9333",
   "address_line1": "",
-  "address_line2": "Wandilla Crescent",
+  "address_line2": "12 Wandilla Crescent",
   "address_line3": "Loganholme",
   "postcode": "4129",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.686306,
   "longitude": 153.180642,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "loganholme-state-school",
   "reports": [
     {
       "source_url": "https://loganholmess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "fab29f7eb2b5d838c90af05b4feeab905601e36aff3e27da0f3be16d173d3699",
-      "fetched_at": "2026-11-25T06:20:21.631676+00:00",
+      "fetched_at": "2026-12-27T14:19:50.258599+00:00",
       "centre_code": "70",
       "school_name": "Loganholme State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.5,
             92.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             65.4,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://loganholmess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a1637b981e5448d51353794d2b5f027b62a27cf23bc76c28cceab492f9b7abf3",
-      "fetched_at": "2026-11-25T06:20:23.665272+00:00",
+      "fetched_at": "2026-12-27T14:19:52.244071+00:00",
       "centre_code": "70",
       "school_name": "Loganholme State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             53.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://loganholmess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5fc9afb82b554d277fca4c1c1026d0462a33c4b5708b45d915fbd20467ec488e",
-      "fetched_at": "2026-11-25T06:20:24.556841+00:00",
+      "fetched_at": "2026-12-27T14:19:53.109062+00:00",
       "centre_code": "70",
       "school_name": "Loganholme State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.1,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.8,
+      "latest": 14.0
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 16.7% in 2023 to 90.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 56.1% in 2023 to 96.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 25 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

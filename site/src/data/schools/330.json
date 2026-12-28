@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.doomadgeess.eq.edu.au",
+  "website": "https://doomadgeess.eq.edu.au",
   "phone": "(07) 4742 9111",
   "address_line1": "",
   "address_line2": "Goodeedawa Road",
@@ -19,15 +19,15 @@
   "latitude": -17.942059,
   "longitude": 138.827787,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "doomadgee-state-school",
   "reports": [
     {
       "source_url": "https://doomadgeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "91a46a7f0cea8717be9ef07147a762efdb76b93a8a1b550f1e98cfacf04c7bb6",
-      "fetched_at": "2026-11-25T05:48:49.732821+00:00",
+      "fetched_at": "2026-12-27T13:50:23.408959+00:00",
       "centre_code": "330",
       "school_name": "Doomadgee State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 17', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "c/-Post Office Doomadgee 4830",
         "phone": "(07) 4742 9111",
@@ -226,6 +224,14 @@
             17,
             32
           ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            null,
+            null,
+            17
+          ]
         }
       ],
       "parent_survey": [
@@ -284,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.5,
             100.0,
@@ -477,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -772,7 +778,7 @@
     {
       "source_url": "https://doomadgeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "015e39161ed0d7e76c9d76b211d378cded57958c040c6b6be702f41e47576f81",
-      "fetched_at": "2026-11-25T05:48:51.770257+00:00",
+      "fetched_at": "2026-12-27T13:50:25.411961+00:00",
       "centre_code": "330",
       "school_name": "Doomadgee State School",
       "year": 2024,
@@ -781,10 +787,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 17 31', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "c/-Post Office Doomadgee 4830",
         "phone": "(07) 4742 9111",
@@ -969,6 +973,14 @@
           "values": [
             17,
             32,
+            31
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            null,
+            17,
             31
           ]
         }
@@ -1222,7 +1234,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.2,
@@ -1517,7 +1529,7 @@
     {
       "source_url": "https://doomadgeess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "74d554f36b46c09b9ff4755a0c470b2b98ce38b916ed9bb2dee4b74611d09753",
-      "fetched_at": "2026-11-25T05:48:52.647440+00:00",
+      "fetched_at": "2026-12-27T13:50:26.278829+00:00",
       "centre_code": "330",
       "school_name": "Doomadgee State School",
       "year": 2025,
@@ -1973,7 +1985,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -2256,5 +2268,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.5,
+      "latest": 12.1
+    },
+    "items": [
+      {
+        "text": "Year 3 attendance fell from 53% in 2024 to 44% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 21.4% in 2023 to 94.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 21.4% in 2023 to 92.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 rose from 17 students in 2023 to 39 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

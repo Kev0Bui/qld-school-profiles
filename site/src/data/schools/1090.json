@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mayfieldss.eq.edu.au",
+  "website": "https://mayfieldss.eq.edu.au",
   "phone": "(07) 3843 7333",
   "address_line1": "",
-  "address_line2": "Paget Street",
+  "address_line2": "49 Paget Street",
   "address_line3": "Carina",
   "postcode": "4152",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.483944,
   "longitude": 153.092362,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mayfield-state-school",
   "reports": [
     {
       "source_url": "https://mayfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6c1a35e33071c77c69c1279ad2251b030af05a3785d49d3ad4fc8c822b77ab61",
-      "fetched_at": "2026-11-25T06:26:03.139266+00:00",
+      "fetched_at": "2026-12-27T14:25:28.748265+00:00",
       "centre_code": "1090",
       "school_name": "Mayfield State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.4,
             89.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://mayfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "82b3213f9fde6af3c2086cdb7f9c14863770096a9d9c282742fffa7061a0933a",
-      "fetched_at": "2026-11-25T06:26:05.336800+00:00",
+      "fetched_at": "2026-12-27T14:25:30.927977+00:00",
       "centre_code": "1090",
       "school_name": "Mayfield State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://mayfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2cded210c0aa5e97cfa018666a1815274dcaacfd5e333b2a406e6c05a91c6290",
-      "fetched_at": "2026-11-25T06:26:06.059732+00:00",
+      "fetched_at": "2026-12-27T14:25:31.628366+00:00",
       "centre_code": "1090",
       "school_name": "Mayfield State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.4,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.1,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 66.1% in 2023 to 92% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 74.1% in 2023 to 89% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 15%, from 338 students in 2023 to 388 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 25 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

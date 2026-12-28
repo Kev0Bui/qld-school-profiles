@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.kowanyamass.eq.edu.au",
+  "website": "https://kowanyamass.eq.edu.au",
   "phone": "(07) 4083 7333",
   "address_line1": "",
   "address_line2": "345 Kowanyama Street",
@@ -19,15 +19,15 @@
   "latitude": -15.472102,
   "longitude": 141.745196,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kowanyama-state-school",
   "reports": [
     {
       "source_url": "https://kowanyamass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c7e07933ccf3b284ae4fdb353714d219aefad76eb032ac38a4a827f1d6062e79",
-      "fetched_at": "2026-11-25T06:17:25.825056+00:00",
+      "fetched_at": "2026-12-27T14:17:13.255309+00:00",
       "centre_code": "460",
       "school_name": "Kowanyama State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.3,
             92.6,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.2,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://kowanyamass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c2a43c88dc2d3c8f017babef3b1a48ac665635d547853d3b6b3bfa455ec1341b",
-      "fetched_at": "2026-11-25T06:17:28.066816+00:00",
+      "fetched_at": "2026-12-27T14:17:15.413399+00:00",
       "centre_code": "460",
       "school_name": "Kowanyama State School",
       "year": 2024,
@@ -779,10 +779,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 17 24', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "c/- Post Office Kowanyama 4892",
         "phone": "(07) 4083 7333",
@@ -968,6 +966,14 @@
             18,
             26,
             19
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            17,
+            24,
+            null
           ]
         }
       ],
@@ -1220,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1507,7 +1513,7 @@
     {
       "source_url": "https://kowanyamass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "edc1de498832db7cb8116365756af8e1678e9fa93df718f2ff04c06081c8ddee",
-      "fetched_at": "2026-11-25T06:17:28.957578+00:00",
+      "fetched_at": "2026-12-27T14:17:16.227612+00:00",
       "centre_code": "460",
       "school_name": "Kowanyama State School",
       "year": 2025,
@@ -1516,10 +1522,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 24', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "c/- Post Office Kowanyama 4892",
         "phone": "(07) 4083 7333",
@@ -1705,6 +1709,14 @@
             26,
             19,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            24,
+            null,
+            null
           ]
         }
       ],
@@ -1957,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2240,5 +2252,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 9.7,
+      "latest": 6.9
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 51% in 2023 to 58% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 6 attendance fell from 59% in 2024 to 53% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d rose from 26.7% in 2023 to 82.4% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 86.7% in 2023 to 52.9% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 16%, from 204 students in 2023 to 172 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

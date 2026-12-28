@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.oonoonbass.eq.edu.au",
+  "website": "https://oonoonbass.eq.edu.au",
   "phone": "(07) 4799 8333",
   "address_line1": "",
   "address_line2": "Fairfield Waters Drive",
@@ -19,15 +19,15 @@
   "latitude": -19.304579,
   "longitude": 146.812264,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "oonoonba-state-school",
   "reports": [
     {
       "source_url": "https://oonoonbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b08ddd5fa8c384cab51dd5e8d86db252bc3a2643044e610d9f7cb1cefc63a9be",
-      "fetched_at": "2026-11-25T06:42:41.723432+00:00",
+      "fetched_at": "2026-12-27T14:40:31.550063+00:00",
       "centre_code": "556",
       "school_name": "Oonoonba State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             97.2,
             93.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://oonoonbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b3f6265472a979035b53c9c0fdd028be2a2104e13033c98bcb4bc8dad0d9791b",
-      "fetched_at": "2026-11-25T06:42:43.836957+00:00",
+      "fetched_at": "2026-12-27T14:40:33.671033+00:00",
       "centre_code": "556",
       "school_name": "Oonoonba State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://oonoonbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0986d09a161a1de6cb26abe7427a4595f90b5c9da382508876c8da3afcc5d3d0",
-      "fetched_at": "2026-11-25T06:42:44.677302+00:00",
+      "fetched_at": "2026-12-27T14:40:34.529815+00:00",
       "centre_code": "556",
       "school_name": "Oonoonba State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.2,
+      "latest": 14.8
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (80.8% to 68.3%) and rose among students (58.4% to 65%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 88.7% in 2023 to 76.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

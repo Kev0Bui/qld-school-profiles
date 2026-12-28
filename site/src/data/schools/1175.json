@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.finchhattonss.eq.edu.au",
+  "website": "https://finchhattonss.eq.edu.au",
   "phone": "(07) 4958 3124",
   "address_line1": "",
   "address_line2": "Eungella Road",
@@ -19,15 +19,15 @@
   "latitude": -21.139481,
   "longitude": 148.638569,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "finch-hatton-state-school",
   "reports": [
     {
       "source_url": "https://finchhattonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c95ba12f06f1bef67c86dc1ba82ef1a8da6014697bd3f4858c5d57cbac2d13f1",
-      "fetched_at": "2026-11-25T05:54:06.142569+00:00",
+      "fetched_at": "2026-12-27T13:55:16.020163+00:00",
       "centre_code": "1175",
       "school_name": "Finch Hatton State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 20', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 51 Finch Hatton 4756",
         "phone": "(07) 4958 3124",
@@ -166,6 +164,14 @@
             19,
             22
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            20,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.9,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://finchhattonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "995ffce07e1abf6033df879b4cfef9b0191a4dfbd76467b1b454abf24194cc0a",
-      "fetched_at": "2026-11-25T05:54:08.317268+00:00",
+      "fetched_at": "2026-12-27T13:55:18.050803+00:00",
       "centre_code": "1175",
       "school_name": "Finch Hatton State School",
       "year": 2024,
@@ -1052,7 +1058,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1299,7 +1305,7 @@
     {
       "source_url": "https://finchhattonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "201dc004dec38105075839330879470cc87387d2414d01b9ddb8afcf865094e7",
-      "fetched_at": "2026-11-25T05:54:09.184935+00:00",
+      "fetched_at": "2026-12-27T13:55:18.868395+00:00",
       "centre_code": "1175",
       "school_name": "Finch Hatton State School",
       "year": 2025,
@@ -1687,7 +1693,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1922,5 +1928,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell 10%, from 39 students in 2023 to 35 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 22 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

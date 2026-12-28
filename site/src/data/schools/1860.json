@@ -1,6 +1,6 @@
 {
   "centre_code": "1860",
-  "name": "Groves Christian College (Laughlin St, Kingston)",
+  "name": "Groves Christian College (Laughlin St - Kingston)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -19,9 +19,180 @@
   "latitude": -27.660937,
   "longitude": 153.109923,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "groves-christian-college-laughlin-st-kingston",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 10%, from 1,599 students in 2024 to 1,763 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1579,
+      1583,
+      1599,
+      1649,
+      1763
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          122,
+          131,
+          130,
+          126,
+          140
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          117,
+          125,
+          124,
+          124,
+          143
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          133,
+          113,
+          130,
+          130,
+          134
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          133,
+          130,
+          104,
+          129,
+          137
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          139,
+          122,
+          142,
+          103,
+          140
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          118,
+          143,
+          119,
+          143,
+          114
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          113,
+          122,
+          133,
+          122,
+          153
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          154,
+          142,
+          160,
+          165,
+          161
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          124,
+          151,
+          142,
+          149,
+          163
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          130,
+          118,
+          126,
+          132,
+          149
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          106,
+          118,
+          108,
+          126,
+          123
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          95,
+          83,
+          110,
+          101,
+          111
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          95,
+          85,
+          71,
+          99,
+          95
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Kingston"
+    ],
+    "distance_education": true
+  }
 }

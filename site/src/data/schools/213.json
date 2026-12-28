@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.halifaxss.eq.edu.au",
+  "website": "https://halifaxss.eq.edu.au",
   "phone": "(07) 4777 7132",
   "address_line1": "",
   "address_line2": "17 Victoria Terrace",
@@ -19,15 +19,15 @@
   "latitude": -18.583644,
   "longitude": 146.284602,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "halifax-state-school",
   "reports": [
     {
       "source_url": "https://halifaxss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c3ee90943c8d521e364abb258ee66ea85eea6fe9d7db6aec93fcb08cb003cfc2",
-      "fetched_at": "2026-11-25T06:03:43.863312+00:00",
+      "fetched_at": "2026-12-27T14:04:34.567326+00:00",
       "centre_code": "213",
       "school_name": "Halifax State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 8', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "17 Victoria Terrace Halifax 4850",
         "phone": "(07) 4777 7132",
@@ -166,13 +164,21 @@
             6,
             9
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            8,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [],
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -419,7 +425,7 @@
     {
       "source_url": "https://halifaxss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ef7223cf9e15fdc48c187e0cbff4df7e0576a33d7822415e32bfc4549a32ac02",
-      "fetched_at": "2026-11-25T06:03:45.904887+00:00",
+      "fetched_at": "2026-12-27T14:04:36.501628+00:00",
       "centre_code": "213",
       "school_name": "Halifax State School",
       "year": 2024,
@@ -671,7 +677,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -918,7 +924,7 @@
     {
       "source_url": "https://halifaxss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "97f758d57bf4075a57c94097d9ac99656a7bfbd47050402835ccc41184dd1d52",
-      "fetched_at": "2026-11-25T06:03:46.785095+00:00",
+      "fetched_at": "2026-12-27T14:04:37.327071+00:00",
       "centre_code": "213",
       "school_name": "Halifax State School",
       "year": 2025,
@@ -1170,7 +1176,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1405,5 +1411,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 100% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 80% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose from 5 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 9 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

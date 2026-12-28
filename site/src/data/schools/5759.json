@@ -19,9 +19,107 @@
   "latitude": -23.09559,
   "longitude": 150.741118,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-benedict-s-catholic-primary-school-yeppoon",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      333,
+      348,
+      359,
+      369,
+      380
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          47,
+          50,
+          50,
+          50,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          46,
+          50,
+          49,
+          52,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          42,
+          49,
+          52,
+          52,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          49,
+          48,
+          52,
+          54,
+          54
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          47,
+          52,
+          50,
+          54,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          50,
+          47,
+          53,
+          55,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          52,
+          52,
+          53,
+          52,
+          56
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

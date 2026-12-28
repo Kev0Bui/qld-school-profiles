@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.greenmountss.eq.edu.au",
+  "website": "https://greenmountss.eq.edu.au",
   "phone": "(07) 4697 1159",
   "address_line1": "",
-  "address_line2": "Haldon Street",
+  "address_line2": "9 Haldon Street",
   "address_line3": "Greenmount",
   "postcode": "4359",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.789365,
   "longitude": 151.906796,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "greenmount-state-school",
   "reports": [
     {
       "source_url": "https://greenmountss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8372779ef8d5c13ccf6892227745dca9fd1707e1cf0db4df6be20ccf5c09424b",
-      "fetched_at": "2026-11-25T06:01:59.974285+00:00",
+      "fetched_at": "2026-12-27T14:02:52.752407+00:00",
       "centre_code": "976",
       "school_name": "Greenmount State School",
       "year": 2024,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://greenmountss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "ecd79ab0042873b4c085b3d33622afdae16f1c5389c065c1e35d2606dd560d88",
-      "fetched_at": "2026-11-25T06:02:00.701807+00:00",
+      "fetched_at": "2026-12-27T14:02:53.461177+00:00",
       "centre_code": "976",
       "school_name": "Greenmount State School",
       "year": 2025,
@@ -671,10 +671,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 4', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 19 Greenmount 4359",
         "phone": "(07) 4697 1159",
@@ -800,6 +798,14 @@
             12,
             20,
             5
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            null,
+            4
           ]
         }
       ],
@@ -943,7 +949,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1178,5 +1184,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Parent agreement with \u201cMy child feels safe at this school\u201d rose from 57.1% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school is well maintained\u201d rose from 57.1% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 12 students in 2023 to 5 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.tarashiresc.eq.edu.au",
+  "website": "https://tarashiresc.eq.edu.au",
   "phone": "(07) 4678 7333",
   "address_line1": "",
   "address_line2": "22 Binnie Street",
@@ -19,15 +19,15 @@
   "latitude": -27.279912,
   "longitude": 150.458899,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tara-shire-state-college",
   "reports": [
     {
       "source_url": "https://tarashiresc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "544f311ccc2dcf485959f9d6e58efcd7c78910ef418b8763a7c285da154ca654",
-      "fetched_at": "2026-11-25T07:01:54.017976+00:00",
+      "fetched_at": "2026-12-27T15:00:19.870928+00:00",
       "centre_code": "1357",
       "school_name": "Tara Shire State College",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.2,
             92.0,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.1,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://tarashiresc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "26153d951b8421756338aee8dfb1797ef56a23062932166c86379b16786cb5a9",
-      "fetched_at": "2026-11-25T07:01:56.484138+00:00",
+      "fetched_at": "2026-12-27T15:00:22.146244+00:00",
       "centre_code": "1357",
       "school_name": "Tara Shire State College",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.8,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://tarashiresc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f61616f8d5df0e710eee4c73e1565b772b2d25ed32fd4be81406c544c8d69dc6",
-      "fetched_at": "2026-11-25T07:01:57.771712+00:00",
+      "fetched_at": "2026-12-27T15:00:23.359432+00:00",
       "centre_code": "1357",
       "school_name": "Tara Shire State College",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -2394,5 +2394,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.0,
+      "latest": 8.9
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 79% in 2023 to 81% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 9 attendance fell from 79% in 2024 to 73% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among parents (42.9% to 71%) and fell among staff (56% to 48%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child likes being at this school\u201d rose from 55% in 2023 to 78.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 23 students in 2023 to 18 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

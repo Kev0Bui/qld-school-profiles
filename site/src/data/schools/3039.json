@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.nambourspecs.eq.edu.au",
+  "website": "https://nambourspecs.eq.edu.au",
   "phone": "(07) 5444 9333",
   "address_line1": "",
   "address_line2": "70 Windsor Road",
@@ -19,15 +19,15 @@
   "latitude": -26.632902,
   "longitude": 152.945871,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "nambour-special-school",
   "reports": [
     {
       "source_url": "https://nambourspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "200ed03cd6b8a074addfb5199c4e7212e644ae09369f4ac5b62642534e44cbac",
-      "fetched_at": "2026-11-25T06:38:38.200533+00:00",
+      "fetched_at": "2026-12-27T14:36:51.232960+00:00",
       "centre_code": "3039",
       "school_name": "Nambour Special School",
       "year": 2023,
@@ -291,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             97.4,
             97.1,
@@ -375,7 +375,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.9,
@@ -678,7 +678,7 @@
     {
       "source_url": "https://nambourspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "6ec726cb86466e6b157cfcb629986e7653a91dbfa316eadf99f15604806b127d",
-      "fetched_at": "2026-11-25T06:38:40.568712+00:00",
+      "fetched_at": "2026-12-27T14:36:53.472137+00:00",
       "centre_code": "3039",
       "school_name": "Nambour Special School",
       "year": 2024,
@@ -1026,7 +1026,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.2,
@@ -1329,7 +1329,7 @@
     {
       "source_url": "https://nambourspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8b5baec3a6ae659f23b2f805f301f7cfa7ed9c7e32a1fe04789641dcef215f4c",
-      "fetched_at": "2026-11-25T06:38:41.789508+00:00",
+      "fetched_at": "2026-12-27T14:36:54.649686+00:00",
       "centre_code": "3039",
       "school_name": "Nambour Special School",
       "year": 2025,
@@ -1677,7 +1677,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.1,
@@ -1968,5 +1968,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 3.7,
+      "latest": 3.6
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cTeachers at this school motivate my child to learn\u201d rose from 87.9% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 81.3% in 2023 to 92.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

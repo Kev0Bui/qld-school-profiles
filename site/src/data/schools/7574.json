@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.murrumbassc.eq.edu.au",
+  "website": "https://murrumbassc.eq.edu.au",
   "phone": "(07) 3490 3222",
   "address_line1": "",
   "address_line2": "201-207 Goodfellows Road",
   "address_line3": "Murrumba Downs",
   "postcode": "4503",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.2592,
   "longitude": 153.007767,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "murrumba-state-secondary-college",
   "reports": [
     {
       "source_url": "https://murrumbassc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "53a980f142d7512856f2a4567809b549d5c281c4d390bf28f37180be9295defa",
-      "fetched_at": "2026-11-25T06:37:56.999689+00:00",
+      "fetched_at": "2026-12-27T14:36:13.257789+00:00",
       "centre_code": "7574",
       "school_name": "Murrumba State Secondary College",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.9,
             81.2,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             76.4,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://murrumbassc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f2f282a7b6f85f7afc1375dbd3af4e6070af762227bc78b534837d352ca7039d",
-      "fetched_at": "2026-11-25T06:37:59.364555+00:00",
+      "fetched_at": "2026-12-27T14:36:15.531462+00:00",
       "centre_code": "7574",
       "school_name": "Murrumba State Secondary College",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             67.8,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://murrumbassc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c1c239fc8c11a346ec4f9d17ff72fe9b706aa15f598b818c3403839ce06cd9b5",
-      "fetched_at": "2026-11-25T06:38:00.583536+00:00",
+      "fetched_at": "2026-12-27T14:36:16.683007+00:00",
       "centre_code": "7574",
       "school_name": "Murrumba State Secondary College",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -1905,5 +1905,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.1,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 53.6% in 2023 to 68.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 64.2% in 2023 to 72.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

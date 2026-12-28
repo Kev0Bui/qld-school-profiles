@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.cloynass.eq.edu.au",
+  "website": "https://cloynass.eq.edu.au",
   "phone": "(07) 4168 6247",
   "address_line1": "",
   "address_line2": "8 William Webber Road",
@@ -19,15 +19,15 @@
   "latitude": -26.107385,
   "longitude": 151.846155,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cloyna-state-school",
   "reports": [
     {
       "source_url": "https://cloynass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "aa78f621273ba0a32cd9aa0cf1d4a28842465c21a9c7c4417c678e30774c7290",
-      "fetched_at": "2026-11-25T05:41:24.929033+00:00",
+      "fetched_at": "2026-12-27T13:43:32.979373+00:00",
       "centre_code": "1254",
       "school_name": "Cloyna State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             75.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://cloynass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "099bc374752d8f558ca3fe1e6542f77e4b8f1a260eedcd7a7d35fe54c95d2c3b",
-      "fetched_at": "2026-11-25T05:41:27.167046+00:00",
+      "fetched_at": "2026-12-27T13:43:35.043422+00:00",
       "centre_code": "1254",
       "school_name": "Cloyna State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://cloynass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "23db34ec13abe74ce43c0dc9bbfd98e409cf946d3688ca672fa85fc7be4c9950",
-      "fetched_at": "2026-11-25T05:41:27.897566+00:00",
+      "fetched_at": "2026-12-27T13:43:35.721583+00:00",
       "centre_code": "1254",
       "school_name": "Cloyna State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1811,5 +1811,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 11 students in 2023 to 8 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 12 students in 2023 to 9 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

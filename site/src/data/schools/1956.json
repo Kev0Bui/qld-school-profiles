@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.collingwoodparkss.eq.edu.au",
+  "website": "https://collingwoodparkss.eq.edu.au",
   "phone": "(07) 3381 4333",
   "address_line1": "",
-  "address_line2": "Cnr Burrel & Hannant Streets",
+  "address_line2": "18 Burrel Street",
   "address_line3": "Collingwood Park",
   "postcode": "4301",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.614482,
   "longitude": 152.863031,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "collingwood-park-state-school",
   "reports": [
     {
       "source_url": "https://collingwoodparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e655ef69c5ad1d21634a694492f4774dc8e80cb4866045dedb1d5ab981b3bd9f",
-      "fetched_at": "2026-11-25T05:41:37.607670+00:00",
+      "fetched_at": "2026-12-27T13:43:42.991723+00:00",
       "centre_code": "1956",
       "school_name": "Collingwood Park State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.5,
             94.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://collingwoodparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7ba0290c8b8080fa07058b4dfaf5ed29f9f7aac143367f09c2812d98052e663b",
-      "fetched_at": "2026-11-25T05:41:39.672349+00:00",
+      "fetched_at": "2026-12-27T13:43:44.933806+00:00",
       "centre_code": "1956",
       "school_name": "Collingwood Park State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://collingwoodparkss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "dfcb23e3c9d8312a60aafa59fcd248b45fd2bb31c3469d8564331b6f1bd68461",
-      "fetched_at": "2026-11-25T05:41:40.382972+00:00",
+      "fetched_at": "2026-12-27T13:43:45.635189+00:00",
       "centre_code": "1956",
       "school_name": "Collingwood Park State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.8,
@@ -1944,5 +1944,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 14.7
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 100% in 2023 to 62.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (84.6% to 48.2%), parents (86.3% to 69.4%) and students (70.3% to 59.1%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 12%, from 585 students in 2023 to 513 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

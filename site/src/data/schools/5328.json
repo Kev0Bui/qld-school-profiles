@@ -19,9 +19,108 @@
   "latitude": -18.644506,
   "longitude": 146.155588,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gilroy-santa-maria-college-ingham",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 13%, from 322 students in 2024 to 279 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      337,
+      361,
+      322,
+      315,
+      279
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          62,
+          71,
+          58,
+          55,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          63,
+          68,
+          56,
+          55,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          76,
+          61,
+          60,
+          54,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          42,
+          71,
+          51,
+          52,
+          49
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          49,
+          44,
+          60,
+          44,
+          47
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          45,
+          46,
+          37,
+          55,
+          37
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

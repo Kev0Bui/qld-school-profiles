@@ -6,7 +6,7 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 6",
+  "high_year": "Year 4",
   "school_phase": "primary",
   "website": "https://www.materdei.qld.edu.au",
   "phone": "(07) 3514 4100",
@@ -14,14 +14,123 @@
   "address_line2": "7 Lynwood Crescent",
   "address_line3": "Ashgrove West",
   "postcode": "4060",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.448946,
   "longitude": 152.973686,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mater-dei-catholic-primary-school-ashgrove-west",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 34%, from 146 students in 2024 to 97 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      169,
+      154,
+      146,
+      127,
+      97
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          24,
+          28,
+          27,
+          13,
+          19
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          29,
+          25,
+          29,
+          26,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          33,
+          29,
+          27,
+          26,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          25,
+          29,
+          27,
+          23,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          32,
+          23,
+          26,
+          28,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          15,
+          "<5",
+          7,
+          "<5",
+          0
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          11,
+          16,
+          "<5",
+          8,
+          0
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

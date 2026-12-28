@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.theodoress.eq.edu.au",
+  "website": "https://theodoress.eq.edu.au",
   "phone": "(07) 4990 3333",
   "address_line1": "",
-  "address_line2": "The Boulevard",
+  "address_line2": "73 The Boulevard",
   "address_line3": "Theodore",
   "postcode": "4719",
   "region": "Central Queensland",
@@ -19,15 +19,15 @@
   "latitude": -24.946014,
   "longitude": 150.075088,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "theodore-state-school",
   "reports": [
     {
       "source_url": "https://theodoress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "212791cb5ac63f991dbdece003ef892deb45f3bb62c02ce1b1130b8b4f7a4d9d",
-      "fetched_at": "2026-11-25T07:03:53.745968+00:00",
+      "fetched_at": "2026-12-27T15:02:19.730980+00:00",
       "centre_code": "676",
       "school_name": "Theodore State School",
       "year": 2023,
@@ -282,8 +282,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.6,
             76.5,
@@ -475,7 +475,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -762,7 +762,7 @@
     {
       "source_url": "https://theodoress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "551a7adaff58c3f2018e23bb649cb5b7bfbe1de4058f868426b86c74ff1c5ccf",
-      "fetched_at": "2026-11-25T07:03:55.962785+00:00",
+      "fetched_at": "2026-12-27T15:02:21.883133+00:00",
       "centre_code": "676",
       "school_name": "Theodore State School",
       "year": 2024,
@@ -1210,7 +1210,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1497,7 +1497,7 @@
     {
       "source_url": "https://theodoress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "585d848ecc71ad41559b10ee74cb655623155eecaf4905329b783e27631b5008",
-      "fetched_at": "2026-11-25T07:03:56.686782+00:00",
+      "fetched_at": "2026-12-27T15:02:22.613299+00:00",
       "centre_code": "676",
       "school_name": "Theodore State School",
       "year": 2025,
@@ -1506,10 +1506,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 7 \u2013 Year 10 11', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 168 Theodore 4719",
         "phone": "(07) 4990 3333",
@@ -1695,6 +1693,14 @@
             15,
             15,
             16
+          ]
+        },
+        {
+          "phase_range": "Year 7 \u2013 Year 10",
+          "values": [
+            null,
+            null,
+            11
           ]
         }
       ],
@@ -1947,7 +1953,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.7,
@@ -2222,5 +2228,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.7,
+      "latest": 10.9
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d rose from 48.1% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 53.3% in 2023 to 80% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

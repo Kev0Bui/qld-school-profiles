@@ -101,6 +101,32 @@ export interface ParsedReport {
   attendance_by_year_level: AttendanceRow[];
 }
 
+/** Full-time students each February, from `pipeline/fetch_enrolments.py`. */
+export interface Enrolments {
+  years: number[];
+  /** Counts of 1 to 4 are the string "<5". */
+  total: (number | string)[];
+  year_levels: { year_level: string; values: (number | string)[] }[];
+  /** Suburbs of the school's other campuses, whose students are included. */
+  other_campuses: string[];
+  distance_education: boolean;
+}
+
+/** Rule-based summary of the latest figures, from `pipeline/insights.py`. */
+export interface Insights {
+  /** Null when the latest report couldn't be read or has too few figures to compare. */
+  from_year: number | null;
+  to_year: number | null;
+  small_school: boolean;
+  students_per_teacher: { first: number; latest: number } | null;
+  items: {
+    text: string;
+    caveat: string | null;
+    links: { anchor: string; label: string }[];
+  }[];
+  note: string;
+}
+
 export interface SchoolRecord {
   centre_code: string;
   name: string;
@@ -126,6 +152,9 @@ export interface SchoolRecord {
   source_dataset: string;
   source_resource_id: string;
   reports: ParsedReport[];
+  insights: Insights | null;
+  /** Catholic and independent schools only; null when there are no figures. */
+  enrolments?: Enrolments | null;
 }
 
 const schoolsByCode = new Map<string, SchoolRecord>();
@@ -144,7 +173,9 @@ export const sources = sourcesJson as {
     {
       dataset_title: string;
       url: string;
+      page_url?: string;
       last_modified: string | null;
+      fetched_at: string | null;
       license_id: string | null;
       license_title: string | null;
       license_url: string | null;

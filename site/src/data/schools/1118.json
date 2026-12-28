@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.trebonness.eq.edu.au",
+  "website": "https://trebonness.eq.edu.au",
   "phone": "(07) 4777 1215",
   "address_line1": "",
   "address_line2": "71 Stone River Road",
@@ -19,15 +19,15 @@
   "latitude": -18.63083,
   "longitude": 146.074757,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "trebonne-state-school",
   "reports": [
     {
       "source_url": "https://trebonness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "07690972b5b243bcf4f4a0cc25a7aec06dc156204683924b0dff194bf47f0f5d",
-      "fetched_at": "2026-11-25T07:06:57.136507+00:00",
+      "fetched_at": "2026-12-27T15:05:23.252108+00:00",
       "centre_code": "1118",
       "school_name": "Trebonne State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             null,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://trebonness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f8fac745bfa5ffcbf471c274fdf46986cc6302e882748383bb35430e70a370e6",
-      "fetched_at": "2026-11-25T07:06:59.424451+00:00",
+      "fetched_at": "2026-12-27T15:05:25.683276+00:00",
       "centre_code": "1118",
       "school_name": "Trebonne State School",
       "year": 2024,
@@ -832,7 +832,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1079,7 +1079,7 @@
     {
       "source_url": "https://trebonness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2e2a8868f6ede518b60f513485e85ddbaf4e849b55c0322d422742cb2cde28a0",
-      "fetched_at": "2026-11-25T07:07:00.390201+00:00",
+      "fetched_at": "2026-12-27T15:05:26.533329+00:00",
       "centre_code": "1118",
       "school_name": "Trebonne State School",
       "year": 2025,
@@ -1358,7 +1358,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1593,5 +1593,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment rose from 8 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 10 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

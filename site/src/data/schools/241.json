@@ -8,10 +8,10 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.homesteadss.eq.edu.au",
+  "website": "https://homesteadss.eq.edu.au",
   "phone": "(07) 4787 6645",
   "address_line1": "",
-  "address_line2": "Flinders Highway",
+  "address_line2": "6 Home Street (Flinders Highway)",
   "address_line3": "Homestead",
   "postcode": "4816",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -20.360735,
   "longitude": 145.657327,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "homestead-state-school",
   "reports": [
     {
       "source_url": "https://homesteadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f78c3be25b742fd2ae7dcabff5a59b9c78d34fbae604cea7e11d045827f2d8ed",
-      "fetched_at": "2026-11-25T06:07:21.262485+00:00",
+      "fetched_at": "2026-12-27T14:08:01.172702+00:00",
       "centre_code": "241",
       "school_name": "Homestead State School",
       "year": 2023,
@@ -157,7 +157,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -396,7 +396,7 @@
     {
       "source_url": "https://homesteadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f833724ae704b3e6e8ce78329ca172755436c2b017766751447d4b72952f2fb0",
-      "fetched_at": "2026-11-25T06:07:23.291923+00:00",
+      "fetched_at": "2026-12-27T14:08:03.117766+00:00",
       "centre_code": "241",
       "school_name": "Homestead State School",
       "year": 2024,
@@ -513,7 +513,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -752,7 +752,7 @@
     {
       "source_url": "https://homesteadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "3531d6c88013b9457c44580e643bc093b3dd779bfbc5d5f6c147f912846ae4be",
-      "fetched_at": "2026-11-25T06:07:24.168744+00:00",
+      "fetched_at": "2026-12-27T14:08:03.970905+00:00",
       "centre_code": "241",
       "school_name": "Homestead State School",
       "year": 2025,
@@ -882,7 +882,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1109,5 +1109,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 3 students in 2023 to 2 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 2 students in 2023 to 4 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

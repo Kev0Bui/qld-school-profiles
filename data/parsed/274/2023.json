@@ -1,7 +1,7 @@
 {
   "source_url": "https://aurukunss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "85753fcc8c45563115af2882ab26a8e7614185144ec2d08c8c2218256ae9504d",
-  "fetched_at": "2026-11-25T05:18:45.614391+00:00",
+  "fetched_at": "2026-12-27T13:22:15.555714+00:00",
   "centre_code": "274",
   "school_name": "Aurukun State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 7 – Year 10 22 7', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "c/- Aurukun Post Office Aurukun 4892",
     "phone": "(07) 4083 4333",
@@ -226,6 +224,14 @@
         12,
         19
       ]
+    },
+    {
+      "phase_range": "Year 7 – Year 10",
+      "values": [
+        22,
+        7,
+        null
+      ]
     }
   ],
   "parent_survey": [
@@ -284,8 +290,8 @@
       ]
     },
     {
-      "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-      "nationally_agreed": false,
+      "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+      "nationally_agreed": true,
       "values": [
         null,
         null,
@@ -477,7 +483,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         66.7,

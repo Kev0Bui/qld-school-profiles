@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.gympiewestss.eq.edu.au",
+  "website": "https://gympiewestss.eq.edu.au",
   "phone": "(07) 5489 8200",
   "address_line1": "",
   "address_line2": "41 Cartwright Road",
@@ -19,15 +19,15 @@
   "latitude": -26.173838,
   "longitude": 152.662105,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gympie-west-state-school",
   "reports": [
     {
       "source_url": "https://gympiewestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "846c2e3ab91e4b817e05fc40a6e08ba362719222fec84b5c1cea1d3861f3ebaf",
-      "fetched_at": "2026-11-25T06:03:27.629982+00:00",
+      "fetched_at": "2026-12-27T14:04:18.425205+00:00",
       "centre_code": "560",
       "school_name": "Gympie West State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.4,
             98.4,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.2,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://gympiewestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5c3db315205e2155040ccfeef3d06d003c3edc8f9d7dc171000c66b2e98aedf0",
-      "fetched_at": "2026-11-25T06:03:29.836327+00:00",
+      "fetched_at": "2026-12-27T14:04:20.528360+00:00",
       "centre_code": "560",
       "school_name": "Gympie West State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://gympiewestss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "40fa076a916b560fac3dee590ce7eb010ff3de3804efe40a3e3bc38a7414a492",
-      "fetched_at": "2026-11-25T06:03:30.708548+00:00",
+      "fetched_at": "2026-12-27T14:04:21.381319+00:00",
       "centre_code": "560",
       "school_name": "Gympie West State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.5,
+      "latest": 11.8
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 90% in 2024 to 87% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d rose from 62.2% in 2023 to 82.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 54.3% in 2023 to 70.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 21 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

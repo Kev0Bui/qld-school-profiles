@@ -5,13 +5,13 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.innisfailss.eq.edu.au",
+  "website": "https://innisfailss.eq.edu.au",
   "phone": "(07) 4061 0333",
   "address_line1": "",
-  "address_line2": "7 Emily Street",
+  "address_line2": "7-29 Emily Street",
   "address_line3": "Innisfail",
   "postcode": "4860",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -17.518385,
   "longitude": 146.028033,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "innisfail-state-school",
   "reports": [
     {
       "source_url": "https://innisfailss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "88f58d247e382a11fe4b8dc1149973b3a99a61044941003840ae298f2368dfba",
-      "fetched_at": "2026-11-25T06:08:47.246259+00:00",
+      "fetched_at": "2026-12-27T14:09:22.220805+00:00",
       "centre_code": "527",
       "school_name": "Innisfail State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://innisfailss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2a97678fed4d00b14498bc57a84758699299ac09d6895845413a08b5c14473ff",
-      "fetched_at": "2026-11-25T06:08:49.336515+00:00",
+      "fetched_at": "2026-12-27T14:09:24.196809+00:00",
       "centre_code": "527",
       "school_name": "Innisfail State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://innisfailss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "85c9fb6fe361668821ce041d2086c94e23f75ab7082955fce23c97b7ebf2a281",
-      "fetched_at": "2026-11-25T06:08:50.203528+00:00",
+      "fetched_at": "2026-12-27T14:09:25.047103+00:00",
       "centre_code": "527",
       "school_name": "Innisfail State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1944,5 +1944,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 8.0,
+      "latest": 5.6
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 79% in 2024 to 74% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among parents (100% to 42.9%), students (78.8% to 47.4%) and staff (81.8% to 60.6%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child feels safe at this school\u201d fell from 100% in 2023 to 57.1% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 31 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

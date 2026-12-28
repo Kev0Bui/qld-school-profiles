@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.toowongss.eq.edu.au",
+  "website": "https://toowongss.eq.edu.au",
   "phone": "(07) 3859 6111",
   "address_line1": "",
   "address_line2": "37 St Osyth Street",
   "address_line3": "Toowong",
   "postcode": "4066",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.481812,
   "longitude": 152.98928,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "toowong-state-school",
   "reports": [
     {
       "source_url": "https://toowongss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2eec6ce909d3b8949bce130aa443adf74f651e3f3322ef6215f80f74b5e8cf3d",
-      "fetched_at": "2026-11-25T07:05:37.501740+00:00",
+      "fetched_at": "2026-12-27T15:04:01.929755+00:00",
       "centre_code": "13",
       "school_name": "Toowong State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.5,
             87.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             57.1,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://toowongss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b29605370c83a620f53e963498f84ab0bcc1078c485b96cae03898fc4b7a4bf0",
-      "fetched_at": "2026-11-25T07:05:39.763317+00:00",
+      "fetched_at": "2026-12-27T15:04:04.705376+00:00",
       "centre_code": "13",
       "school_name": "Toowong State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             62.5,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://toowongss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4ba77ec397cee0f298005156859ffcc776be42f79e4b5c195c770a697e3a74cb",
-      "fetched_at": "2026-11-25T07:05:40.657557+00:00",
+      "fetched_at": "2026-12-27T15:04:05.559036+00:00",
       "centre_code": "13",
       "school_name": "Toowong State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.6,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.0,
+      "latest": 7.6
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis school works with me to support my child's learning\u201d rose from 85.8% in 2023 to 96.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d rose from 79.5% in 2023 to 89.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 27 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

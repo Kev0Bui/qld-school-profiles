@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.cyaaa.eq.edu.au",
+  "website": "https://cyaaa.eq.edu.au",
   "phone": "(07) 4060 9888",
   "address_line1": "",
   "address_line2": "Cnr Thiele & Poland Streets",
@@ -19,15 +19,15 @@
   "latitude": -15.295258,
   "longitude": 145.108091,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cape-york-aboriginal-australian-academy",
   "reports": [
     {
       "source_url": "https://cyaaa.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6655b8247c660d177134152cb696ccbdbdd53d0076c85195a2522158eb308eaa",
-      "fetched_at": "2026-11-25T05:36:28.824588+00:00",
+      "fetched_at": "2026-12-27T13:38:56.462473+00:00",
       "centre_code": "8009",
       "school_name": "Cape York Aboriginal Australian Academy",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.7,
             76.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://cyaaa.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2a090db13d8a09160bc7c5a4cf9e4c6b884fcf72725bad5b9779bebae4fc5638",
-      "fetched_at": "2026-11-25T05:36:31.061677+00:00",
+      "fetched_at": "2026-12-27T13:38:58.631218+00:00",
       "centre_code": "8009",
       "school_name": "Cape York Aboriginal Australian Academy",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://cyaaa.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2dc30a059a1032c943a0973bcad4eb63e41f26d7d753c5ec72c0a110793a7dfb",
-      "fetched_at": "2026-11-25T05:36:31.935749+00:00",
+      "fetched_at": "2026-12-27T13:38:59.476778+00:00",
       "centre_code": "8009",
       "school_name": "Cape York Aboriginal Australian Academy",
       "year": 2025,
@@ -1600,7 +1600,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.8,
@@ -1835,5 +1835,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 7.4,
+      "latest": 8.2
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 79% in 2023 to 68% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 4 attendance fell from 79% in 2024 to 67% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 100% in 2023 to 50% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 81.3% in 2023 to 42.9% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 9 students in 2023 to 13 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.miranishs.eq.edu.au",
+  "website": "https://miranishs.eq.edu.au",
   "phone": "(07) 4966 7111",
   "address_line1": "",
   "address_line2": "Augusta Street",
@@ -19,15 +19,15 @@
   "latitude": -21.157627,
   "longitude": 148.862371,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mirani-state-high-school",
   "reports": [
     {
       "source_url": "https://miranishs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5f9646e3943e787792aded7db4c1afea5bb32070fe782a9ea1a8144a34722d90",
-      "fetched_at": "2026-11-25T06:28:54.563752+00:00",
+      "fetched_at": "2026-12-27T14:28:01.842841+00:00",
       "centre_code": "2117",
       "school_name": "Mirani State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.3,
             80.8,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.4,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://miranishs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7517502f8f184566466228ae3e662cf7c1bce8974868641cfa12e90e0bd3ce48",
-      "fetched_at": "2026-11-25T06:28:56.984853+00:00",
+      "fetched_at": "2026-12-27T14:28:04.127844+00:00",
       "centre_code": "2117",
       "school_name": "Mirani State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://miranishs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f4c3defbf1b454e7189324d48fab296b12a8e9672368f62d3648222a1bc1001d",
-      "fetched_at": "2026-11-25T06:28:58.223451+00:00",
+      "fetched_at": "2026-12-27T14:28:05.311736+00:00",
       "centre_code": "2117",
       "school_name": "Mirani State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.4,
@@ -1905,5 +1905,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.6,
+      "latest": 13.1
+    },
+    "items": [
+      {
+        "text": "Year 10 attendance fell from 89% in 2024 to 86% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (38.7% to 76.7%) and parents (54% to 75.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school motivate my child to learn\u201d rose from 72.6% in 2023 to 91.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 15 students in 2023 to 17 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.bellendenkerss.eq.edu.au",
+  "website": "https://bellendenkerss.eq.edu.au",
   "phone": "(07) 4067 5292",
   "address_line1": "",
-  "address_line2": "Harvey Creek Road",
+  "address_line2": "77 Harvey Creek Road",
   "address_line3": "Bellenden Ker",
   "postcode": "4871",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -17.266693,
   "longitude": 145.925126,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bellenden-ker-state-school",
   "reports": [
     {
       "source_url": "https://bellendenkerss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "753b4025bedbb8e7fcb6179c0b247d0a566b752b097baf73f2f24afe7c1907bc",
-      "fetched_at": "2026-11-25T05:23:40.265809+00:00",
+      "fetched_at": "2026-12-27T13:27:04.814073+00:00",
       "centre_code": "1768",
       "school_name": "Bellenden Ker State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://bellendenkerss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0a4cd8f82748f70a3d71ea4cfea8630caa6e7b6ccaf6e1405ec47342cd8706a9",
-      "fetched_at": "2026-11-25T05:23:42.181939+00:00",
+      "fetched_at": "2026-12-27T13:27:06.729034+00:00",
       "centre_code": "1768",
       "school_name": "Bellenden Ker State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://bellendenkerss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8a0847084012b0c0c6ce77e3f8a64d828188f273e7920707a12118aaac545c36",
-      "fetched_at": "2026-11-25T05:23:43.060522+00:00",
+      "fetched_at": "2026-12-27T13:27:07.559880+00:00",
       "centre_code": "1768",
       "school_name": "Bellenden Ker State School",
       "year": 2025,
@@ -1331,7 +1331,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -1566,5 +1566,44 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d rose from 83.3% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose from 4 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 4 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

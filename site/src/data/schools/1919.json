@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mistakecreekss.eq.edu.au",
+  "website": "https://mistakecreekss.eq.edu.au",
   "phone": "(07) 4983 5335",
   "address_line1": "",
   "address_line2": "6652 Clermont Alpha Road",
@@ -19,15 +19,15 @@
   "latitude": -22.988983,
   "longitude": 147.083309,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mistake-creek-state-school",
   "reports": [
     {
       "source_url": "https://mistakecreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "b57d58b043fd0ac7c0d64e6806eca30722c06bdf59f7f8eba87992534284f956",
-      "fetched_at": "2026-11-25T06:29:26.752478+00:00",
+      "fetched_at": "2026-12-27T14:28:28.470189+00:00",
       "centre_code": "1919",
       "school_name": "Mistake Creek State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 3', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Mail Service 627 Clermont 4721",
         "phone": "(07) 4983 5335",
@@ -166,6 +164,14 @@
             6,
             9
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            3,
+            null,
+            null
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             null,
@@ -446,7 +452,7 @@
     {
       "source_url": "https://mistakecreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f529ffd69099527b84c0a5c1611e0a0a1b2921c677caf119d0a47e8c30509a6d",
-      "fetched_at": "2026-11-25T06:29:28.992354+00:00",
+      "fetched_at": "2026-12-27T14:28:30.606444+00:00",
       "centre_code": "1919",
       "school_name": "Mistake Creek State School",
       "year": 2024,
@@ -589,7 +595,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -836,7 +842,7 @@
     {
       "source_url": "https://mistakecreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "746447e4b4f7799d3d6123edcf196985a9d7aef418f6a6e80dd021d1494d25c2",
-      "fetched_at": "2026-11-25T06:29:29.926842+00:00",
+      "fetched_at": "2026-12-27T14:28:31.478366+00:00",
       "centre_code": "1919",
       "school_name": "Mistake Creek State School",
       "year": 2025,
@@ -1115,7 +1121,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1350,5 +1356,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 12 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 9 students in 2023 to 6 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

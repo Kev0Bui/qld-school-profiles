@@ -1,7 +1,7 @@
 {
   "source_url": "https://morningtonislandss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
   "sha256": "bc4534ba619e9887e15ad74ce0bbb03d748a9fc8ed13144fc7051fc59b1bc374",
-  "fetched_at": "2026-11-25T06:31:54.190491+00:00",
+  "fetched_at": "2026-12-27T14:30:44.681083+00:00",
   "centre_code": "291",
   "school_name": "Mornington Island State School",
   "year": 2024,
@@ -10,10 +10,8 @@
     2023,
     2024
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 21 15', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "Lardil Street Mornington Island Gununa Wellesley Islands 4892",
     "phone": "(07) 4747 9333",
@@ -194,6 +192,14 @@
       ]
     },
     {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        21,
+        null,
+        15
+      ]
+    },
+    {
       "phase_range": "Year 7 – Year 10",
       "values": [
         23,
@@ -315,7 +321,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         100.0,

@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.sfxmrok.catholic.edu.au",
-  "phone": "(07) 4951 1861",
+  "phone": "(07) 4994 8275",
   "address_line1": "",
   "address_line2": "Mackenzie Street",
   "address_line3": "Mackay West",
@@ -19,9 +19,107 @@
   "latitude": -21.150355,
   "longitude": 149.160301,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-francis-xavier-catholic-primary-school-mackay-west",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      553,
+      556,
+      558,
+      567,
+      563
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          84,
+          82,
+          82,
+          85,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          86,
+          84,
+          77,
+          80,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          78,
+          83,
+          83,
+          77,
+          81
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          77,
+          77,
+          80,
+          83,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          71,
+          80,
+          78,
+          82,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          77,
+          72,
+          80,
+          79,
+          79
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          80,
+          78,
+          78,
+          81,
+          75
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

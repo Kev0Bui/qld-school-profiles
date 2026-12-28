@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.boonahshs.eq.edu.au",
+  "website": "https://boonahshs.eq.edu.au",
   "phone": "(07) 5460 6111",
   "address_line1": "",
   "address_line2": "32 Macquarie Street",
@@ -19,15 +19,15 @@
   "latitude": -27.995422,
   "longitude": 152.689172,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "boonah-state-high-school",
   "reports": [
     {
       "source_url": "https://boonahshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "923e5193abda5b27baf012a9f88ee81551202bba0ca7017db9537968b8338561",
-      "fetched_at": "2026-11-25T05:27:01.786722+00:00",
+      "fetched_at": "2026-12-27T13:30:07.017798+00:00",
       "centre_code": "2105",
       "school_name": "Boonah State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.1,
             85.2,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             63.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://boonahshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "24445aa5e5c4afa8a142240f3882aae5563f949261abf81d1b891d37ecda8136",
-      "fetched_at": "2026-11-25T05:27:04.071751+00:00",
+      "fetched_at": "2026-12-27T13:30:09.368540+00:00",
       "centre_code": "2105",
       "school_name": "Boonah State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://boonahshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4a329c98d32835b35640ab1c6dd9bfd59f0e545a2ff2491e08eb4ecdf3ecc29a",
-      "fetched_at": "2026-11-25T05:27:05.209712+00:00",
+      "fetched_at": "2026-12-27T13:30:10.564121+00:00",
       "centre_code": "2105",
       "school_name": "Boonah State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.4,
@@ -1905,5 +1905,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.5,
+      "latest": 11.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 83% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 9 attendance fell from 84% in 2024 to 81% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 37% in 2023 to 67.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 55.6% in 2023 to 81.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 rose from 22 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

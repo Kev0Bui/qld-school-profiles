@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.springwoodshs.eq.edu.au",
+  "website": "https://springwoodshs.eq.edu.au",
   "phone": "(07) 3380 6111",
   "address_line1": "",
   "address_line2": "202 Springwood Road",
@@ -19,15 +19,15 @@
   "latitude": -27.612607,
   "longitude": 153.135963,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "springwood-state-high-school",
   "reports": [
     {
       "source_url": "https://springwoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "10ecdf735a6a6634d7715af7bbcbb971c5a736ef1b73ebad98958bbae5a19ac0",
-      "fetched_at": "2026-11-25T06:58:06.209198+00:00",
+      "fetched_at": "2026-12-27T14:56:06.344927+00:00",
       "centre_code": "2140",
       "school_name": "Springwood State High School",
       "year": 2023,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://springwoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7ff1e58db659d734a6d1a2d98d68ed9c7727c6528c7d0d64f07ca4af932e683e",
-      "fetched_at": "2026-11-25T06:58:08.596419+00:00",
+      "fetched_at": "2026-12-27T14:56:10.962328+00:00",
       "centre_code": "2140",
       "school_name": "Springwood State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://springwoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c401b3a2c132f05ef91fd0eeafce262f258014926e0e120ba870a710f91f01ab",
-      "fetched_at": "2026-11-25T06:58:09.852664+00:00",
+      "fetched_at": "2026-12-27T14:56:12.133525+00:00",
       "centre_code": "2140",
       "school_name": "Springwood State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.1,
@@ -1905,5 +1905,45 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.9,
+      "latest": 10.9
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 68.3% in 2023 to 97.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d fell among students (68% to 39.4%) and parents (95.6% to 87.2%) and rose among staff (86.4% to 91.9%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

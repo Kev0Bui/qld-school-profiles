@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.fitzgeraldss.eq.edu.au",
+  "website": "https://fitzgeraldss.eq.edu.au",
   "phone": "(07) 4965 6333",
   "address_line1": "",
   "address_line2": "Norris Road",
@@ -19,15 +19,15 @@
   "latitude": -21.11517,
   "longitude": 149.168154,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "fitzgerald-state-school",
   "reports": [
     {
       "source_url": "https://fitzgeraldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "4c6b538a25f02d9d02fd59d18d8fbedaa6269acbd5b60b09f5d8f8cec3b0375b",
-      "fetched_at": "2026-11-25T05:54:11.463558+00:00",
+      "fetched_at": "2026-12-27T13:55:21.065241+00:00",
       "centre_code": "1883",
       "school_name": "Fitzgerald State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.0,
             93.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://fitzgeraldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "cee8347b1bceb58637b3d1115b8c88e8b2632bef46ab1cc9458a8ee0dcf5e13e",
-      "fetched_at": "2026-11-25T05:54:13.683763+00:00",
+      "fetched_at": "2026-12-27T13:55:23.137300+00:00",
       "centre_code": "1883",
       "school_name": "Fitzgerald State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://fitzgeraldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "0e092d4a0ec2888753108f55555ce80a85b5cc03332695f8dd21c21709ed9b21",
-      "fetched_at": "2026-11-25T05:54:14.405501+00:00",
+      "fetched_at": "2026-12-27T13:55:23.844721+00:00",
       "centre_code": "1883",
       "school_name": "Fitzgerald State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1944,5 +1944,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.0,
+      "latest": 15.5
+    },
+    "items": [
+      {
+        "text": "Year 5 attendance fell from 91% in 2024 to 88% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (40.8% to 81.8%), students (57.5% to 71.1%) and parents (74.8% to 84.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d rose from 63.3% in 2023 to 91.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

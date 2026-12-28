@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.runcornshs.eq.edu.au",
+  "website": "https://runcornshs.eq.edu.au",
   "phone": "(07) 3323 1609",
   "address_line1": "",
   "address_line2": "132 Hill Road",
   "address_line3": "Runcorn",
   "postcode": "4113",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.592692,
   "longitude": 153.07801,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "runcorn-state-high-school",
   "reports": [
     {
       "source_url": "https://runcornshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "69a6263be29ea1e2740e1843ee171653b77e69364e1c972ad4934d52748a6646",
-      "fetched_at": "2026-11-25T06:54:12.677625+00:00",
+      "fetched_at": "2026-12-27T14:51:41.539577+00:00",
       "centre_code": "2167",
       "school_name": "Runcorn State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.4,
             88.4,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://runcornshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f3fe8a115b2307044c4b79df13d796b3019b3ee8f5c47e5bd835a30458b72393",
-      "fetched_at": "2026-11-25T06:54:15.038948+00:00",
+      "fetched_at": "2026-12-27T14:51:43.855065+00:00",
       "centre_code": "2167",
       "school_name": "Runcorn State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://runcornshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e3ebc5f8a8e11cedc4c78e2586bf93370ee31c2dc4c1418d813e2047d9d9f9c1",
-      "fetched_at": "2026-11-25T06:54:16.263268+00:00",
+      "fetched_at": "2026-12-27T14:51:45.044282+00:00",
       "centre_code": "2167",
       "school_name": "Runcorn State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.6,
@@ -1905,5 +1905,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 9.7,
+      "latest": 10.2
+    },
+    "items": [
+      {
+        "text": "Year 12 attendance fell from 86% in 2024 to 81% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 57.4% in 2023 to 73.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 70% in 2023 to 85.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

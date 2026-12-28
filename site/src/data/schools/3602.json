@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.charlevillesde.eq.edu.au",
+  "website": "https://charlevillesde.eq.edu.au",
   "phone": "(07) 4656 8999",
   "address_line1": "",
   "address_line2": "Parry Street",
@@ -19,15 +19,15 @@
   "latitude": -26.395083,
   "longitude": 146.258634,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "charleville-school-of-distance-education",
   "reports": [
     {
       "source_url": "https://charlevillesde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e5ea4bf6323fbfb5434481e24f7cf82a60e931bac3a06851e982d0b5aa0af248",
-      "fetched_at": "2026-11-25T05:38:10.297001+00:00",
+      "fetched_at": "2026-12-27T13:40:34.245729+00:00",
       "centre_code": "3602",
       "school_name": "Charleville School of Distance Education",
       "year": 2023,
@@ -36,11 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Parry Street Charleville 4470",
         "phone": "(07) 4656 8999",
@@ -268,8 +265,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.4,
             90.9,
@@ -461,7 +458,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -655,7 +652,7 @@
     {
       "source_url": "https://charlevillesde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "af7e859178cafdbf913530e22c38eaf133848d21fc2c013a56468cbf437f8a4b",
-      "fetched_at": "2026-11-25T05:38:12.413558+00:00",
+      "fetched_at": "2026-12-27T13:40:36.339852+00:00",
       "centre_code": "3602",
       "school_name": "Charleville School of Distance Education",
       "year": 2024,
@@ -664,11 +661,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Parry Street Charleville 4470",
         "phone": "(07) 4656 8999",
@@ -1089,7 +1083,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1283,7 +1277,7 @@
     {
       "source_url": "https://charlevillesde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "6de7cc468de7aeeb88ca20ca299a12f158609f82e39a11cfeabedb7c5e823145",
-      "fetched_at": "2026-11-25T05:38:13.240437+00:00",
+      "fetched_at": "2026-12-27T13:40:37.174059+00:00",
       "centre_code": "3602",
       "school_name": "Charleville School of Distance Education",
       "year": 2025,
@@ -1292,11 +1286,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Parry Street Charleville 4470",
         "phone": "(07) 4656 8999",
@@ -1717,7 +1708,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.7,
@@ -1899,5 +1890,47 @@
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 7.8,
+      "latest": 6.1
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 95.7% in 2023 to 81.5% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 100% in 2023 to 86.8% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 11%, from 186 students in 2023 to 166 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

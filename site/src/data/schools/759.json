@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.rosedaless.eq.edu.au",
+  "website": "https://rosedaless.eq.edu.au",
   "phone": "(07) 4156 5777",
   "address_line1": "",
   "address_line2": "21 James Street",
@@ -19,15 +19,15 @@
   "latitude": -24.623708,
   "longitude": 151.914749,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "rosedale-state-school",
   "reports": [
     {
       "source_url": "https://rosedaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "cbd09497e35142a6ba82040cdb95032e09428b151ff95536df75e21bbe2fa833",
-      "fetched_at": "2026-11-25T06:53:36.082025+00:00",
+      "fetched_at": "2026-12-27T14:51:04.488237+00:00",
       "centre_code": "759",
       "school_name": "Rosedale State School",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.7,
             87.9,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://rosedaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8538e632299e9ab4fd9030b86b30f75616b74b397d2c38257fb5e3fdced3325b",
-      "fetched_at": "2026-11-25T06:53:38.521823+00:00",
+      "fetched_at": "2026-12-27T14:51:06.744242+00:00",
       "centre_code": "759",
       "school_name": "Rosedale State School",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://rosedaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "05881e72f573ab5e6eadf80c289d9de547e806c63bc14f693aa1015ef3fd03a6",
-      "fetched_at": "2026-11-25T06:53:39.766625+00:00",
+      "fetched_at": "2026-12-27T14:51:07.901972+00:00",
       "centre_code": "759",
       "school_name": "Rosedale State School",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -2394,5 +2394,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.2,
+      "latest": 9.3
+    },
+    "items": [
+      {
+        "text": "Year 9 attendance fell from 84% in 2024 to 73% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d fell from 84.4% in 2023 to 58.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d rose from 58.8% in 2023 to 78% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 19 students in 2023 to 22 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

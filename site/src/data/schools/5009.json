@@ -14,14 +14,112 @@
   "address_line2": "40 Morris Street",
   "address_line3": "Wooloowin",
   "postcode": "4030",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.424053,
   "longitude": 153.039646,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "holy-cross-school-wooloowin",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      158,
+      118,
+      97,
+      88,
+      102
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          17,
+          16,
+          11,
+          13,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          25,
+          15,
+          16,
+          11,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          26,
+          20,
+          16,
+          19,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          26,
+          18,
+          17,
+          14,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          28,
+          26,
+          16,
+          18,
+          22
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          13,
+          12,
+          11,
+          "<5",
+          10
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          23,
+          11,
+          10,
+          10,
+          6
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

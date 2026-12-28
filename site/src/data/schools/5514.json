@@ -14,14 +14,183 @@
   "address_line2": "Darling Street",
   "address_line3": "Ipswich",
   "postcode": "4305",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.614138,
   "longitude": 152.752428,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ipswich-grammar-school-ipswich",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 14%, from 1,192 students in 2024 to 1,359 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1048,
+      1140,
+      1192,
+      1272,
+      1359
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          31,
+          43,
+          49,
+          58,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          38,
+          39,
+          46,
+          53,
+          69
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          34,
+          43,
+          49,
+          47,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          54,
+          42,
+          49,
+          56,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          51,
+          60,
+          54,
+          59,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          55,
+          61,
+          66,
+          74,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          60,
+          69,
+          75,
+          87,
+          96
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          123,
+          141,
+          137,
+          142,
+          149
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          110,
+          144,
+          137,
+          147,
+          155
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          136,
+          120,
+          143,
+          139,
+          154
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          109,
+          140,
+          136,
+          143,
+          158
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          125,
+          119,
+          138,
+          136,
+          140
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          122,
+          119,
+          113,
+          131,
+          129
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

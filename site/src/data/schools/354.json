@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.emeraldss.eq.edu.au",
+  "website": "https://emeraldss.eq.edu.au",
   "phone": "(07) 4983 9666",
   "address_line1": "",
   "address_line2": "Anakie Street",
@@ -19,15 +19,15 @@
   "latitude": -23.52375,
   "longitude": 148.160599,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "emerald-state-school",
   "reports": [
     {
       "source_url": "https://emeraldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "a874fd207621561b5ff1910c950769cac93234f61ff9cded1503b259053d090f",
-      "fetched_at": "2026-11-25T05:51:53.664472+00:00",
+      "fetched_at": "2026-12-27T13:53:10.323362+00:00",
       "centre_code": "354",
       "school_name": "Emerald State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.4,
             92.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             68.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://emeraldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d59ebf92d49297ae66970ce239287d3fa29ee684d39dbeb4848f2e5f7a29ae3a",
-      "fetched_at": "2026-11-25T05:51:55.851081+00:00",
+      "fetched_at": "2026-12-27T13:53:12.459668+00:00",
       "centre_code": "354",
       "school_name": "Emerald State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://emeraldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "726c3ba5987a33691399657acecb39741af91c5c34fbbcf7e45169bcdc2a02cc",
-      "fetched_at": "2026-11-25T05:51:56.571669+00:00",
+      "fetched_at": "2026-12-27T13:53:13.164064+00:00",
       "centre_code": "354",
       "school_name": "Emerald State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.6,
+      "latest": 13.3
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 88% in 2023 to 90% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d fell from 92.3% in 2023 to 72.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school is well maintained\u201d fell from 83.3% in 2023 to 69% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

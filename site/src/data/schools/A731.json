@@ -1,6 +1,6 @@
 {
   "centre_code": "A731",
-  "name": "Jabiru CC (Zillmere) Non-State School",
+  "name": "Jabiru Community College (Zillmere)",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -8,20 +8,89 @@
   "low_year": "Year 10",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": null,
-  "phone": null,
-  "address_line1": "",
+  "website": "https://www.jcc.qld.edu.au",
+  "phone": "(07) 3554 1799",
+  "address_line1": "(Entry Via Cambewarra Street)",
   "address_line2": "69 Pineapple Street",
   "address_line3": "Zillmere",
   "postcode": "4034",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.355548,
   "longitude": 153.033034,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "jabiru-cc-zillmere-non-state-school",
-  "reports": []
+  "slug": "jabiru-community-college-zillmere",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 10%, from 79 students in 2024 to 87 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      75,
+      80,
+      79,
+      71,
+      87
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 10",
+        "values": [
+          13,
+          19,
+          13,
+          13,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          27,
+          31,
+          31,
+          23,
+          32
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          35,
+          30,
+          35,
+          35,
+          29
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

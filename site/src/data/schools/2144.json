@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.milesshs.eq.edu.au",
+  "website": "https://milesshs.eq.edu.au",
   "phone": "(07) 4628 5111",
   "address_line1": "",
   "address_line2": "Pine Street",
@@ -19,15 +19,15 @@
   "latitude": -26.653516,
   "longitude": 150.185136,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "miles-state-high-school",
   "reports": [
     {
       "source_url": "https://milesshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "907f0963d5e94b368448b3154f16605c3f00b08a60d726978a6a6cd68ee49992",
-      "fetched_at": "2026-11-25T06:27:46.093388+00:00",
+      "fetched_at": "2026-12-27T14:27:01.594062+00:00",
       "centre_code": "2144",
       "school_name": "Miles State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.7,
             70.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://milesshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "79891d355ced5e922f9c4c7ee0abe35f6e31805e588c84acf682123dd13d261e",
-      "fetched_at": "2026-11-25T06:27:48.405116+00:00",
+      "fetched_at": "2026-12-27T14:27:03.853554+00:00",
       "centre_code": "2144",
       "school_name": "Miles State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://milesshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d245fbe3ef0a1b21c56746c4aa894984321758b13cc57714778baed9fabd528a",
-      "fetched_at": "2026-11-25T06:27:49.599664+00:00",
+      "fetched_at": "2026-12-27T14:27:05.007870+00:00",
       "centre_code": "2144",
       "school_name": "Miles State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             63.6,
@@ -1905,5 +1905,71 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 9.4,
+      "latest": 9.3
+    },
+    "items": [
+      {
+        "text": "Year 9 attendance fell from 83% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (100% to 36.4%) and staff (57.9% to 52.4%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers expect me to do my best\u201d fell from 100% in 2023 to 62.5% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 25%, from 141 students in 2023 to 176 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 9 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

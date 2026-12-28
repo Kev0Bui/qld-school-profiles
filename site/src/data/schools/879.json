@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.uboboss.eq.edu.au",
+  "website": "https://uboboss.eq.edu.au",
   "phone": "(07) 4974 1120",
   "address_line1": "",
   "address_line2": "Cedarvale Road",
@@ -19,27 +19,26 @@
   "latitude": -24.406782,
   "longitude": 151.321711,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ubobo-state-school",
   "reports": [
     {
       "source_url": "https://uboboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c859f7d24c2f733e83bca7e554fdc08d6aad21db6083eb8e6411251e90f366b3",
-      "fetched_at": "2026-11-25T07:07:58.701922+00:00",
+      "fetched_at": "2026-12-27T15:06:24.096739+00:00",
       "centre_code": "879",
       "school_name": "Ubobo State School",
       "year": 2023,
-      "census_years": [],
+      "census_years": [
+        2021,
+        2022,
+        2023
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "Cedarvale Road Ubobo 4680",
@@ -66,19 +65,18 @@
     {
       "source_url": "https://uboboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "23d1d03b878a50b9b8eb8c2706de1f543836d918c68bd7ad51aefeb4f8e87278",
-      "fetched_at": "2026-11-25T07:08:00.883252+00:00",
+      "fetched_at": "2026-12-27T15:06:27.099730+00:00",
       "centre_code": "879",
       "school_name": "Ubobo State School",
       "year": 2024,
-      "census_years": [],
+      "census_years": [
+        2022,
+        2023,
+        2024
+      ],
       "parse_status": "failed",
       "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+        "workforce: Table 7 year-header row not found on any page"
       ],
       "contact": {
         "postal_address": "Cedarvale Road Ubobo 4680",
@@ -105,20 +103,17 @@
     {
       "source_url": "https://uboboss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "68ad7704cc0ab9ae78cb5362e474188784d41d569e1e77583b170d463252113f",
-      "fetched_at": "2026-11-25T07:08:01.751194+00:00",
+      "fetched_at": "2026-12-27T15:06:28.289232+00:00",
       "centre_code": "879",
       "school_name": "Ubobo State School",
       "year": 2025,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2023,
+        2024,
+        2025
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "Cedarvale Road Ubobo 4680",
         "phone": "(07) 4974 1120",
@@ -137,9 +132,54 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            null,
+            null,
+            null
+          ],
+          "non_teaching": [
+            null,
+            null,
+            null
+          ],
+          "indigenous": [
+            null,
+            null,
+            null
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": null,
+    "to_year": null,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "There aren't enough figures in the school's 2025 annual report to compare across years."
+  }
 }

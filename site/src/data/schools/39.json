@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.woongoolbass.eq.edu.au",
+  "website": "https://woongoolbass.eq.edu.au",
   "phone": "(07) 5547 4333",
   "address_line1": "",
   "address_line2": "1219 Jacobs Well Road",
@@ -19,15 +19,15 @@
   "latitude": -27.745145,
   "longitude": 153.319385,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "woongoolba-state-school",
   "reports": [
     {
       "source_url": "https://woongoolbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6cc478d6f57164ae609fa32efdc782330a9225e276f6b110e8569cc3b2084ab7",
-      "fetched_at": "2026-11-25T07:16:45.673156+00:00",
+      "fetched_at": "2026-12-27T15:15:33.909227+00:00",
       "centre_code": "39",
       "school_name": "Woongoolba State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.1,
             86.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             61.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://woongoolbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "de011cbd6c10dac2af9904060bc7401f86cf4685662d8269a3633d059a8591cd",
-      "fetched_at": "2026-11-25T07:16:47.762337+00:00",
+      "fetched_at": "2026-12-27T15:15:35.934232+00:00",
       "centre_code": "39",
       "school_name": "Woongoolba State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://woongoolbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "3fe3770f792d2a5858e275645a11cf317d46bb4dac924227905d98fa08863ea6",
-      "fetched_at": "2026-11-25T07:16:48.626381+00:00",
+      "fetched_at": "2026-12-27T15:15:36.816139+00:00",
       "centre_code": "39",
       "school_name": "Woongoolba State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.9,
+      "latest": 13.6
+    },
+    "items": [
+      {
+        "text": "Prep Year attendance fell from 92% in 2024 to 88% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 88.1% in 2023 to 51.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 69.6% in 2023 to 94.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 25 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

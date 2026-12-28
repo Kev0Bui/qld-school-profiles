@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.marian.tsv.catholic.edu.au",
+  "website": "https://www.marian.catholic.edu.au",
   "phone": "(07) 4759 5888",
   "address_line1": "",
-  "address_line2": "140 Corcoran Street",
+  "address_line2": "198-208 Hugh Street",
   "address_line3": "Currajong",
   "postcode": "4812",
   "region": "North Queensland",
@@ -19,9 +19,107 @@
   "latitude": -19.277288,
   "longitude": 146.78163,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "marian-catholic-school-currajong",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      350,
+      365,
+      380,
+      379,
+      358
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          54,
+          59,
+          57,
+          60,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          58,
+          59,
+          60,
+          56,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          53,
+          58,
+          58,
+          55,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          47,
+          51,
+          57,
+          59,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          41,
+          48,
+          51,
+          55,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          49,
+          41,
+          54,
+          46,
+          52
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          48,
+          49,
+          43,
+          48,
+          45
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

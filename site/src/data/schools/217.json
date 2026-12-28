@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mungarss.eq.edu.au",
+  "website": "https://mungarss.eq.edu.au",
   "phone": "(07) 4129 6171",
   "address_line1": "",
   "address_line2": "1143 Mungar Road",
@@ -19,15 +19,15 @@
   "latitude": -25.604163,
   "longitude": 152.590612,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mungar-state-school",
   "reports": [
     {
       "source_url": "https://mungarss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "939a6269ecd87cab22b3535dfa1926ebd5ea64e86ee6a9cc1196227c2387d2c3",
-      "fetched_at": "2026-11-25T06:37:15.833346+00:00",
+      "fetched_at": "2026-12-27T14:35:36.378030+00:00",
       "centre_code": "217",
       "school_name": "Mungar State School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 22 23', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "1143 Mungar Road Mungar 4650",
         "phone": "(07) 4129 6171",
@@ -166,6 +164,14 @@
             19,
             17
           ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            null,
+            22,
+            23
+          ]
         }
       ],
       "parent_survey": [
@@ -224,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -417,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -664,7 +670,7 @@
     {
       "source_url": "https://mungarss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7b43c02ce608051aa07406e032b40f6595543120d6c12620a4475bac748726ba",
-      "fetched_at": "2026-11-25T06:37:17.879400+00:00",
+      "fetched_at": "2026-12-27T14:35:38.328871+00:00",
       "centre_code": "217",
       "school_name": "Mungar State School",
       "year": 2024,
@@ -1060,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1307,7 +1313,7 @@
     {
       "source_url": "https://mungarss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2d516fbdaee2f09ae3b300417ae4bc6e2f132a827d311c6b2037a29e9b0b8c65",
-      "fetched_at": "2026-11-25T06:37:18.743149+00:00",
+      "fetched_at": "2026-12-27T14:35:39.174124+00:00",
       "centre_code": "217",
       "school_name": "Mungar State School",
       "year": 2025,
@@ -1703,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1938,5 +1944,38 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (84.6% to 53.8%) and parents (100% to 81.8%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 100% in 2023 to 75% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

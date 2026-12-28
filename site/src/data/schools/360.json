@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.normantonss.eq.edu.au",
+  "website": "https://normantonss.eq.edu.au",
   "phone": "(07) 4769 7222",
   "address_line1": "",
   "address_line2": "Little Brown Street",
@@ -19,15 +19,15 @@
   "latitude": -17.672072,
   "longitude": 141.079046,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "normanton-state-school",
   "reports": [
     {
       "source_url": "https://normantonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "7bb5ffff2907ea3a6088e2cb3daf6abebe7ea80b3d8ff294b705aea95af6d90d",
-      "fetched_at": "2026-11-25T06:40:38.834711+00:00",
+      "fetched_at": "2026-12-27T14:38:39.431295+00:00",
       "centre_code": "360",
       "school_name": "Normanton State School",
       "year": 2023,
@@ -282,8 +282,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             80.0,
@@ -475,7 +475,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.9,
@@ -762,7 +762,7 @@
     {
       "source_url": "https://normantonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "64fe4bc78166707ba9c666b38c6e162decc8983875fae76f89ba79f8b8989dc8",
-      "fetched_at": "2026-11-25T06:40:41.043803+00:00",
+      "fetched_at": "2026-12-27T14:38:41.609901+00:00",
       "centre_code": "360",
       "school_name": "Normanton State School",
       "year": 2024,
@@ -1210,7 +1210,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1497,7 +1497,7 @@
     {
       "source_url": "https://normantonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e621fa12618d19c662e8130f26add65c07019464301e2df855e6f59cf00e3b6c",
-      "fetched_at": "2026-11-25T06:40:41.923631+00:00",
+      "fetched_at": "2026-12-27T14:38:42.457875+00:00",
       "centre_code": "360",
       "school_name": "Normanton State School",
       "year": 2025,
@@ -1945,7 +1945,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2220,5 +2220,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 8.5,
+      "latest": 7.5
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 66% in 2023 to 68% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 6 attendance fell from 77% in 2024 to 56% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child's learning needs are being met at this school\u201d rose from 45.5% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child likes being at this school\u201d rose from 54.5% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 23%, from 204 students in 2023 to 158 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

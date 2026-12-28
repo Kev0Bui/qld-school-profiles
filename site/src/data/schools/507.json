@@ -5,10 +5,10 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mungallalass.eq.edu.au",
+  "website": "https://mungallalass.eq.edu.au",
   "phone": "(07) 4623 6139",
   "address_line1": "",
   "address_line2": "24 Redford Street",
@@ -19,15 +19,15 @@
   "latitude": -26.444626,
   "longitude": 147.545005,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mungallala-state-school",
   "reports": [
     {
       "source_url": "https://mungallalass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "27b8e21e86881f6a3047ccd1ca3e271b416b8fb791ff856ef9b58259d70d5ca9",
-      "fetched_at": "2026-11-25T06:37:09.248324+00:00",
+      "fetched_at": "2026-12-27T14:35:31.220758+00:00",
       "centre_code": "507",
       "school_name": "Mungallala State School",
       "year": 2023,
@@ -170,7 +170,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -417,7 +417,7 @@
     {
       "source_url": "https://mungallalass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "77cb8b50d7458d25da34b19b3235c255f6a810e3b779d46b6587b1e5fb296220",
-      "fetched_at": "2026-11-25T06:37:11.503652+00:00",
+      "fetched_at": "2026-12-27T14:35:33.341860+00:00",
       "centre_code": "507",
       "school_name": "Mungallala State School",
       "year": 2024,
@@ -683,7 +683,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -922,7 +922,7 @@
     {
       "source_url": "https://mungallalass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "778d6fb5a4dac9f78da223cb27be92dc4e6da3902b208478a7c1bb44f9e32a75",
-      "fetched_at": "2026-11-25T06:37:12.442868+00:00",
+      "fetched_at": "2026-12-27T14:35:34.188786+00:00",
       "centre_code": "507",
       "school_name": "Mungallala State School",
       "year": 2025,
@@ -1201,7 +1201,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1436,5 +1436,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 3 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

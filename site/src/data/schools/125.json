@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.morayfieldss.eq.edu.au",
+  "website": "https://morayfieldss.eq.edu.au",
   "phone": "(07) 5431 6222",
   "address_line1": "",
   "address_line2": "196-230 Morayfield Road",
   "address_line3": "Morayfield",
   "postcode": "4506",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.106524,
   "longitude": 152.947224,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "morayfield-state-school",
   "reports": [
     {
       "source_url": "https://morayfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "40caa9a9881f7e685cb580707ee76870d714203e7b505e4726d413a7df54a2bd",
-      "fetched_at": "2026-11-25T06:31:34.319749+00:00",
+      "fetched_at": "2026-12-27T14:30:27.331896+00:00",
       "centre_code": "125",
       "school_name": "Morayfield State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.1,
             85.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://morayfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5d9fd1d702b6b0c82b81b56dc2ffcb4c7758212f6ee68e5a91ca275dc1e3d1ff",
-      "fetched_at": "2026-11-25T06:31:36.417469+00:00",
+      "fetched_at": "2026-12-27T14:30:29.287369+00:00",
       "centre_code": "125",
       "school_name": "Morayfield State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://morayfieldss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "83c045c7cdf101083713fa2741a146a5ea657988f4bde9b6b72bfd05f0de4ae9",
-      "fetched_at": "2026-11-25T06:31:37.307755+00:00",
+      "fetched_at": "2026-12-27T14:30:30.137241+00:00",
       "centre_code": "125",
       "school_name": "Morayfield State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.0,
@@ -1944,5 +1944,65 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.9,
+      "latest": 12.7
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 82% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (25.7% to 76.6%), parents (26.8% to 63.3%) and students (43.8% to 54.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d rose from 25.7% in 2023 to 76.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 20 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -1,7 +1,7 @@
 {
   "source_url": "https://tivoliss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
   "sha256": "8207b2d2f7601b09cb3be90c47a94dd393996e9ccf3da7350a0ec4b98310e268",
-  "fetched_at": "2026-11-25T07:05:02.291324+00:00",
+  "fetched_at": "2026-12-27T15:03:27.777073+00:00",
   "centre_code": "224",
   "school_name": "Tivoli State School",
   "year": 2025,
@@ -10,10 +10,8 @@
     2024,
     2025
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 20 22', got 2"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "PO Box 2295 North Ipswich 4305",
     "phone": "(07) 3813 7444",
@@ -139,6 +137,14 @@
         23,
         25,
         22
+      ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        20,
+        22,
+        null
       ]
     }
   ],
@@ -391,7 +397,7 @@
   ],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         88.9,

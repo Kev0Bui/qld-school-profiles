@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.missionbeachss.eq.edu.au",
+  "website": "https://missionbeachss.eq.edu.au",
   "phone": "(07) 4088 8333",
   "address_line1": "",
-  "address_line2": "Webb Road",
+  "address_line2": "1-19 Webb Road",
   "address_line3": "Wongaling Beach",
   "postcode": "4852",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -17.90429,
   "longitude": 146.092576,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mission-beach-state-school",
   "reports": [
     {
       "source_url": "https://missionbeachss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ef85b3d27bb97e0768a5245ab6ee1b343b49817eca78b2a2c238b39622d21ae4",
-      "fetched_at": "2026-11-25T06:29:20.450467+00:00",
+      "fetched_at": "2026-12-27T14:28:23.332216+00:00",
       "centre_code": "1324",
       "school_name": "Mission Beach State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.9,
             89.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://missionbeachss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0a3120765f6786a79cabcd9c5a245d3788c9084c8c58c5df8b7d1c4b99c219a2",
-      "fetched_at": "2026-11-25T06:29:22.602525+00:00",
+      "fetched_at": "2026-12-27T14:28:25.438390+00:00",
       "centre_code": "1324",
       "school_name": "Mission Beach State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://missionbeachss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "00b996b40707938949ebecc44ac315d375cb1f6dc7ea183f8c1b6fbaaaf61cbb",
-      "fetched_at": "2026-11-25T06:29:23.462752+00:00",
+      "fetched_at": "2026-12-27T14:28:26.292014+00:00",
       "centre_code": "1324",
       "school_name": "Mission Beach State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.9,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.2,
+      "latest": 15.6
+    },
+    "items": [
+      {
+        "text": "Prep Year attendance fell from 90% in 2024 to 87% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 91.3% in 2023 to 26.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 82.6% in 2023 to 26.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 21 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

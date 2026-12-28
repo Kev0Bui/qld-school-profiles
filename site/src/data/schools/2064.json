@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.stanthorpeshs.eq.edu.au",
+  "website": "https://stanthorpeshs.eq.edu.au",
   "phone": "(07) 4681 5888",
   "address_line1": "",
   "address_line2": "2 McGlew Street",
@@ -19,15 +19,15 @@
   "latitude": -28.645691,
   "longitude": 151.931775,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "stanthorpe-state-high-school",
   "reports": [
     {
       "source_url": "https://stanthorpeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f9eed736ac0ac07110b1792614dbce35bcdab6687d505bc9d6a52c54c05f7dc0",
-      "fetched_at": "2026-11-25T06:58:55.351774+00:00",
+      "fetched_at": "2026-12-27T14:57:05.443374+00:00",
       "centre_code": "2064",
       "school_name": "Stanthorpe State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.2,
             80.5,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.8,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://stanthorpeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "510163644e0990797e86c038e79687671a1351116821c40bf9655ff78e32c6b1",
-      "fetched_at": "2026-11-25T06:58:57.779819+00:00",
+      "fetched_at": "2026-12-27T14:57:09.600827+00:00",
       "centre_code": "2064",
       "school_name": "Stanthorpe State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.8,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://stanthorpeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c6acd34c49fb9dd428a5f18ff54cc006293e8e6dabba30922ad704e9924c53c9",
-      "fetched_at": "2026-11-25T06:58:59.049490+00:00",
+      "fetched_at": "2026-12-27T14:57:10.877070+00:00",
       "centre_code": "2064",
       "school_name": "Stanthorpe State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.4,
@@ -1905,5 +1905,69 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.1,
+      "latest": 9.8
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among parents (48.3% to 71.3%), staff (67.2% to 88.2%) and students (37.3% to 53.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d rose among students (50.6% to 68.1%) and parents (73% to 84.2%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 13%, from 621 students in 2023 to 541 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 12 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

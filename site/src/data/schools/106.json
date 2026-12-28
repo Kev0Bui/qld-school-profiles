@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.tenthilllowerss.eq.edu.au",
-  "phone": "(07) 5462 7109",
+  "website": "https://tenthilllowerss.eq.edu.au",
+  "phone": "(07) 5468 8088",
   "address_line1": "",
   "address_line2": "90 Lower Tenthill Road",
   "address_line3": "Lower Tenthill",
@@ -19,15 +19,15 @@
   "latitude": -27.591555,
   "longitude": 152.236121,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tent-hill-lower-state-school",
   "reports": [
     {
       "source_url": "https://tenthilllowerss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "aed0094396834fe343bcbbd9d31ca9a0fd29c48cc2b12bf6dc14eaa61ef6d540",
-      "fetched_at": "2026-11-25T07:02:23.769512+00:00",
+      "fetched_at": "2026-12-27T15:00:50.465665+00:00",
       "centre_code": "106",
       "school_name": "Tent Hill Lower State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.5,
             84.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://tenthilllowerss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ac100570bc7a0a97a1c13d1b5ea3bff9c5caa8a95878ee9029f92cf3f5a3872d",
-      "fetched_at": "2026-11-25T07:02:25.763066+00:00",
+      "fetched_at": "2026-12-27T15:00:52.492738+00:00",
       "centre_code": "106",
       "school_name": "Tent Hill Lower State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://tenthilllowerss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f58907fe56295e66d8f206ad28fbf33a21ffe3c2f566f27cdd97d85b579e7c1e",
-      "fetched_at": "2026-11-25T07:02:26.599318+00:00",
+      "fetched_at": "2026-12-27T15:00:53.756580+00:00",
       "centre_code": "106",
       "school_name": "Tent Hill Lower State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,79 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 14.3,
+      "latest": 15.4
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 91% in 2023 to 93% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (66.7% to 40%) and parents (73.9% to 66.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school looks for ways to improve\u201d fell among students (95% to 70.8%) and parents (86.4% to 68.4%) and rose among staff (92.9% to 100%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 86 students in 2023 to 77 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 20 students in 2023 to 13 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.greenbankss.eq.edu.au",
+  "website": "https://greenbankss.eq.edu.au",
   "phone": "(07) 3380 3222",
   "address_line1": "",
   "address_line2": "12-54 Goodna Road",
@@ -19,15 +19,15 @@
   "latitude": -27.710389,
   "longitude": 152.97767,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "greenbank-state-school",
   "reports": [
     {
       "source_url": "https://greenbankss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "37de300ec8b8a5d4590fab1246edadb2bae834faafebb2b2dc5acfbccae999e9",
-      "fetched_at": "2026-11-25T06:01:45.131606+00:00",
+      "fetched_at": "2026-12-27T14:02:38.821211+00:00",
       "centre_code": "695",
       "school_name": "Greenbank State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.9,
             94.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.1,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://greenbankss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "472a54f2ff4cf7bfe47ab56c8d0b208154c9038b8885e49abeb88e2458bc9e81",
-      "fetched_at": "2026-11-25T06:01:47.138728+00:00",
+      "fetched_at": "2026-12-27T14:02:40.758177+00:00",
       "centre_code": "695",
       "school_name": "Greenbank State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://greenbankss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a1f2abe892a5c6d99dbb1e61c355609195deb18a4afbd45fa965b1572f055a3e",
-      "fetched_at": "2026-11-25T06:01:48.026004+00:00",
+      "fetched_at": "2026-12-27T14:02:41.625925+00:00",
       "centre_code": "695",
       "school_name": "Greenbank State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.9,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.5,
+      "latest": 15.0
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d fell from 85.7% in 2023 to 64.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 80.3% in 2023 to 64.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

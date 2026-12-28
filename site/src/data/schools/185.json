@@ -8,10 +8,10 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.charlevilless.eq.edu.au",
+  "website": "https://charlevilless.eq.edu.au",
   "phone": "(07) 4656 8222",
   "address_line1": "",
-  "address_line2": "Wills Street",
+  "address_line2": "54-56 Wills Street",
   "address_line3": "Charleville",
   "postcode": "4470",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -26.404879,
   "longitude": 146.24238,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "charleville-state-school",
   "reports": [
     {
       "source_url": "https://charlevilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "afbd58314d89eb8d9711e1214a5981d9486225e344ca8f44484c7d55d92d151e",
-      "fetched_at": "2026-11-25T05:38:21.830837+00:00",
+      "fetched_at": "2026-12-27T13:40:45.979797+00:00",
       "centre_code": "185",
       "school_name": "Charleville State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.4,
             88.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://charlevilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "20add19a79bf449ff1fb8dbe3365dc4dd071af4639142ad8af86fa96fd52d103",
-      "fetched_at": "2026-11-25T05:38:23.882356+00:00",
+      "fetched_at": "2026-12-27T13:40:47.955415+00:00",
       "centre_code": "185",
       "school_name": "Charleville State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://charlevilless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cb5400547c58bfa0ed20665d2724b569f94290fb955a1ef2487cd488f06bf301",
-      "fetched_at": "2026-11-25T05:38:24.734768+00:00",
+      "fetched_at": "2026-12-27T13:40:48.793134+00:00",
       "centre_code": "185",
       "school_name": "Charleville State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -1944,5 +1944,83 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 11.2,
+      "latest": 9.9
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 86% in 2023 to 81% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 5 attendance fell from 86% in 2024 to 75% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (76.9% to 33.3%) and parents (75.9% to 52.2%) and rose among staff (33.3% to 53.8%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d fell among students (94.7% to 61.9%) and parents (92.6% to 79.2%) and rose among staff (80% to 85.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 24%, from 157 students in 2023 to 119 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -19,9 +19,178 @@
   "latitude": -27.800876,
   "longitude": 153.28591,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "lutheran-ormeau-rivers-district-school-pimpama",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 10%, from 757 students in 2024 to 835 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      702,
+      718,
+      757,
+      802,
+      835
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          37,
+          48,
+          60,
+          70,
+          74
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          51,
+          40,
+          50,
+          62,
+          73
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          41,
+          51,
+          45,
+          52,
+          65
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          56,
+          42,
+          55,
+          53,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          53,
+          67,
+          53,
+          57,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          50,
+          60,
+          75,
+          56,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          57,
+          51,
+          55,
+          79,
+          68
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          67,
+          78,
+          76,
+          81,
+          87
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          55,
+          62,
+          84,
+          67,
+          70
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          63,
+          58,
+          52,
+          84,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          55,
+          55,
+          58,
+          46,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          71,
+          42,
+          52,
+          50,
+          38
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          46,
+          64,
+          42,
+          45,
+          48
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

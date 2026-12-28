@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.minimbahss.eq.edu.au",
+  "website": "https://minimbahss.eq.edu.au",
   "phone": "(07) 5431 7333",
   "address_line1": "",
-  "address_line2": "Cnr Walkers Road & Minimbah Drive",
+  "address_line2": "Minimbah Drive",
   "address_line3": "Morayfield",
   "postcode": "4506",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.110796,
   "longitude": 152.924326,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "minimbah-state-school",
   "reports": [
     {
       "source_url": "https://minimbahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5fc5ed8ac7ae65b0da02a8793b7fdd50b374430537daceb10a842daec3c41868",
-      "fetched_at": "2026-11-25T06:28:48.187112+00:00",
+      "fetched_at": "2026-12-27T14:27:56.598098+00:00",
       "centre_code": "265",
       "school_name": "Minimbah State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             83.1,
             78.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://minimbahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3d08e01baad8b562b29c6b60af3add2318a9e9eda69f7f7db10f2b1f0ab8d49f",
-      "fetched_at": "2026-11-25T06:28:50.286505+00:00",
+      "fetched_at": "2026-12-27T14:27:58.545923+00:00",
       "centre_code": "265",
       "school_name": "Minimbah State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://minimbahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "18bc44750ea7e2acb4589ec515196c0f00af18709f58d758c346b36df309456e",
-      "fetched_at": "2026-11-25T06:28:51.154915+00:00",
+      "fetched_at": "2026-12-27T14:27:59.425409+00:00",
       "centre_code": "265",
       "school_name": "Minimbah State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             63.3,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 13.7
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 27.5% in 2023 to 58.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d rose from 42.3% in 2023 to 73.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 28 students in 2023 to 21 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

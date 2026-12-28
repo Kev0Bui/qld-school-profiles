@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.wyandrass.eq.edu.au",
+  "website": "https://wyandrass.eq.edu.au",
   "phone": "(07) 4654 0280",
   "address_line1": "",
   "address_line2": "Moody Street",
@@ -19,15 +19,15 @@
   "latitude": -27.245445,
   "longitude": 145.977966,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wyandra-state-school",
   "reports": [
     {
       "source_url": "https://wyandrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0e358480f9c765d1c15dcc4d65e9b2411354be721e7dc478a2ac071ca8710adf",
-      "fetched_at": "2026-11-25T07:17:32.509977+00:00",
+      "fetched_at": "2026-12-27T15:16:23.284494+00:00",
       "centre_code": "802",
       "school_name": "Wyandra State School",
       "year": 2023,
@@ -170,7 +170,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -417,7 +417,7 @@
     {
       "source_url": "https://wyandrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ff02987b8b2dea2a612344d612b1136b5340ce96328ef5d22de63f95e3e695c9",
-      "fetched_at": "2026-11-25T07:17:34.630127+00:00",
+      "fetched_at": "2026-12-27T15:16:26.012214+00:00",
       "centre_code": "802",
       "school_name": "Wyandra State School",
       "year": 2024,
@@ -560,7 +560,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -807,7 +807,7 @@
     {
       "source_url": "https://wyandrass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a892cd6c7b6fba7a1c487f849dfc14093c0f1cffa2a35c1ff0422238d89e9550",
-      "fetched_at": "2026-11-25T07:17:35.482036+00:00",
+      "fetched_at": "2026-12-27T15:16:27.124876+00:00",
       "centre_code": "802",
       "school_name": "Wyandra State School",
       "year": 2025,
@@ -950,7 +950,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1185,5 +1185,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 11 students in 2023 to 4 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

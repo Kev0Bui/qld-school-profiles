@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.stgeorgeshs.eq.edu.au",
+  "website": "https://stgeorgeshs.eq.edu.au",
   "phone": "(07) 4620 8222",
   "address_line1": "",
   "address_line2": "2 Victoria Street",
@@ -19,15 +19,15 @@
   "latitude": -28.030465,
   "longitude": 148.592742,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-george-state-high-school",
   "reports": [
     {
       "source_url": "https://stgeorgeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "a11ff6b9498b66427eeb82424d2aa554e9cce5be688dfa8f368b9a9fcca75aa7",
-      "fetched_at": "2026-11-25T06:58:18.309955+00:00",
+      "fetched_at": "2026-12-27T14:56:20.393602+00:00",
       "centre_code": "2143",
       "school_name": "St George State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.9,
             85.7,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             73.7,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://stgeorgeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "5bce4ea6b5ea662afb3c489898cc8ad3cd35813da9de6bd8280b908233a5584a",
-      "fetched_at": "2026-11-25T06:58:20.737124+00:00",
+      "fetched_at": "2026-12-27T14:56:24.952661+00:00",
       "centre_code": "2143",
       "school_name": "St George State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://stgeorgeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5d143e38412f02eb9551e130c075f2f9833e85d1fbc8cc6e1745e91b32e79598",
-      "fetched_at": "2026-11-25T06:58:21.969544+00:00",
+      "fetched_at": "2026-12-27T14:56:26.642329+00:00",
       "centre_code": "2143",
       "school_name": "St George State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -1905,5 +1905,79 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.1,
+      "latest": 7.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 77% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 11 attendance fell from 84% in 2024 to 80% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (100% to 34.5%) and parents (74.2% to 66.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (66.7% to 27.6%) and staff (87% to 73.3%) and rose among parents (25.8% to 54.8%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 20%, from 233 students in 2023 to 187 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

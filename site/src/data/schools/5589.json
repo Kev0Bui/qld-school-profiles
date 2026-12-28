@@ -5,8 +5,8 @@
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
   "status": "Open",
-  "low_year": "Year 5",
-  "high_year": "Year 10",
+  "low_year": "Prep Year",
+  "high_year": "Year 8",
   "school_phase": "combined",
   "website": "https://www.hinchinbrookcs.org.au",
   "phone": "(07) 4776 3111",
@@ -19,9 +19,147 @@
   "latitude": -18.638712,
   "longitude": 146.167615,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "hinchinbrook-christian-school-ingham",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": null,
+    "to_year": null,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "There aren't enough enrolment figures to compare."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      "<5",
+      "<5",
+      "<5",
+      7,
+      11
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          0,
+          0,
+          0,
+          "<5",
+          0
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          0,
+          0,
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          0,
+          "<5",
+          0,
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          0,
+          0,
+          "<5",
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          0,
+          "<5",
+          0,
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          0,
+          "<5",
+          "<5",
+          0,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          0,
+          0,
+          0,
+          "<5",
+          0
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          "<5",
+          0,
+          0,
+          0,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          0,
+          "<5",
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          "<5",
+          0,
+          "<5",
+          0,
+          0
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": true
+  }
 }

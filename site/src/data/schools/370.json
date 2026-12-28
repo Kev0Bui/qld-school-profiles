@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.woodfordss.eq.edu.au",
+  "website": "https://woodfordss.eq.edu.au",
   "phone": "(07) 5422 5333",
   "address_line1": "",
   "address_line2": "171 Archer Street",
   "address_line3": "Woodford",
   "postcode": "4514",
   "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -26.961775,
   "longitude": 152.780676,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "woodford-state-school",
   "reports": [
     {
       "source_url": "https://woodfordss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "4e80a4b8d9e9c9c190b6d104682ec95a4e82db35621662db75507d299251674a",
-      "fetched_at": "2026-11-25T07:15:36.825437+00:00",
+      "fetched_at": "2026-12-27T15:14:21.529425+00:00",
       "centre_code": "370",
       "school_name": "Woodford State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.3,
             79.3,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://woodfordss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "81f72c7b24584109f79a90b99b5abbdabf3fbfd4ab2eede656fc83854e6ad2b2",
-      "fetched_at": "2026-11-25T07:15:38.998730+00:00",
+      "fetched_at": "2026-12-27T15:14:24.561144+00:00",
       "centre_code": "370",
       "school_name": "Woodford State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://woodfordss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "16662202592916919cc190d3a791fd704967fd894c6a06b4056ffd8bf6505f93",
-      "fetched_at": "2026-11-25T07:15:39.868754+00:00",
+      "fetched_at": "2026-12-27T15:14:25.760403+00:00",
       "centre_code": "370",
       "school_name": "Woodford State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -2244,5 +2244,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.0,
+      "latest": 11.5
+    },
+    "items": [
+      {
+        "text": "Year 9 attendance fell from 77% in 2024 to 74% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 70.4% in 2023 to 89.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school looks for ways to improve\u201d rose from 90.7% in 2023 to 100% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 19%, from 418 students in 2023 to 496 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 21 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

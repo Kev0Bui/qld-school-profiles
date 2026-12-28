@@ -14,14 +14,123 @@
   "address_line2": "420 Beams Road",
   "address_line3": "Zillmere",
   "postcode": "4034",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.350248,
   "longitude": 153.038318,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-flannan-s-school-zillmere",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 23%, from 368 students in 2024 to 453 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      373,
+      357,
+      368,
+      417,
+      453
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          56,
+          56,
+          53,
+          75,
+          87
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          59,
+          57,
+          57,
+          55,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          58,
+          48,
+          56,
+          60,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          52,
+          56,
+          51,
+          58,
+          59
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          47,
+          48,
+          58,
+          56,
+          61
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          55,
+          41,
+          47,
+          59,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          46,
+          51,
+          46,
+          54,
+          58
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

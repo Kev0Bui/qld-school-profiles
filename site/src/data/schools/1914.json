@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mtarcherss.eq.edu.au",
+  "website": "https://mtarcherss.eq.edu.au",
   "phone": "(07) 4923 5222",
   "address_line1": "",
   "address_line2": "242 Thozet Road",
@@ -19,15 +19,15 @@
   "latitude": -23.358187,
   "longitude": 150.545611,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mount-archer-state-school",
   "reports": [
     {
       "source_url": "https://mtarcherss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5a90a7f8d5eefd214440d5f535cadd84a5c079b6cde7059f7285cf8ed14b7dc3",
-      "fetched_at": "2026-11-25T06:32:21.043721+00:00",
+      "fetched_at": "2026-12-27T14:31:08.818293+00:00",
       "centre_code": "1914",
       "school_name": "Mount Archer State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             85.9,
             84.1,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://mtarcherss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d0ca008458a3e548582a7af54d6e5dc63922b06b41e6f90e0e59933f7418b8fa",
-      "fetched_at": "2026-11-25T06:32:23.214980+00:00",
+      "fetched_at": "2026-12-27T14:31:10.934781+00:00",
       "centre_code": "1914",
       "school_name": "Mount Archer State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://mtarcherss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "19dbb583293e65cca8e73ef205da7ab166db1575558cd95d22770dbd21c1789a",
-      "fetched_at": "2026-11-25T06:32:24.079564+00:00",
+      "fetched_at": "2026-12-27T14:31:11.803871+00:00",
       "centre_code": "1914",
       "school_name": "Mount Archer State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.5,
@@ -1944,5 +1944,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.2,
+      "latest": 14.5
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d fell among students (80.9% to 64.1%) and parents (87.9% to 78.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis is a good school\u201d fell from 89.2% in 2023 to 73.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 11%, from 584 students in 2023 to 521 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

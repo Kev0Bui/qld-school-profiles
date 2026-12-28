@@ -5,10 +5,10 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.wallumbillass.eq.edu.au",
+  "website": "https://wallumbillass.eq.edu.au",
   "phone": "(07) 4629 8888",
   "address_line1": "",
   "address_line2": "22 High Street",
@@ -19,15 +19,15 @@
   "latitude": -26.584369,
   "longitude": 149.186193,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "wallumbilla-state-school",
   "reports": [
     {
       "source_url": "https://wallumbillass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "75b31ab86866068e0d3ff4f98240261e6a20164118b559cfa9fc382a450d519a",
-      "fetched_at": "2026-11-25T07:10:25.366780+00:00",
+      "fetched_at": "2026-12-27T15:08:58.180877+00:00",
       "centre_code": "182",
       "school_name": "Wallumbilla State School",
       "year": 2023,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.8,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://wallumbillass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bcf749a35a1f1ee3c82b378af84d976bb5e4d83dd5530bea5c16488d8b4b541b",
-      "fetched_at": "2026-11-25T07:10:27.418163+00:00",
+      "fetched_at": "2026-12-27T15:09:02.246720+00:00",
       "centre_code": "182",
       "school_name": "Wallumbilla State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://wallumbillass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4cd892800e4b7a6602a123438b691183947c597f7cd9010731de843db2ccd614",
-      "fetched_at": "2026-11-25T07:10:28.302079+00:00",
+      "fetched_at": "2026-12-27T15:09:03.353449+00:00",
       "centre_code": "182",
       "school_name": "Wallumbilla State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2244,5 +2244,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 8.2,
+      "latest": 8.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 86% in 2023 to 82% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis is a good school\u201d fell from 96.3% in 2023 to 69.2% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d rose among students (47.8% to 72.7%) and fell among parents (77.8% to 57.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 17 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

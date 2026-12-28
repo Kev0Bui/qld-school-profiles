@@ -8,10 +8,10 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.hebelss.eq.edu.au",
+  "website": "https://hebelss.eq.edu.au",
   "phone": "(07) 4625 0938",
   "address_line1": "",
-  "address_line2": "Maud Street",
+  "address_line2": "41-49 Maud Street",
   "address_line3": "Hebel",
   "postcode": "4486",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -28.970971,
   "longitude": 147.791029,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "hebel-state-school",
   "reports": [
     {
       "source_url": "https://hebelss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "65478522806ac6f58c52f7751eb2b4c5a3c6eb72f25c3e775faf4998797229a8",
-      "fetched_at": "2026-11-25T06:05:22.437687+00:00",
+      "fetched_at": "2026-12-27T14:06:08.519294+00:00",
       "centre_code": "954",
       "school_name": "Hebel State School",
       "year": 2023,
@@ -170,7 +170,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -417,7 +417,7 @@
     {
       "source_url": "https://hebelss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "65312d45a1be96d3c4ba009c0d21d90c9207818b2fa8ee80c4309d0fa76746e8",
-      "fetched_at": "2026-11-25T06:05:24.645071+00:00",
+      "fetched_at": "2026-12-27T14:06:10.608979+00:00",
       "centre_code": "954",
       "school_name": "Hebel State School",
       "year": 2024,
@@ -805,7 +805,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1052,7 +1052,7 @@
     {
       "source_url": "https://hebelss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2dbb4a01e665d2975115ce17454f469f823250547a65cf2adae7c59c31554564",
-      "fetched_at": "2026-11-25T06:05:25.608999+00:00",
+      "fetched_at": "2026-12-27T14:06:11.434363+00:00",
       "centre_code": "954",
       "school_name": "Hebel State School",
       "year": 2025,
@@ -1440,7 +1440,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1675,5 +1675,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment rose from 10 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 12 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

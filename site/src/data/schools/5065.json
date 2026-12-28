@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.sgmcairns.qld.edu.au",
-  "phone": "(07) 4054 4805",
+  "phone": "(07) 4280 7300",
   "address_line1": "",
   "address_line2": "63 Anderson Road",
   "address_line3": "Woree",
@@ -19,9 +19,107 @@
   "latitude": -16.967536,
   "longitude": 145.740321,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-gerard-majella-primary-school-woree",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      404,
+      396,
+      397,
+      393,
+      400
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          51,
+          50,
+          49,
+          49,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          55,
+          54,
+          55,
+          50,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          58,
+          57,
+          54,
+          55,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          57,
+          60,
+          60,
+          58,
+          58
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          59,
+          53,
+          59,
+          60,
+          62
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          62,
+          60,
+          60,
+          60,
+          60
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          62,
+          62,
+          60,
+          61,
+          59
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

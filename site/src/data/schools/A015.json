@@ -11,7 +11,7 @@
   "website": "https://www.brcc.qld.edu.au",
   "phone": "(07) 4671 4123",
   "address_line1": "",
-  "address_line2": "194 Marshall Street",
+  "address_line2": "20 Lilly Drive",
   "address_line3": "Goondiwindi",
   "postcode": "4390",
   "region": "Darling Downs South West",
@@ -19,9 +19,167 @@
   "latitude": -28.5514,
   "longitude": 150.316711,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "border-rivers-christian-college-goondiwindi",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      114,
+      111,
+      103,
+      90,
+      96
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          9,
+          "<5",
+          8,
+          6,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          10,
+          10,
+          "<5",
+          8,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          9,
+          7,
+          6,
+          "<5",
+          8
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          11,
+          10,
+          5,
+          "<5",
+          5
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          9,
+          11,
+          6,
+          "<5",
+          6
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          9,
+          9,
+          11,
+          6,
+          5
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          13,
+          8,
+          8,
+          11,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          8,
+          15,
+          10,
+          8,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          12,
+          8,
+          13,
+          10,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          6,
+          13,
+          7,
+          11,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          8,
+          8,
+          12,
+          5,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          "<5",
+          7,
+          8,
+          8,
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          6,
+          "<5",
+          7,
+          7,
+          7
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

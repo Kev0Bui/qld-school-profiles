@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.brayparkshs.eq.edu.au",
+  "website": "https://brayparkshs.eq.edu.au",
   "phone": "(07) 3881 6666",
   "address_line1": "",
-  "address_line2": "Lavarack Road",
+  "address_line2": "27-37 Lavarack Road",
   "address_line3": "Bray Park",
   "postcode": "4500",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.299893,
   "longitude": 152.961965,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bray-park-state-high-school",
   "reports": [
     {
       "source_url": "https://brayparkshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0ae86da390e8d2960b1cebd2f27e226999655b12a368adb01a41f1de250a5fe3",
-      "fetched_at": "2026-11-25T05:28:53.563586+00:00",
+      "fetched_at": "2026-12-27T13:31:47.757968+00:00",
       "centre_code": "2173",
       "school_name": "Bray Park State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             86.4,
             89.8,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://brayparkshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ed955f95e1eabc1aeb48666688550c7655508b66186443973ee838e957edbb2c",
-      "fetched_at": "2026-11-25T05:28:55.857363+00:00",
+      "fetched_at": "2026-12-27T13:31:50.077006+00:00",
       "centre_code": "2173",
       "school_name": "Bray Park State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.8,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://brayparkshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "439bf33d7b66b2820eec1cf4755d861681bc89dabc9ac99d4d41371d7aab434c",
-      "fetched_at": "2026-11-25T05:28:56.997390+00:00",
+      "fetched_at": "2026-12-27T13:31:51.279143+00:00",
       "centre_code": "2173",
       "school_name": "Bray Park State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.1,
@@ -1905,5 +1905,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.2,
+      "latest": 13.5
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 73.3% in 2023 to 83.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 69.1% in 2023 to 59.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 19%, from 1,582 students in 2023 to 1,883 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -6,22 +6,191 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 6",
-  "school_phase": "primary",
+  "high_year": "Year 12",
+  "school_phase": "p-12",
   "website": "https://www.carmichael.qld.edu.au",
   "phone": "(07) 5431 1200",
   "address_line1": "",
   "address_line2": "793-833 Oakey Flat Road",
   "address_line3": "Morayfield",
   "postcode": "4506",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.172913,
   "longitude": 152.918516,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "carmichael-college-morayfield",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 20%, from 869 students in 2024 to 1,046 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      590,
+      698,
+      869,
+      961,
+      1046
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          81,
+          94,
+          96,
+          90,
+          92
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          87,
+          82,
+          100,
+          98,
+          96
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          62,
+          91,
+          92,
+          94,
+          102
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          74,
+          65,
+          92,
+          93,
+          100
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          65,
+          74,
+          74,
+          96,
+          90
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          48,
+          69,
+          78,
+          74,
+          99
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          51,
+          52,
+          75,
+          78,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          54,
+          54,
+          79,
+          84,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          43,
+          50,
+          56,
+          78,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          25,
+          45,
+          53,
+          57,
+          78
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          0,
+          22,
+          51,
+          55,
+          56
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          0,
+          0,
+          23,
+          40,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          0,
+          0,
+          0,
+          24,
+          36
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

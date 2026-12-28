@@ -19,9 +19,107 @@
   "latitude": -27.669799,
   "longitude": 153.034868,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-bernardine-s-school-regents-park",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      713,
+      710,
+      718,
+      703,
+      716
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          112,
+          103,
+          99,
+          103,
+          108
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          107,
+          110,
+          110,
+          95,
+          101
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          109,
+          100,
+          115,
+          110,
+          102
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          104,
+          111,
+          98,
+          98,
+          103
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          104,
+          95,
+          110,
+          97,
+          104
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          98,
+          97,
+          92,
+          108,
+          94
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          79,
+          94,
+          94,
+          92,
+          104
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

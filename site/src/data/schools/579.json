@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.theebiness.eq.edu.au",
-  "phone": "(07) 5484 6206",
+  "website": "https://theebiness.eq.edu.au",
+  "phone": "(07) 5488 9111",
   "address_line1": "",
   "address_line2": "Scrub Road",
   "address_line3": "Theebine",
@@ -19,15 +19,15 @@
   "latitude": -25.9525,
   "longitude": 152.540973,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "theebine-state-school",
   "reports": [
     {
       "source_url": "https://theebiness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "58f0724b1d48ec919ad90019e8186bcd46326df891f3c538e2b2100eb12366fe",
-      "fetched_at": "2026-11-25T07:03:47.263957+00:00",
+      "fetched_at": "2026-12-27T15:02:14.445177+00:00",
       "centre_code": "579",
       "school_name": "Theebine State School",
       "year": 2023,
@@ -279,7 +279,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -526,7 +526,7 @@
     {
       "source_url": "https://theebiness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0de5182d1d3f7a08c252a06c9717b797fe244a1a5efe9eb4093fc07357766190",
-      "fetched_at": "2026-11-25T07:03:49.420897+00:00",
+      "fetched_at": "2026-12-27T15:02:16.632190+00:00",
       "centre_code": "579",
       "school_name": "Theebine State School",
       "year": 2024,
@@ -778,7 +778,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1025,7 +1025,7 @@
     {
       "source_url": "https://theebiness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "17d31c84a667405adfff784467ba55269fb9069f63622d6323b8d84f00c18033",
-      "fetched_at": "2026-11-25T07:03:50.294537+00:00",
+      "fetched_at": "2026-12-27T15:02:17.488463+00:00",
       "centre_code": "579",
       "school_name": "Theebine State School",
       "year": 2025,
@@ -1168,7 +1168,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1403,5 +1403,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment fell from 8 students in 2023 to 7 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

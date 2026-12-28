@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.thehallss.eq.edu.au",
+  "website": "https://thehallss.eq.edu.au",
   "phone": "(07) 4924 8222",
   "address_line1": "",
   "address_line2": "Murray Street",
@@ -19,15 +19,15 @@
   "latitude": -23.37332,
   "longitude": 150.496767,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "the-hall-state-school",
   "reports": [
     {
       "source_url": "https://thehallss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2795c4a44fe81d9b1a934ea7450ef48c66822a00ccfcc5ed31b6ba6868d5a9ad",
-      "fetched_at": "2026-11-25T07:03:28.504451+00:00",
+      "fetched_at": "2026-12-27T15:01:56.190359+00:00",
       "centre_code": "1195",
       "school_name": "The Hall State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.3,
             83.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://thehallss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a578855c50d3b42381c782939c61d8fcc469fa31266465c06b99038b2b8650a0",
-      "fetched_at": "2026-11-25T07:03:30.702128+00:00",
+      "fetched_at": "2026-12-27T15:01:59.166070+00:00",
       "centre_code": "1195",
       "school_name": "The Hall State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://thehallss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5e807f1cb0c41db5d9a8586fbb84311148088076def3afa2569764b9e35d2e77",
-      "fetched_at": "2026-11-25T07:03:31.551142+00:00",
+      "fetched_at": "2026-12-27T15:02:00.293487+00:00",
       "centre_code": "1195",
       "school_name": "The Hall State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.0,
@@ -1944,5 +1944,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.3,
+      "latest": 11.6
+    },
+    "items": [
+      {
+        "text": "Year 6 attendance fell from 89% in 2024 to 86% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers provide me with useful feedback about my schoolwork\u201d fell from 89.8% in 2023 to 75.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (59.1% to 47.5%) and rose among staff (54.3% to 62.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 16%, from 373 students in 2023 to 314 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

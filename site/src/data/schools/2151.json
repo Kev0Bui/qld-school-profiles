@@ -8,26 +8,26 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.rosewoodshs.eq.edu.au",
+  "website": "https://rosewoodshs.eq.edu.au",
   "phone": "(07) 5461 9400",
   "address_line1": "",
   "address_line2": "46 Lanefield Road",
   "address_line3": "Rosewood",
   "postcode": "4340",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.635897,
   "longitude": 152.585622,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "rosewood-state-high-school",
   "reports": [
     {
       "source_url": "https://rosewoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "cf345e09cd2d6e55789b99c551b7a46a75731005ccbd29636852a8a1b8095892",
-      "fetched_at": "2026-11-25T06:53:49.191552+00:00",
+      "fetched_at": "2026-12-27T14:51:17.579841+00:00",
       "centre_code": "2151",
       "school_name": "Rosewood State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             75.3,
             72.5,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.0,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://rosewoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "3535ad2342bfca2b9e37a034f4626b1d7575b4acdbb80b802979446f25ea9155",
-      "fetched_at": "2026-11-25T06:53:51.603285+00:00",
+      "fetched_at": "2026-12-27T14:51:19.886637+00:00",
       "centre_code": "2151",
       "school_name": "Rosewood State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.8,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://rosewoodshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "c9d3d74ba71583cfdc41623df37c5111c9556c15d42cbe53d9f66a44ed87d379",
-      "fetched_at": "2026-11-25T06:53:52.832844+00:00",
+      "fetched_at": "2026-12-27T14:51:21.514894+00:00",
       "centre_code": "2151",
       "school_name": "Rosewood State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.4,
@@ -1905,5 +1905,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.8,
+      "latest": 11.6
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cMy teachers motivate me to learn\u201d fell from 80.8% in 2023 to 52.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers provide me with useful feedback about my schoolwork\u201d fell from 83.3% in 2023 to 59.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 rose from 13 students in 2023 to 18 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

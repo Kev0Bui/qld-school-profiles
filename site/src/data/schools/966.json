@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.baupless.eq.edu.au",
+  "website": "https://baupless.eq.edu.au",
   "phone": "(07) 4193 8222",
   "address_line1": "",
   "address_line2": "44 Forestry Road",
@@ -19,15 +19,15 @@
   "latitude": -25.812184,
   "longitude": 152.622887,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bauple-state-school",
   "reports": [
     {
       "source_url": "https://baupless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "433376526aa17d2fd73c00d6dc0bdd3f7ee0ba6c59621199d8eb11ade84c19c2",
-      "fetched_at": "2026-11-25T05:22:00.505048+00:00",
+      "fetched_at": "2026-12-27T13:25:25.815932+00:00",
       "centre_code": "966",
       "school_name": "Bauple State School",
       "year": 2023,
@@ -36,11 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 19 26', got 2",
-        "class_sizes: no data rows parsed"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "44 Forestry Road Bauple 4650",
         "phone": "(07) 4193 8222",
@@ -159,7 +156,16 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            19,
+            26,
+            null
+          ]
+        }
+      ],
       "parent_survey": [
         {
           "statement": "This is a good school.",
@@ -216,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             80.0,
@@ -409,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -656,7 +662,7 @@
     {
       "source_url": "https://baupless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a72715e3c504438f66b9660af8253c4653453fa75e84ed08299f5da90ec183ee",
-      "fetched_at": "2026-11-25T05:22:02.469091+00:00",
+      "fetched_at": "2026-12-27T13:25:27.788247+00:00",
       "centre_code": "966",
       "school_name": "Bauple State School",
       "year": 2024,
@@ -665,11 +671,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 26 21', got 2",
-        "class_sizes: no data rows parsed"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "44 Forestry Road Bauple 4650",
         "phone": "(07) 4193 8222",
@@ -788,7 +791,16 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            26,
+            null,
+            21
+          ]
+        }
+      ],
       "parent_survey": [
         {
           "statement": "This is a good school.",
@@ -1038,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1285,7 +1297,7 @@
     {
       "source_url": "https://baupless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "9dc1ac41cebe5066dd9b708e54dfadcb5b47408463b299c2c2589c15eb47d198",
-      "fetched_at": "2026-11-25T05:22:03.312839+00:00",
+      "fetched_at": "2026-12-27T13:25:28.615246+00:00",
       "centre_code": "966",
       "school_name": "Bauple State School",
       "year": 2025,
@@ -1294,11 +1306,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Prep \u2013 Year 3 21 20', got 2",
-        "class_sizes: no data rows parsed"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "44 Forestry Road Bauple 4650",
         "phone": "(07) 4193 8222",
@@ -1417,7 +1426,16 @@
           ]
         }
       ],
-      "class_sizes": [],
+      "class_sizes": [
+        {
+          "phase_range": "Prep \u2013 Year 3",
+          "values": [
+            null,
+            21,
+            20
+          ]
+        }
+      ],
       "parent_survey": [
         {
           "statement": "This is a good school.",
@@ -1667,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.0,
@@ -1902,5 +1920,54 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 90% in 2023 to 87% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas\u201d rose from 75% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d rose from 90% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 26%, from 35 students in 2023 to 44 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

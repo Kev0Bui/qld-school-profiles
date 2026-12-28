@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.edgehillss.eq.edu.au",
+  "website": "https://edgehillss.eq.edu.au",
   "phone": "(07) 4037 9555",
   "address_line1": "",
   "address_line2": "254 Pease Street",
@@ -19,15 +19,15 @@
   "latitude": -16.905211,
   "longitude": 145.742478,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "edge-hill-state-school",
   "reports": [
     {
       "source_url": "https://edgehillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c2ea535f063309c1149ebb7d24401d65e7b6e9fad25559ab93786363dda4a04a",
-      "fetched_at": "2026-11-25T05:50:49.863269+00:00",
+      "fetched_at": "2026-12-27T13:52:12.556580+00:00",
       "centre_code": "235",
       "school_name": "Edge Hill State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.3,
             89.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             78.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://edgehillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d8276f37f17d440679b8d6445d7e07f27b706b1a6cbe6d9ac857e55650e8f4eb",
-      "fetched_at": "2026-11-25T05:50:52.009975+00:00",
+      "fetched_at": "2026-12-27T13:52:14.647606+00:00",
       "centre_code": "235",
       "school_name": "Edge Hill State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://edgehillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2ef5ff31334d95f54484392b5c847ce5745468b873d091d0d6bc4c7e9fbf1203",
-      "fetched_at": "2026-11-25T05:50:52.863309+00:00",
+      "fetched_at": "2026-12-27T13:52:15.494705+00:00",
       "centre_code": "235",
       "school_name": "Edge Hill State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.3,
@@ -1944,5 +1944,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.9,
+      "latest": 15.4
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d rose among students (51% to 80%) and parents (76% to 83.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 65.7% in 2023 to 87.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 11%, from 954 students in 2023 to 847 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

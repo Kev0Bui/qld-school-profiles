@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.nundahss.eq.edu.au",
+  "website": "https://nundahss.eq.edu.au",
   "phone": "(07) 3635 5888",
   "address_line1": "",
   "address_line2": "41 Bage Street",
   "address_line3": "Nundah",
   "postcode": "4012",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.402544,
   "longitude": 153.058328,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "nundah-state-school",
   "reports": [
     {
       "source_url": "https://nundahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "1565a20d8b035e5f4e9f5f42ef78fdaef29fa7c23355a200b8a57d1caaa635ae",
-      "fetched_at": "2026-11-25T06:41:54.000909+00:00",
+      "fetched_at": "2026-12-27T14:39:49.143198+00:00",
       "centre_code": "43",
       "school_name": "Nundah State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.5,
             93.4,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.7,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://nundahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "8a31ad4e0c7506844ef93f1117d213bdacfd7cfacc2ebbf1571c2ab9d36528ee",
-      "fetched_at": "2026-11-25T06:41:56.041376+00:00",
+      "fetched_at": "2026-12-27T14:39:51.107090+00:00",
       "centre_code": "43",
       "school_name": "Nundah State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://nundahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "63cce35239731e6380add064767cb99452de1ad17966fa09501f3c2d9dea50cd",
-      "fetched_at": "2026-11-25T06:41:56.923509+00:00",
+      "fetched_at": "2026-12-27T14:39:51.950695+00:00",
       "centre_code": "43",
       "school_name": "Nundah State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.3,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.1,
+      "latest": 15.2
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d fell from 88.2% in 2023 to 76.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school gives me opportunities to do interesting things\u201d fell from 92% in 2023 to 80.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 27 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

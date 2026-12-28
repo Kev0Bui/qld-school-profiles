@@ -1,0 +1,96 @@
+{
+  "centre_code": "A898",
+  "name": "The BUSY School (Cairns)",
+  "sector": "independent",
+  "sector_raw": "Independent",
+  "centre_type": "Non-State School",
+  "status": "Open",
+  "low_year": "Year 11",
+  "high_year": "Year 12",
+  "school_phase": "secondary",
+  "website": "https://www.busyschools.qld.edu.au",
+  "phone": "132 879",
+  "address_line1": "",
+  "address_line2": "1 Wilkinson Street",
+  "address_line3": "Manunda, Cairns",
+  "postcode": "4870",
+  "region": "Far North Queensland",
+  "local_government_area": "Cairns (R)",
+  "latitude": -16.92021,
+  "longitude": 145.75701,
+  "remoteness": "Outer Regional Australia",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
+  "extras": {},
+  "slug": "the-busy-school-cairns",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 51%, from 1,239 students in 2024 to 1,874 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      426,
+      662,
+      1239,
+      1612,
+      1874
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 11",
+        "values": [
+          227,
+          367,
+          610,
+          768,
+          897
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          199,
+          295,
+          629,
+          844,
+          977
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Cleveland",
+      "Coolangatta",
+      "Fortitude Valley",
+      "Garbutt",
+      "Ipswich",
+      "Salisbury",
+      "Shailer Park",
+      "Southport",
+      "Strathpine"
+    ],
+    "distance_education": true
+  }
+}

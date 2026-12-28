@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.trinitybeachss.eq.edu.au",
+  "website": "https://trinitybeachss.eq.edu.au",
   "phone": "(07) 4057 1444",
   "address_line1": "",
   "address_line2": "Wewak Street",
@@ -19,15 +19,15 @@
   "latitude": -16.794898,
   "longitude": 145.68952,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "tropical-north-learning-academy-trinity-beach-state-school",
   "reports": [
     {
       "source_url": "https://trinitybeachss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "26e492c99adcdb1fd42e79852727c24e7c65e68dd5e6509948fed987d2c625aa",
-      "fetched_at": "2026-11-25T07:07:22.241427+00:00",
+      "fetched_at": "2026-12-27T15:05:48.690585+00:00",
       "centre_code": "1893",
       "school_name": "Tropical North Learning Academy - Trinity Beach State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.1,
             86.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://trinitybeachss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "16e9750ef4bcb033d08f841c0886abb0f51b34e5838e9943d4ba2ac0fce165c7",
-      "fetched_at": "2026-11-25T07:07:24.228215+00:00",
+      "fetched_at": "2026-12-27T15:05:51.296219+00:00",
       "centre_code": "1893",
       "school_name": "Tropical North Learning Academy - Trinity Beach State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://trinitybeachss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d472376f1ed7038cd174c990486fa6b7c9275eb77728c143bc68e7010748781e",
-      "fetched_at": "2026-11-25T07:07:25.098617+00:00",
+      "fetched_at": "2026-12-27T15:05:52.484965+00:00",
       "centre_code": "1893",
       "school_name": "Tropical North Learning Academy - Trinity Beach State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             72.5,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 14.5
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis school looks for ways to improve\u201d fell from 91.8% in 2023 to 81.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (92.9% to 84.5%) and parents (98% to 92.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

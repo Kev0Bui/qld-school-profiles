@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mps.qld.edu.au",
-  "phone": "(07) 5535 1803",
+  "website": "https://www.marymountprimary.qld.edu.au",
+  "phone": "(07) 5520 8484",
   "address_line1": "",
   "address_line2": "261-283 Reedy Creek Road",
   "address_line3": "Burleigh Waters",
@@ -19,9 +19,107 @@
   "latitude": -28.101051,
   "longitude": 153.429495,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "marymount-primary-school-burleigh-heads",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      1064,
+      1020,
+      1025,
+      1020,
+      1017
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          151,
+          130,
+          143,
+          127,
+          128
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          163,
+          149,
+          130,
+          144,
+          127
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          155,
+          156,
+          154,
+          138,
+          147
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          138,
+          152,
+          158,
+          163,
+          139
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          141,
+          135,
+          152,
+          156,
+          164
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          148,
+          147,
+          141,
+          156,
+          153
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          168,
+          151,
+          147,
+          136,
+          159
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

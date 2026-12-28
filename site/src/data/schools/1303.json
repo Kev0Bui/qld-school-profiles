@@ -8,10 +8,10 @@
   "low_year": "Early Childhood",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.yarrabahss.eq.edu.au",
+  "website": "https://yarrabahss.eq.edu.au",
   "phone": "(07) 4056 0666",
   "address_line1": "",
-  "address_line2": "Gribble Street",
+  "address_line2": "Noble Street",
   "address_line3": "Yarrabah",
   "postcode": "4871",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -16.905947,
   "longitude": 145.864712,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "yarrabah-state-school",
   "reports": [
     {
       "source_url": "https://yarrabahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5ffae084a1c48c877288498291e9baffc4c0642701ed09f01afee73337402a54",
-      "fetched_at": "2026-11-25T07:18:18.056639+00:00",
+      "fetched_at": "2026-12-27T15:17:07.907368+00:00",
       "centre_code": "1303",
       "school_name": "Yarrabah State School",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.9,
             81.3,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://yarrabahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7bff28cc813a9c3e1df755c315fc9e4b3f410c676619d1802c26c328f5876bbb",
-      "fetched_at": "2026-11-25T07:18:20.149583+00:00",
+      "fetched_at": "2026-12-27T15:17:09.943704+00:00",
       "centre_code": "1303",
       "school_name": "Yarrabah State School",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.5,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://yarrabahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "3c98bce941c911736061ebb94870fbf55ae9f162743221cef54041cd625379d7",
-      "fetched_at": "2026-11-25T07:18:21.071342+00:00",
+      "fetched_at": "2026-12-27T15:17:10.800837+00:00",
       "centre_code": "1303",
       "school_name": "Yarrabah State School",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.5,
@@ -2244,5 +2244,75 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.4,
+      "latest": 10.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 56% in 2023 to 48% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 8 attendance fell from 46% in 2024 to 26% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among parents (89.5% to 64.8%) and staff (54% to 44.4%) and rose among students (71% to 87.5%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 77.4% in 2023 to 53.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 18 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

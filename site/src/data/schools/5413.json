@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.oll.rok.catholic.edu.au",
-  "phone": "(07) 4658 3055",
+  "phone": "(07) 4994 8375",
   "address_line1": "",
   "address_line2": "85 Eagle Street",
   "address_line3": "Longreach",
@@ -19,9 +19,118 @@
   "latitude": -23.439452,
   "longitude": 144.251106,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "our-lady-s-catholic-primary-school-longreach",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 30%, from 106 students in 2024 to 138 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      90,
+      86,
+      106,
+      110,
+      138
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          13,
+          14,
+          22,
+          18,
+          26
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          13,
+          14,
+          16,
+          22,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          12,
+          13,
+          15,
+          15,
+          23
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          8,
+          15,
+          13,
+          15,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          11,
+          8,
+          14,
+          18,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          16,
+          9,
+          13,
+          12,
+          18
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          17,
+          13,
+          13,
+          10,
+          16
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.cloncurryss.eq.edu.au",
+  "website": "https://cloncurryss.eq.edu.au",
   "phone": "(07) 4742 8333",
   "address_line1": "",
   "address_line2": "Daintree Street",
@@ -19,15 +19,15 @@
   "latitude": -20.704254,
   "longitude": 140.50564,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cloncurry-state-school-p-12",
   "reports": [
     {
       "source_url": "https://cloncurryss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6c649fcd1cd58a1445ef0fbf7f51bfe3a9bf0f349509c1aaa6cd593771dbb004",
-      "fetched_at": "2026-11-25T05:41:02.283595+00:00",
+      "fetched_at": "2026-12-27T13:43:11.273238+00:00",
       "centre_code": "411",
       "school_name": "Cloncurry State School P-12",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             78.1,
             91.4,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             69.2,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://cloncurryss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c5f791bc376295b18248dfeea29b2bfdfc60eeae8f5e1a13c11bd1d67bd9e2ad",
-      "fetched_at": "2026-11-25T05:41:04.649783+00:00",
+      "fetched_at": "2026-12-27T13:43:13.582618+00:00",
       "centre_code": "411",
       "school_name": "Cloncurry State School P-12",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.6,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://cloncurryss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "57f686c82069c257bb11aacf3f1334c0984125cbfe8b6d42ce88f3edc64bfc4b",
-      "fetched_at": "2026-11-25T05:41:05.852999+00:00",
+      "fetched_at": "2026-12-27T13:43:14.801710+00:00",
       "centre_code": "411",
       "school_name": "Cloncurry State School P-12",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.2,
@@ -2394,5 +2394,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.0,
+      "latest": 9.6
+    },
+    "items": [
+      {
+        "text": "Year 9 attendance fell from 80% in 2024 to 61% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 86.4% in 2023 to 55% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 84.4% in 2023 to 63.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 22 students in 2023 to 20 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

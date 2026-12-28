@@ -1,6 +1,6 @@
 {
   "centre_code": "5438",
-  "name": "Mount St Bernard College (Broadway St, Herberton)",
+  "name": "Mount St Bernard College (Herberton)",
   "sector": "catholic",
   "sector_raw": "Catholic",
   "centre_type": "Non-State School",
@@ -19,9 +19,108 @@
   "latitude": -17.379338,
   "longitude": 145.382626,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "mount-st-bernard-college-broadway-st-herberton",
-  "reports": []
+  "slug": "mount-st-bernard-college-herberton",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 40%, from 210 students in 2024 to 127 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      187,
+      197,
+      210,
+      175,
+      127
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          35,
+          36,
+          38,
+          27,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          37,
+          36,
+          32,
+          37,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          34,
+          37,
+          35,
+          30,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          33,
+          35,
+          37,
+          21,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          20,
+          33,
+          40,
+          27,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          28,
+          20,
+          28,
+          33,
+          21
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

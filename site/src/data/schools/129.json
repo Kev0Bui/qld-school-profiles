@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.stanwellss.eq.edu.au",
+  "website": "https://stanwellss.eq.edu.au",
   "phone": "(07) 4934 7174",
   "address_line1": "",
   "address_line2": "10 Teakle Street",
@@ -19,15 +19,15 @@
   "latitude": -23.485269,
   "longitude": 150.321598,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "stanwell-state-school",
   "reports": [
     {
       "source_url": "https://stanwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d885c06106e84a3d0409c0b6197617b6b8ded59f319246d326158946e96d6011",
-      "fetched_at": "2026-11-25T06:59:07.695029+00:00",
+      "fetched_at": "2026-12-27T14:57:20.441753+00:00",
       "centre_code": "129",
       "school_name": "Stanwell State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://stanwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2c448e6c5ff1c8aec14a9b7cceb74cf89b3002715d0f8d182f0604800d1a823e",
-      "fetched_at": "2026-11-25T06:59:09.904208+00:00",
+      "fetched_at": "2026-12-27T14:57:24.744321+00:00",
       "centre_code": "129",
       "school_name": "Stanwell State School",
       "year": 2024,
@@ -679,10 +679,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 16 16', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "10 Teakle Street Stanwell 4702",
         "phone": "(07) 4934 7174",
@@ -808,6 +806,14 @@
             23,
             14,
             19
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            16,
+            16,
+            null
           ]
         }
       ],
@@ -1060,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1307,7 +1313,7 @@
     {
       "source_url": "https://stanwellss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1337b14d5f38b55ad76a83bf136f65fed44636ebaf5fc5f1bf637c97d4342636",
-      "fetched_at": "2026-11-25T06:59:10.801732+00:00",
+      "fetched_at": "2026-12-27T14:57:25.653154+00:00",
       "centre_code": "129",
       "school_name": "Stanwell State School",
       "year": 2025,
@@ -1316,10 +1322,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 4 \u2013 Year 6 16', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "10 Teakle Street Stanwell 4702",
         "phone": "(07) 4934 7174",
@@ -1445,6 +1449,14 @@
             14,
             19,
             18
+          ]
+        },
+        {
+          "phase_range": "Year 4 \u2013 Year 6",
+          "values": [
+            16,
+            null,
+            null
           ]
         }
       ],
@@ -1697,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1932,5 +1944,62 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d fell from 91.7% in 2023 to 20% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (91.7% to 40%), parents (100% to 66.7%) and staff (100% to 88.9%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 25%, from 44 students in 2023 to 33 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 14 students in 2023 to 18 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

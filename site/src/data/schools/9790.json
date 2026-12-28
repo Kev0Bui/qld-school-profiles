@@ -6,9 +6,9 @@
   "centre_type": "State High School",
   "status": "Open",
   "low_year": "Year 7",
-  "high_year": "Year 8",
-  "school_phase": "combined",
-  "website": "https://www.calliopeshs.eq.edu.au",
+  "high_year": "Year 12",
+  "school_phase": "secondary",
+  "website": "https://calliopeshs.eq.edu.au",
   "phone": "(07) 4975 9777",
   "address_line1": "",
   "address_line2": "55 Don Cameron Drive",
@@ -19,15 +19,15 @@
   "latitude": -23.999774,
   "longitude": 151.214958,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "calliope-state-high-school",
   "reports": [
     {
       "source_url": "https://calliopeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "99916bfd9c7643ed2006ba52df0c4501264a82fdbc4f8b7ce7218be34e648d9b",
-      "fetched_at": "2026-11-25T05:35:10.146072+00:00",
+      "fetched_at": "2026-12-27T13:37:42.123209+00:00",
       "centre_code": "9790",
       "school_name": "Calliope State High School",
       "year": 2023,
@@ -36,10 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 11 \u2013 Year 12 15', got 1"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 412 Calliope 4680",
         "phone": "(07) 4975 9777",
@@ -140,6 +138,14 @@
             21,
             23
           ]
+        },
+        {
+          "phase_range": "Year 11 \u2013 Year 12",
+          "values": [
+            null,
+            null,
+            15
+          ]
         }
       ],
       "parent_survey": [
@@ -198,8 +204,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.2,
             85.1,
@@ -391,7 +397,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -630,7 +636,7 @@
     {
       "source_url": "https://calliopeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "84ed91d41a208b22ab0f89cc80238b74bddf8453a72c94c428397cbf50089a56",
-      "fetched_at": "2026-11-25T05:35:12.535388+00:00",
+      "fetched_at": "2026-12-27T13:37:44.397607+00:00",
       "centre_code": "9790",
       "school_name": "Calliope State High School",
       "year": 2024,
@@ -639,10 +645,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "class_sizes: expected 3 numeric cells in 'Year 11 \u2013 Year 12 15 17', got 2"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 412 Calliope 4680",
         "phone": "(07) 4975 9777",
@@ -755,6 +759,14 @@
             21,
             23,
             23
+          ]
+        },
+        {
+          "phase_range": "Year 11 \u2013 Year 12",
+          "values": [
+            null,
+            15,
+            17
           ]
         }
       ],
@@ -1007,7 +1019,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.8,
@@ -1254,7 +1266,7 @@
     {
       "source_url": "https://calliopeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f720d1fc0045f32d812125d792b21f0482f8cb1bffb39daebfbf005ff9c5d124",
-      "fetched_at": "2026-11-25T05:35:13.719833+00:00",
+      "fetched_at": "2026-12-27T13:37:45.557771+00:00",
       "centre_code": "9790",
       "school_name": "Calliope State High School",
       "year": 2025,
@@ -1637,7 +1649,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.1,
@@ -1872,5 +1884,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.9,
+      "latest": 11.6
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 82% in 2023 to 84% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cMy child likes being at this school\u201d fell from 85.7% in 2023 to 71.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI receive useful feedback about my work at this school\u201d rose from 55.6% in 2023 to 68% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

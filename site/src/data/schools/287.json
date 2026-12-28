@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.thewillowsss.eq.edu.au",
+  "website": "https://thewillowsss.eq.edu.au",
   "phone": "(07) 4799 1333",
   "address_line1": "",
   "address_line2": "Bilberry Street",
@@ -19,15 +19,15 @@
   "latitude": -19.305133,
   "longitude": 146.722516,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "the-willows-state-school",
   "reports": [
     {
       "source_url": "https://thewillowsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6c9ec842d1a9d1d98d1223bfcce2653e8c2816f1bb61ea2d440af8a0fc2655b7",
-      "fetched_at": "2026-11-25T07:03:41.541948+00:00",
+      "fetched_at": "2026-12-27T15:02:08.910906+00:00",
       "centre_code": "287",
       "school_name": "The Willows State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.2,
             94.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://thewillowsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f040d0ab7bea71f33478203fb2bb416f76be5c220512d8015b84067c16af1fbb",
-      "fetched_at": "2026-11-25T07:03:43.819326+00:00",
+      "fetched_at": "2026-12-27T15:02:11.058232+00:00",
       "centre_code": "287",
       "school_name": "The Willows State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://thewillowsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8e26c98e1e9130782f237925e155ce3033975d267a2974fd913fe93035f4aed0",
-      "fetched_at": "2026-11-25T07:03:44.723740+00:00",
+      "fetched_at": "2026-12-27T15:02:12.226911+00:00",
       "centre_code": "287",
       "school_name": "The Willows State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.6,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.1,
+      "latest": 13.8
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d rose among students (68.9% to 79.5%) and fell among staff (96.1% to 85.5%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 74% in 2023 to 83.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -5,42 +5,39 @@
   "sector_raw": "Specific Purpose School",
   "centre_type": "Specific Purpose School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.qchschool.eq.edu.au",
+  "website": "https://qchschool.eq.edu.au",
   "phone": "(07) 3004 7888",
   "address_line1": "Level 8 Children's Hospital",
-  "address_line2": "Raymond terrace",
+  "address_line2": "Raymond Terrace",
   "address_line3": "South Brisbane",
   "postcode": "4101",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.484495,
   "longitude": 153.0272,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "queensland-children-s-hospital-school",
   "reports": [
     {
       "source_url": "https://qchschool.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3f17dfd40dd004785b49c69ec9a61d10b65bd8b6047eb130a7c39b4a48ffe674",
-      "fetched_at": "2026-11-25T06:48:56.018299+00:00",
+      "fetched_at": "2026-12-27T14:46:06.379519+00:00",
       "centre_code": "3102",
       "school_name": "Queensland Children's Hospital School",
       "year": 2023,
-      "census_years": [],
-      "parse_status": "partial",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2021,
+        2022,
+        2023
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 3474 South Brisbane 4101",
         "phone": "(07) 3004 7888",
@@ -111,8 +108,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             null,
@@ -304,7 +301,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.9,
@@ -413,27 +410,61 @@
         }
       ],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            53,
+            54,
+            60
+          ],
+          "non_teaching": [
+            30,
+            30,
+            31
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            "<5"
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            45,
+            46,
+            51
+          ],
+          "non_teaching": [
+            19,
+            20,
+            21
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            "<5"
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     },
     {
       "source_url": "https://qchschool.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7005e9f045ae0973d710c9a1eca0547ebdad3f9293cfdc49e8fd4c2eafb4d096",
-      "fetched_at": "2026-11-25T06:48:58.372945+00:00",
+      "fetched_at": "2026-12-27T14:46:08.683244+00:00",
       "centre_code": "3102",
       "school_name": "Queensland Children's Hospital School",
       "year": 2024,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2022,
+        2023,
+        2024
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 3474 South Brisbane 4101",
         "phone": "(07) 3004 7888",
@@ -452,27 +483,61 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            54,
+            60,
+            64
+          ],
+          "non_teaching": [
+            30,
+            31,
+            32
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            null
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            46,
+            51,
+            54
+          ],
+          "non_teaching": [
+            20,
+            21,
+            21
+          ],
+          "indigenous": [
+            "<5",
+            "<5",
+            null
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     },
     {
       "source_url": "https://qchschool.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5f9cfa30c261b135ba86844e719199583e211241f16a32215339b48e7556cf91",
-      "fetched_at": "2026-11-25T06:48:59.560598+00:00",
+      "fetched_at": "2026-12-27T14:46:09.837475+00:00",
       "centre_code": "3102",
       "school_name": "Queensland Children's Hospital School",
       "year": 2025,
-      "census_years": [],
-      "parse_status": "failed",
-      "parse_issues": [
-        "census_years: no year triple near Table 1",
-        "enrolments: census_years not detected; can't align columns",
-        "sda: no data rows parsed",
-        "workforce: census_years not detected; can't align columns",
-        "overall_attendance: data row not found",
-        "attendance_by_year: census_years not detected"
+      "census_years": [
+        2023,
+        2024,
+        2025
       ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "PO Box 3474 South Brisbane 4101",
         "phone": "(07) 3004 7888",
@@ -491,9 +556,54 @@
       "student_survey": [],
       "staff_survey": [],
       "sda": [],
-      "workforce": [],
+      "workforce": [
+        {
+          "measure": "Headcount",
+          "teaching": [
+            60,
+            64,
+            67
+          ],
+          "non_teaching": [
+            31,
+            32,
+            34
+          ],
+          "indigenous": [
+            "<5",
+            null,
+            "<5"
+          ]
+        },
+        {
+          "measure": "FTE",
+          "teaching": [
+            51,
+            54,
+            59
+          ],
+          "non_teaching": [
+            21,
+            21,
+            23
+          ],
+          "indigenous": [
+            "<5",
+            null,
+            "<5"
+          ]
+        }
+      ],
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": null,
+    "to_year": null,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "There aren't enough figures in the school's 2025 annual report to compare across years."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 10",
   "school_phase": "combined",
-  "website": "https://www.maryvalleysc.eq.edu.au",
+  "website": "https://maryvalleysc.eq.edu.au",
   "phone": "(07) 5488 5333",
   "address_line1": "",
   "address_line2": "15 Edward Street",
@@ -19,15 +19,15 @@
   "latitude": -26.461766,
   "longitude": 152.679247,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mary-valley-state-college",
   "reports": [
     {
       "source_url": "https://maryvalleysc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ea9f9589e68f27e6300863e52598b979953aaf0207d4135d0b409b640fb084f3",
-      "fetched_at": "2026-11-25T06:25:28.600731+00:00",
+      "fetched_at": "2026-12-27T14:24:54.829469+00:00",
       "centre_code": "465",
       "school_name": "Mary Valley State College",
       "year": 2023,
@@ -290,8 +290,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.8,
             80.8,
@@ -483,7 +483,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -770,7 +770,7 @@
     {
       "source_url": "https://maryvalleysc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "abf0daa2224bd3f7865745fe5d87cb5f7d7e952f70a5fbd53e831af195a7f617",
-      "fetched_at": "2026-11-25T06:25:30.710828+00:00",
+      "fetched_at": "2026-12-27T14:24:56.924542+00:00",
       "centre_code": "465",
       "school_name": "Mary Valley State College",
       "year": 2024,
@@ -1226,7 +1226,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1513,7 +1513,7 @@
     {
       "source_url": "https://maryvalleysc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2fa6586b05f9a32a05519786759a3a96f0ffec3a4700e8d4a63aa5b3c2e8b380",
-      "fetched_at": "2026-11-25T06:25:31.580102+00:00",
+      "fetched_at": "2026-12-27T14:24:57.784978+00:00",
       "centre_code": "465",
       "school_name": "Mary Valley State College",
       "year": 2025,
@@ -1969,7 +1969,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2244,5 +2244,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.5,
+      "latest": 10.6
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 83% in 2023 to 87% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d rose from 75% in 2023 to 97.2% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cTeachers at my school treat students fairly\u201d fell among students (82.4% to 60.4%) and rose among parents (89.7% to 94.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 28 students in 2023 to 16 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

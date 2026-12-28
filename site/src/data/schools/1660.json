@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.innisfaileastss.eq.edu.au",
+  "website": "https://innisfaileastss.eq.edu.au",
   "phone": "(07) 4078 0111",
   "address_line1": "",
   "address_line2": "92 Mourilyan Road",
@@ -19,15 +19,15 @@
   "latitude": -17.534788,
   "longitude": 146.032726,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "innisfail-east-state-school",
   "reports": [
     {
       "source_url": "https://innisfaileastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ce3413be9f1ab9c01faff5c7ad433950129e1df896979971446dccc453374503",
-      "fetched_at": "2026-11-25T06:08:35.880947+00:00",
+      "fetched_at": "2026-12-27T14:09:11.312650+00:00",
       "centre_code": "1660",
       "school_name": "Innisfail East State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.0,
             94.4,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://innisfaileastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "d088b2c82243e210332c3c78c453299a3fcfffb0783208707a6d163086eeffd6",
-      "fetched_at": "2026-11-25T06:08:38.099408+00:00",
+      "fetched_at": "2026-12-27T14:09:13.387184+00:00",
       "centre_code": "1660",
       "school_name": "Innisfail East State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://innisfaileastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5ca3e610cb49e884f9e8962b2659338006be3c0159c149e535d1b0a7332c7fe1",
-      "fetched_at": "2026-11-25T06:08:39.000192+00:00",
+      "fetched_at": "2026-12-27T14:09:14.225382+00:00",
       "centre_code": "1660",
       "school_name": "Innisfail East State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 15.8,
+      "latest": 12.6
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d fell from 82.4% in 2023 to 61.9% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI enjoy working at this school\u201d rose from 81.3% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 21%, from 190 students in 2023 to 151 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 26 students in 2023 to 21 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

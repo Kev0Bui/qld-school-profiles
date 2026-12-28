@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.aldridgeshs.eq.edu.au",
+  "website": "https://aldridgeshs.eq.edu.au",
   "phone": "(07) 4120 8444",
   "address_line1": "",
-  "address_line2": "Boys Avenue",
+  "address_line2": "47 Boys Avenue",
   "address_line3": "Maryborough",
   "postcode": "4650",
   "region": "North Coast",
@@ -19,15 +19,15 @@
   "latitude": -25.516557,
   "longitude": 152.688545,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "aldridge-state-high-school",
   "reports": [
     {
       "source_url": "https://aldridgeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "d2c83990f6a39288ff9e574c6109151df35b7814d427d7581ac81c0764cb0ed6",
-      "fetched_at": "2026-11-25T05:15:31.021367+00:00",
+      "fetched_at": "2026-12-27T13:19:04.534747+00:00",
       "centre_code": "2017",
       "school_name": "Aldridge State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.6,
             86.4,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.5,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://aldridgeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "dabfa9e858a47754f62f2200a5c21461556f5e6b7ba1356fa73ab6d5072a28d0",
-      "fetched_at": "2026-11-25T05:15:33.344237+00:00",
+      "fetched_at": "2026-12-27T13:19:06.721398+00:00",
       "centre_code": "2017",
       "school_name": "Aldridge State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://aldridgeshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4a274533c3b60e3105123f19e055131e55400a55a6fc69647710a6bb3f12251d",
-      "fetched_at": "2026-11-25T05:15:34.533740+00:00",
+      "fetched_at": "2026-12-27T13:19:07.865423+00:00",
       "centre_code": "2017",
       "school_name": "Aldridge State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.3,
@@ -1905,5 +1905,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.9,
+      "latest": 10.9
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI feel safe at my school\u201d rose from 47.5% in 2023 to 68.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d fell from 50% in 2023 to 34.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

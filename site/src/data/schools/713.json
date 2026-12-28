@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.ilfracombess.eq.edu.au",
+  "website": "https://ilfracombess.eq.edu.au",
   "phone": "(07) 4658 2159",
   "address_line1": "",
   "address_line2": "20 McMaster Drive",
@@ -19,15 +19,15 @@
   "latitude": -23.489007,
   "longitude": 144.504625,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ilfracombe-state-school",
   "reports": [
     {
       "source_url": "https://ilfracombess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "75180fb0aa6f86baf4a7e972a0018e98fc8174a0432635836ce72ed8a1daf503",
-      "fetched_at": "2026-11-25T06:07:44.181550+00:00",
+      "fetched_at": "2026-12-27T14:08:22.992821+00:00",
       "centre_code": "713",
       "school_name": "Ilfracombe State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             null,
             null,
@@ -444,7 +444,7 @@
     {
       "source_url": "https://ilfracombess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "07b31213a63d87aee6f0ce71bbbf4d1c10bb52e2e22014a37213f7656b10eada",
-      "fetched_at": "2026-11-25T06:07:46.326609+00:00",
+      "fetched_at": "2026-12-27T14:08:25.096159+00:00",
       "centre_code": "713",
       "school_name": "Ilfracombe State School",
       "year": 2024,
@@ -861,7 +861,7 @@
     {
       "source_url": "https://ilfracombess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4043c93e9245abf61413aa863fa519b4b5234e9c8e2f44c742806b0c48006cf6",
-      "fetched_at": "2026-11-25T06:07:47.190781+00:00",
+      "fetched_at": "2026-12-27T14:08:25.997251+00:00",
       "centre_code": "713",
       "school_name": "Ilfracombe State School",
       "year": 2025,
@@ -1140,7 +1140,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1375,5 +1375,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 11 students in 2023 to 9 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

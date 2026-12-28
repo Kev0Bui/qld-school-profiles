@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.spinifexsc.eq.edu.au",
+  "website": "https://spinifexsc.eq.edu.au",
   "phone": "(07) 4740 1111",
   "address_line1": "",
   "address_line2": "Fifth Avenue",
@@ -19,15 +19,15 @@
   "latitude": -20.734863,
   "longitude": 139.487123,
   "remoteness": "Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "spinifex-state-college-mount-isa-education-and-training-precinct",
   "reports": [
     {
       "source_url": "https://spinifexsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2d9afb336bfa231dbd608f8ca2640671bc2d3e1bf1c14e98c20ebc45ebbb1bb1",
-      "fetched_at": "2026-11-25T06:57:13.611363+00:00",
+      "fetched_at": "2026-12-27T14:55:08.896051+00:00",
       "centre_code": "5147",
       "school_name": "Spinifex State College - Mount Isa Education and Training Precinct",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.7,
             89.6,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.6,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://spinifexsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "52af4cd0ebd6c5e3696c52715003f50f2de54739880c96a14ac35beedc73d649",
-      "fetched_at": "2026-11-25T06:57:15.978257+00:00",
+      "fetched_at": "2026-12-27T14:55:11.967352+00:00",
       "centre_code": "5147",
       "school_name": "Spinifex State College - Mount Isa Education and Training Precinct",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.3,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://spinifexsc.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8e619f40d417b41ec6173c6459b80beaa7c29f02a390d55735ce013d07f38479",
-      "fetched_at": "2026-11-25T06:57:17.208209+00:00",
+      "fetched_at": "2026-12-27T14:55:13.552604+00:00",
       "centre_code": "5147",
       "school_name": "Spinifex State College - Mount Isa Education and Training Precinct",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.5,
@@ -1905,5 +1905,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 11.2,
+      "latest": 11.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 79% in 2023 to 77% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 9 attendance fell from 76% in 2024 to 70% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d fell from 69.2% in 2023 to 52.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 65.4% in 2023 to 51.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 rose from 21 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

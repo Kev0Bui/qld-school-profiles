@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.cranbrookss.eq.edu.au",
+  "website": "https://cranbrookss.eq.edu.au",
   "phone": "(07) 4726 1222",
   "address_line1": "",
-  "address_line2": "Alice Street",
+  "address_line2": "20-38 Alice Street",
   "address_line3": "Cranbrook",
   "postcode": "4814",
   "region": "North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -19.3092,
   "longitude": 146.753855,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cranbrook-state-school",
   "reports": [
     {
       "source_url": "https://cranbrookss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c246d26544bb58c48d29197aa36179c8e894d9e58ff4e0147a1782f8ab594706",
-      "fetched_at": "2026-11-25T05:44:58.429121+00:00",
+      "fetched_at": "2026-12-27T13:46:53.903763+00:00",
       "centre_code": "1907",
       "school_name": "Cranbrook State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             90.8,
             82.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://cranbrookss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "245a73389baf07e4fc89cd5e5158a290f7650cb7f5f67896811ea70a29c721c9",
-      "fetched_at": "2026-11-25T05:45:00.497962+00:00",
+      "fetched_at": "2026-12-27T13:46:55.929479+00:00",
       "centre_code": "1907",
       "school_name": "Cranbrook State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://cranbrookss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "08596633d797596ed14a37280af7a70093238c9f57b8b1183795749513924906",
-      "fetched_at": "2026-11-25T05:45:01.375718+00:00",
+      "fetched_at": "2026-12-27T13:46:56.784046+00:00",
       "centre_code": "1907",
       "school_name": "Cranbrook State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.2,
+      "latest": 12.4
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 86.4% in 2023 to 72.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school is well maintained\u201d fell from 100% in 2023 to 88.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 17%, from 498 students in 2023 to 582 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 24 students in 2023 to 26 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

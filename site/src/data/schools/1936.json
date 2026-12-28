@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.viennawoodsss.eq.edu.au",
+  "website": "https://viennawoodsss.eq.edu.au",
   "phone": "(07) 3820 0777",
   "address_line1": "",
   "address_line2": "12 Heffernan Road",
   "address_line3": "Alexandra Hills",
   "postcode": "4161",
-  "region": "South East",
+  "region": "Metropolitan South",
   "local_government_area": "Redland (C)",
   "latitude": -27.5279,
   "longitude": 153.230065,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "vienna-woods-state-school",
   "reports": [
     {
       "source_url": "https://viennawoodsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "cbea6da1d74ee91ef19f9697585be1ae7a5602ef964171c2956c9d16b3f24942",
-      "fetched_at": "2026-11-25T07:09:35.064397+00:00",
+      "fetched_at": "2026-12-27T15:08:05.731007+00:00",
       "centre_code": "1936",
       "school_name": "Vienna Woods State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             87.5,
             86.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://viennawoodsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1b3cb76deeed8259394f9c60ad6f6c89b6469ba33e635000986f2812ad72338d",
-      "fetched_at": "2026-11-25T07:09:37.111997+00:00",
+      "fetched_at": "2026-12-27T15:08:07.698140+00:00",
       "centre_code": "1936",
       "school_name": "Vienna Woods State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://viennawoodsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "5d503b9c31d6276d32472d4e41eff18b69c169044393570b8daa5749b6dc1726",
-      "fetched_at": "2026-11-25T07:09:37.810727+00:00",
+      "fetched_at": "2026-12-27T15:08:08.613273+00:00",
       "centre_code": "1936",
       "school_name": "Vienna Woods State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.0,
+      "latest": 11.2
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 92% in 2024 to 85% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 89.3% in 2023 to 73% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d rose from 75.7% in 2023 to 89.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.benowass.eq.edu.au",
+  "website": "https://benowass.eq.edu.au",
   "phone": "(07) 5510 4333",
   "address_line1": "",
   "address_line2": "314-358 Benowa Road",
@@ -19,15 +19,15 @@
   "latitude": -28.007731,
   "longitude": 153.391147,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "benowa-state-school",
   "reports": [
     {
       "source_url": "https://benowass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "ae9d85baee0b5cfe2359fca2bd013a63ae12f1a7951a7ef9eb9a86efa2e63474",
-      "fetched_at": "2026-11-25T05:24:18.112796+00:00",
+      "fetched_at": "2026-12-27T13:27:40.963877+00:00",
       "centre_code": "481",
       "school_name": "Benowa State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.2,
             94.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://benowass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "14aec78b883a956e1b040f4c381e144da78de01b7e0015accf8d26061c4fb0c5",
-      "fetched_at": "2026-11-25T05:24:20.261910+00:00",
+      "fetched_at": "2026-12-27T13:27:43.065266+00:00",
       "centre_code": "481",
       "school_name": "Benowa State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.9,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://benowass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "009846a5ba535ff990ac27686e442a3c0504899bac938e13f50475909667b3dd",
-      "fetched_at": "2026-11-25T05:24:21.112364+00:00",
+      "fetched_at": "2026-12-27T13:27:43.924098+00:00",
       "centre_code": "481",
       "school_name": "Benowa State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.4,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.8,
+      "latest": 14.9
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 96.1% in 2023 to 78.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d fell from 96.1% in 2023 to 84.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

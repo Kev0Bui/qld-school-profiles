@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mitcheltonss.eq.edu.au",
+  "website": "https://mitcheltonss.eq.edu.au",
   "phone": "(07) 3550 2333",
   "address_line1": "",
   "address_line2": "47 Glen Retreat Road",
   "address_line3": "Mitchelton",
   "postcode": "4053",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.413166,
   "longitude": 152.969747,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mitchelton-state-school",
   "reports": [
     {
       "source_url": "https://mitcheltonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5b7e46c0b4fc221a344de4e3f3701147285db0bb12a547d04b32c19afa2b31f5",
-      "fetched_at": "2026-11-25T06:29:51.411720+00:00",
+      "fetched_at": "2026-12-27T14:28:50.414175+00:00",
       "centre_code": "1538",
       "school_name": "Mitchelton State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.2,
             89.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://mitcheltonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "fc58a85386b079615ca7ae613093ea986837e7f99a5887ae68b0dd6c1f9e8221",
-      "fetched_at": "2026-11-25T06:29:53.625436+00:00",
+      "fetched_at": "2026-12-27T14:28:52.519478+00:00",
       "centre_code": "1538",
       "school_name": "Mitchelton State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://mitcheltonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "314aa5f3f39ff2b37ce91254d311ff36e6774b964267f387c86f4273d59dd622",
-      "fetched_at": "2026-11-25T06:29:54.497429+00:00",
+      "fetched_at": "2026-12-27T14:28:53.387131+00:00",
       "centre_code": "1538",
       "school_name": "Mitchelton State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.3,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.6,
+      "latest": 14.1
+    },
+    "items": [
+      {
+        "text": "Prep Year attendance fell from 94% in 2024 to 91% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cThis school takes parents\u2019 opinions seriously\u201d fell from 92.7% in 2023 to 80.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 75% in 2023 to 86.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

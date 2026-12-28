@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.kingaroyshs.eq.edu.au",
+  "website": "https://kingaroyshs.eq.edu.au",
   "phone": "(07) 4160 0666",
   "address_line1": "",
-  "address_line2": "Toomey Street",
+  "address_line2": "15 Toomey Street",
   "address_line3": "Kingaroy",
   "postcode": "4610",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -26.542982,
   "longitude": 151.832312,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kingaroy-state-high-school",
   "reports": [
     {
       "source_url": "https://kingaroyshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2dfb431e71149cd4793c471a2c6df09ac6f04358354d61ffef72854174485bd9",
-      "fetched_at": "2026-11-25T06:16:15.504358+00:00",
+      "fetched_at": "2026-12-27T14:16:09.160549+00:00",
       "centre_code": "2044",
       "school_name": "Kingaroy State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.7,
             79.7,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://kingaroyshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2f50c7d41309ba465bcab855f02ce35ebd793516c30b088b902bb1232314eb2a",
-      "fetched_at": "2026-11-25T06:16:17.929132+00:00",
+      "fetched_at": "2026-12-27T14:16:11.632119+00:00",
       "centre_code": "2044",
       "school_name": "Kingaroy State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.4,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://kingaroyshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "e09607853a09813ae76b9e05457d82cebbdf10b325b4acfebb5787f3aac64f86",
-      "fetched_at": "2026-11-25T06:16:19.166203+00:00",
+      "fetched_at": "2026-12-27T14:16:12.789915+00:00",
       "centre_code": "2044",
       "school_name": "Kingaroy State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.7,
@@ -1905,5 +1905,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.1,
+      "latest": 10.7
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cTeachers at this school treat students fairly\u201d rose from 76.5% in 2023 to 87.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 69.1% in 2023 to 78.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 14%, from 1,160 students in 2023 to 1,002 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 21 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

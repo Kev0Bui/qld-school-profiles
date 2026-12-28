@@ -8,26 +8,26 @@
   "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.brisbanesde.eq.edu.au",
+  "website": "https://brisbanesde.eq.edu.au",
   "phone": "(07) 3727 2444",
-  "address_line1": "Coorparoo State College",
+  "address_line1": "",
   "address_line2": "Cnr Stanley Street & Cavendish Road",
   "address_line3": "Coorparoo",
   "postcode": "4151",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.486555,
   "longitude": 153.053816,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "brisbane-school-of-distance-education",
   "reports": [
     {
       "source_url": "https://brisbanesde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "f8fd93c6a4b8c53140bc9287e938ae0e0784620258057e5e27ecea1361e45ff1",
-      "fetched_at": "2026-11-25T05:29:50.230079+00:00",
+      "fetched_at": "2026-12-27T13:32:41.011792+00:00",
       "centre_code": "3605",
       "school_name": "Brisbane School of Distance Education",
       "year": 2023,
@@ -36,11 +36,8 @@
         2022,
         2023
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "GPO Box 1308 Brisbane 4001",
         "phone": "(07) 3727 2444",
@@ -294,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.1,
             89.4,
@@ -487,7 +484,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.2,
@@ -681,7 +678,7 @@
     {
       "source_url": "https://brisbanesde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "4ad1766246104d3126cc38a1bc5c43d3b5e9b69c6c80521b48e1aa3c6b2895f9",
-      "fetched_at": "2026-11-25T05:29:52.642405+00:00",
+      "fetched_at": "2026-12-27T13:32:43.253436+00:00",
       "centre_code": "3605",
       "school_name": "Brisbane School of Distance Education",
       "year": 2024,
@@ -690,11 +687,8 @@
         2023,
         2024
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "GPO Box 1308 Brisbane 4001",
         "phone": "(07) 3727 2444",
@@ -1141,7 +1135,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.7,
@@ -1335,7 +1329,7 @@
     {
       "source_url": "https://brisbanesde.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1dfcb76de5aff66d12e37759276bc77bdd2a8856940213ce92250a31c4dfd454",
-      "fetched_at": "2026-11-25T05:29:53.872922+00:00",
+      "fetched_at": "2026-12-27T13:32:44.353676+00:00",
       "centre_code": "3605",
       "school_name": "Brisbane School of Distance Education",
       "year": 2025,
@@ -1344,11 +1338,8 @@
         2024,
         2025
       ],
-      "parse_status": "partial",
-      "parse_issues": [
-        "overall_attendance: data row not found",
-        "attendance_by_year: Table 9 year-header row not found"
-      ],
+      "parse_status": "ok",
+      "parse_issues": [],
       "contact": {
         "postal_address": "GPO Box 1308 Brisbane 4001",
         "phone": "(07) 3727 2444",
@@ -1795,7 +1786,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.8,
@@ -1977,5 +1968,37 @@
       "overall_attendance": [],
       "attendance_by_year_level": []
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 14.7
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d fell from 89.3% in 2023 to 78.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers motivate me to learn\u201d fell from 90% in 2023 to 84.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

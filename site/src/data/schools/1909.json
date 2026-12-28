@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.coombabahss.eq.edu.au",
+  "website": "https://coombabahss.eq.edu.au",
   "phone": "(07) 5501 3888",
   "address_line1": "",
   "address_line2": "164-172 Oxley Drive",
@@ -19,15 +19,15 @@
   "latitude": -27.894224,
   "longitude": 153.388518,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "coombabah-state-school",
   "reports": [
     {
       "source_url": "https://coombabahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "8eacc00aa3da6c441506191940b129da9be15aff13988cf2dd07e96623aeae5d",
-      "fetched_at": "2026-11-25T05:42:59.955435+00:00",
+      "fetched_at": "2026-12-27T13:45:00.547608+00:00",
       "centre_code": "1909",
       "school_name": "Coombabah State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.3,
             90.6,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             82.6,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://coombabahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2f7f2e6ca01e3f5a0a731acf9a435dbc8d3055062fc4e2544297737361c4d1a9",
-      "fetched_at": "2026-11-25T05:43:02.185065+00:00",
+      "fetched_at": "2026-12-27T13:45:02.642203+00:00",
       "centre_code": "1909",
       "school_name": "Coombabah State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.1,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://coombabahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4e5213e6225939ffeceb7bc390eacad9a5b5f50b5c4d45c707ba85d72d7d9af7",
-      "fetched_at": "2026-11-25T05:43:03.068864+00:00",
+      "fetched_at": "2026-12-27T13:45:03.482935+00:00",
       "centre_code": "1909",
       "school_name": "Coombabah State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.5,
+      "latest": 14.5
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 67.2% in 2023 to 88.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 70.7% in 2023 to 85.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

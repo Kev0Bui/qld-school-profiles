@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 12",
   "school_phase": "p-12",
-  "website": "https://www.barcaldiness.eq.edu.au",
+  "website": "https://barcaldiness.eq.edu.au",
   "phone": "(07) 4651 5333",
   "address_line1": "",
   "address_line2": "Gidyea Street",
@@ -19,15 +19,15 @@
   "latitude": -23.558838,
   "longitude": 145.294011,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "barcaldine-prep-12-state-school",
   "reports": [
     {
       "source_url": "https://barcaldiness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6bc726a02db7332c3609efeed551c2aefb309bf246e7b1238c33ee3f0a95a11f",
-      "fetched_at": "2026-11-25T05:20:15.625096+00:00",
+      "fetched_at": "2026-12-27T13:23:45.654745+00:00",
       "centre_code": "531",
       "school_name": "Barcaldine Prep-12 State School",
       "year": 2023,
@@ -324,8 +324,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             70.3,
             87.9,
@@ -517,7 +517,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.1,
@@ -820,7 +820,7 @@
     {
       "source_url": "https://barcaldiness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "a0a45528d3c06cd68c615f9a07701de6983367c8f19315c95c4dcfde5083d776",
-      "fetched_at": "2026-11-25T05:20:17.900251+00:00",
+      "fetched_at": "2026-12-27T13:23:47.954734+00:00",
       "centre_code": "531",
       "school_name": "Barcaldine Prep-12 State School",
       "year": 2024,
@@ -1310,7 +1310,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.5,
@@ -1613,7 +1613,7 @@
     {
       "source_url": "https://barcaldiness.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4f242694ea436e929b8db8be2c4f56a79d07d4bc725994f0f3c502c71e84d07b",
-      "fetched_at": "2026-11-25T05:20:19.072338+00:00",
+      "fetched_at": "2026-12-27T13:23:49.144461+00:00",
       "centre_code": "531",
       "school_name": "Barcaldine Prep-12 State School",
       "year": 2025,
@@ -2103,7 +2103,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -2394,5 +2394,61 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.5,
+      "latest": 10.0
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 81% in 2023 to 87% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (62.5% to 91.3%) and students (61.4% to 75.8%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 60.3% in 2023 to 88.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 29 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

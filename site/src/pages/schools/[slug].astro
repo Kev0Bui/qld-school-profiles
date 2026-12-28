@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TrendChart from "../../components/TrendChart.astro";
+import WhatChanged from "../../components/WhatChanged.astro";
 import SourcesBox from "../../components/SourcesBox.astro";
 import MySchoolBox from "../../components/MySchoolBox.astro";
 import {
@@ -21,7 +22,9 @@ export function getStaticPaths() {
 
 const { school } = Astro.props as { school: SchoolRecord };
 const latest = latestReport(school);
-const reports = [...(school.reports ?? [])].sort((a, b) => a.year - b.year);
+const insights = school.insights;
+// Catholic and independent schools have enrolments but no annual reports here.
+const enrolments = school.enrolments;
 
 // Build parent survey trend series: use the items present in the latest report.
 const parentSurveyItems = latest?.parent_survey ?? [];
@@ -47,6 +50,18 @@ if (latest) {
         "Share of enrolled school days attended by full-time students.",
     });
   }
+  const ratio = insights?.students_per_teacher;
+  if (ratio) {
+    const change =
+      ratio.latest === ratio.first
+        ? `The same as in ${years[0]}.`
+        : `${ratio.latest > ratio.first ? "Up" : "Down"} from ${ratio.first.toFixed(1)} in ${years[0]}.`;
+    atGlance.push({
+      label: `Students per teacher (${years.at(-1)})`,
+      value: ratio.latest.toFixed(1),
+      explainer: `${change} Students divided by full-time equivalent teaching staff. Teaching staff includes school leaders, so this isn't the same as class size.`,
+    });
+  }
   if (latest.school_context.year_levels_offered) {
     atGlance.push({
       label: "Year levels offered",
@@ -67,6 +82,49 @@ if (latest) {
   }
 }
 
+if (school.sector !== "state") {
+  const latestTotal = enrolments?.total.at(-1);
+  if (enrolments && latestTotal !== undefined) {
+    atGlance.push({
+      label: `Full-time students (${enrolments.years.at(-1)}, February)`,
+      value:
+        typeof latestTotal === "number"
+          ? Intl.NumberFormat("en-AU").format(latestTotal)
+          : latestTotal,
+      explainer: enrolments.other_campuses.length > 0 ? "Across all of the school's campuses." : undefined,
+    });
+  }
+  atGlance.push({
+    label: "Year levels",
+    value: [...new Set([school.low_year, school.high_year])].join(" – "),
+  });
+}
+const glanceYear = latest?.year ?? enrolments?.years.at(-1);
+
+const enrolmentExplainer = enrolments && [
+  "Full-time students in February each year. Part-time students aren't counted. It shows whether the school is growing or shrinking, not why.",
+  enrolments.other_campuses.length > 0 &&
+    `Includes students at the school's other campuses: ${new Intl.ListFormat("en-AU").format(enrolments.other_campuses)}.`,
+  enrolments.distance_education && "Includes distance education students.",
+  [enrolments.total, ...enrolments.year_levels.map((r) => r.values)]
+    .flat()
+    .some((v) => typeof v === "string") && "Counts under 5 are shown as <5.",
+].filter(Boolean).join(" ");
+const yearLevelSeries = enrolments
+  ? [
+      { label: "All full-time students", values: enrolments.total },
+      ...enrolments.year_levels.map((r) => ({
+        label: r.year_level.replace(" ungraded", ", no set year level"),
+        values: r.values,
+      })),
+    ]
+  : [];
+
+const totalEnrolments = latest?.enrolments.find((r) => r.year_level === "Total");
+const enrolmentSeries = totalEnrolments
+  ? [{ label: "Total students", values: totalEnrolments.february }]
+  : [];
+
 const classSizeSeries = (latest?.class_sizes ?? []).map((row) => ({
   label: row.phase_range,
   values: row.values,
@@ -85,16 +143,18 @@ const attendanceSeries = latest
     ]
   : [];
 
-const parentSurveySeries = parentSurveyItems.slice(0, 6).map((item) => ({
+const parentSurveySeries = parentSurveyItems.map((item) => ({
   label: item.statement,
   values: item.values,
 }));
-const staffSurveySeries = (latest?.staff_survey ?? [])
-  .slice(0, 6)
-  .map((item) => ({ label: item.statement, values: item.values }));
-const studentSurveySeries = (latest?.student_survey ?? [])
-  .slice(0, 6)
-  .map((item) => ({ label: item.statement, values: item.values }));
+const staffSurveySeries = (latest?.staff_survey ?? []).map((item) => ({
+  label: item.statement,
+  values: item.values,
+}));
+const studentSurveySeries = (latest?.student_survey ?? []).map((item) => ({
+  label: item.statement,
+  values: item.values,
+}));
 ---
 
 <BaseLayout title={`${school.name} — QLD School Profiles`}
@@ -111,6 +171,7 @@ const studentSurveySeries = (latest?.student_survey ?? [])
       <span class="tag">{phaseLabel(school.school_phase)}</span>
       {school.remoteness && <span class="tag">{school.remoteness}</span>}
       {school.region && <span class="tag">{school.region}</span>}
+      {insights?.small_school && <span class="tag">Small school (under 200 students)</span>}
     </p>
     <p>
       <strong>Address:</strong> {formatAddress(school)}<br />
@@ -119,22 +180,11 @@ const studentSurveySeries = (latest?.student_survey ?? [])
     </p>
   </header>
 
-  {!latest && school.sector !== "state" && (
-    <section class="card">
-      <h2>Why this page shows directory details only</h2>
-      <p>
-        This site publishes trend charts for Queensland state schools, drawn
-        from each school's own annual report PDF. Catholic and independent
-        schools publish their annual reports in a wide variety of formats and
-        are not covered in this version of the site.
-      </p>
-      <p>For this school's own reports, visit its <a href={school.website ?? "#"}>website</a>.</p>
-    </section>
-  )}
+  {insights && <WhatChanged insights={insights} />}
 
-  {latest && (
+  {atGlance.length > 0 && (
     <section class="card" aria-labelledby="atglance-heading">
-      <h2 id="atglance-heading">At a glance ({latest.year})</h2>
+      <h2 id="atglance-heading">At a glance{glanceYear && ` (${glanceYear})`}</h2>
       <dl style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:0;">
         {atGlance.map((item) => (
           <div>
@@ -147,9 +197,59 @@ const studentSurveySeries = (latest?.student_survey ?? [])
     </section>
   )}
 
+  {enrolments && enrolmentExplainer && (
+    <TrendChart
+      id={`${school.slug}-enrolments`}
+      anchor="enrolments"
+      caption="Student enrolments"
+      explainer={enrolmentExplainer}
+      years={enrolments.years}
+      series={yearLevelSeries}
+      maxLines={1}
+      moreRowsNote="The chart shows the whole school. The table also shows each year level."
+      format="integer"
+      unit="students"
+    />
+  )}
+
+  {school.sector !== "state" && (
+    <section class="card" aria-labelledby="coverage-heading">
+      <h2 id="coverage-heading">Why there are fewer figures here</h2>
+      <p>
+        {enrolments
+          ? "Enrolments are the only figures we can show for Catholic and independent schools."
+          : "There are no enrolment figures for this school yet."}{" "}
+        For state schools, we also show attendance, class sizes and survey
+        results, because their annual reports all use the same template.
+      </p>
+      <p>
+        Catholic and independent schools must publish their own annual report by
+        30 June each year. It covers attendance, staffing, how satisfied
+        parents, students and teachers are, and any Year 12 outcomes.
+        {school.website && (
+          <> Look for it on <a href={school.website} rel="noopener">the school's website</a>.</>
+        )}
+      </p>
+    </section>
+  )}
+
+  {latest && enrolmentSeries.length > 0 && (
+    <TrendChart
+      id={`${school.slug}-enrolments`}
+      anchor="enrolments"
+      caption="Student enrolments"
+      explainer="Headcount of all full- and part-time students in February each year. It shows whether the school is growing or shrinking, not why."
+      years={years}
+      series={enrolmentSeries}
+      format="integer"
+      unit="students"
+    />
+  )}
+
   {latest && classSizeSeries.length > 0 && (
     <TrendChart
       id={`${school.slug}-classsize`}
+      anchor="class-size"
       caption="Average class size by phase of schooling"
       explainer="The target is 28 students per class in Years 4–10 and 25 in Prep–Year 3 and Years 11–12. Small schools can have different patterns because of composite classes."
       years={years}
@@ -171,6 +271,7 @@ const studentSurveySeries = (latest?.student_survey ?? [])
   {latest && attendanceSeries.length > 0 && (
     <TrendChart
       id={`${school.slug}-attendance`}
+      anchor="attendance"
       caption="Student attendance (%)"
       explainer="Attendance is the share of enrolled school days attended by full-time students. Small schools can swing a lot year to year because a single student's absences move the rate by several percentage points."
       years={years}
@@ -182,6 +283,8 @@ const studentSurveySeries = (latest?.student_survey ?? [])
   {latest && parentSurveySeries.length > 0 && (
     <TrendChart
       id={`${school.slug}-parent`}
+      anchor="parent-survey"
+      maxLines={6}
       caption="Parent/caregiver survey — share who agree"
       explainer="From the School Opinion Survey. Response rates vary year to year, and small samples can move numbers by several points. The 2020 survey was not run."
       years={years}
@@ -193,6 +296,8 @@ const studentSurveySeries = (latest?.student_survey ?? [])
   {latest && staffSurveySeries.length > 0 && (
     <TrendChart
       id={`${school.slug}-staff`}
+      anchor="staff-survey"
+      maxLines={6}
       caption="Staff survey — share who agree"
       explainer="From the School Opinion Survey. Figures swing more at small schools because a handful of responses can move the rate."
       years={years}
@@ -204,6 +309,8 @@ const studentSurveySeries = (latest?.student_survey ?? [])
   {latest && studentSurveySeries.length > 0 && (
     <TrendChart
       id={`${school.slug}-student`}
+      anchor="student-survey"
+      maxLines={6}
       caption="Student survey — share who agree"
       explainer="Student Opinion Survey. Not run at special schools and may be suppressed (DW) where the sample is too small."
       years={years}

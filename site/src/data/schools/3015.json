@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.ipswwestspecs.eq.edu.au",
+  "website": "https://ipswwestspecs.eq.edu.au",
   "phone": "(07) 3813 5111",
   "address_line1": "",
   "address_line2": "Cnr Omar & Tiger Streets",
   "address_line3": "West Ipswich",
   "postcode": "4305",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.61952,
   "longitude": 152.751844,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "ipswich-west-special-school",
   "reports": [
     {
       "source_url": "https://ipswwestspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "042996507cb446e751aae80142a3f0b7909338335ba833b257171a2d42314b9e",
-      "fetched_at": "2026-11-25T06:10:20.411023+00:00",
+      "fetched_at": "2026-12-27T14:10:52.584988+00:00",
       "centre_code": "3015",
       "school_name": "Ipswich West Special School",
       "year": 2023,
@@ -291,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.0,
             96.3,
@@ -375,7 +375,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.2,
@@ -678,7 +678,7 @@
     {
       "source_url": "https://ipswwestspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "15869116905a98bd054a786263cd8645f29f23eabb95a2e4a089fd4c50186749",
-      "fetched_at": "2026-11-25T06:10:22.718991+00:00",
+      "fetched_at": "2026-12-27T14:10:54.998268+00:00",
       "centre_code": "3015",
       "school_name": "Ipswich West Special School",
       "year": 2024,
@@ -1026,7 +1026,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1329,7 +1329,7 @@
     {
       "source_url": "https://ipswwestspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "2d9ff1c680e7ce061119c8995b215e45b39f073deb64b1e7f272e29dced48290",
-      "fetched_at": "2026-11-25T06:10:23.904384+00:00",
+      "fetched_at": "2026-12-27T14:10:56.214791+00:00",
       "centre_code": "3015",
       "school_name": "Ipswich West Special School",
       "year": 2025,
@@ -1677,7 +1677,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -1968,5 +1968,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 4.4,
+      "latest": 4.1
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 78% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 65.9% in 2023 to 90.9% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d rose from 66.7% in 2023 to 85.7% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.butcherscreekss.eq.edu.au",
+  "website": "https://butcherscreekss.eq.edu.au",
   "phone": "(07) 4096 8135",
   "address_line1": "",
-  "address_line2": "Cnr Topaz & Gadaloff Roads",
+  "address_line2": "757 Topaz Road",
   "address_line3": "Butchers Creek",
   "postcode": "4885",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -17.361216,
   "longitude": 145.692288,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "butchers-creek-state-school",
   "reports": [
     {
       "source_url": "https://butcherscreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "9e0e7bf10251b8f1c42c0e40db921e938a3998caef6a079fd91bbddabbc3382b",
-      "fetched_at": "2026-11-25T05:33:42.498056+00:00",
+      "fetched_at": "2026-12-27T13:36:18.520293+00:00",
       "centre_code": "1427",
       "school_name": "Butchers Creek State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             75.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://butcherscreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "7068fe3c1c06f2cf85aeabc38a933aa8c24e8a4c6c599211a37606f17fa15213",
-      "fetched_at": "2026-11-25T05:33:44.729201+00:00",
+      "fetched_at": "2026-12-27T13:36:20.671965+00:00",
       "centre_code": "1427",
       "school_name": "Butchers Creek State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             66.7,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://butcherscreekss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "7a28f9cbab4e937c20ce897b34b40af0841d1a384825c67827894199f6a9835b",
-      "fetched_at": "2026-11-25T05:33:45.614106+00:00",
+      "fetched_at": "2026-12-27T13:36:21.658830+00:00",
       "centre_code": "1427",
       "school_name": "Butchers Creek State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1811,5 +1811,58 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 91% in 2023 to 87% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (100% to 66.7%) and parents (100% to 91.7%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cTeachers at this school provide my child with useful feedback about their schoolwork\u201d rose from 66.7% in 2023 to 100% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 47%, from 17 students in 2023 to 25 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

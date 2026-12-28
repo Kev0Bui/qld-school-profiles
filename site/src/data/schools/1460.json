@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.gargettss.eq.edu.au",
+  "website": "https://gargettss.eq.edu.au",
   "phone": "(07) 4958 5137",
   "address_line1": "",
   "address_line2": "Tom Lynch Street",
@@ -19,15 +19,15 @@
   "latitude": -21.155788,
   "longitude": 148.740792,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gargett-state-school",
   "reports": [
     {
       "source_url": "https://gargettss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "39d77632d6ef5a15e7624c8734650b0cf7ec9f0f2fdb1070e9b876a22adea070",
-      "fetched_at": "2026-11-25T05:56:38.570969+00:00",
+      "fetched_at": "2026-12-27T13:57:39.894808+00:00",
       "centre_code": "1460",
       "school_name": "Gargett State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://gargettss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "030a8de2c98c1a0ad19b5491db374c723ac089d32d3cb2734164069359cd6136",
-      "fetched_at": "2026-11-25T05:56:40.623826+00:00",
+      "fetched_at": "2026-12-27T13:57:41.817566+00:00",
       "centre_code": "1460",
       "school_name": "Gargett State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://gargettss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "d4ef027ba8b5080207158b631df2e66c74f1110bd8a3f91adbb3fac5438d3328",
-      "fetched_at": "2026-11-25T05:56:41.510205+00:00",
+      "fetched_at": "2026-12-27T13:57:42.658614+00:00",
       "centre_code": "1460",
       "school_name": "Gargett State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1920,5 +1920,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment rose 131%, from 16 students in 2023 to 37 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

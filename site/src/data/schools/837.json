@@ -8,8 +8,8 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.depothillss.eq.edu.au",
-  "phone": "(07) 4922 1795",
+  "website": "https://depothillss.eq.edu.au",
+  "phone": "(07) 4930 7999",
   "address_line1": "",
   "address_line2": "O'Connell Street",
   "address_line3": "Depot Hill",
@@ -19,15 +19,15 @@
   "latitude": -23.395981,
   "longitude": 150.51763,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "depot-hill-state-school",
   "reports": [
     {
       "source_url": "https://depothillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "57b36094fc52575135635cd401e9eda10f1521201f25f1ddcee79d2a96fcd89b",
-      "fetched_at": "2026-11-25T05:48:27.291555+00:00",
+      "fetched_at": "2026-12-27T13:50:01.735601+00:00",
       "centre_code": "837",
       "school_name": "Depot Hill State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             90.9,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://depothillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "eceb5d4131c433f5ac2721490ea04a90cf564eb0671ff183845200e601a35bdc",
-      "fetched_at": "2026-11-25T05:48:29.497127+00:00",
+      "fetched_at": "2026-12-27T13:50:03.793671+00:00",
       "centre_code": "837",
       "school_name": "Depot Hill State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://depothillss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "420100f35b8c5d1de4afac8b1f309fc7aa55a58f6f5b4bd5e8c39379ed181e1c",
-      "fetched_at": "2026-11-25T05:48:30.243933+00:00",
+      "fetched_at": "2026-12-27T13:50:04.466307+00:00",
       "centre_code": "837",
       "school_name": "Depot Hill State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -1944,5 +1944,55 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 10.2,
+      "latest": 8.0
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d fell from 64.3% in 2023 to 33.3% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among parents (70% to 100%), students (31.3% to 40%) and staff (81.8% to 87.5%) between 2023 and 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 20 students in 2023 to 14 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

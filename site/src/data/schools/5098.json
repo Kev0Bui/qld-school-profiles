@@ -14,14 +14,123 @@
   "address_line2": "Apperley Street",
   "address_line3": "Banyo",
   "postcode": "4014",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.3719,
   "longitude": 153.080976,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-pius-primary-school-banyo",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 14%, from 485 students in 2024 to 554 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      495,
+      499,
+      485,
+      504,
+      554
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          85,
+          84,
+          84,
+          94,
+          110
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          68,
+          84,
+          83,
+          88,
+          94
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          85,
+          69,
+          82,
+          83,
+          92
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          82,
+          82,
+          70,
+          80,
+          89
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          79,
+          78,
+          75,
+          74,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          52,
+          53,
+          42,
+          43,
+          42
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          44,
+          49,
+          49,
+          42,
+          43
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

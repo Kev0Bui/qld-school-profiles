@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.elimbahss.eq.edu.au",
+  "website": "https://elimbahss.eq.edu.au",
   "phone": "(07) 5432 1333",
   "address_line1": "",
   "address_line2": "School Road",
   "address_line3": "Elimbah",
   "postcode": "4516",
   "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.012751,
   "longitude": 152.942451,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "elimbah-state-school",
   "reports": [
     {
       "source_url": "https://elimbahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c93f59c02efb2c8257f223571402c6a925c1b1fe6a69b8da27e4d5b7160f67c9",
-      "fetched_at": "2026-11-25T05:51:30.475312+00:00",
+      "fetched_at": "2026-12-27T13:52:49.642020+00:00",
       "centre_code": "953",
       "school_name": "Elimbah State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             84.4,
             92.8,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://elimbahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "480156cdf5635674687947d862d3e1249fac1c6456aa2bb41b4aeb1f47988321",
-      "fetched_at": "2026-11-25T05:51:32.677114+00:00",
+      "fetched_at": "2026-12-27T13:52:51.778313+00:00",
       "centre_code": "953",
       "school_name": "Elimbah State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://elimbahss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "cc72f655a452261c95d9fb10d29defe63a2e451c090f687d8dcd124d5400f712",
-      "fetched_at": "2026-11-25T05:51:33.390700+00:00",
+      "fetched_at": "2026-12-27T13:52:52.474553+00:00",
       "centre_code": "953",
       "school_name": "Elimbah State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.3,
@@ -1944,5 +1944,59 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.8,
+      "latest": 15.2
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cMy school is well maintained\u201d fell among students (93.2% to 62.7%), parents (98.9% to 91.5%) and staff (100% to 93.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at my school\u201d fell among students (88.9% to 66.7%) and parents (81.7% to 66%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 22 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -9,7 +9,7 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stmarysbundaberg.qld.edu.au",
-  "phone": "(07) 4152 2167",
+  "phone": "(07) 4994 8340",
   "address_line1": "",
   "address_line2": "Frank Gilbert Drive",
   "address_line3": "Bundaberg",
@@ -19,9 +19,107 @@
   "latitude": -24.893236,
   "longitude": 152.37012,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-mary-s-catholic-primary-school-bundaberg",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      386,
+      411,
+      440,
+      480,
+      470
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          52,
+          54,
+          72,
+          72,
+          63
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          56,
+          54,
+          59,
+          75,
+          63
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          65,
+          58,
+          55,
+          68,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          53,
+          70,
+          65,
+          59,
+          67
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          57,
+          58,
+          72,
+          73,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          52,
+          60,
+          56,
+          76,
+          71
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          51,
+          57,
+          61,
+          57,
+          73
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

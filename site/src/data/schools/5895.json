@@ -6,8 +6,8 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 9",
-  "school_phase": "combined",
+  "high_year": "Year 12",
+  "school_phase": "p-12",
   "website": "https://www.gulfcc.qld.edu.au",
   "phone": "(07) 4745 1180",
   "address_line1": "",
@@ -19,9 +19,178 @@
   "latitude": -17.670983,
   "longitude": 141.079828,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gulf-christian-college-brown-st-normanton",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 115%, from 59 students in 2024 to 127 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      111,
+      70,
+      59,
+      104,
+      127
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          12,
+          "<5",
+          6,
+          10,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          10,
+          6,
+          7,
+          7,
+          11
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          13,
+          7,
+          "<5",
+          7,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          7,
+          7,
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          14,
+          7,
+          7,
+          7,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          12,
+          8,
+          5,
+          7,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          9,
+          6,
+          8,
+          11,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          20,
+          9,
+          6,
+          7,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          5,
+          10,
+          6,
+          8,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          9,
+          6,
+          6,
+          12,
+          7
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          0,
+          0,
+          0,
+          13,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          0,
+          0,
+          0,
+          8,
+          15
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          6
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

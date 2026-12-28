@@ -6,8 +6,8 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 12",
-  "school_phase": "p-12",
+  "high_year": "Year 9",
+  "school_phase": "combined",
   "website": "https://www.silkwood.qld.edu.au",
   "phone": "(07) 5655 0300",
   "address_line1": "",
@@ -19,9 +19,169 @@
   "latitude": -28.003359,
   "longitude": 153.291127,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "silkwood-school-mount-nathan",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      715,
+      803,
+      788,
+      762,
+      779
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          64,
+          66,
+          61,
+          64,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          50,
+          62,
+          66,
+          57,
+          65
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          60,
+          62,
+          63,
+          63,
+          57
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          48,
+          60,
+          46,
+          51,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          58,
+          57,
+          58,
+          47,
+          61
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          59,
+          59,
+          57,
+          59,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          68,
+          69,
+          65,
+          55,
+          58
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          60,
+          73,
+          66,
+          64,
+          50
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          54,
+          68,
+          70,
+          68,
+          64
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          55,
+          46,
+          67,
+          60,
+          67
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          65,
+          63,
+          50,
+          72,
+          67
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          54,
+          64,
+          68,
+          44,
+          66
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          20,
+          54,
+          51,
+          58,
+          43
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Robina"
+    ],
+    "distance_education": true
+  }
 }

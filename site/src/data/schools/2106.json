@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.gordonvalehigh.eq.edu.au",
+  "website": "https://gordonvalehigh.eq.edu.au",
   "phone": "(07) 4043 3222",
   "address_line1": "",
   "address_line2": "85 Sheppards Street",
@@ -19,15 +19,15 @@
   "latitude": -17.088716,
   "longitude": 145.778389,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "gordonvale-state-high-school",
   "reports": [
     {
       "source_url": "https://gordonvalehigh.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "201cf5e602b4d0cdc251586db87401ab145d9fd7cd16ac261e9e4faf9d452f97",
-      "fetched_at": "2026-11-25T06:00:57.239362+00:00",
+      "fetched_at": "2026-12-27T14:01:48.939134+00:00",
       "centre_code": "2106",
       "school_name": "Gordonvale State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             88.3,
             78.3,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.8,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://gordonvalehigh.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f5a2d1615866cd8f5800a22e541f6656d8abe136bb7b9e07c94e7881a375115d",
-      "fetched_at": "2026-11-25T06:00:59.557478+00:00",
+      "fetched_at": "2026-12-27T14:01:51.179226+00:00",
       "centre_code": "2106",
       "school_name": "Gordonvale State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.3,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://gordonvalehigh.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a13761e81605361ef23748a6796a6caa6bfaa5d7fdd48b6b5e31af379bd21e39",
-      "fetched_at": "2026-11-25T06:01:00.766587+00:00",
+      "fetched_at": "2026-12-27T14:01:52.324450+00:00",
       "centre_code": "2106",
       "school_name": "Gordonvale State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.2,
@@ -1905,5 +1905,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.8,
+      "latest": 12.8
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 79% in 2023 to 77% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 8 attendance fell from 81% in 2024 to 78% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cI like being at my school\u201d rose from 27.8% in 2023 to 50% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 21.1% in 2023 to 40% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 717 students in 2023 to 642 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

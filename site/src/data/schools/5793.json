@@ -14,14 +14,112 @@
   "address_line2": "123 Bunya Road",
   "address_line3": "Arana Hills",
   "postcode": "4054",
-  "region": "Metropolitan",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.387462,
   "longitude": 152.962946,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "pine-community-school-arana-hills",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      96,
+      99,
+      108,
+      104,
+      105
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          13,
+          12,
+          12,
+          11,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          14,
+          17,
+          13,
+          13,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          19,
+          13,
+          18,
+          15,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          16,
+          20,
+          14,
+          19,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          16,
+          13,
+          21,
+          15,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          9,
+          15,
+          13,
+          21,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          9,
+          9,
+          17,
+          10,
+          23
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

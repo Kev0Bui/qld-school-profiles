@@ -9,7 +9,7 @@
   "high_year": "Year 12",
   "school_phase": "secondary",
   "website": "https://www.sac.qld.edu.au",
-  "phone": "(07) 4051 5555",
+  "phone": "(07) 4052 9111",
   "address_line1": "",
   "address_line2": "251 Draper Street",
   "address_line3": "Cairns",
@@ -19,9 +19,97 @@
   "latitude": -16.92634,
   "longitude": 145.768122,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-augustine-s-college-cairns",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      771,
+      775,
+      781,
+      783,
+      769
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          130,
+          117,
+          129,
+          134,
+          130
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          128,
+          143,
+          125,
+          130,
+          138
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          146,
+          140,
+          144,
+          127,
+          124
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          123,
+          138,
+          134,
+          136,
+          122
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          120,
+          125,
+          134,
+          124,
+          134
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          124,
+          112,
+          115,
+          132,
+          121
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

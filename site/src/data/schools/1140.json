@@ -5,10 +5,10 @@
   "sector_raw": "State School",
   "centre_type": "State School",
   "status": "Open",
-  "low_year": "Prep Year",
+  "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.lowmeadss.eq.edu.au",
+  "website": "https://lowmeadss.eq.edu.au",
   "phone": "(07) 4156 9162",
   "address_line1": "",
   "address_line2": "3077-3083 Lowmead Road",
@@ -19,15 +19,15 @@
   "latitude": -24.524456,
   "longitude": 151.744988,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "lowmead-state-school",
   "reports": [
     {
       "source_url": "https://lowmeadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "e50f929ef7322e46c4ebf142b92d04706db0be573801220db80fb82f84e19ea8",
-      "fetched_at": "2026-11-25T06:21:02.541529+00:00",
+      "fetched_at": "2026-12-27T14:20:28.008683+00:00",
       "centre_code": "1140",
       "school_name": "Lowmead State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             66.7,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://lowmeadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b201da405f7765465efc9386e7641dc788588457a5e13c4be11c13652a0e8bf9",
-      "fetched_at": "2026-11-25T06:21:04.758884+00:00",
+      "fetched_at": "2026-12-27T14:20:30.123391+00:00",
       "centre_code": "1140",
       "school_name": "Lowmead State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://lowmeadss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "19b67ac54720f3c683b671f02959aad03f5ea7667bd039494ff498daa8b4dcab",
-      "fetched_at": "2026-11-25T06:21:05.662369+00:00",
+      "fetched_at": "2026-12-27T14:20:30.967457+00:00",
       "centre_code": "1140",
       "school_name": "Lowmead State School",
       "year": 2025,
@@ -1467,7 +1467,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1702,5 +1702,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment rose from 4 students in 2023 to 12 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 rose from 7 students in 2023 to 13 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

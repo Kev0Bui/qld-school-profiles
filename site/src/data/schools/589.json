@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.cannonvaless.eq.edu.au",
+  "website": "https://cannonvaless.eq.edu.au",
   "phone": "(07) 4946 2333",
   "address_line1": "",
   "address_line2": "56 Coral Esplanade",
@@ -19,15 +19,15 @@
   "latitude": -20.274758,
   "longitude": 148.69967,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "cannonvale-state-school",
   "reports": [
     {
       "source_url": "https://cannonvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "6fef603f7e47951b65d6f064b46688b0e8f3a8ba9393e09d6aace79cf2409646",
-      "fetched_at": "2026-11-25T05:36:12.332621+00:00",
+      "fetched_at": "2026-12-27T13:38:40.222815+00:00",
       "centre_code": "589",
       "school_name": "Cannonvale State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.7,
             93.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://cannonvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "18a14f8e5789461acdc62a0914636fc5f395dbe942e47d67b2507f648a363e9f",
-      "fetched_at": "2026-11-25T05:36:14.251347+00:00",
+      "fetched_at": "2026-12-27T13:38:42.160750+00:00",
       "centre_code": "589",
       "school_name": "Cannonvale State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.1,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://cannonvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "da4cc9772fdb2bc11c324e1bc76bde1ade51b0b72d23de22da7d60f8b47d579a",
-      "fetched_at": "2026-11-25T05:36:14.919854+00:00",
+      "fetched_at": "2026-12-27T13:38:42.845487+00:00",
       "centre_code": "589",
       "school_name": "Cannonvale State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1944,5 +1944,59 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 14.3,
+      "latest": 14.6
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (94% to 67.4%) and parents (97.8% to 91.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (80% to 59.6%), parents (85.3% to 77%) and students (65.6% to 58.7%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 26 students in 2023 to 24 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

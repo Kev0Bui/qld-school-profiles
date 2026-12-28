@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.bargarass.eq.edu.au",
+  "website": "https://bargarass.eq.edu.au",
   "phone": "(07) 4150 5333",
   "address_line1": "",
   "address_line2": "591 Bargara Road",
@@ -19,15 +19,15 @@
   "latitude": -24.822161,
   "longitude": 152.43876,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "bargara-state-school",
   "reports": [
     {
       "source_url": "https://bargarass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "470e0ade0b37a6d2843e8612b7981af04c93007a9ecb7c0102653df2d8eac7df",
-      "fetched_at": "2026-11-25T05:20:26.816679+00:00",
+      "fetched_at": "2026-12-27T13:23:56.533817+00:00",
       "centre_code": "702",
       "school_name": "Bargara State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.7,
             91.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             93.8,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://bargarass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "2a830ab00ae406cd018d28c5d891b973b414b0e32c35298f26d19047c8eb9be3",
-      "fetched_at": "2026-11-25T05:20:28.929970+00:00",
+      "fetched_at": "2026-12-27T13:23:58.691038+00:00",
       "centre_code": "702",
       "school_name": "Bargara State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.4,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://bargarass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "529e1e0a36fe2fc064dea80adcb68f52f728c74eef450fc7eeb353ddf7497beb",
-      "fetched_at": "2026-11-25T05:20:29.751192+00:00",
+      "fetched_at": "2026-12-27T13:23:59.543166+00:00",
       "centre_code": "702",
       "school_name": "Bargara State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.7,
+      "latest": 13.5
+    },
+    "items": [
+      {
+        "text": "Year 4 attendance fell from 91% in 2024 to 88% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d fell from 76% in 2023 to 54.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 80.9% in 2023 to 61.5% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

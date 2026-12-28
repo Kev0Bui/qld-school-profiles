@@ -19,9 +19,118 @@
   "latitude": -26.672501,
   "longitude": 151.996996,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-patrick-s-primary-school-nanango",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 31%, from 59 students in 2024 to 77 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      55,
+      57,
+      59,
+      70,
+      77
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          8,
+          10,
+          6,
+          18,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          6,
+          8,
+          11,
+          9,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          "<5",
+          5,
+          8,
+          12,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          7,
+          6,
+          "<5",
+          13,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          12,
+          6,
+          9,
+          5,
+          12
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          9,
+          14,
+          6,
+          7,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          10,
+          8,
+          15,
+          6,
+          6
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

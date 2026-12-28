@@ -1,6 +1,6 @@
 {
   "centre_code": "5524",
-  "name": "Maridahdi Early Childhood Community School (Toowoomba)",
+  "name": "Maridahdi Kindergarten and Primary School",
   "sector": "independent",
   "sector_raw": "Independent",
   "centre_type": "Non-State School",
@@ -19,9 +19,118 @@
   "latitude": -27.583371,
   "longitude": 151.981772,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
-  "slug": "maridahdi-early-childhood-community-school-toowoomba",
-  "reports": []
+  "slug": "maridahdi-kindergarten-and-primary-school",
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment rose 20%, from 41 students in 2024 to 49 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      57,
+      70,
+      41,
+      50,
+      49
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          10,
+          13,
+          6,
+          11,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          7,
+          10,
+          7,
+          6,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          11,
+          8,
+          6,
+          7,
+          5
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          8,
+          11,
+          5,
+          7,
+          5
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          9,
+          8,
+          5,
+          7,
+          6
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          7,
+          10,
+          5,
+          "<5",
+          "<5"
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          5,
+          10,
+          7,
+          8,
+          "<5"
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

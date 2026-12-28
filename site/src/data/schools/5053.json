@@ -14,14 +14,112 @@
   "address_line2": "388 Newnham Road",
   "address_line3": "Wishart",
   "postcode": "4122",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.551489,
   "longitude": 153.092903,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-catherines-catholic-primary-school-wishart",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      508,
+      523,
+      534,
+      514,
+      512
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          76,
+          81,
+          85,
+          71,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          85,
+          77,
+          82,
+          81,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          78,
+          88,
+          78,
+          82,
+          80
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          75,
+          76,
+          90,
+          74,
+          83
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          75,
+          74,
+          79,
+          90,
+          76
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          60,
+          62,
+          59,
+          53,
+          72
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          59,
+          65,
+          61,
+          63,
+          53
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

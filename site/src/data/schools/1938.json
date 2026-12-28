@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.karaleess.eq.edu.au",
+  "website": "https://karaleess.eq.edu.au",
   "phone": "(07) 3294 5333",
   "address_line1": "",
   "address_line2": "77 Arthur Summervilles Road",
   "address_line3": "Karalee",
   "postcode": "4306",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Ipswich (C)",
   "latitude": -27.562695,
   "longitude": 152.825435,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "karalee-state-school",
   "reports": [
     {
       "source_url": "https://karaleess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "86ffd44b8e8bd708a7e4feda0ef17e9a5fd4d411e0e85943aa1c33564c77dfdb",
-      "fetched_at": "2026-11-25T06:13:27.788586+00:00",
+      "fetched_at": "2026-12-27T14:13:38.744623+00:00",
       "centre_code": "1938",
       "school_name": "Karalee State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             89.7,
             87.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://karaleess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "617b813cf403b1a74148c9ef3c78e97c9fdf7ac8d42859b7e9791c8abb04461e",
-      "fetched_at": "2026-11-25T06:13:29.794944+00:00",
+      "fetched_at": "2026-12-27T14:13:40.680088+00:00",
       "centre_code": "1938",
       "school_name": "Karalee State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://karaleess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "4812b4f8dcbf3a23ef3d312cb07254e1ee2a1a60a1034db9a138ecca15c98ec4",
-      "fetched_at": "2026-11-25T06:13:30.664974+00:00",
+      "fetched_at": "2026-12-27T14:13:41.506358+00:00",
       "centre_code": "1938",
       "school_name": "Karalee State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.6,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.8,
+      "latest": 15.4
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school rose from 91% in 2023 to 93% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Parent agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 87.2% in 2023 to 78.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 88.6% in 2023 to 97.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

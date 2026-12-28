@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 12",
   "school_phase": "special",
-  "website": "https://www.rockhampspecs.eq.edu.au",
+  "website": "https://rockhampspecs.eq.edu.au",
   "phone": "(07) 4937 5333",
   "address_line1": "",
-  "address_line2": "91 - 115 William Street",
+  "address_line2": "91-115 William Street",
   "address_line3": "Rockhampton",
   "postcode": "4700",
   "region": "Central Queensland",
@@ -19,15 +19,15 @@
   "latitude": -23.382714,
   "longitude": 150.511679,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "rockhampton-special-school",
   "reports": [
     {
       "source_url": "https://rockhampspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3f3a33e915d73a394fa336a61b23cae4fb242165e406956ac21f09a3fada27e1",
-      "fetched_at": "2026-11-25T06:52:48.622367+00:00",
+      "fetched_at": "2026-12-27T14:50:16.926250+00:00",
       "centre_code": "3010",
       "school_name": "Rockhampton Special School",
       "year": 2023,
@@ -291,8 +291,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             100.0,
             95.7,
@@ -375,7 +375,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             85.7,
@@ -678,7 +678,7 @@
     {
       "source_url": "https://rockhampspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1b5bdbd0e4b798b6c51d43abfd901bbb907d824686ee81a203064b281288098e",
-      "fetched_at": "2026-11-25T06:52:50.911204+00:00",
+      "fetched_at": "2026-12-27T14:50:19.303704+00:00",
       "centre_code": "3010",
       "school_name": "Rockhampton Special School",
       "year": 2024,
@@ -1026,7 +1026,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.0,
@@ -1329,7 +1329,7 @@
     {
       "source_url": "https://rockhampspecs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "317c44e3a57b11820c78fc7e31505fb4a0f1bd88af16c78ef2894c77060ed11e",
-      "fetched_at": "2026-11-25T06:52:52.089554+00:00",
+      "fetched_at": "2026-12-27T14:50:20.592271+00:00",
       "centre_code": "3010",
       "school_name": "Rockhampton Special School",
       "year": 2025,
@@ -1677,7 +1677,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.0,
@@ -1968,5 +1968,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": {
+      "first": 3.5,
+      "latest": 3.8
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d fell from 93.3% in 2023 to 53.2% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cI feel this school is a safe place in which to work\u201d fell from 93.3% in 2023 to 66% in 2025.",
+        "caveat": "This is a small school, so survey results can swing from year to year.",
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment rose 15%, from 87 students in 2023 to 100 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

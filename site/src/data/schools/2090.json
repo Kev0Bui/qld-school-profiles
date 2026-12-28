@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.proserpineshs.eq.edu.au",
+  "website": "https://proserpineshs.eq.edu.au",
   "phone": "(07) 4945 0111",
   "address_line1": "",
   "address_line2": "4 Ruge Street",
@@ -19,15 +19,15 @@
   "latitude": -20.405985,
   "longitude": 148.58181,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "proserpine-state-high-school",
   "reports": [
     {
       "source_url": "https://proserpineshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "c5020720126673ef204f868d484eb258f79eb5997caa37f575aab532376502e0",
-      "fetched_at": "2026-11-25T06:47:55.193505+00:00",
+      "fetched_at": "2026-12-27T14:45:13.238610+00:00",
       "centre_code": "2090",
       "school_name": "Proserpine State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             82.0,
             84.5,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             80.7,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://proserpineshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0fb9cc54c7ea3a598ea9fdf2be8187798709ca694821807989ba28557169cffa",
-      "fetched_at": "2026-11-25T06:47:57.604451+00:00",
+      "fetched_at": "2026-12-27T14:45:15.523478+00:00",
       "centre_code": "2090",
       "school_name": "Proserpine State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://proserpineshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a53442acc3c4af676e973e8d5e60d603a4e989edad963d10dcc07d7c89480086",
-      "fetched_at": "2026-11-25T06:47:58.802345+00:00",
+      "fetched_at": "2026-12-27T14:45:16.722677+00:00",
       "centre_code": "2090",
       "school_name": "Proserpine State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             81.8,
@@ -1905,5 +1905,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.1,
+      "latest": 12.5
+    },
+    "items": [
+      {
+        "text": "Year 10 attendance fell from 83% in 2024 to 79% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 59.5% in 2023 to 74.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cStudent behaviour is well managed at my school\u201d rose from 58.1% in 2023 to 72.2% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 fell from 23 students in 2023 to 21 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

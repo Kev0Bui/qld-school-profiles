@@ -8,10 +8,10 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.mareebashs.eq.edu.au",
+  "website": "https://mareebashs.eq.edu.au",
   "phone": "(07) 4086 2777",
   "address_line1": "",
-  "address_line2": "Jasper Street",
+  "address_line2": "17-37 Jasper Street",
   "address_line3": "Mareeba",
   "postcode": "4880",
   "region": "Far North Queensland",
@@ -19,15 +19,15 @@
   "latitude": -16.995838,
   "longitude": 145.416363,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mareeba-state-high-school",
   "reports": [
     {
       "source_url": "https://mareebashs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "2ac26b242fd7d470e8e84cfab90ccf9aac47658779ada6b5832ce705636e508d",
-      "fetched_at": "2026-11-25T06:24:21.721373+00:00",
+      "fetched_at": "2026-12-27T14:23:43.852557+00:00",
       "centre_code": "2058",
       "school_name": "Mareeba State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             80.6,
             76.0,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://mareebashs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "1956f454cbb668be425a600b386984b6eb00bf8e67cc9b8970de5dbe2c66fef7",
-      "fetched_at": "2026-11-25T06:24:24.207299+00:00",
+      "fetched_at": "2026-12-27T14:23:46.163662+00:00",
       "centre_code": "2058",
       "school_name": "Mareeba State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             89.2,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://mareebashs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b4cb3d99ca4afc4ee1488fa5fd2a7643f3b791bfe3dc2f8b80812e454fb435eb",
-      "fetched_at": "2026-11-25T06:24:25.395932+00:00",
+      "fetched_at": "2026-12-27T14:23:47.328098+00:00",
       "centre_code": "2058",
       "school_name": "Mareeba State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.4,
@@ -1905,5 +1905,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 13.2,
+      "latest": 13.2
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 75% in 2023 to 70% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Year 9 attendance fell from 73% in 2024 to 64% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy teachers provide me with useful feedback about my schoolwork\u201d rose from 55.9% in 2023 to 82.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 48.5% in 2023 to 71.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 7 \u2013 Year 10 rose from 21 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.aspleyeastss.eq.edu.au",
+  "website": "https://aspleyeastss.eq.edu.au",
   "phone": "(07) 3867 2777",
   "address_line1": "",
   "address_line2": "31 Helena Street",
   "address_line3": "Aspley",
   "postcode": "4034",
-  "region": "Metropolitan",
+  "region": "Metropolitan North",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.362313,
   "longitude": 153.023968,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "aspley-east-state-school",
   "reports": [
     {
       "source_url": "https://aspleyeastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "24bf3971f0f31162f0bac9282d8dcfb157d9e076e20ed8b19a8e07561bb577b0",
-      "fetched_at": "2026-11-25T05:18:00.588037+00:00",
+      "fetched_at": "2026-12-27T13:21:32.608009+00:00",
       "centre_code": "1004",
       "school_name": "Aspley East State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.0,
             91.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://aspleyeastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bd92d45de3458f927245b3b1bdde62b0b03b4b8f489f6ae73efb8af2652fc4e0",
-      "fetched_at": "2026-11-25T05:18:02.791423+00:00",
+      "fetched_at": "2026-12-27T13:21:34.636697+00:00",
       "centre_code": "1004",
       "school_name": "Aspley East State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://aspleyeastss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "15863fd8aef25fb942eefc1a0f876434bf21ec9bbef609c8d6de58ab97d3c9b7",
-      "fetched_at": "2026-11-25T05:18:03.497290+00:00",
+      "fetched_at": "2026-12-27T13:21:35.294484+00:00",
       "centre_code": "1004",
       "school_name": "Aspley East State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.0,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.0,
+      "latest": 14.9
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cThis school is well maintained\u201d fell among staff (93% to 67.4%) and parents (91.8% to 85.6%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 72.9% in 2023 to 88.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

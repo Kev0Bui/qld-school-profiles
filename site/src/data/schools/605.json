@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.kallangurss.eq.edu.au",
+  "website": "https://kallangurss.eq.edu.au",
   "phone": "(07) 3491 5333",
   "address_line1": "",
-  "address_line2": "139 School Road",
+  "address_line2": "127-153 School Road",
   "address_line3": "Kallangur",
   "postcode": "4503",
-  "region": "North Coast",
-  "local_government_area": "Moreton Bay (R)",
+  "region": "Metropolitan North",
+  "local_government_area": "Moreton Bay (C)",
   "latitude": -27.248737,
   "longitude": 152.992878,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "kallangur-state-school",
   "reports": [
     {
       "source_url": "https://kallangurss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0af461b33d02095c65cbe888c514b0132628940e4aee58d831c2d32c82270e75",
-      "fetched_at": "2026-11-25T06:13:15.931181+00:00",
+      "fetched_at": "2026-12-27T14:13:28.268423+00:00",
       "centre_code": "605",
       "school_name": "Kallangur State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             94.4,
             92.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://kallangurss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bc998afe69b0cc740abe3e14807561997977084fcd7602bba9b1fd57a186709d",
-      "fetched_at": "2026-11-25T06:13:18.161419+00:00",
+      "fetched_at": "2026-12-27T14:13:30.423774+00:00",
       "centre_code": "605",
       "school_name": "Kallangur State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://kallangurss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "37610049fba6200a6939dbcb890dc0dbe69933efa5323ad5f60752d9a29a2279",
-      "fetched_at": "2026-11-25T06:13:19.048501+00:00",
+      "fetched_at": "2026-12-27T14:13:31.303215+00:00",
       "centre_code": "605",
       "school_name": "Kallangur State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.6,
+      "latest": 14.1
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cI can talk to my teachers about my concerns\u201d rose from 90.6% in 2023 to 100% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school is well maintained\u201d rose from 91% in 2023 to 100% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

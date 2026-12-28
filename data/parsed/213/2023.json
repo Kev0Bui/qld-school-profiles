@@ -1,7 +1,7 @@
 {
   "source_url": "https://halifaxss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
   "sha256": "c3ee90943c8d521e364abb258ee66ea85eea6fe9d7db6aec93fcb08cb003cfc2",
-  "fetched_at": "2026-11-25T06:03:43.863312+00:00",
+  "fetched_at": "2026-12-27T14:04:34.567326+00:00",
   "centre_code": "213",
   "school_name": "Halifax State School",
   "year": 2023,
@@ -10,10 +10,8 @@
     2022,
     2023
   ],
-  "parse_status": "partial",
-  "parse_issues": [
-    "class_sizes: expected 3 numeric cells in 'Year 4 – Year 6 8', got 1"
-  ],
+  "parse_status": "ok",
+  "parse_issues": [],
   "contact": {
     "postal_address": "17 Victoria Terrace Halifax 4850",
     "phone": "(07) 4777 7132",
@@ -140,13 +138,21 @@
         6,
         9
       ]
+    },
+    {
+      "phase_range": "Year 4 – Year 6",
+      "values": [
+        8,
+        null,
+        null
+      ]
     }
   ],
   "parent_survey": [],
   "student_survey": [],
   "staff_survey": [
     {
-      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+      "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
       "nationally_agreed": false,
       "values": [
         null,

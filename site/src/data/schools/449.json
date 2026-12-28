@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.karumbass.eq.edu.au",
+  "website": "https://karumbass.eq.edu.au",
   "phone": "(07) 4747 6222",
   "address_line1": "",
   "address_line2": "5 Yappar Street",
@@ -19,15 +19,15 @@
   "latitude": -17.482928,
   "longitude": 140.840317,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "karumba-state-school",
   "reports": [
     {
       "source_url": "https://karumbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "5d3098c5a7066c5c4aa48c09041ec526dd6b78a4ddcb1404836fb04d277ea5c6",
-      "fetched_at": "2026-11-25T06:13:39.385127+00:00",
+      "fetched_at": "2026-12-27T14:13:49.160509+00:00",
       "centre_code": "449",
       "school_name": "Karumba State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             40.0,
             100.0,
@@ -415,7 +415,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -662,7 +662,7 @@
     {
       "source_url": "https://karumbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "83f60d09d7b0331a8186ccc1b23a5f5f16b9ef16d44e266a649c17a758ad45cd",
-      "fetched_at": "2026-11-25T06:13:41.610751+00:00",
+      "fetched_at": "2026-12-27T14:13:51.258866+00:00",
       "centre_code": "449",
       "school_name": "Karumba State School",
       "year": 2024,
@@ -1050,7 +1050,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1297,7 +1297,7 @@
     {
       "source_url": "https://karumbass.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "f785e49e07ae5cc42db5f007621cf28bc2214005166ec99c2febfaab2a7ce2a3",
-      "fetched_at": "2026-11-25T06:13:42.363999+00:00",
+      "fetched_at": "2026-12-27T14:13:51.988803+00:00",
       "centre_code": "449",
       "school_name": "Karumba State School",
       "year": 2025,
@@ -1685,7 +1685,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1920,5 +1920,24 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Enrolment rose from 13 students in 2023 to 19 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

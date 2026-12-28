@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.glenvaless.eq.edu.au",
+  "website": "https://glenvaless.eq.edu.au",
   "phone": "(07) 4659 2111",
   "address_line1": "",
-  "address_line2": "224 Glenvale Road",
+  "address_line2": "200-230 Glenvale Road",
   "address_line3": "Glenvale",
   "postcode": "4350",
   "region": "Darling Downs South West",
@@ -19,15 +19,15 @@
   "latitude": -27.562532,
   "longitude": 151.902838,
   "remoteness": "Inner Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "glenvale-state-school",
   "reports": [
     {
       "source_url": "https://glenvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "932571add5719a244c9744aeeb10c82891108310e839ccad49dc3eb5b8e0e975",
-      "fetched_at": "2026-11-25T05:59:31.469923+00:00",
+      "fetched_at": "2026-12-27T14:00:23.639508+00:00",
       "centre_code": "126",
       "school_name": "Glenvale State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.9,
             94.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://glenvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "166f50627327fd187841728c0441d0a3a77f3f591f4e3085205c9abb8c1490e8",
-      "fetched_at": "2026-11-25T05:59:33.555193+00:00",
+      "fetched_at": "2026-12-27T14:00:25.581557+00:00",
       "centre_code": "126",
       "school_name": "Glenvale State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.2,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://glenvaless.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "355b35102cd3e98b15156c14cb168ee9b27fb7036a2d424b387b9785aec23830",
-      "fetched_at": "2026-11-25T05:59:34.462382+00:00",
+      "fetched_at": "2026-12-27T14:00:26.428378+00:00",
       "centre_code": "126",
       "school_name": "Glenvale State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             75.9,
@@ -1944,5 +1944,51 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.7,
+      "latest": 14.7
+    },
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 92% in 2023 to 90% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d fell among staff (81.6% to 69.7%) and students (86.6% to 80.4%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d fell from 91.9% in 2023 to 80% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

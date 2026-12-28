@@ -6,7 +6,7 @@
   "centre_type": "Non-State School",
   "status": "Open",
   "low_year": "Prep Year",
-  "high_year": "Year 8",
+  "high_year": "Year 10",
   "school_phase": "combined",
   "website": "https://www.radiantlife.qld.edu.au",
   "phone": "(07) 4061 7022",
@@ -19,9 +19,147 @@
   "latitude": -17.539575,
   "longitude": 146.0348,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "radiant-life-college-east-innisfail",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      97,
+      69,
+      104,
+      128,
+      110
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          11,
+          5,
+          12,
+          11,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          6,
+          9,
+          5,
+          13,
+          8
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          12,
+          5,
+          9,
+          9,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          8,
+          6,
+          8,
+          14,
+          8
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          10,
+          "<5",
+          8,
+          10,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          9,
+          5,
+          9,
+          12,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          8,
+          7,
+          "<5",
+          10,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          19,
+          9,
+          14,
+          7,
+          10
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          10,
+          10,
+          8,
+          18,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          "<5",
+          9,
+          16,
+          7,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          0,
+          0,
+          12,
+          17,
+          7
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

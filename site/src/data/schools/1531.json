@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.mtsurprisess.eq.edu.au",
+  "website": "https://mtsurprisess.eq.edu.au",
   "phone": "(07) 4062 3130",
   "address_line1": "",
   "address_line2": "Garland Street",
@@ -19,15 +19,15 @@
   "latitude": -18.146519,
   "longitude": 144.319959,
   "remoteness": "Very Remote Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mount-surprise-state-school",
   "reports": [
     {
       "source_url": "https://mtsurprisess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "da84dda2ab028bec88afbba74b3514e0a72a4e1cac18f527b83e8306f9321c1d",
-      "fetched_at": "2026-11-25T06:34:37.566617+00:00",
+      "fetched_at": "2026-12-27T14:33:10.595835+00:00",
       "centre_code": "1531",
       "school_name": "Mount Surprise State School",
       "year": 2023,
@@ -222,8 +222,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             42.9,
             66.7,
@@ -306,7 +306,7 @@
       "student_survey": [],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             100.0,
@@ -553,7 +553,7 @@
     {
       "source_url": "https://mtsurprisess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "bc73db628897e051f87c5b490b167e57aeda18769ef02213609441e39445a5a7",
-      "fetched_at": "2026-11-25T06:34:39.640202+00:00",
+      "fetched_at": "2026-12-27T14:33:12.547837+00:00",
       "centre_code": "1531",
       "school_name": "Mount Surprise State School",
       "year": 2024,
@@ -941,7 +941,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1188,7 +1188,7 @@
     {
       "source_url": "https://mtsurprisess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "a16c5f7af42d33ff81144e07ded8d3b20cf1cdcd8ca7186714600b3581956a60",
-      "fetched_at": "2026-11-25T06:34:40.527882+00:00",
+      "fetched_at": "2026-12-27T14:33:13.403984+00:00",
       "centre_code": "1531",
       "school_name": "Mount Surprise State School",
       "year": 2025,
@@ -1576,7 +1576,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             null,
@@ -1811,5 +1811,34 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Attendance across the whole school fell from 88% in 2023 to 83% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Prep \u2013 Year 3 fell from 18 students in 2023 to 8 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

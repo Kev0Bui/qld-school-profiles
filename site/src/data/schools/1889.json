@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.sunnybankhillsss.eq.edu.au",
+  "website": "https://sunnybankhillsss.eq.edu.au",
   "phone": "(07) 3323 8333",
   "address_line1": "",
   "address_line2": "77 Symons Road",
   "address_line3": "Sunnybank Hills",
   "postcode": "4109",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.5952,
   "longitude": 153.05624,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "sunnybank-hills-state-school",
   "reports": [
     {
       "source_url": "https://sunnybankhillsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "0f0536bd4a6499f0753bbc6ed7463c73581fce2d06a0abe5aa6ae85f809abf29",
-      "fetched_at": "2026-11-25T06:59:42.775005+00:00",
+      "fetched_at": "2026-12-27T14:57:56.795902+00:00",
       "centre_code": "1889",
       "school_name": "Sunnybank Hills State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.0,
             94.7,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             84.1,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://sunnybankhillsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "f60de6b6429c36bd722fc450b1403f1badbdb9146ed956c02df4b2886f5fb39d",
-      "fetched_at": "2026-11-25T06:59:43.516847+00:00",
+      "fetched_at": "2026-12-27T14:57:57.503839+00:00",
       "centre_code": "1889",
       "school_name": "Sunnybank Hills State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.6,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://sunnybankhillsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "413127bfde2ef479183b1365a782aaebf149bee50022777fb252420d988e25b1",
-      "fetched_at": "2026-11-25T06:59:44.681982+00:00",
+      "fetched_at": "2026-12-27T14:57:58.639133+00:00",
       "centre_code": "1889",
       "school_name": "Sunnybank Hills State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.1,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 17.0,
+      "latest": 16.4
+    },
+    "items": [
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 78.1% in 2023 to 83.6% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 28 students in 2023 to 26 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

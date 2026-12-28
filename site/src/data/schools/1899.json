@@ -8,26 +8,26 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.robertsonss.eq.edu.au",
+  "website": "https://robertsonss.eq.edu.au",
   "phone": "(07) 3452 4111",
   "address_line1": "",
   "address_line2": "688 Musgrave Road",
   "address_line3": "Robertson",
   "postcode": "4109",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.565483,
   "longitude": 153.056254,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "robertson-state-school",
   "reports": [
     {
       "source_url": "https://robertsonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "de6d12b649637c48c6d5ebca32ea9b096852bbe57b3891b394f578f76286d12b",
-      "fetched_at": "2026-11-25T06:52:06.283612+00:00",
+      "fetched_at": "2026-12-27T14:49:36.512061+00:00",
       "centre_code": "1899",
       "school_name": "Robertson State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             95.7,
             91.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             97.0,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://robertsonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c72f6b7b93306b0bd6d1366ff7088f468888be54f52ec895f3896dca89c17872",
-      "fetched_at": "2026-11-25T06:52:08.531052+00:00",
+      "fetched_at": "2026-12-27T14:49:38.625031+00:00",
       "centre_code": "1899",
       "school_name": "Robertson State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.8,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://robertsonss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "805c0ddb52de8aa84a37b9a1078f4f83418a4a4017e32df344d59a1b6b251984",
-      "fetched_at": "2026-11-25T06:52:09.404471+00:00",
+      "fetched_at": "2026-12-27T14:49:39.451072+00:00",
       "centre_code": "1899",
       "school_name": "Robertson State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1944,5 +1944,41 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.9,
+      "latest": 15.1
+    },
+    "items": [
+      {
+        "text": "Agreement with \u201cStudent behaviour is well managed at this school\u201d rose among staff (59.3% to 89.9%) and fell among students (79.4% to 64.5%) between 2023 and 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          },
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cThis school takes staff opinions seriously\u201d rose from 60.3% in 2023 to 83.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

@@ -19,9 +19,107 @@
   "latitude": -19.294115,
   "longitude": 146.790602,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-joseph-s-school-mundingburra",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      360,
+      355,
+      370,
+      359,
+      357
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          47,
+          52,
+          44,
+          48,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          54,
+          48,
+          55,
+          43,
+          48
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          54,
+          53,
+          52,
+          55,
+          44
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          53,
+          53,
+          57,
+          50,
+          55
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          50,
+          53,
+          56,
+          57,
+          51
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          48,
+          47,
+          54,
+          56,
+          53
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          54,
+          49,
+          52,
+          50,
+          53
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

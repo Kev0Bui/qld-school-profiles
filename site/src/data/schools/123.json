@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.loganvillagess.eq.edu.au",
+  "website": "https://loganvillagess.eq.edu.au",
   "phone": "(07) 5547 2222",
   "address_line1": "",
-  "address_line2": "North Street",
+  "address_line2": "25-39 North Street",
   "address_line3": "Logan Village",
   "postcode": "4207",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.765317,
   "longitude": 153.106354,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "logan-village-state-school",
   "reports": [
     {
       "source_url": "https://loganvillagess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "47b25debd502674bd3eca1f4d7a68aa1ea1657fbcfd83c925bce037f8c5e3997",
-      "fetched_at": "2026-11-25T06:20:15.288052+00:00",
+      "fetched_at": "2026-12-27T14:19:44.978535+00:00",
       "centre_code": "123",
       "school_name": "Logan Village State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             91.8,
             94.5,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://loganvillagess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "c13a61d084f47b9f5f85cacf92c6d8692d71a6e7e5799eabd720f8328435dc78",
-      "fetched_at": "2026-11-25T06:20:17.399679+00:00",
+      "fetched_at": "2026-12-27T14:19:46.924809+00:00",
       "centre_code": "123",
       "school_name": "Logan Village State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             88.5,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://loganvillagess.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "8071965661fc81a9be090951251e88d443c9893c39900932c0794126eff5c62d",
-      "fetched_at": "2026-11-25T06:20:18.319563+00:00",
+      "fetched_at": "2026-12-27T14:19:47.809733+00:00",
       "centre_code": "123",
       "school_name": "Logan Village State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             90.9,
@@ -1944,5 +1944,37 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.3,
+      "latest": 13.9
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStaff are well supported at this school\u201d rose from 90.7% in 2023 to 100% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 88.7% in 2023 to 96.8% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

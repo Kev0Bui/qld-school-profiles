@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.northshoress.eq.edu.au",
+  "website": "https://northshoress.eq.edu.au",
   "phone": "(07) 4412 8555",
   "address_line1": "",
   "address_line2": "9 Langford Street",
@@ -19,15 +19,15 @@
   "latitude": -19.233242,
   "longitude": 146.696118,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "north-shore-state-school",
   "reports": [
     {
       "source_url": "https://northshoress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3cf88c7f385711a4e4975ebd491e5df88d9428f2c6d6ee8055f8b590fae40b56",
-      "fetched_at": "2026-11-25T06:41:15.133420+00:00",
+      "fetched_at": "2026-12-27T14:39:12.016276+00:00",
       "centre_code": "A069",
       "school_name": "North Shore State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.9,
             93.2,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://northshoress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "ff2698f6f5e4556356e2a19b896e23b2f730004515d321560921cba3c808c45a",
-      "fetched_at": "2026-11-25T06:41:17.096939+00:00",
+      "fetched_at": "2026-12-27T14:39:13.985658+00:00",
       "centre_code": "A069",
       "school_name": "North Shore State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             95.0,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://northshoress.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "1f8e99a79f4bc76c358fde913a2f8815084042671bc23bf162cb2baaeed81e86",
-      "fetched_at": "2026-11-25T06:41:17.791191+00:00",
+      "fetched_at": "2026-12-27T14:39:14.689418+00:00",
       "centre_code": "A069",
       "school_name": "North Shore State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.1,
+      "latest": 14.8
+    },
+    "items": [
+      {
+        "text": "Parent agreement with \u201cThis school works with me to support my child's learning\u201d rose from 78.7% in 2023 to 87.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "parent-survey",
+            "label": "parent survey"
+          }
+        ]
+      },
+      {
+        "text": "Staff agreement with \u201cStudents are treated fairly at this school\u201d fell from 91.9% in 2023 to 83.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 755 students in 2023 to 679 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

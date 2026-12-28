@@ -8,7 +8,7 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.buderimmountainss.eq.edu.au",
+  "website": "https://buderimmountainss.eq.edu.au",
   "phone": "(07) 5477 2777",
   "address_line1": "",
   "address_line2": "8-42 Main Street",
@@ -19,15 +19,15 @@
   "latitude": -26.684588,
   "longitude": 153.053898,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "buderim-mountain-state-school",
   "reports": [
     {
       "source_url": "https://buderimmountainss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "3efc6de88ccba8b3808fe754c92c3dd0526a1c04b6de3fe55976175b8695ded9",
-      "fetched_at": "2026-11-25T05:30:59.050077+00:00",
+      "fetched_at": "2026-12-27T13:33:43.922140+00:00",
       "centre_code": "223",
       "school_name": "Buderim Mountain State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             93.4,
             91.8,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.3,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://buderimmountainss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "b5ad2755190fcc6a425fab118c71554d4c25b2e6705db36b712b6f2265066956",
-      "fetched_at": "2026-11-25T05:31:01.031819+00:00",
+      "fetched_at": "2026-12-27T13:33:45.905501+00:00",
       "centre_code": "223",
       "school_name": "Buderim Mountain State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             94.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://buderimmountainss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "40a045009f8797b0e8fa1b8ae4ad10f76cfed6d62e0ea4e4bf60c0f1735ed738",
-      "fetched_at": "2026-11-25T05:31:01.876818+00:00",
+      "fetched_at": "2026-12-27T13:33:46.754447+00:00",
       "centre_code": "223",
       "school_name": "Buderim Mountain State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             96.5,
@@ -1944,5 +1944,27 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 16.1,
+      "latest": 16.0
+    },
+    "items": [
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 28 students in 2023 to 26 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

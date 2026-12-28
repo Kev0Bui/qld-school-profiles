@@ -13,15 +13,175 @@
   "address_line1": "",
   "address_line2": "Progress Road",
   "address_line3": "White Rock",
-  "postcode": "4870",
+  "postcode": "4868",
   "region": "Far North Queensland",
   "local_government_area": "Cairns (R)",
   "latitude": -16.978887,
   "longitude": 145.744867,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "trinity-anglican-school-white-rock",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": false,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      951,
+      1068,
+      1148,
+      1231,
+      1239
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          115,
+          122,
+          115,
+          117,
+          122
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          91,
+          114,
+          120,
+          110,
+          114
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          65,
+          98,
+          113,
+          114,
+          99
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          74,
+          77,
+          105,
+          105,
+          111
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          66,
+          85,
+          89,
+          106,
+          106
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          86,
+          82,
+          96,
+          109,
+          103
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          78,
+          86,
+          83,
+          97,
+          104
+        ]
+      },
+      {
+        "year_level": "Year 7",
+        "values": [
+          73,
+          86,
+          97,
+          97,
+          93
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          57,
+          73,
+          84,
+          96,
+          91
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          61,
+          56,
+          67,
+          86,
+          94
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          69,
+          64,
+          55,
+          70,
+          84
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          68,
+          55,
+          70,
+          56,
+          65
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          48,
+          70,
+          54,
+          68,
+          53
+        ]
+      }
+    ],
+    "other_campuses": [
+      "Kewarra Beach"
+    ],
+    "distance_education": false
+  }
 }

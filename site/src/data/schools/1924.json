@@ -8,10 +8,10 @@
   "low_year": "Prep Year",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.chatswoodhillsss.eq.edu.au",
+  "website": "https://chatswoodhillsss.eq.edu.au",
   "phone": "(07) 3489 2222",
   "address_line1": "",
-  "address_line2": "Raleigh Street",
+  "address_line2": "21-35 Raleigh Street",
   "address_line3": "Springwood",
   "postcode": "4127",
   "region": "South East",
@@ -19,15 +19,15 @@
   "latitude": -27.628184,
   "longitude": 153.137454,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "chatswood-hills-state-school",
   "reports": [
     {
       "source_url": "https://chatswoodhillsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "cf9763bb11908d17cd745148abf7510d75c93e02deb31583b7abdc10ab30be5b",
-      "fetched_at": "2026-11-25T05:38:44.276830+00:00",
+      "fetched_at": "2026-12-27T13:41:07.742190+00:00",
       "centre_code": "1924",
       "school_name": "Chatswood Hills State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             92.2,
             95.0,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             86.4,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://chatswoodhillsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "de0c21d75ba1c61606a73f913254acd30686bea8d487d70f93463f9b98a68220",
-      "fetched_at": "2026-11-25T05:38:46.398479+00:00",
+      "fetched_at": "2026-12-27T13:41:09.884292+00:00",
       "centre_code": "1924",
       "school_name": "Chatswood Hills State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://chatswoodhillsss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "91737b27ebd76c944915429643dc696e813625959ad620dca6d713d7ea3aa7ad",
-      "fetched_at": "2026-11-25T05:38:47.236476+00:00",
+      "fetched_at": "2026-12-27T13:41:10.714817+00:00",
       "centre_code": "1924",
       "school_name": "Chatswood Hills State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1944,5 +1944,47 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 15.5,
+      "latest": 14.8
+    },
+    "items": [
+      {
+        "text": "Staff agreement with \u201cStudent behaviour is well managed at this school\u201d rose from 81.8% in 2023 to 90.4% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "staff-survey",
+            "label": "staff survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school looks for ways to improve\u201d fell from 93.4% in 2023 to 86.7% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 rose from 25 students in 2023 to 27 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

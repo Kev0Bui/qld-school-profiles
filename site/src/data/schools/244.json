@@ -8,7 +8,7 @@
   "low_year": "Early Childhood",
   "high_year": "Year 6",
   "school_phase": "primary",
-  "website": "https://www.chinchilss.eq.edu.au",
+  "website": "https://chinchilss.eq.edu.au",
   "phone": "(07) 4672 9222",
   "address_line1": "",
   "address_line2": "34-40 Bell Street",
@@ -19,15 +19,15 @@
   "latitude": -26.74035,
   "longitude": 150.625972,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "chinchilla-state-school",
   "reports": [
     {
       "source_url": "https://chinchilss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "95eb51cfb93ebc5d678d8a0efe97ff7d75bed957c71e9e2787ecbb5e0a3a9066",
-      "fetched_at": "2026-11-25T05:39:27.914348+00:00",
+      "fetched_at": "2026-12-27T13:41:49.805649+00:00",
       "centre_code": "244",
       "school_name": "Chinchilla State School",
       "year": 2023,
@@ -230,8 +230,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             96.7,
             87.3,
@@ -423,7 +423,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             92.9,
@@ -670,7 +670,7 @@
     {
       "source_url": "https://chinchilss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "0014f398452bde013baba4cdbf80a15e9362f28d1635f30e50ebeeba20a7efd7",
-      "fetched_at": "2026-11-25T05:39:30.136524+00:00",
+      "fetched_at": "2026-12-27T13:41:51.918919+00:00",
       "centre_code": "244",
       "school_name": "Chinchilla State School",
       "year": 2024,
@@ -1066,7 +1066,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             91.7,
@@ -1313,7 +1313,7 @@
     {
       "source_url": "https://chinchilss.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "b9e5d7974c7ddeb60b09b5031d43ce858d26b684b7c6b2323ef5d7a7aac859b8",
-      "fetched_at": "2026-11-25T05:39:31.037483+00:00",
+      "fetched_at": "2026-12-27T13:41:52.760029+00:00",
       "centre_code": "244",
       "school_name": "Chinchilla State School",
       "year": 2025,
@@ -1709,7 +1709,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             87.5,
@@ -1944,5 +1944,57 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 12.8,
+      "latest": 12.6
+    },
+    "items": [
+      {
+        "text": "Year 2 attendance fell from 90% in 2024 to 83% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 71.6% in 2023 to 83.3% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cTeachers at my school treat students fairly\u201d rose from 75.5% in 2023 to 85% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 4 \u2013 Year 6 fell from 27 students in 2023 to 23 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }

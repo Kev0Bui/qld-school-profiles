@@ -9,19 +9,128 @@
   "high_year": "Year 6",
   "school_phase": "primary",
   "website": "https://www.stjames.qld.edu.au",
-  "phone": "(07) 3397 0396",
+  "phone": "(07) 3457 1100",
   "address_line1": "",
   "address_line2": "92 Kirkland Avenue",
   "address_line3": "Coorparoo",
   "postcode": "4151",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.49954,
   "longitude": 153.05243,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "st-james-primary-school-coorparoo",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [
+      {
+        "text": "Full-time enrolment fell 23%, from 154 students in 2024 to 119 in 2026.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      170,
+      173,
+      154,
+      127,
+      119
+    ],
+    "year_levels": [
+      {
+        "year_level": "Prep",
+        "values": [
+          19,
+          28,
+          24,
+          15,
+          25
+        ]
+      },
+      {
+        "year_level": "Year 1",
+        "values": [
+          38,
+          18,
+          26,
+          23,
+          13
+        ]
+      },
+      {
+        "year_level": "Year 2",
+        "values": [
+          25,
+          39,
+          18,
+          23,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 3",
+        "values": [
+          37,
+          26,
+          32,
+          14,
+          21
+        ]
+      },
+      {
+        "year_level": "Year 4",
+        "values": [
+          25,
+          35,
+          24,
+          34,
+          17
+        ]
+      },
+      {
+        "year_level": "Year 5",
+        "values": [
+          12,
+          14,
+          17,
+          "<5",
+          18
+        ]
+      },
+      {
+        "year_level": "Year 6",
+        "values": [
+          14,
+          13,
+          13,
+          14,
+          "<5"
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

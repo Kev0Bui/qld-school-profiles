@@ -14,14 +14,102 @@
   "address_line2": "153 Lister Street",
   "address_line3": "Sunnybank",
   "postcode": "4109",
-  "region": "Metropolitan",
+  "region": "Metropolitan South",
   "local_government_area": "Brisbane (C)",
   "latitude": -27.577888,
   "longitude": 153.054784,
   "remoteness": "Major Cities of Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory-non-state",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "carinity-education-southside-sunnybank",
-  "reports": []
+  "reports": [],
+  "insights": {
+    "from_year": 2024,
+    "to_year": 2026,
+    "small_school": true,
+    "students_per_teacher": null,
+    "items": [],
+    "note": "Based on the number of full-time students in February each year."
+  },
+  "enrolments": {
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "total": [
+      121,
+      113,
+      117,
+      120,
+      106
+    ],
+    "year_levels": [
+      {
+        "year_level": "Year 7",
+        "values": [
+          5,
+          8,
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "year_level": "Year 8",
+        "values": [
+          12,
+          9,
+          15,
+          9,
+          14
+        ]
+      },
+      {
+        "year_level": "Year 9",
+        "values": [
+          16,
+          20,
+          22,
+          26,
+          16
+        ]
+      },
+      {
+        "year_level": "Year 10",
+        "values": [
+          31,
+          18,
+          27,
+          31,
+          20
+        ]
+      },
+      {
+        "year_level": "Year 11",
+        "values": [
+          33,
+          28,
+          18,
+          27,
+          32
+        ]
+      },
+      {
+        "year_level": "Year 12",
+        "values": [
+          24,
+          30,
+          29,
+          19,
+          15
+        ]
+      }
+    ],
+    "other_campuses": [],
+    "distance_education": false
+  }
 }

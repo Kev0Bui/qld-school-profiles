@@ -8,7 +8,7 @@
   "low_year": "Year 7",
   "high_year": "Year 12",
   "school_phase": "secondary",
-  "website": "https://www.mossmanshs.eq.edu.au",
+  "website": "https://mossmanshs.eq.edu.au",
   "phone": "(07) 4084 1333",
   "address_line1": "",
   "address_line2": "46-62 Front Street",
@@ -19,15 +19,15 @@
   "latitude": -16.463414,
   "longitude": 145.37356,
   "remoteness": "Outer Regional Australia",
-  "source_dataset": "state-and-non-state-school-details",
-  "source_resource_id": "5b39065c-df32-415c-994c-5ff12f8de997",
+  "source_dataset": "queensland-schools-directory",
+  "source_resource_id": "817df96b-c9bb-432e-81a7-6ddcd9be6813",
   "extras": {},
   "slug": "mossman-state-high-school",
   "reports": [
     {
       "source_url": "https://mossmanshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2023.pdf",
       "sha256": "95d11f9818898c1eb19e08c79c9e1a72591d1770b841b3dc4a0a907a5e76840a",
-      "fetched_at": "2026-11-25T06:32:04.587198+00:00",
+      "fetched_at": "2026-12-27T14:30:53.053972+00:00",
       "centre_code": "2002",
       "school_name": "Mossman State High School",
       "year": 2023,
@@ -217,8 +217,8 @@
           ]
         },
         {
-          "statement": "Teachers at this school provide my child with useful feedback about his or her school",
-          "nationally_agreed": false,
+          "statement": "Teachers at this school provide my child with useful feedback about his or her school work.",
+          "nationally_agreed": true,
           "values": [
             81.9,
             75.8,
@@ -410,7 +410,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             83.3,
@@ -657,7 +657,7 @@
     {
       "source_url": "https://mossmanshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2024.pdf",
       "sha256": "666171b1cbcb541cdd411ddc8490e4482dc7a3d3d127b80cf8125948be2e0f2f",
-      "fetched_at": "2026-11-25T06:32:07.062932+00:00",
+      "fetched_at": "2026-12-27T14:30:55.412291+00:00",
       "centre_code": "2002",
       "school_name": "Mossman State High School",
       "year": 2024,
@@ -1040,7 +1040,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             77.1,
@@ -1287,7 +1287,7 @@
     {
       "source_url": "https://mossmanshs.eq.edu.au/supportandresources/formsanddocuments/annualreports/annual-report-2025.pdf",
       "sha256": "987b0222b2f8f145e5e0eda34f2a87012dd6eefabcd3d0fbb3a5d8c9530e47a0",
-      "fetched_at": "2026-11-25T06:32:08.305694+00:00",
+      "fetched_at": "2026-12-27T14:30:56.603114+00:00",
       "centre_code": "2002",
       "school_name": "Mossman State High School",
       "year": 2025,
@@ -1670,7 +1670,7 @@
       ],
       "staff_survey": [
         {
-          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the",
+          "statement": "I feel confident embedding Aboriginal and Torres Strait Islander perspectives across the learning areas.",
           "nationally_agreed": false,
           "values": [
             79.2,
@@ -1905,5 +1905,67 @@
         }
       ]
     }
-  ]
+  ],
+  "insights": {
+    "from_year": 2023,
+    "to_year": 2025,
+    "small_school": false,
+    "students_per_teacher": {
+      "first": 10.8,
+      "latest": 11.4
+    },
+    "items": [
+      {
+        "text": "Year 7 attendance fell from 87% in 2024 to 82% in 2025.",
+        "caveat": "These are different groups of students each year.",
+        "links": [
+          {
+            "anchor": "attendance",
+            "label": "attendance"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school is well maintained\u201d rose from 46.6% in 2023 to 68.1% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Student agreement with \u201cMy school takes students\u2019 opinions seriously\u201d rose from 44.4% in 2023 to 63.9% in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "student-survey",
+            "label": "student survey"
+          }
+        ]
+      },
+      {
+        "text": "Enrolment fell 10%, from 648 students in 2023 to 583 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "enrolments",
+            "label": "enrolments"
+          }
+        ]
+      },
+      {
+        "text": "Average class size in Year 11 \u2013 Year 12 fell from 17 students in 2023 to 15 in 2025.",
+        "caveat": null,
+        "links": [
+          {
+            "anchor": "class-size",
+            "label": "class size"
+          }
+        ]
+      }
+    ],
+    "note": "Based on the school's 2025 annual report, which covers 2023 to 2025."
+  }
 }
