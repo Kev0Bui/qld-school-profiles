@@ -3,7 +3,7 @@ and write a human-readable coverage report.
 
 Outputs:
 - ``data/site/schools/{centre_code}.json`` — one record per school, used by the
-  Astro site. For state schools this includes up to 3 years of parsed reports, and
+  Astro site. For state schools this includes every parsed report, and
   for Catholic and independent schools up to 5 years of enrolments.
 - ``data/site/index.json`` — slim list for the home page (name, sector, phase,
   suburb, lat/lng, website).
@@ -297,16 +297,17 @@ def build_coverage_md() -> Path:
     lines.append("")
     lines.append("## Per-school summary")
     lines.append("")
-    lines.append("| Centre | School | 2023 | 2024 | 2025 |")
-    lines.append("|---|---|---|---|---|")
+    years = sorted(reports_by_year)
+    lines.append(f"| Centre | School | {' | '.join(map(str, years))} |")
+    lines.append("|---|---|" + "---|" * len(years))
     by_school: dict[str, dict[int, str]] = {}
     names: dict[str, str] = {}
     for row in summary:
         by_school.setdefault(row["centre_code"], {})[row["year"]] = row["parse_status"]
         names[row["centre_code"]] = row["school_name"]
     for code in sorted(by_school):
-        cells = [by_school[code].get(y, "—") for y in (2023, 2024, 2025)]
-        lines.append(f"| `{code}` | {names[code]} | {cells[0]} | {cells[1]} | {cells[2]} |")
+        cells = [by_school[code].get(y, "—") for y in years]
+        lines.append(f"| `{code}` | {names[code]} | {' | '.join(cells)} |")
 
     # Failures by cause ----------------------------------------------------
     # Group parse_issues from partial + failed reports into buckets so a

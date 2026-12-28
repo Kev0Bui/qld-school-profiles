@@ -9,7 +9,8 @@ Python 3.12. Fetches openly licensed Queensland school data and builds JSON for 
   details from the Queensland Schools Directory.
 - `fetch_enrolments.py` — Catholic and independent school enrolments from the Non-State
   Schools Accreditation Board's open data, added up across each school's campuses.
-- `fetch_reports.py` — download state school annual report PDFs into a local cache.
+- `fetch_reports.py` — download state school annual report PDFs into a local cache. Each new
+  year's reports are included from 1 July, after they're due on 30 June.
 - `parse_reports.py` — rule-based extraction from cached PDFs (no LLMs).
 - `insights.py` — rules behind the "What changed" summary on each school page (no LLMs).
 - `look_into.py` — rules behind "What to look into and ask" on each state school page, including
