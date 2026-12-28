@@ -1,0 +1,89 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { REPORT_FORM_KEY, REPORT_FORM_URL } from "../../data/report-form";
+---
+
+<BaseLayout
+  title="Report a mistake — QLD School Profiles"
+  description="Tell us if something on a school's page looks wrong."
+>
+  <section class="card" style="margin-top: 1.5rem;">
+    <h1>Report a mistake</h1>
+    <p>
+      Tell us what looks wrong and we'll check it against the original source. If
+      the mistake is in a school's own annual report, please contact the school,
+      because we can't change it.
+    </p>
+
+    {/* Works without JavaScript too: Web3Forms then sends people on to the thank-you page. */}
+    <form id="report-form" action={REPORT_FORM_URL} method="post">
+      <input type="hidden" name="access_key" value={REPORT_FORM_KEY} />
+      <input type="hidden" name="subject" value="QLD School Profiles: mistake reported" />
+      <input type="hidden" name="from_name" value="QLD School Profiles" />
+      <input type="hidden" name="redirect" value={new URL("/report/thanks/", Astro.site)} />
+      {/* People can't see this, so only a bot would tick it. */}
+      <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+
+      <div class="field">
+        <label for="report-school">School</label>
+        <p class="explainer" id="report-school-hint">Leave this blank if it isn't about one school.</p>
+        <input type="text" id="report-school" name="school" maxlength="200" autocomplete="off" aria-describedby="report-school-hint" />
+      </div>
+      <div class="field">
+        <label for="report-message">What's wrong? <span class="needed">(required)</span></label>
+        <p class="explainer" id="report-message-hint">
+          If it's a figure, tell us which one, which year, and what you think it should be.
+        </p>
+        <textarea id="report-message" name="message" rows="6" maxlength="4000" required aria-describedby="report-message-hint"></textarea>
+      </div>
+      <div class="field">
+        <label for="report-email">Your email (optional)</label>
+        <p class="explainer" id="report-email-hint">We'll only use it to reply about this report.</p>
+        <input type="email" id="report-email" name="email" maxlength="200" autocomplete="email" aria-describedby="report-email-hint" />
+      </div>
+
+      <p class="explainer">
+        Your report goes through <a href="https://web3forms.com/">Web3Forms</a>, a
+        form service based in India. It emails the report to us and can keep a copy
+        for up to three years, along with your IP address and browser details.
+        Please don't include personal details about students or staff.
+      </p>
+      <button type="submit" class="button">Send report</button>
+      <p id="report-status" role="status"></p>
+    </form>
+  </section>
+</BaseLayout>
+
+<script>
+  import "../../scripts/report";
+</script>
+
+<style>
+  .field {
+    max-width: 36rem;
+    margin: 0 0 1.25rem;
+  }
+  .field label {
+    font-weight: 500;
+  }
+  .field .needed {
+    font-weight: 400;
+  }
+  .field .explainer {
+    margin: 0 0 0.25rem;
+  }
+  .field input,
+  .field textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    font: inherit;
+    background: var(--surface);
+    color: var(--fg);
+    border: 1px solid var(--fg-muted);
+    border-radius: 4px;
+  }
+  .field textarea {
+    resize: vertical;
+  }
+</style>

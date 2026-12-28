@@ -1,6 +1,7 @@
 ---
 import type { ParsedReport, SchoolRecord } from "../data/schools";
 import { sources } from "../data/schools";
+import { reportUrl } from "../data/report-form";
 
 export interface Props {
   school: SchoolRecord;
@@ -71,4 +72,8 @@ const enrolmentSource = school.enrolments && sources.datasets["non-state-school-
       </p>
     </>
   )}
+
+  <p>
+    Does something look wrong? <a href={reportUrl(school.name)}>Report a mistake</a>.
+  </p>
 </section>
