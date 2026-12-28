@@ -1,0 +1,183 @@
+---
+/** Questions worth asking at any school of this type. They don't depend on its figures. */
+import type { SchoolRecord } from "../data/schools";
+
+export interface Props {
+  school: SchoolRecord;
+}
+
+interface Question {
+  label: string;
+  text: string;
+}
+
+const { school } = Astro.props;
+const isState = school.sector === "state";
+const isDistance = school.centre_type.includes("Distance Education");
+const isSpecial = school.school_phase === "special";
+const toYear12 = school.high_year === "Year 12";
+
+const primary: Question[] = [
+  {
+    label: "Bullying",
+    text: "If my child told you they were being bullied, what would you do that day, and when would you call me?",
+  },
+  {
+    label: "Learning support",
+    text: "How do you notice when a child is struggling, and what happens next?",
+  },
+  {
+    label: "Progress",
+    text: "How do you track reading, writing and maths, and how often will I hear how my child is going?",
+  },
+];
+
+// A school still opening one year at a time has no Year 12s to ask about.
+const senior: Question[] = toYear12
+  ? [
+      {
+        label: "Subjects",
+        text: "Which senior subjects and vocational courses are running this year, and which didn't go ahead?",
+      },
+      {
+        label: "After Year 12",
+        text: "How many of last year's Year 12 students finished with a Queensland Certificate of Education, and what did they go on to do?",
+      },
+    ]
+  : [];
+
+const enrolment: Question = {
+  label: "Enrolment",
+  text: "Is my child eligible to enrol here, and what paperwork do you need?",
+};
+
+function questionsByType(): [string, Question[]] {
+  if (isDistance) {
+    return [
+      "school of distance education",
+      [
+        enrolment,
+        {
+          label: "Time at home",
+          text: "How much time would I need to spend helping my child each day?",
+        },
+        {
+          label: "Contact",
+          text: "How often would my child speak with their teacher and other students?",
+        },
+      ],
+    ];
+  }
+  if (isSpecial) {
+    return [
+      "special school",
+      [
+        enrolment,
+        {
+          label: "Goals",
+          text: "How do you set goals for each student, and how would we be involved?",
+        },
+        {
+          label: "Specialists",
+          text: "Which therapists and specialists work with students, and how often?",
+        },
+        {
+          label: "Bullying and safety",
+          text: "How would you know if my child was upset or being hurt, and how would you tell me?",
+        },
+        {
+          label: "Getting there",
+          text: "What help is available with travel to and from school?",
+        },
+        ...(toYear12
+          ? [
+              {
+                label: "After school",
+                text: "How do you prepare students for life after school?",
+              },
+            ]
+          : []),
+      ],
+    ];
+  }
+  if (school.school_phase === "primary") return ["primary school", primary];
+  if (school.school_phase === "secondary") {
+    return [
+      "secondary school",
+      [
+        {
+          label: "Bullying",
+          text: "How do you handle bullying, including online and outside school hours?",
+        },
+        {
+          label: "Learning support",
+          text: "If my child falls behind, what help is there, and who would be our contact?",
+        },
+        ...senior,
+      ],
+    ];
+  }
+  return [
+    "school with primary and secondary years",
+    [
+      ...primary,
+      { label: "Moving up", text: "How do you help students move from Year 6 to Year 7?" },
+      ...(toYear12
+        ? senior
+        : [
+            {
+              label: "Next school",
+              text: `Where do students usually go after ${school.high_year}, and how do you help them move?`,
+            },
+          ]),
+    ],
+  ];
+}
+
+const [type, typeQuestions] = questionsByType();
+const questions: Question[] = [
+  ...typeQuestions,
+  {
+    label: "Costs",
+    text: isState
+      ? "What would I need to pay for each year, such as uniforms, devices, excursions and school resources?"
+      : "What's the full cost for a year, including fees, levies, uniforms, devices and camps? How much have fees gone up over the past three years?",
+  },
+];
+---
+
+<section class="card" aria-labelledby="questions-heading">
+  <h2 id="questions-heading">Questions to ask any {type}</h2>
+  {!isState && (
+    <p>
+      Enrolments are the only figures we can show for Catholic and independent
+      schools, so these are general questions.
+    </p>
+  )}
+  <ul>
+    {questions.map(({ label, text }) => <li><strong>{label}:</strong> {text}</li>)}
+  </ul>
+  {isState && !isSpecial && !isDistance && (
+    <p>
+      <strong>Do you live in the catchment?</strong> State schools that are close
+      to full have to limit places for students who live outside their catchment.
+      Check your address on the{" "}
+      <a href="https://www.qgso.qld.gov.au/maps/edmap/">official catchment map</a>.
+      The map doesn't work well with screen readers, so you can also ask the
+      school.
+    </p>
+  )}
+</section>
+
+<style>
+  ul {
+    margin: 0 0 0.75rem;
+    padding-left: 1.25rem;
+  }
+  li + li {
+    margin-top: 0.5rem;
+  }
+  section > :last-child {
+    margin-bottom: 0;
+  }
+</style>

@@ -17,7 +17,11 @@ Stop and report at the end of each milestone.
    permission, which I don't have yet. So: no ICSEA, no NAPLAN, no My School enrolment or
    staff figures anywhere. Profiles link out to My School instead.
 2. No rankings, league tables, composite scores or "best schools" lists. Show each school's
-   own figures and how they've changed over time.
+   own figures and how they've changed over time. Two kinds of context are allowed:
+   - Typical range: the middle half of similar state schools, shown next to a school's own
+     figure. Never show a school's position, percentile or a score.
+   - Comparison: 2–4 schools the parent picks, side by side. No sorting by a figure, no
+     winners, no good/bad colours, and no suggested "better" schools.
 3. No reviews or sentiment in v1.
 4. Only openly licensed Queensland Government sources (below), always attributed.
 

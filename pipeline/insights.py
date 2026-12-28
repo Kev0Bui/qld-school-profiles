@@ -54,7 +54,7 @@ def _item(text: str, links: list[tuple[str, str]], caveat: str | None = None) ->
     }
 
 
-def _enrolment(report: dict, year_level: str) -> list | None:
+def enrolment(report: dict, year_level: str) -> list | None:
     for row in report["enrolments"]:
         if row["year_level"] == year_level:
             return row["february"]
@@ -80,7 +80,7 @@ def _year_level_attendance(report: dict) -> list[dict]:
     drops = []
     for row in report["attendance_by_year_level"]:
         values = _numbers(row["values"][-2:])
-        cohort = _numbers((_enrolment(report, row["year_level"]) or [])[-2:])
+        cohort = _numbers((enrolment(report, row["year_level"]) or [])[-2:])
         if not values or not cohort or min(cohort) < MIN_COHORT:
             continue
         change = values[1] - values[0]
@@ -97,7 +97,7 @@ def _year_level_attendance(report: dict) -> list[dict]:
     return [_item(text, [("attendance", "attendance")], COHORT_CAVEAT)]
 
 
-def _few_responses(survey: list[dict], year_index: int) -> bool:
+def few_responses(survey: list[dict], year_index: int) -> bool:
     """Whether every result that year could come from fewer than FEW_RESPONSES people.
 
     Reports don't publish response counts, but tiny samples give themselves
@@ -138,7 +138,7 @@ def _surveys(report: dict, small_school: bool) -> list[dict]:
     wording: dict[tuple[str, str], str] = {}
     for field in SURVEYS:
         # Small schools keep theirs, with a caveat.
-        if not small_school and any(_few_responses(report[field], i) for i in (0, -1)):
+        if not small_school and any(few_responses(report[field], i) for i in (0, -1)):
             continue
         for row in report[field]:
             statement, values = row["statement"], _numbers(row["values"])
@@ -234,7 +234,7 @@ def build_insights(report: dict) -> dict:
         }
 
     years = report["census_years"]
-    total = _numbers(_enrolment(report, "Total"))
+    total = _numbers(enrolment(report, "Total"))
     small_school = bool(total) and total[-1] < SMALL_SCHOOL_STUDENTS
     items = [
         *_overall_attendance(report, total),

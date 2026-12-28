@@ -25,6 +25,7 @@ from pathlib import Path
 
 from pipeline.config import DATA_DIR, REPO_ROOT
 from pipeline.insights import build_enrolment_insights, build_insights
+from pipeline.look_into import build_look_into, typical_ranges
 
 log = logging.getLogger("pipeline.build_site_data")
 
@@ -69,20 +70,25 @@ def build() -> dict:
             f.unlink()
             log.info("removed stale %s", f.name)
 
+    parsed = {
+        s["centre_code"]: _load_parsed_for(s["centre_code"])
+        for s in directory
+        if s["sector"] == "state"
+    }
+    ranges = typical_ranges(
+        [(s, parsed[s["centre_code"]]) for s in directory if s["sector"] == "state"]
+    )
+
     index: list[dict] = []
     for school in directory:
-        reports = (
-            _load_parsed_for(school["centre_code"])
-            if school["sector"] == "state"
-            else []
-        )
+        reports = parsed.get(school["centre_code"], [])
+        latest = max(reports, key=lambda r: r["year"]) if reports else None
         record = {
             **school,
             "slug": slugify(school["name"]),
             "reports": reports,
-            "insights": (
-                build_insights(max(reports, key=lambda r: r["year"])) if reports else None
-            ),
+            "insights": build_insights(latest) if latest else None,
+            "look_into": build_look_into(school, latest, ranges) if latest else None,
         }
         if school["sector"] != "state":
             record["enrolments"] = enrolments["schools"].get(school["centre_code"])
