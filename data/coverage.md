@@ -1,6 +1,6 @@
 # Parser coverage
 
-Generated 2026-12-27 16:08 UTC from 3756 parsed state school annual reports.
+Generated 2027-01-02 10:31 UTC from 3756 parsed state school annual reports.
 
 ## Parse status by year
 
